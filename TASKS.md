@@ -12,10 +12,10 @@ Status on 2026-12-10. This file is the persistent list of what is done and what 
 - [x] Current affairs Jan to 8 Dec 2026: 490 entries with status and source link, 120 questions, monthly revision lists
 - [x] App: onboarding, home, exam info, syllabus, lesson reader (3 depths), search, planner with rescheduling, current affairs (all/AP, daily/weekly/monthly), daily quiz, question bank, tests (topic, subject, mixed, weekly, current affairs, full Screening mock), results and analytics, mistake notebook, flashcards and spaced revision, weak-topic training, CPT practice (Part A test, typing, spreadsheet formulas), bookmarks and notes, offline content and updates, reminders, settings (dark mode, text size, language), sources and freshness, backup/export/restore, content audit
 - [x] 36 unit tests (`npm test`) and 57 end-to-end checks (`npm run e2e`, report in `docs/E2E_REPORT.md`)
-- [x] Android project (Capacitor) and GitHub Actions workflow that builds the debug APK
+- [x] Android project (Capacitor) and GitHub Actions workflow that builds the debug APK (first run succeeded on 2026-12-10: 4.5 MB APK published to the `latest` release)
 
 ## Not done
-- [ ] Confirm that the GitHub Actions build produced an APK, then install it on a real phone (never done from the build machine)
+- [ ] Install the APK on a real phone and check it there (never done from the build machine; the app was tested only in desktop Chrome at phone size)
 - [ ] Confirm notification number, dates, CPT rules and syllabus wording against the official APPSC PDFs
 - [ ] Import official Group 2 previous-year papers with final keys (0 imported)
 - [ ] Screening lessons + 15 questions each: H3, H4, H5, H6, H7, G2, G4, G5, G6, S2
