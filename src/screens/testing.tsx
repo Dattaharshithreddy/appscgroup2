@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Page, QView, Bar, pct, mmss, KIND } from '../ui';
 import { B, topic, subjectName, question, bankFor, today } from '../lib/content';
 import { useStore, setState, getState } from '../lib/store';
-import { builders, start, finish, accuracy, weakTopics, allPapers, paperStatus } from '../lib/tests';
+import { builders, start, finish, accuracy, weakTopics, allPapers, paperStatus, subjectCapacity } from '../lib/tests';
 import { isOpenMistake, STEPS } from '../lib/scoring';
 import { hasGenerator } from '../lib/generators';
 import { t } from '../lib/i18n';
@@ -86,7 +86,7 @@ export function Tests() {
     <h2 className="sec">Full-length mocks</h2>
     {papers.map((p) => { const st = paperStatus(p); return (<div className="card" key={p.id}><h3>{p.name}</h3><p className="small mute">{p.questions} questions · {p.marks} marks · {p.minutes} minutes · 1/3 negative marking</p>
       {st.ready ? <><div className="row wrap">{[1, 2, 3, 4].map((n) => <button key={n} onClick={() => go(nav, builders.paper(p, n))}>Mock {n}</button>)}</div>
-        <p className="small mute" style={{ marginTop: 8 }}>The written pool for History, Geography and Indian Society is currently 30 questions each, so those sections repeat across mocks in a different order. Current affairs and Mental Ability change with each mock.</p></>
+        <p className="small mute" style={{ marginTop: 8 }}>Question pool: {st.short.map((x) => `${subjectName(x.subject)} ${subjectCapacity(x.subject) === Infinity ? 'written + generated' : subjectCapacity(x.subject)}`).join('; ')}. A section with fewer than twice the questions it needs will repeat some questions across mocks.</p></>
         : <div className="banner warn" style={{ marginBottom: 0 }}><b>Locked: needs {st.missing} more questions.</b> {st.short.filter((x) => x.have < x.need).map((x) => `${subjectName(x.subject)}: ${x.have}/${x.need}`).join('; ')}. A full paper will not be offered until every section can be filled with real questions.</div>}</div>); })}
     <h2 className="sec">Shorter tests</h2>
     <div className="list">
