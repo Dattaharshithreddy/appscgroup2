@@ -1,0 +1,119 @@
+@ Agricultural pricing
+Minimum Support Prices are recommended by the:
+* Commission for Agricultural Costs and Prices
+- Food Corporation of India ~ It procures at the announced prices.
+- NABARD ~ It refinances rural credit.
+- NITI Aayog ~ It advises on policy but does not recommend MSP.
+= The CACP recommends and the Cabinet Committee on Economic Affairs approves.
+
+@ Agricultural pricing
+The price announced by the Centre for sugarcane is called the:
+* Fair and Remunerative Price
+- Minimum Support Price ~ That term is used for the other 22 crops.
+- Issue price ~ That is the price of grain released for the PDS.
+- State Advised Price ~ That is announced by some state governments, not the Centre.
+= Sugar mills must pay at least the FRP to cane growers.
+
+@ Food distribution
+The price at which the Government releases food grains for the public distribution system is the:
+* Issue price
+- Procurement price ~ That is the price paid to farmers.
+- Market price ~ That is set by demand and supply.
+- Support price ~ That is the floor promised to farmers.
+= The Central Issue Price applies to grain supplied to states.
+
+@ Food security
+The National Food Security Act, 2013 covers up to what share of the rural population?
+* 75%
+- 50% ~ That is the coverage of the urban population.
+- 67% ~ That is the approximate overall coverage.
+- 90% ~ The Act does not go that far.
+= The Act covers up to 75% of rural and 50% of urban people.
+
+@ Agricultural finance
+The apex institution for refinancing agricultural and rural credit is:
+* NABARD
+- SIDBI ~ It serves small industries.
+- EXIM Bank ~ It finances foreign trade.
+- NHB ~ It serves housing finance.
+= NABARD was set up in 1982 on the Sivaraman Committee's report.
+
+@ Agricultural finance
+The Kisan Credit Card scheme was introduced in:
+* 1998
+- 1982 ~ NABARD was set up that year.
+- 2016 ~ PMFBY and e-NAM began that year.
+- 2019 ~ PM-KISAN began that year.
+= The KCC scheme began in 1998 to give farmers timely short-term credit.
+
+@ Crop insurance
+Under the Pradhan Mantri Fasal Bima Yojana, the farmer's share of the premium for rabi crops is:
+* 1.5%
+- 2% ~ That applies to kharif crops.
+- 5% ~ That applies to commercial and horticultural crops.
+- 10% ~ No such rate applies.
+= Farmers pay 2% for kharif, 1.5% for rabi and 5% for commercial crops.
+
+@ Agricultural marketing
+e-NAM is:
+* An electronic trading platform linking agricultural markets
+- A crop insurance scheme ~ That is PMFBY.
+- A soil testing programme ~ That is the Soil Health Card scheme.
+- A direct income support scheme ~ That is PM-KISAN.
+= The National Agriculture Market was launched in 2016.
+
+@ Industrial policy
+Which industrial policy is described as the "economic constitution of India"?
+* Industrial Policy Resolution, 1956
+- Industrial Policy Resolution, 1948 ~ It laid down the mixed economy.
+- New Industrial Policy, 1991 ~ It liberalised industry.
+- Industrial Policy Statement, 1977 ~ It stressed small industries.
+= The 1956 resolution gave the public sector the leading role.
+
+@ New Industrial Policy 1991
+Which of these was a feature of the New Industrial Policy of 1991?
+* Abolition of industrial licensing for most industries
+- Nationalisation of banks ~ That happened in 1969 and 1980.
+- Expansion of industries reserved for the public sector ~ The policy reduced them.
+- Introduction of the MRTP Act ~ That Act dates from 1969 and was relaxed in 1991.
+= The policy ended licensing except for a short list.
+
+@ New Industrial Policy 1991
+Which of the following is still reserved exclusively for the public sector?
+* Atomic energy
+- Steel ~ It was opened to private firms.
+- Telecommunications ~ It was opened to private firms.
+- Coal mining ~ Commercial mining has been opened to private firms.
+= Atomic energy and railway operations remain reserved.
+
+@ Disinvestment
+The department responsible for disinvestment of public sector enterprises is:
+* DIPAM
+- DPIIT ~ It promotes industry and internal trade.
+- DEA ~ It handles economic affairs and the budget.
+- SEBI ~ It regulates securities markets.
+= The Department of Investment and Public Asset Management is in the Finance Ministry.
+
+@ Industrial sickness and insolvency
+Corporate insolvency in India is now resolved mainly under the:
+* Insolvency and Bankruptcy Code, 2016
+- Sick Industrial Companies Act, 1985 ~ It has been repealed.
+- MRTP Act, 1969 ~ It dealt with monopolies and has been replaced.
+- FERA, 1973 ~ It dealt with foreign exchange.
+= Cases under the IBC go to the National Company Law Tribunal.
+
+@ MSMEs
+Since 2020, micro, small and medium enterprises are classified on the basis of:
+* Investment and annual turnover together
+- Number of workers ~ Not the criterion in India.
+- Investment in plant and machinery alone ~ That was the earlier criterion.
+- Export earnings ~ Not the criterion.
+= The 2020 definition uses a composite of investment and turnover.
+
+@ Services
+The industry association of India's IT and business process management companies is:
+* NASSCOM
+- FICCI ~ It is a general chamber of commerce.
+- ASSOCHAM ~ It is a general chamber of commerce.
+- CII ~ It is a general industry confederation.
+= NASSCOM, founded in 1988, represents the IT and IT-enabled services industry.

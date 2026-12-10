@@ -1,0 +1,119 @@
+@ National income concepts
+Gross National Product is equal to Gross Domestic Product plus:
+* Net factor income from abroad
+- Depreciation ~ Depreciation separates gross from net measures.
+- Indirect taxes ~ They separate market price from factor cost.
+- Subsidies ~ They enter the factor cost adjustment.
+= GNP = GDP + net factor income from abroad.
+
+@ National income concepts
+In India's national accounts, "national income" refers to:
+* Net National Product at factor cost
+- Gross Domestic Product at market prices ~ That is the headline output figure, not national income.
+- Gross National Product at market prices ~ It still includes depreciation and net indirect taxes.
+- Net Domestic Product at market prices ~ It excludes income from abroad and includes net indirect taxes.
+= NNP at factor cost is the national income.
+
+@ National income measurement
+The base year of India's GDP series introduced in 2015 is:
+* 2011-12
+- 2004-05 ~ That was the previous base year.
+- 1993-94 ~ That was an earlier base year.
+- 2017-18 ~ It was considered but not adopted.
+= The series with base 2011-12 replaced the 2004-05 series.
+
+@ National income history
+Who chaired the National Income Committee set up in 1949?
+* P. C. Mahalanobis
+- V. K. R. V. Rao ~ He was a member and had made the first scientific estimate earlier.
+- Dadabhai Naoroji ~ He made the first rough estimate in the 1860s.
+- D. R. Gadgil ~ He was also a member, later known for the Gadgil formula.
+= Mahalanobis chaired the committee, with Gadgil and Rao as members.
+
+@ Structure of the economy
+Which sector contributes the largest share to India's gross value added?
+* Services
+- Agriculture ~ It has the largest share of workers, not of output.
+- Manufacturing ~ Its share is under one-fifth.
+- Mining ~ Its share is small.
+= Services contribute more than half of GVA.
+
+@ Structure of the economy
+Disguised unemployment in India is found mainly in:
+* Agriculture
+- Information technology ~ Not a feature of that sector.
+- Heavy industry ~ Not a feature of that sector.
+- Banking ~ Not a feature of that sector.
+= More people work on farms than are needed, so removing some would not reduce output.
+
+@ Planning history
+The "Bombay Plan" of 1944 was prepared by:
+* A group of industrialists
+- M. N. Roy ~ He prepared the People's Plan.
+- S. N. Agarwal ~ He prepared the Gandhian Plan.
+- Jayaprakash Narayan ~ He prepared the Sarvodaya Plan.
+= Leading industrialists, including J. R. D. Tata and G. D. Birla, drew up the Bombay Plan.
+
+@ Five Year Plans
+The Second Five Year Plan was based on the:
+* Mahalanobis model
+- Harrod-Domar model ~ That was the basis of the First Plan.
+- Gadgil formula ~ That concerned plan assistance to states from the Fourth Plan.
+- Rolling plan idea ~ That was tried in 1978-80.
+= The Second Plan stressed heavy industry on the Mahalanobis model.
+
+@ Five Year Plans
+The period 1966-69 in Indian planning is known as the:
+* Plan Holiday
+- Rolling Plan ~ That was 1978-80.
+- Annual Plan period after the reforms ~ That was 1990-92.
+- Fifth Plan ~ That was 1974-79.
+= Three Annual Plans were run between the Third and Fourth Plans.
+
+@ Five Year Plans
+Which was the last Five Year Plan?
+* Twelfth
+- Tenth ~ It ended in 2007.
+- Eleventh ~ It ended in 2012.
+- Thirteenth ~ No Thirteenth Plan was made.
+= The Twelfth Plan (2012-17) was the last.
+
+@ Economic reforms
+The New Industrial Policy that abolished industrial licensing for most industries was announced in:
+* July 1991
+- April 1956 ~ The Industrial Policy Resolution of 1956 expanded the public sector.
+- January 2015 ~ NITI Aayog was formed then.
+- July 1969 ~ Banks were nationalised then.
+= The policy was announced on 24 July 1991.
+
+@ Economic reforms
+The immediate cause of the 1991 economic reforms was:
+* A balance of payments crisis
+- A severe famine ~ There was no famine in 1991.
+- A banking collapse ~ Banks were weak but did not collapse.
+- A war ~ The Gulf War raised oil prices, but the crisis was in foreign exchange.
+= Reserves had fallen to about two weeks of imports.
+
+@ Fiscal decentralisation
+The share of States in central taxes was raised to 42% by the:
+* 14th Finance Commission
+- 13th Finance Commission ~ It recommended 32%.
+- 15th Finance Commission ~ It recommended 41%.
+- 12th Finance Commission ~ It recommended 30.5%.
+= The 14th Commission (Y. V. Reddy) raised the share from 32% to 42%.
+
+@ NITI Aayog
+NITI Aayog was established by:
+* A resolution of the Union Cabinet
+- An Act of Parliament ~ It is not a statutory body.
+- A constitutional amendment ~ It is not a constitutional body.
+- An order of the Supreme Court ~ The court had no role.
+= It was created on 1 January 2015 by a Cabinet resolution.
+
+@ NITI Aayog
+The Governing Council of NITI Aayog consists of the Prime Minister and:
+* Chief Ministers of all States and Lieutenant Governors of Union Territories
+- All Union Cabinet ministers ~ Some ministers are ex-officio members of the Aayog, not the council's core.
+- Governors of all States ~ Governors are not members.
+- Finance Ministers of all States ~ They sit on the GST Council.
+= The Governing Council brings together all Chief Ministers and Lieutenant Governors.

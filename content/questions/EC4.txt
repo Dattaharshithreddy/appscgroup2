@@ -1,0 +1,119 @@
+@ GSDP
+The Gross State Domestic Product of Andhra Pradesh is estimated by the:
+* Directorate of Economics and Statistics
+- Reserve Bank of India ~ It publishes state statistics but does not estimate GSDP.
+- NITI Aayog ~ It does not compile state accounts.
+- State Finance Commission ~ It recommends transfers to local bodies.
+= The state's Directorate of Economics and Statistics compiles GSDP.
+
+@ GSDP
+Which sector has a markedly higher share in Andhra Pradesh's gross value added than in India's?
+* Agriculture and allied activities
+- Services ~ Its share in AP is lower than the national share.
+- Manufacturing ~ Its share in AP is not higher than the national share.
+- Mining ~ Its share is small in both.
+= Agriculture and allied activities contribute about one-third in AP against under one-fifth nationally.
+
+@ GSDP
+Within agriculture and allied activities in Andhra Pradesh, a very large contribution comes from:
+* Fishing and aquaculture
+- Forestry and logging ~ Its contribution is small.
+- Plantation crops ~ They are minor in AP.
+- Sericulture ~ Its contribution is small.
+= Fisheries, along with livestock, contribute more than crops.
+
+@ Per capita income
+Per capita income of a state is calculated by dividing which measure by the population?
+* Net State Domestic Product
+- Gross State Domestic Product ~ That gives per capita GSDP, not per capita income.
+- State's total revenue ~ That is a budget figure.
+- State's total expenditure ~ That is a budget figure.
+= Per capita income is per capita NSDP.
+
+@ Per capita income
+Compared with India's per capita income, Andhra Pradesh's is:
+* Higher
+- Lower ~ Recent estimates put AP above the national figure.
+- Exactly equal ~ The two figures differ.
+- Not estimated ~ It is estimated every year.
+= AP's per capita income exceeds the national average.
+
+@ State revenue
+Which of the following is the largest source of Andhra Pradesh's own tax revenue?
+* State Goods and Services Tax
+- Land revenue ~ It yields very little today.
+- Professional tax ~ It yields little.
+- Motor vehicle tax ~ It is far smaller than SGST.
+= SGST is the largest head, followed by sales tax on fuel and liquor and state excise.
+
+@ State revenue
+Royalty on minerals is classified in the state budget as:
+* Non-tax revenue
+- Tax revenue ~ Royalty is a payment for the use of minerals, not a tax in the budget classification.
+- Capital receipts ~ It does not create a liability or reduce an asset.
+- Grants-in-aid ~ Those come from the Centre.
+= Mining royalties and seigniorage fees are non-tax revenue.
+
+@ State revenue
+Which of the following taxes is levied by the state outside GST?
+* Excise duty on liquor
+- Tax on restaurant services ~ It is under GST.
+- Tax on cement ~ It is under GST.
+- Tax on mobile phones ~ It is under GST.
+= Alcohol for human consumption is outside GST and taxed by states.
+
+@ State expenditure
+"Committed expenditure" of a state government includes:
+* Salaries, pensions and interest payments
+- Capital outlay on irrigation ~ That is developmental capital spending.
+- Loans to public enterprises ~ Those are capital disbursements.
+- Grants from the Centre ~ Those are receipts.
+= These three items leave little room for other spending.
+
+@ Deficits
+A revenue deficit arises when:
+* Revenue expenditure exceeds revenue receipts
+- Total expenditure exceeds total receipts including borrowing ~ That is the old budget deficit.
+- Capital expenditure exceeds capital receipts ~ Not a standard deficit measure.
+- Interest payments exceed tax revenue ~ Not the definition.
+= The gap between revenue expenditure and revenue receipts is the revenue deficit.
+
+@ Central assistance
+Andhra Pradesh's share in the divisible pool distributed among States under the 15th Finance Commission was about:
+* 4.05%
+- 1.05% ~ Too low for AP.
+- 7.5% ~ Closer to larger states such as West Bengal or Madhya Pradesh.
+- 10% ~ Bihar's share is near this.
+= The 15th Commission fixed AP's share at about 4.05%.
+
+@ Central assistance
+Under the Andhra Pradesh Reorganisation Act, 2014, which project was declared a national project?
+* Polavaram
+- Pattiseema ~ It is a state lift scheme.
+- Handri-Neeva ~ It is a state project.
+- Veligonda ~ It is a state project.
+= Section 90 of the Act declares Polavaram a national project.
+
+@ External assistance
+Loans from the World Bank or the Asian Development Bank for a state project reach the state:
+* Through the Government of India
+- Directly, with no central role ~ States cannot borrow abroad on their own.
+- Through the Reserve Bank's ways and means advances ~ Those are short-term domestic advances.
+- Through the Finance Commission ~ It recommends tax shares and grants only.
+= External loans are routed through the Centre under Article 293.
+
+@ State budget
+The Andhra Pradesh Budget for 2026-27 was presented by Finance Minister:
+* Payyavula Keshav
+- Buggana Rajendranath ~ He presented budgets from 2019 to 2024.
+- Yanamala Ramakrishnudu ~ He presented budgets from 2014 to 2019.
+- Nara Lokesh ~ He holds other portfolios.
+= Payyavula Keshav presented the 2026-27 budget.
+
+@ State budget
+The state's fiscal responsibility legislation was enacted in:
+* 2005
+- 1994 ~ The Panchayat Raj Act was passed that year.
+- 2014 ~ The Reorganisation Act was passed that year.
+- 2017 ~ GST began that year.
+= The Andhra Pradesh FRBM Act dates from 2005.

@@ -1,0 +1,119 @@
+@ Science policy
+India's first science policy document, the Scientific Policy Resolution, was adopted in:
+* 1958
+- 1983 ~ The Technology Policy Statement came that year.
+- 2003 ~ The Science and Technology Policy came that year.
+- 2013 ~ The Science, Technology and Innovation Policy came that year.
+= The Scientific Policy Resolution of 1958 was shaped by Nehru and Bhabha.
+
+@ Launch vehicles
+How many stages does the Polar Satellite Launch Vehicle have?
+* Four
+- Two ~ PSLV has more stages.
+- Three ~ GSLV and LVM3 have three stages.
+- Five ~ No Indian launcher has five stages.
+= PSLV has four stages using solid and liquid propulsion alternately.
+
+@ Launch vehicles
+Which launch vehicle has been selected for the Gaganyaan human spaceflight programme?
+* LVM3
+- PSLV ~ It cannot lift the crew module to orbit.
+- SSLV ~ It is for small satellites.
+- GSLV Mk II ~ It has a lower payload capacity.
+= A human-rated LVM3 will carry the crew module.
+
+@ Space missions
+Which mission made India the first country to soft-land near the lunar south pole?
+* Chandrayaan-3
+- Chandrayaan-1 ~ It was an orbiter with an impact probe.
+- Chandrayaan-2 ~ Its lander failed to soft-land.
+- Mangalyaan ~ It went to Mars.
+= Chandrayaan-3 landed on 23 August 2023.
+
+@ Space missions
+Aditya-L1 is a mission to study:
+* The Sun
+- The Moon ~ The Chandrayaan missions study the Moon.
+- Mars ~ The Mars Orbiter Mission studied Mars.
+- Venus ~ A Venus orbiter is planned separately.
+= Aditya-L1 observes the Sun from the Lagrange point L1.
+
+@ Space applications
+NavIC is India's:
+* Regional satellite navigation system
+- Weather forecasting satellite series ~ Those are the INSAT-3D class satellites.
+- Deep space network ~ That is at Byalalu near Bengaluru.
+- Remote sensing data portal ~ That is Bhuvan.
+= NavIC (IRNSS) provides positioning over India and the surrounding region.
+
+@ Space history
+India's first satellite, Aryabhata, was launched in 1975 from:
+* The Soviet Union
+- Sriharikota ~ The first launch from there was in 1979-80 with SLV-3.
+- French Guiana ~ Later communication satellites were launched from there.
+- The United States ~ Not the launch site.
+= Aryabhata was launched by a Soviet rocket from Kapustin Yar.
+
+@ Defence technology
+Which of the following missiles was NOT developed under the Integrated Guided Missile Development Programme?
+* BrahMos
+- Prithvi ~ It was part of the programme.
+- Akash ~ It was part of the programme.
+- Nag ~ It was part of the programme.
+= BrahMos is a joint venture with Russia outside the programme.
+
+@ Defence technology
+Akash is a:
+* Surface-to-air missile
+- Anti-tank missile ~ That is Nag.
+- Surface-to-surface ballistic missile ~ That describes Prithvi and Agni.
+- Air-to-air missile ~ That is Astra.
+= Akash is a medium-range surface-to-air missile.
+
+@ Defence technology
+"Mission Shakti", conducted in March 2019, was:
+* An anti-satellite missile test
+- A nuclear test ~ Operation Shakti was the 1998 nuclear test series.
+- A lunar mission ~ Not a space science mission.
+- A cyber security exercise ~ Not its nature.
+= DRDO destroyed a satellite in low Earth orbit on 27 March 2019.
+
+@ Digital India
+Digital India was launched on:
+* 1 July 2015
+- 15 August 2014 ~ Jan Dhan Yojana was announced then.
+- 2 October 2014 ~ Swachh Bharat Mission began then.
+- 8 November 2016 ~ Demonetisation was announced then.
+= The programme was launched on 1 July 2015.
+
+@ Cyber security
+The national nodal agency for responding to computer security incidents in India is:
+* CERT-In
+- NASSCOM ~ It is an industry association.
+- C-DAC ~ It develops supercomputers and software.
+- TRAI ~ It regulates telecom.
+= The Indian Computer Emergency Response Team works under the IT Ministry.
+
+@ Nuclear programme
+The third stage of India's three-stage nuclear power programme is based on:
+* Thorium
+- Natural uranium ~ That is the first stage.
+- Plutonium ~ That is the second stage.
+- Deuterium fusion ~ Fusion is not part of the three stages.
+= The programme aims to use India's thorium reserves in the third stage.
+
+@ Nuclear power plants
+India's largest nuclear power station is at:
+* Kudankulam
+- Tarapur ~ It is the oldest.
+- Kaiga ~ It is in Karnataka and smaller.
+- Narora ~ It is in Uttar Pradesh and smaller.
+= Kudankulam in Tamil Nadu has 1,000 MW Russian-designed units.
+
+@ Radioisotopes
+Which radioisotope is used for dating ancient organic remains?
+* Carbon-14
+- Cobalt-60 ~ It is used in radiotherapy and sterilisation.
+- Iodine-131 ~ It is used for the thyroid.
+- Uranium-238 ~ It is used for dating rocks, not organic remains.
+= Radiocarbon dating uses carbon-14.

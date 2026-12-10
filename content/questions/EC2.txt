@@ -1,0 +1,119 @@
+@ Money supply
+In India, "broad money" refers to:
+* M3
+- M1 ~ It is narrow money.
+- M0 ~ It is reserve money.
+- M2 ~ It is M1 plus post office savings deposits.
+= M3 = M1 + time deposits with banks.
+
+@ Currency
+The one-rupee note in India is issued by the:
+* Government of India
+- Reserve Bank of India ~ It issues all other notes.
+- State Bank of India ~ It does not issue currency.
+- NABARD ~ It is a development bank.
+= One-rupee notes and coins are issued by the Ministry of Finance.
+
+@ Reserve Bank of India
+The Reserve Bank of India was nationalised in:
+* 1949
+- 1935 ~ It was established that year as a shareholders' bank.
+- 1955 ~ The State Bank of India was formed that year.
+- 1969 ~ Fourteen commercial banks were nationalised that year.
+= The RBI was nationalised on 1 January 1949.
+
+@ Monetary policy
+The rate at which the RBI lends short-term funds to commercial banks against government securities is the:
+* Repo rate
+- Reverse repo rate ~ At that rate the RBI borrows from banks.
+- Cash Reserve Ratio ~ It is a reserve requirement, not a lending rate.
+- Statutory Liquidity Ratio ~ It is a reserve requirement, not a lending rate.
+= The repo rate is the policy rate.
+
+@ Monetary policy
+To control inflation, the RBI would normally:
+* Raise the repo rate
+- Lower the Cash Reserve Ratio ~ That would add to liquidity.
+- Buy government securities in the open market ~ That would add to liquidity.
+- Lower the Statutory Liquidity Ratio ~ That would free more funds for lending.
+= A higher repo rate makes credit dearer and reduces demand.
+
+@ Monetary policy
+The Statutory Liquidity Ratio is the share of deposits that a bank must:
+* Keep with itself in gold, cash or approved securities
+- Keep with the RBI in cash ~ That is the Cash Reserve Ratio.
+- Lend to priority sectors ~ That is the priority sector target.
+- Hold as capital ~ That is the capital adequacy ratio.
+= SLR assets stay with the bank itself.
+
+@ Monetary policy
+The inflation target given to the RBI under the flexible inflation targeting framework is:
+* 4% with a band of plus or minus 2%
+- 2% with a band of plus or minus 1% ~ That resembles targets in some advanced economies.
+- 6% with a band of plus or minus 2% ~ 6% is the upper limit, not the target.
+- 5% with no band ~ Not the framework.
+= The target is CPI inflation of 4%, within 2 to 6%.
+
+@ Banking
+Fourteen major commercial banks were nationalised in:
+* 1969
+- 1955 ~ The Imperial Bank became the State Bank of India.
+- 1980 ~ Six more banks were nationalised.
+- 1991 ~ Banking reforms began.
+= Fourteen banks were nationalised on 19 July 1969.
+
+@ Banking
+Banking sector reforms in the 1990s followed the reports of the:
+* Narasimham Committee
+- Raja Chelliah Committee ~ It dealt with tax reform.
+- Kelkar Committee ~ It dealt with direct and indirect taxes.
+- Tendulkar Committee ~ It dealt with poverty estimation.
+= The Narasimham Committees of 1991 and 1998 shaped banking reform.
+
+@ Inflation
+The Wholesale Price Index in India is published by the:
+* Office of the Economic Adviser, DPIIT
+- National Statistical Office ~ It publishes the Consumer Price Index.
+- Reserve Bank of India ~ It uses the indices but does not compile them.
+- Labour Bureau ~ It publishes the CPI for industrial workers.
+= The WPI comes from the Office of the Economic Adviser in the Commerce and Industry Ministry.
+
+@ Inflation
+A situation of high inflation combined with stagnant output and high unemployment is called:
+* Stagflation
+- Deflation ~ That is a fall in the general price level.
+- Disinflation ~ That is a fall in the rate of inflation.
+- Reflation ~ That is deliberate stimulus to end deflation.
+= Stagflation combines stagnation and inflation.
+
+@ Fiscal policy
+Fiscal deficit minus interest payments is the:
+* Primary deficit
+- Revenue deficit ~ That is revenue expenditure minus revenue receipts.
+- Effective revenue deficit ~ That is revenue deficit minus grants for capital assets.
+- Budget deficit ~ That is total expenditure minus total receipts.
+= The primary deficit shows borrowing other than for interest.
+
+@ Fiscal policy
+The Fiscal Responsibility and Budget Management Act was passed in:
+* 2003
+- 1991 ~ The reforms began that year.
+- 2017 ~ GST began and the N. K. Singh Committee reported that year.
+- 2016 ~ The Insolvency and Bankruptcy Code was passed that year.
+= The FRBM Act, 2003 set deficit targets.
+
+@ GST
+Which of the following is outside the scope of GST?
+* Alcohol for human consumption
+- Mobile phones ~ They are taxed under GST.
+- Restaurant services ~ They are taxed under GST.
+- Cement ~ It is taxed under GST.
+= Alcohol for human consumption is kept out by the Constitution; states tax it.
+
+@ Balance of payments
+In the balance of payments, "invisibles" are part of the:
+* Current account
+- Capital account ~ It records investment and loans.
+- Foreign exchange reserves ~ They are the balancing item.
+- Fiscal account ~ There is no such account in the balance of payments.
+= Services, income and transfers are the invisibles of the current account.
