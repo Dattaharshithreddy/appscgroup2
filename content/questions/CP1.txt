@@ -1,0 +1,119 @@
+@ Memory
+Which of the following is volatile memory?
+* RAM
+- ROM ~ Keeps its contents without power.
+- Hard disk ~ Secondary storage; non-volatile.
+- Pen drive ~ Flash storage; non-volatile.
+= RAM loses its contents when power is switched off.
+
+@ Units of storage
+One kilobyte (KB) is equal to:
+* 1,024 bytes
+- 1,000 bits ~ Wrong unit and wrong number.
+- 8 bits ~ That is one byte.
+- 1,024 megabytes ~ That is one gigabyte.
+= In the binary convention, 1 KB = 2^10 = 1,024 bytes.
+
+@ CPU
+The part of the CPU that performs calculations and comparisons is the:
+* Arithmetic logic unit
+- Control unit ~ It directs operations but does not calculate.
+- Register ~ A small fast store inside the CPU.
+- Motherboard ~ The main circuit board, not a part of the CPU.
+= The ALU does arithmetic and logical operations.
+
+@ Types of software
+Which of the following is system software?
+* Linux
+- MS Word ~ Application software for documents.
+- LibreOffice Calc ~ Application software for spreadsheets.
+- Google Chrome ~ Application software for browsing.
+= Linux is an operating system, which is system software.
+
+@ Types of software
+Which of these is open-source software?
+* LibreOffice
+- MS Office ~ Proprietary.
+- Windows 11 ~ Proprietary.
+- macOS ~ Proprietary.
+= LibreOffice's source code is freely available.
+
+@ Shortcuts
+The keyboard shortcut to undo the last action in most Windows programs is:
+* Ctrl+Z
+- Ctrl+Y ~ Redo.
+- Ctrl+X ~ Cut.
+- Ctrl+U ~ Underline.
+= Ctrl+Z reverses the last action.
+
+@ File types
+A file with the extension .xlsx is a:
+* Spreadsheet
+- Text document ~ Word files use .docx.
+- Presentation ~ PowerPoint files use .pptx.
+- Picture ~ Images use .jpg or .png.
+= .xlsx is the Excel workbook format.
+
+@ Networks
+A network that connects computers within a single building is a:
+* LAN
+- WAN ~ Covers a country or the world.
+- MAN ~ Covers a city.
+- VPN ~ A secure tunnel over another network, not a size class.
+= LAN stands for local area network.
+
+@ Internet
+The service that converts a domain name such as psc.ap.gov.in into an IP address is:
+* DNS
+- HTTP ~ Transfers web pages.
+- FTP ~ Transfers files.
+- DHCP ~ Assigns IP addresses to devices on a network.
+= The Domain Name System maps names to IP addresses.
+
+@ Internet
+An IPv4 address is how many bits long?
+* 32
+- 16 ~ Too short.
+- 64 ~ Not an IP address length.
+- 128 ~ That is IPv6.
+= IPv4 uses 32 bits, written as four numbers such as 192.168.1.1.
+
+@ Web
+The World Wide Web was invented by:
+* Tim Berners-Lee
+- Vint Cerf ~ A designer of TCP/IP.
+- Bill Gates ~ Co-founder of Microsoft.
+- Charles Babbage ~ Designed the Analytical Engine in the 19th century.
+= Berners-Lee proposed the web at CERN in 1989.
+
+@ Email
+In an email, recipients listed in the Bcc field:
+* Receive the message but are hidden from other recipients
+- Do not receive the message ~ They do receive it.
+- Are visible to everyone ~ That describes Cc.
+- Receive only the attachment ~ They receive the whole message.
+= Bcc means blind carbon copy.
+
+@ Email
+Which protocol is used to send email?
+* SMTP
+- POP3 ~ Used to receive mail.
+- IMAP ~ Used to receive and sync mail.
+- HTTP ~ Used for web pages.
+= Simple Mail Transfer Protocol sends mail between servers.
+
+@ Security
+A fake email that tricks a user into giving a password is an example of:
+* Phishing
+- Spam ~ Unwanted bulk mail, not necessarily a trick.
+- Firewall ~ A protective filter.
+- Booting ~ Starting a computer.
+= Phishing uses a false identity to steal information.
+
+@ Web
+Which of the following is a web browser?
+* Mozilla Firefox
+- Google Search ~ A search engine.
+- Gmail ~ An email service.
+- Windows Explorer ~ A file manager.
+= Firefox, Chrome and Edge are browsers.

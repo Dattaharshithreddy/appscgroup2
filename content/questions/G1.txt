@@ -1,0 +1,119 @@
+@ Planets
+Which planet is the hottest in the solar system?
+* Venus
+- Mercury ~ Nearest to the Sun but has almost no atmosphere to trap heat.
+- Mars ~ A cold planet.
+- Jupiter ~ The largest planet, far colder.
+= Venus has a dense carbon dioxide atmosphere that traps heat.
+
+@ Planets
+Which two planets have no natural satellites?
+* Mercury and Venus
+- Venus and Mars ~ Mars has two moons, Phobos and Deimos.
+- Mercury and Mars ~ Mars has two moons.
+- Earth and Venus ~ Earth has the Moon.
+= Mercury and Venus are the only planets without moons.
+
+@ Earth's motions
+Seasons on the Earth are caused mainly by:
+* The tilt of the Earth's axis together with its revolution
+- The Earth's rotation on its axis ~ Rotation causes day and night.
+- The changing distance between the Earth and the Sun ~ The Earth is nearest the Sun in January, the northern winter.
+- The gravitational pull of the Moon ~ This causes tides.
+= The 23.5 degree tilt makes the Sun's rays fall differently through the year.
+
+@ Earth's motions
+On which date is the Sun vertically overhead at the Tropic of Capricorn?
+* 22 December
+- 21 June ~ The Sun is overhead at the Tropic of Cancer.
+- 21 March ~ An equinox; the Sun is overhead at the Equator.
+- 23 September ~ An equinox; the Sun is overhead at the Equator.
+= 22 December is the winter solstice of the northern hemisphere.
+
+@ Time and longitude
+If it is 12 noon at Greenwich, the time at a place on 90 degrees East is:
+* 6:00 p.m.
+- 6:00 a.m. ~ Places to the east are ahead of Greenwich, not behind.
+- 3:00 p.m. ~ That would be 45 degrees East.
+- 9:00 p.m. ~ That would be 135 degrees East.
+= 15 degrees equal 1 hour, so 90 degrees East is 6 hours ahead.
+
+@ Time and longitude
+Indian Standard Time is based on the meridian of:
+* 82.5 degrees East
+- 80 degrees East ~ Not the standard meridian.
+- 85.5 degrees East ~ Not the standard meridian.
+- 90 degrees East ~ Not the standard meridian.
+= 82.5 degrees East passes near Mirzapur and gives GMT + 5:30.
+
+@ Interior of the Earth
+The Mohorovicic discontinuity lies between the:
+* Crust and mantle
+- Mantle and outer core ~ That is the Gutenberg discontinuity.
+- Outer core and inner core ~ That is the Lehmann discontinuity.
+- Upper and lower crust ~ That is the Conrad discontinuity.
+= The Moho separates the crust from the mantle.
+
+@ Interior of the Earth
+The liquid state of the Earth's outer core is inferred because:
+* S-waves do not pass through it
+- P-waves do not pass through it ~ P-waves pass through solids and liquids.
+- Volcanoes erupt liquid iron ~ Lava comes from the mantle and crust, not the core.
+- It is made of sial ~ Sial is the continental crust.
+= Secondary (shear) waves cannot travel through liquids.
+
+@ Rocks
+Marble is the metamorphic form of:
+* Limestone
+- Sandstone ~ It changes into quartzite.
+- Shale ~ It changes into slate.
+- Granite ~ It changes into gneiss.
+= Heat and pressure turn limestone into marble.
+
+@ Rocks
+Fossils are found mostly in:
+* Sedimentary rocks
+- Igneous rocks ~ They form from molten magma, which destroys remains.
+- Metamorphic rocks ~ Heat and pressure usually destroy fossils.
+- Plutonic rocks ~ These are a type of igneous rock.
+= Sedimentary rocks form in layers that bury and preserve remains.
+
+@ Earthquakes
+The point on the Earth's surface directly above the origin of an earthquake is the:
+* Epicentre
+- Focus ~ The point of origin inside the Earth.
+- Seismic zone ~ A region prone to earthquakes.
+- Fault line ~ A fracture along which rocks move.
+= The epicentre lies vertically above the focus (hypocentre).
+
+@ Plate tectonics
+The theory of continental drift was proposed by:
+* Alfred Wegener
+- Harry Hess ~ He proposed sea-floor spreading.
+- Arthur Holmes ~ He proposed convection currents in the mantle.
+- Charles Richter ~ He devised the earthquake magnitude scale.
+= Wegener proposed in 1912 that the continents were once joined as Pangaea.
+
+@ Landforms
+Which of the following are block mountains of India?
+* Satpura and Vindhya
+- Himalayas ~ Young fold mountains.
+- Aravallis ~ Old fold mountains, now residual.
+- Nilgiris ~ Residual mountains.
+= The Satpura and Vindhya ranges are block mountains on either side of the Narmada rift.
+
+@ Landforms
+Stalactites and stalagmites are features of:
+* Limestone (karst) regions
+- Glaciated regions ~ These have cirques and moraines.
+- Desert regions ~ These have barchans and mushroom rocks.
+- Coastal regions ~ These have cliffs, stacks and beaches.
+= Dripping water rich in calcium carbonate builds them in limestone caves.
+
+@ Landforms
+An ox-bow lake is formed by:
+* A river cutting off a meander
+- A glacier scooping out a hollow ~ That forms a cirque lake or tarn.
+- Wind removing sand from a hollow ~ That forms a deflation hollow.
+- A volcano's crater filling with water ~ That forms a crater lake.
+= In its lower course a river cuts across the neck of a meander, leaving an ox-bow lake.

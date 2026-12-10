@@ -1,0 +1,589 @@
+{
+ "month": "2026-04",
+ "items": [
+  {
+   "id": "CA-2026-04-001",
+   "date": "6-8 Apr",
+   "headline": "RBI Monetary Policy Committee",
+   "facts": "Repo rate held at 5.25%; neutral stance. CPI inflation averaged 3.12% in January-March 2026",
+   "why": "Policy rate",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-04-002",
+   "date": "1 Apr",
+   "headline": "SEZ concessional duty window",
+   "facts": "Units may sell in the domestic market at concessional duty from 1 April 2026 to 31 March 2027, with 20% minimum value addition",
+   "why": "Trade policy",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-04-003",
+   "date": "28 Mar-16 Apr",
+   "headline": "FIDE Candidates Tournament 2026",
+   "facts": "Open section won by Javokhir Sindarov (Uzbekistan); Women's Candidates won by India's Vaishali Rameshbabu",
+   "why": "Indian winner in a world event",
+   "source": "Wikipedia: 2026 in sports",
+   "url": "https://en.wikipedia.org/wiki/2026_in_sports",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-04-004",
+   "date": "12 Apr",
+   "headline": "Death of Asha Bhosle",
+   "facts": "Playback singer, aged 92",
+   "why": "Person in news",
+   "source": "Wikipedia: 2026 in India",
+   "url": "https://en.wikipedia.org/wiki/2026_in_India",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-04-005",
+   "date": "9-29 Apr",
+   "headline": "Assembly elections: polling",
+   "facts": "Assam, Kerala and Puducherry voted on 9 April; Tamil Nadu on 23 April; West Bengal on 23 and 29 April; counting on 4 May (results in May)",
+   "why": "Election calendar",
+   "source": "Wikipedia: 2026 in India",
+   "url": "https://en.wikipedia.org/wiki/2026_in_India",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-006",
+   "date": "16-17 Apr",
+   "headline": "Delimitation Bills fail",
+   "facts": "Constitution (131st Amendment) Bill, Delimitation Bill and Union Territories Laws (Amendment) Bill introduced on 16 April; the Constitution Bill was voted down in Lok Sabha. It proposed raising the maximum strength of Lok Sabha from 550 to 850",
+   "why": "Constitutional amendment that failed",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-007",
+   "date": "18 Apr",
+   "headline": "Budget Session ends",
+   "facts": "Ran from 28 January to 18 April with 31 sittings; 10 Bills introduced and 6 passed, including the CAPF (General Administration) Bill, Jan Vishwas Bill, IBC (Amendment) Bill and the AP Reorganisation (Amendment) Bill",
+   "why": "Session facts",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-008",
+   "date": "14 Apr",
+   "headline": "Bihar: change of Chief Minister",
+   "facts": "Nitish Kumar resigned to move to the Rajya Sabha; Samrat Choudhary succeeded him",
+   "why": "New Chief Minister",
+   "source": "Wikipedia: 2026 in India",
+   "url": "https://en.wikipedia.org/wiki/2026_in_India",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-009",
+   "date": "22 Apr",
+   "headline": "Online gaming rules",
+   "facts": "Promotion and Regulation of Online Gaming Rules, 2026 notified under the 2025 Act; an Online Gaming Authority set up under MeitY",
+   "why": "New regulator",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-010",
+   "date": "22 Apr",
+   "headline": "India's 99th Ramsar site",
+   "facts": "Shekha Jheel Bird Sanctuary, Uttar Pradesh",
+   "why": "Ramsar additions",
+   "source": "Wikipedia: Ramsar sites in India",
+   "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-04-011",
+   "date": "3 Apr",
+   "headline": "Draft Tar-balls Management Rules, 2026",
+   "facts": "Issued under the Environment (Protection) Act, 1986",
+   "why": "New environmental rules",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-04-012",
+   "date": "18 Apr",
+   "headline": "PMGSY-III continued",
+   "facts": "Extended to March 2028; revised outlay Rs 83,977 crore",
+   "why": "Rural roads scheme",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-04-013",
+   "date": "28 Apr",
+   "headline": "India-New Zealand Free Trade Agreement signed",
+   "facts": "Signed in New Delhi; talks concluded in December 2025; duty-free access for all Indian exports; New Zealand to invest USD 20 billion over 15 years. Took effect on 20 October 2026 (one trade report)",
+   "why": "New FTA",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-04-014",
+   "date": "19-21 Apr",
+   "headline": "State visit of South Korean President Lee Jae Myung",
+   "facts": "15 MoUs; Korea joined the Indo-Pacific Oceans Initiative and the International Solar Alliance; CEPA upgrade talks to resume",
+   "why": "Bilateral visit",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-04-015",
+   "date": "14-17 Apr",
+   "headline": "Visit of Austrian Chancellor Christian Stocker",
+   "facts": "MoUs and letters of intent on military cooperation and counter-terrorism",
+   "why": "Bilateral visit",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-04-016",
+   "date": "3 Apr",
+   "headline": "INS Taragiri commissioned",
+   "facts": "Commissioned at the Naval Dockyard, Visakhapatnam, by Defence Minister Rajnath Singh; fourth Project 17A stealth frigate; built by Mazagon Dock Shipbuilders; about 6,670 tonnes; over 75% indigenous content",
+   "why": "New warship, commissioned in AP",
+   "source": "PIB (mirror)",
+   "url": "https://www.globalsecurity.org/wmd/library/news/india/2026/india-260403-india-pib01.htm",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-04-017",
+   "date": "April",
+   "headline": "Google AI data centre, Visakhapatnam",
+   "facts": "CM laid the foundation for a Rs 1.35 lakh crore AI data centre; described in June as the Google Cloud India AI Hub, a 1 GW facility with AdaniConneX and Airtel Nxtra",
+   "why": "Largest investment in AP",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-04-018",
+   "date": "4 Apr onward",
+   "headline": "Rabi paddy procurement",
+   "facts": "Target 23 lakh tonnes through 1,917 centres; payment within 24 hours. Previous kharif: about 51 lakh tonnes, Rs 11,300 crore to about 7.8 lakh farmers",
+   "why": "AP agriculture data",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-04-019",
+   "date": "April",
+   "headline": "Deregulation Phase-2",
+   "facts": "Aim to cut over 800 regulations to under 100; AWARE 2.0 platform",
+   "why": "Governance reform",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-04-020",
+   "date": "14 Apr",
+   "headline": "Quantum Reference Facilities",
+   "facts": "Launched as an early step of the Amaravati Quantum Valley",
+   "why": "AP technology",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/06/02.-APPSC_CARE_-EM_Current-Affairs-MAY-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-04-021",
+   "date": "April",
+   "headline": "Byreddy Shabari",
+   "facts": "Nandyal MP named TDP National General Secretary, the first woman in the post",
+   "why": "Person in news",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-04-022",
+   "date": "22 Apr",
+   "headline": "Death of Nadendla Bhaskar Rao",
+   "facts": "Former Chief Minister of undivided Andhra Pradesh, aged 90",
+   "why": "AP personality",
+   "source": "Wikipedia: 2026 in India",
+   "url": "https://en.wikipedia.org/wiki/2026_in_India",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-04-023",
+   "date": "1 Apr",
+   "headline": "Andhra Pradesh Reorganisation (Amendment) Act, 2026",
+   "facts": "Introduced and passed in Parliament on 1 April; amends Section 5 of the 2014 Act to make Amaravati the sole capital, with effect from 2 June 2024; followed the Assembly resolution of 28 March",
+   "why": "Direct syllabus item",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-024",
+   "date": "April",
+   "headline": "New Chief Justice of the AP High Court",
+   "facts": "Justice Lisa Gill took charge",
+   "why": "Constitutional office-holder",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-025",
+   "date": "April",
+   "headline": "Tiger movement in East Godavari",
+   "facts": "A tiger named \"Explorer\" from Maharashtra was reported back in the district",
+   "why": "Wildlife",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-04-026",
+   "date": "1 Apr",
+   "headline": "Free electricity for weavers begins",
+   "facts": "Up to 200 units a month for handloom and 500 units for power loom weavers",
+   "why": "AP scheme launched",
+   "source": "Lokmat Times",
+   "url": "https://www.lokmattimes.com/national/andhra-pradesh-launches-scheme-for-free-electricity-to-weavers/amp",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-04-027",
+   "date": "April",
+   "headline": "AP Mushroom Mission",
+   "facts": "Described as the first of its kind",
+   "why": "New State mission",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-04-028",
+   "date": "6-26 Apr",
+   "headline": "Andhra University centenary",
+   "facts": "Founded in 1926; Shatabdi Mahotsav on 6-8 April; foundation day 26 April",
+   "why": "AP institution",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-04-029",
+   "date": "April",
+   "headline": "Godavari Pushkaralu 2027 preparations",
+   "facts": "Tent cities planned at 21 temples along the Godavari",
+   "why": "AP culture",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/05/02.-APPSC_CARE_EM_Current-Affairs-April-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-04-030",
+   "date": "3 Apr",
+   "headline": "INS Taragiri commissioned at Visakhapatnam",
+   "facts": "See National, Defence",
+   "why": "Defence event in AP",
+   "source": "News On Air",
+   "url": "https://www.newsonair.gov.in/defence-minister-will-attend-commissioning-ceremony-of-advanced-stealth-frigate-taragiri-in-visakhapatnam",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-04-031",
+   "date": "1-11 Apr",
+   "headline": "NASA's Artemis II",
+   "facts": "Launched 1 April; first crewed flight beyond low Earth orbit since Apollo 17; record distance of 406,771 km from Earth on 6 April; splashdown near San Diego around 11 April",
+   "why": "Landmark space mission",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "I",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-04-032",
+   "date": "12 Apr",
+   "headline": "Hungary election",
+   "facts": "Peter Magyar's Tisza party defeated Viktor Orban, ending 16 years of Fidesz rule",
+   "why": "Change of government",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "I",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-033",
+   "date": "7-19 Apr",
+   "headline": "Other leadership changes",
+   "facts": "Vietnam: To Lam elected president (7 Apr). Iraq: Nizar Amidi elected president (11 Apr). Benin: Romuald Wadagni won (12 Apr). Bulgaria: Rumen Radev's party won a majority (19 Apr)",
+   "why": "Heads of state",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-04-034",
+   "date": "1 or 8 Apr",
+   "headline": "US-Iran ceasefire",
+   "facts": "A two-week ceasefire; one page dates it 1 April and another 8 April. Islamabad talks in mid-April failed; a US naval blockade of Iranian ports began on 13 April",
+   "why": "Conflict timeline",
+   "source": "Wikipedia: 2026 Iran war",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+   "status": "UNCERTAIN",
+   "high": false,
+   "scope": "I",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-04-035",
+   "date": "16 Apr",
+   "headline": "Israel-Lebanon ceasefire",
+   "facts": "US-brokered 10-day ceasefire",
+   "why": "Conflict timeline",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 9
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "The Andhra Pradesh Reorganisation (Amendment) Act, 2026 amended which section of the 2014 Act?",
+   "options": [
+    "Section 3",
+    "Section 5",
+    "Section 8",
+    "Section 94"
+   ],
+   "answer": 1,
+   "exp": "It makes Amaravati the sole capital with effect from 2 June 2024."
+  },
+  {
+   "q": "Consider the statements about INS Taragiri:\nI. It is a Project 17A stealth frigate.\nII. It was commissioned at Visakhapatnam in April 2026.\nIII. It was built by Garden Reach Shipbuilders and Engineers.\nWhich are correct?",
+   "options": [
+    "I only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1,
+   "exp": "It was built by Mazagon Dock Shipbuilders, Mumbai."
+  },
+  {
+   "q": "The Constitution (131st Amendment) Bill, 2026, which failed in Lok Sabha, proposed to raise the maximum strength of Lok Sabha to:",
+   "options": [
+    "650",
+    "750",
+    "850",
+    "1,000"
+   ],
+   "answer": 2,
+   "exp": "The present ceiling is 550."
+  },
+  {
+   "q": "India signed a Free Trade Agreement in April 2026 with:",
+   "options": [
+    "Australia",
+    "New Zealand",
+    "Canada",
+    "Chile"
+   ],
+   "answer": 1,
+   "exp": "Talks had concluded in December 2025."
+  },
+  {
+   "q": "India's 99th Ramsar site, added in April 2026, is:",
+   "options": [
+    "Glaw Lake",
+    "Shekha Jheel Bird Sanctuary",
+    "Chhari-Dhand",
+    "Surha Tal"
+   ],
+   "answer": 1,
+   "exp": "It is in Uttar Pradesh."
+  },
+  {
+   "q": "Who won the FIDE Women's Candidates Tournament 2026?",
+   "options": [
+    "Koneru Humpy",
+    "Divya Deshmukh",
+    "Vaishali Rameshbabu",
+    "Tan Zhongyi"
+   ],
+   "answer": 2,
+   "exp": "The open section was won by Javokhir Sindarov."
+  },
+  {
+   "q": "From 1 April 2026, power loom weavers in Andhra Pradesh get free electricity up to:",
+   "options": [
+    "100 units a month",
+    "200 units a month",
+    "300 units a month",
+    "500 units a month"
+   ],
+   "answer": 3,
+   "exp": "Handloom weavers get up to 200 units."
+  },
+  {
+   "q": "Andhra University, which marked its centenary in 2026, was founded in:",
+   "options": [
+    "1916",
+    "1926",
+    "1936",
+    "1946"
+   ],
+   "answer": 1,
+   "exp": "Its foundation day is 26 April."
+  },
+  {
+   "q": "NASA's Artemis II mission of April 2026 was:",
+   "options": [
+    "An uncrewed lunar lander",
+    "A crewed lunar flyby",
+    "A crewed lunar landing",
+    "A Mars sample return mission"
+   ],
+   "answer": 1,
+   "exp": "It was the first crewed flight beyond low Earth orbit since Apollo 17."
+  },
+  {
+   "q": "Who succeeded Nitish Kumar as Chief Minister of Bihar in April 2026?",
+   "options": [
+    "Vijay Kumar Sinha",
+    "Samrat Choudhary",
+    "Tejashwi Yadav",
+    "Nityanand Rai"
+   ],
+   "answer": 1,
+   "exp": "Nitish Kumar moved to the Rajya Sabha."
+  }
+ ],
+ "revise": [
+  "AP Reorganisation (Amendment) Act, 2026: passed 1 April; Section 5; Amaravati sole capital from 2 June 2024.",
+  "INS Taragiri: 3 April, Visakhapatnam; fourth Project 17A frigate; Mazagon Dock.",
+  "131st Amendment and Delimitation Bills failed in Lok Sabha (16-17 April); proposed Lok Sabha ceiling 850.",
+  "Budget Session: 28 January to 18 April; 31 sittings; 6 Bills passed.",
+  "Polling: Assam, Kerala, Puducherry 9 April; Tamil Nadu 23 April; West Bengal 23 and 29 April.",
+  "Bihar CM: Samrat Choudhary (after Nitish Kumar, 14 April).",
+  "RBI repo rate 5.25% (held).",
+  "India-New Zealand FTA signed 28 April.",
+  "South Korea joined the Indo-Pacific Oceans Initiative and the ISA.",
+  "99th Ramsar site: Shekha Jheel Bird Sanctuary, UP (22 April).",
+  "PMGSY-III extended to March 2028; Rs 83,977 crore.",
+  "Women's Candidates winner: Vaishali Rameshbabu.",
+  "AP: free power for weavers from 1 April (200 and 500 units).",
+  "AP: Google AI data centre at Visakhapatnam (Rs 1.35 lakh crore); Andhra University centenary (1926).",
+  "World: Artemis II (1-11 April); Peter Magyar won Hungary (12 April)."
+ ]
+}

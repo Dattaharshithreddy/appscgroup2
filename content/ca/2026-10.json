@@ -1,0 +1,550 @@
+{
+ "month": "2026-10",
+ "items": [
+  {
+   "id": "CA-2026-10-001",
+   "date": "October",
+   "headline": "RBI raises the repo rate",
+   "facts": "Repo rate raised from 5.25% to 5.5%; SDF 5.25%; MSF and Bank Rate 5.75%; stance changed to \"calibrated tightening\"; RBI projected 2026-27 GDP growth at 6.7% and CPI inflation at 5%",
+   "why": "First hike of the year",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-10-002",
+   "date": "October",
+   "headline": "Inflation, July-September 2026",
+   "facts": "CPI inflation 4.9% (3.9% in the previous quarter); food inflation 6.4%; WPI inflation 10.4%",
+   "why": "Price trend",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-10-003",
+   "date": "October",
+   "headline": "IDBI Bank strategic sale",
+   "facts": "Cabinet approved sale of 60.7% to a Fairfax subsidiary for Rs 52,878 crore; Government keeps 15% and LIC 19%",
+   "why": "Bank privatisation",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-10-004",
+   "date": "October",
+   "headline": "Global Hunger Index 2026",
+   "facts": "India 103rd of 122 with a score of 24.8 (\"serious\"), tied with Malawi and Kenya. The page read does not give the 2025 rank",
+   "why": "Index with India's rank",
+   "source": "Wikipedia: Global Hunger Index",
+   "url": "https://en.wikipedia.org/wiki/Global_Hunger_Index",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-10-005",
+   "date": "October",
+   "headline": "GST Council decisions",
+   "facts": "Arrest powers removed; prosecution threshold raised from Rs 1 crore to Rs 5 crore",
+   "why": "Tax administration",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-10-006",
+   "date": "October",
+   "headline": "Rules under the Tribunals Reforms Act, 2026",
+   "facts": "Qualification and service rules for 15 tribunals notified; National Tribunals Commission set up",
+   "why": "Follow-up of the new Act",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-007",
+   "date": "October",
+   "headline": "High Level Committee on Banking for Viksit Bharat",
+   "facts": "Chaired by Suresh N. Patel; six-month term; announced in the Budget",
+   "why": "New committee",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-008",
+   "date": "October (in force 1 Jan 2027)",
+   "headline": "Bharatiya Vayuyan Niyam, 2026",
+   "facts": "Replaces the Aircraft Rules, 1937",
+   "why": "Colonial-era rules replaced",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-009",
+   "date": "October",
+   "headline": "Census (Amendment) Rules, 2026",
+   "facts": "Revised eligibility for enumerators for Census 2027",
+   "why": "Census preparation",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-010",
+   "date": "October",
+   "headline": "Draft BS VII emission norms",
+   "facts": "Cars from April 2029, light goods vehicles from April 2030, larger vehicles from April 2031",
+   "why": "Emission standards",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-10-011",
+   "date": "6 Oct",
+   "headline": "SME Growth Fund",
+   "facts": "Cabinet committed Rs 10,000 crore for equity investment in small and medium enterprises; announced in the Budget",
+   "why": "New fund",
+   "source": "PIB",
+   "url": "https://pib.gov.in/newsite/pmreleases.aspx?mincode=61",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-012",
+   "date": "6 Oct",
+   "headline": "Integrated Transport and Logistics Authority",
+   "facts": "Cabinet approved its creation; to cover projects above Rs 500 crore",
+   "why": "New institution",
+   "source": "PIB",
+   "url": "https://pib.gov.in/newsite/pmreleases.aspx?mincode=61",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-013",
+   "date": "October",
+   "headline": "PM Samajik Sahayata Yojana",
+   "facts": "New name of the National Social Assistance Programme, continued for 2026-27 to 2030-31 with Rs 53,428 crore; disability pension raised from Rs 300 to Rs 375",
+   "why": "Renamed scheme",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-014",
+   "date": "October",
+   "headline": "PM Viksit Gram Swaraj Yojana",
+   "facts": "Centrally sponsored scheme for 2026-27 to 2030-31; outlay Rs 7,396 crore",
+   "why": "New panchayat scheme",
+   "source": "PMIndia",
+   "url": "https://www.pmindia.gov.in/?p=16966377",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-015",
+   "date": "October",
+   "headline": "Manufacturing schemes",
+   "facts": "Container Manufacturing Promotion Scheme: Rs 10,000 crore, to 2039-40. Khelo India Sports Goods Manufacturing Scheme: Rs 1,857 crore, 2026-2034",
+   "why": "Budget announcements carried out",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-016",
+   "date": "October",
+   "headline": "Visits of Swiss President Guy Parmelin and Polish PM Donald Tusk",
+   "facts": "Switzerland: exchange of 300-500 young professionals a year. Poland: aim to double trade by 2030",
+   "why": "Bilateral visits",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-10-017",
+   "date": "20 Oct",
+   "headline": "India-New Zealand FTA takes effect",
+   "facts": "Reported by one trade publication",
+   "why": "FTA in force",
+   "source": "India Seatrade News",
+   "url": "https://indiaseatradenews.com/?p=136144",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-10-018",
+   "date": "October",
+   "headline": "Defence Acquisition Council",
+   "facts": "Approvals of about Rs 2.1 lakh crore; about 82% from Indian industry",
+   "why": "Procurement",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/october-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-10-019",
+   "date": "17 Oct (reported)",
+   "headline": "Cabinet: reforms and projects",
+   "facts": "Infrastructure and industrial projects cleared; details partly withheld later in the month because of the local body election code",
+   "why": "AP governance",
+   "source": "India Seatrade News",
+   "url": "https://indiaseatradenews.com/?p=136144",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-10-020",
+   "date": "13 Oct",
+   "headline": "Quantum Valley towers",
+   "facts": "Minister P. Narayana laid the foundation for the first two of eight towers on the 50-acre site; inauguration targeted for 7 February 2027",
+   "why": "Flagship AP technology project",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/quantum-valley-project-targets-25000-jobs-1995552",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-10-021",
+   "date": "Late Oct",
+   "headline": "Local body elections",
+   "facts": "Model Code of Conduct in force for local body elections; Cabinet decisions not announced in detail",
+   "why": "Local government",
+   "source": "Hans India",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-3125-cr-payout-to-farmers-today-1137250",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-022",
+   "date": "1 Oct",
+   "headline": "Digital patient records",
+   "facts": "Phased introduction in government hospitals",
+   "why": "Health governance",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-023",
+   "date": "30 Oct",
+   "headline": "Annadata Sukhibhava-PM Kisan, second instalment 2026-27",
+   "facts": "Cabinet cleared a payout of Rs 3,125 crore to farmers",
+   "why": "Flagship farmer scheme",
+   "source": "Hans India",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-3125-cr-payout-to-farmers-today-1137250",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-024",
+   "date": "October",
+   "headline": "Talliki Vandanam and hostel diet charges",
+   "facts": "Cabinet ratified the 2026-27 guidelines for Talliki Vandanam and higher diet charges in welfare hostels",
+   "why": "AP welfare",
+   "source": "Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-cabinet-approves-12-agenda-items-1129904",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-10-025",
+   "date": "3 Oct",
+   "headline": "PanIIT Summit 2026, Vijayawada",
+   "facts": "Theme built around Swarna Andhra@2047; a PanIIT Amaravati Venture Fund proposed",
+   "why": "Event in AP",
+   "source": "KP IAS APPSC digest",
+   "url": "https://kpiasacademy.com/wp-content/uploads/2026/10/02.-APPSC_CARE_-EM_Current-Affairs-Sept-2026.pdf",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-10-026",
+   "date": "20 Oct",
+   "headline": "JAXA's MMX mission",
+   "facts": "Launched to the moons of Mars",
+   "why": "Space mission",
+   "source": "Wikipedia: 2026 in spaceflight",
+   "url": "https://en.wikipedia.org/wiki/2026_in_spaceflight",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-10-027",
+   "date": "15 Oct",
+   "headline": "\"Leap hour\"",
+   "facts": "Scientists adopted a leap hour in place of the leap second",
+   "why": "Timekeeping",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-10-028",
+   "date": "5-12 Oct",
+   "headline": "Nobel Prizes 2026",
+   "facts": "Medicine: Karl Deisseroth, Peter Hegemann, Georg Nagel. Physics: Francis Halzen. Chemistry: Henri B. Kagan and Kenso Soai. Literature: Anne Carson. Peace: Navi Pillay. Economics: Robert E. Hall and Michael Woodford. Only the Chemistry result was seen in a second source",
+   "why": "Asked every year",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "I",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-10-029",
+   "date": "4-25 Oct",
+   "headline": "Elections",
+   "facts": "Brazil's presidential election went to a run-off (4 Oct); Serbia's Aleksandar Vucic conceded defeat to a student-led movement (25 Oct)",
+   "why": "Changes of government",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-10-030",
+   "date": "28 Oct",
+   "headline": "Train collision in Spain",
+   "facts": "Over 40 killed near Toledo",
+   "why": "Disaster",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-10-031",
+   "date": "19 Oct",
+   "headline": "EU, Andorra and San Marino",
+   "facts": "Agreement to bring Andorra and San Marino into the EU internal market",
+   "why": "European integration",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-10-032",
+   "date": "10-12 Oct",
+   "headline": "Attacks on Saudi airports",
+   "facts": "Houthi strikes hit Riyadh airport; at least 20 killed in a week",
+   "why": "Red Sea and Gulf security",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 9
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "In October 2026 the RBI raised the repo rate to:",
+   "options": [
+    "5.25%",
+    "5.5%",
+    "5.75%",
+    "6.0%"
+   ],
+   "answer": 1,
+   "exp": "It had stayed at 5.25% through the year; the stance became \"calibrated tightening\"."
+  },
+  {
+   "q": "The National Social Assistance Programme was renamed in October 2026 as:",
+   "options": [
+    "PM Vaya Vandana Yojana",
+    "PM Samajik Sahayata Yojana",
+    "PM Jan Suraksha Yojana",
+    "PM Antyodaya Sahayata Yojana"
+   ],
+   "answer": 1,
+   "exp": "It continues to 2030-31 with Rs 53,428 crore."
+  },
+  {
+   "q": "In the Global Hunger Index 2026, India was ranked:",
+   "options": [
+    "94th",
+    "103rd",
+    "111th",
+    "118th"
+   ],
+   "answer": 1,
+   "exp": "The score of 24.8 falls in the \"serious\" category."
+  },
+  {
+   "q": "Consider the Cabinet decisions of 6 October 2026:\nI. A Rs 10,000 crore commitment to an SME Growth Fund.\nII. Setting up of an Integrated Transport and Logistics Authority.\nIII. Sale of the Government's entire stake in IDBI Bank.\nWhich are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": 0,
+   "exp": "The IDBI sale is of 60.7%, and the Government keeps 15%."
+  },
+  {
+   "q": "The Bharatiya Vayuyan Niyam, 2026 replaces the:",
+   "options": [
+    "Indian Aircraft Act, 1934",
+    "Aircraft Rules, 1937",
+    "Airports Authority of India Act, 1994",
+    "Carriage by Air Act, 1972"
+   ],
+   "answer": 1,
+   "exp": "The new rules take effect on 1 January 2027."
+  },
+  {
+   "q": "The draft BS VII emission norms propose to apply to cars from:",
+   "options": [
+    "April 2027",
+    "April 2028",
+    "April 2029",
+    "April 2030"
+   ],
+   "answer": 2,
+   "exp": "Light goods vehicles follow in April 2030."
+  },
+  {
+   "q": "The Nobel Prize in Chemistry 2026 was awarded to:",
+   "options": [
+    "Henri B. Kagan and Kenso Soai",
+    "Francis Halzen",
+    "Robert E. Hall and Michael Woodford",
+    "Karl Deisseroth and Peter Hegemann"
+   ],
+   "answer": 0,
+   "exp": "Halzen won Physics; Hall and Woodford won Economics."
+  },
+  {
+   "q": "The inauguration of the Amaravati Quantum Valley is targeted for:",
+   "options": [
+    "1 January 2027",
+    "7 February 2027",
+    "2 June 2027",
+    "15 August 2027"
+   ],
+   "answer": 1,
+   "exp": "Its foundation stone was laid on 7 February 2026."
+  },
+  {
+   "q": "The second instalment of Annadata Sukhibhava-PM Kisan for 2026-27, cleared in October, was about:",
+   "options": [
+    "Rs 1,250 crore",
+    "Rs 2,225 crore",
+    "Rs 3,125 crore",
+    "Rs 4,500 crore"
+   ],
+   "answer": 2,
+   "exp": "It was released on 30 October."
+  },
+  {
+   "q": "The PM Viksit Gram Swaraj Yojana approved in October 2026 is a:",
+   "options": [
+    "Central sector scheme for rural roads",
+    "Centrally sponsored scheme for panchayat governance",
+    "Credit scheme for rural artisans",
+    "Housing scheme for villages"
+   ],
+   "answer": 1,
+   "exp": "Outlay Rs 7,396 crore for 2026-27 to 2030-31."
+  }
+ ],
+ "revise": [
+  "RBI raised the repo rate to 5.5% (October); stance \"calibrated tightening\"; growth forecast 6.7%.",
+  "CPI inflation July-September: 4.9%; WPI 10.4%.",
+  "IDBI Bank: 60.7% to a Fairfax subsidiary for Rs 52,878 crore.",
+  "Global Hunger Index 2026: India 103rd of 122; score 24.8.",
+  "SME Growth Fund: Rs 10,000 crore (6 October); Integrated Transport and Logistics Authority approved.",
+  "NSAP renamed PM Samajik Sahayata Yojana; Rs 53,428 crore.",
+  "PM Viksit Gram Swaraj Yojana: Rs 7,396 crore.",
+  "Bharatiya Vayuyan Niyam, 2026 replaces the Aircraft Rules, 1937 from 1 January 2027.",
+  "Draft BS VII norms: cars from April 2029.",
+  "Nobel 2026: Chemistry Kagan and Soai; Physics Halzen; Literature Anne Carson; Peace Navi Pillay; Economics Hall and Woodford.",
+  "Visits: Swiss President Guy Parmelin; Polish PM Donald Tusk.",
+  "AP: Quantum Valley towers foundation on 13 October; inauguration target 7 February 2027.",
+  "AP: Annadata Sukhibhava-PM Kisan second instalment, Rs 3,125 crore (30 October).",
+  "AP: PanIIT Summit at Vijayawada (3 October); local body election code in force.",
+  "World: JAXA's MMX launched (20 October)."
+ ]
+}

@@ -1,0 +1,589 @@
+{
+ "month": "2026-11",
+ "items": [
+  {
+   "id": "CA-2026-11-001",
+   "date": "November",
+   "headline": "GDP, July-September 2026 (Q2 2026-27)",
+   "facts": "Real GDP growth 7.9% (8.1% a year earlier); nominal growth 12.5%; IIP growth 7.1%",
+   "why": "Quarterly growth",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-11-002",
+   "date": "30 Nov",
+   "headline": "RBI Handbook of Statistics on Indian States 2025-26",
+   "facts": "National per capita income Rs 2,19,575 for 2025-26; AP Rs 2,94,507 (see Andhra Pradesh)",
+   "why": "Source of State-wise data",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-stands-fourth-in-per-capita-income-at-rs-294-lakh-among-four-southern-states-in-2025-26-2009843",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-11-003",
+   "date": "13 Nov",
+   "headline": "National Sports Awards 2025 presented",
+   "facts": "Presented by the President at Rashtrapati Bhavan. Arjuna Award winners include Jyothi Yarraji (athletics, AP), Dhanush Srikanth (shooting) and Lalremsiami (hockey). The Khel Ratna list was not found in the sources read",
+   "why": "Sports awards with an AP winner",
+   "source": "Telangana Today",
+   "url": "https://telanganatoday.com/olympian-jyothi-yarraji-receives-prestigious-arjuna-award",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-11-004",
+   "date": "30 Nov",
+   "headline": "New delimitation Bills introduced",
+   "facts": "Constitution (132nd Amendment) Bill, Delimitation (Second) Bill and UT Laws (Amendment) Second Bill introduced when the session resumed. Lok Sabha maximum to rise from 550 to 850 and Assembly maximum from 500 to 650; 50% more seats for every State; State shares frozen until 2051. Not passed as of the November review",
+   "why": "Second attempt after April's defeat",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-11-005",
+   "date": "November",
+   "headline": "Fast Track Special Courts",
+   "facts": "Scheme extended for 2026-31; Rs 3,788 crore; courts to rise from 779 to 850",
+   "why": "Justice delivery",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-11-006",
+   "date": "November",
+   "headline": "Viability gap funding for grid-scale storage",
+   "facts": "Rs 14,500 crore for 2026-27 to 2030-31; 60 GWh pumped hydro and 30 GWh battery storage",
+   "why": "Energy storage",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-11-007",
+   "date": "November",
+   "headline": "Critical mineral processing scheme",
+   "facts": "Rs 2,814 crore for 2026-27 to 2030-31; 30% capital subsidy",
+   "why": "Critical minerals",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-11-008",
+   "date": "November",
+   "headline": "Construction and Infrastructure Equipment scheme",
+   "facts": "Rs 11,000 crore for 2026-27 to 2033-34; announced in the Budget",
+   "why": "Manufacturing scheme",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-11-009",
+   "date": "November",
+   "headline": "Six brownfield urea plants",
+   "facts": "Approved under the National Investment Policy for Urea, 2026; Rs 54,000 crore; 12.7 lakh tonnes each",
+   "why": "Fertiliser self-reliance",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-11-010",
+   "date": "November",
+   "headline": "ASEAN and East Asia Summits, Manila",
+   "facts": "PM attended the 23rd India-ASEAN Summit and the 21st East Asia Summit",
+   "why": "Summit numbers and venue",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-11-011",
+   "date": "17 Nov",
+   "headline": "Quad Leaders' Summit, Manila",
+   "facts": "Held alongside the ASEAN meetings",
+   "why": "Quad summit",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-11-012",
+   "date": "November",
+   "headline": "Visit of Nepal PM Balendra Shah",
+   "facts": "Rs 15,000 crore grant and Rs 11,500 crore line of credit",
+   "why": "Neighbourhood",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-11-013",
+   "date": "November",
+   "headline": "Agnipath scheme changed",
+   "facts": "25% of Agniveers get regular posts; the other 75% serve two more years",
+   "why": "Recruitment policy",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-11-014",
+   "date": "12-13 Nov",
+   "headline": "31st CII Partnership Summit, Visakhapatnam",
+   "facts": "One report puts MoUs at about Rs 9 lakh crore; a separate release counts 11 MoUs worth Rs 1,40,705 crore signed before the CM. Named proposals: AirTrunk (USD 11 billion data centres), CleanMax (Rs 50,000 crore), Reliance coal gasification (Rs 43,000 crore), GMR aerospace hub (500 acres)",
+   "why": "AP investment summit; totals differ",
+   "source": "ThePrint",
+   "url": "https://theprint.in/economy/andhra-signed-mous-for-investments-worth-rs-9-lakh-cr-at-vizag-summit/3098327/",
+   "status": "UNCERTAIN",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-11-015",
+   "date": "28 Nov",
+   "headline": "BPCL refinery at Ramayapatnam",
+   "facts": "BPCL board approved Rs 1,26,656 crore for a greenfield refinery and petrochemical complex",
+   "why": "Largest public sector project in AP",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-11-016",
+   "date": "30 Nov",
+   "headline": "AP in the RBI Handbook 2025-26",
+   "facts": "Per capita income Rs 2,94,507 (Rs 2,66,699 in 2024-25), about 34% above the national figure; fourth among the southern States named (Karnataka Rs 4.33 lakh, Telangana Rs 4.18 lakh); outstanding liabilities Rs 6.45 lakh crore",
+   "why": "AP economic data",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-stands-fourth-in-per-capita-income-at-rs-294-lakh-among-four-southern-states-in-2025-26-2009843",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-11-017",
+   "date": "11 Nov",
+   "headline": "Lift irrigation schemes",
+   "facts": "Rs 632.07 crore to restore 789 schemes",
+   "why": "AP irrigation",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-11-018",
+   "date": "24 Nov",
+   "headline": "NIELIT quantum-AI campus",
+   "facts": "Temporary campus opened at Acharya Nagarjuna University, Guntur",
+   "why": "AP technology education",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-11-019",
+   "date": "20 Nov",
+   "headline": "Semiconductor park near Tirupati",
+   "facts": "5,000-acre park planned in PPP mode",
+   "why": "AP industry",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-11-020",
+   "date": "13 Nov",
+   "headline": "Arjuna Award for Jyothi Yarraji",
+   "facts": "Hurdler from Andhra Pradesh; national record-holder in the 100 m hurdles",
+   "why": "AP sportsperson",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-governor-congratulates-jyothi-yarraji-on-receiving-arjuna-award-2004547",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-11-021",
+   "date": "20 Nov",
+   "headline": "PM SVANidhi awards",
+   "facts": "AP won seven national awards",
+   "why": "AP awards",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-11-022",
+   "date": "16 Nov",
+   "headline": "Ramoji Excellence Awards 2026",
+   "facts": "Presented at Vijayawada to nine awardees",
+   "why": "AP awards",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-11-023",
+   "date": "27 Nov",
+   "headline": "AP MSME (Right to Business) Bill, 2026",
+   "facts": "Cabinet approved the Bill to cut clearance delays; investment proposals of Rs 36,000 crore from six companies cleared; cost of the integrated Secretariat revised from Rs 4,688 crore to Rs 6,641 crore",
+   "why": "New State law",
+   "source": "South First",
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-clears-30-proposals-including-₹36000-crore-investments-msme-bill/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-11-024",
+   "date": "November (a Tuesday)",
+   "headline": "New technology policies",
+   "facts": "Cabinet approved the AP AVGC-XR Policy 2026-31 and the AP Robotics and Physical AI Policy 2026-2036, with changes to the Semiconductor and Display Fab Policy 4.0",
+   "why": "AP policies with periods",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-cabinet-clears-over-30-agenda-items-2003293",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-11-025",
+   "date": "20 Nov",
+   "headline": "New insect species",
+   "facts": "Backswimmer Enithares deccanensis recorded in the Seshachalam Biosphere Reserve and Amrabad Tiger Reserve",
+   "why": "Biodiversity",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-11-026",
+   "date": "16 Nov",
+   "headline": "Cyclone Akvan",
+   "facts": "IMD issued a pre-cyclone watch for the AP and south Odisha coasts",
+   "why": "Cyclone name",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-11-027",
+   "date": "16 Nov",
+   "headline": "Ramoji Rao's birth anniversary",
+   "facts": "To be observed as a State festival every 16 November",
+   "why": "State festival status",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-11-028",
+   "date": "16 Nov",
+   "headline": "Sri Venkateswara Museum, Tirumala",
+   "facts": "Reopened with 14 galleries",
+   "why": "AP heritage",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-11-029",
+   "date": "28 Nov",
+   "headline": "Surrendered Maoists",
+   "facts": "Rs 75 lakh in rehabilitation aid to 18 surrendered Maoists at Vijayawada",
+   "why": "Internal security",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-11-030",
+   "date": "18 Nov",
+   "headline": "Voyager 1",
+   "facts": "Reached one light-day from Earth",
+   "why": "Space milestone",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-11-031",
+   "date": "21 Nov",
+   "headline": "BepiColombo",
+   "facts": "Entered orbit around Mercury",
+   "why": "Space mission",
+   "source": "Wikipedia: 2026 in spaceflight",
+   "url": "https://en.wikipedia.org/wiki/2026_in_spaceflight",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-11-032",
+   "date": "5 Nov",
+   "headline": "UN Secretary-General selection",
+   "facts": "No one chosen yet; Rebeca Grynspan of Costa Rica led the Security Council straw poll (12 \"encourage\" votes), ahead of Rafael Grossi",
+   "why": "Next UN chief",
+   "source": "Wikipedia: 2026 UN Secretary-General selection",
+   "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "I",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-11-033",
+   "date": "3-18 Nov",
+   "headline": "Votes and changes",
+   "facts": "US midterm elections (3 Nov); New Zealand election gave no clear winner (7 Nov); Paraguay's President Santiago Pena was impeached and Pedro Alliana sworn in (6-7 Nov); Mongolia's president said he would resign (18 Nov)",
+   "why": "Heads of state",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-11-034",
+   "date": "9-20 Nov",
+   "headline": "COP31, Antalya",
+   "facts": "Hosted by Turkey; President Murat Kurum; Australia's Chris Bowen led the negotiations; talks reported to have broken down on 22 November with a key deal rejected; COP32 goes to Addis Ababa in 2027",
+   "why": "Annual climate conference",
+   "source": "Wikipedia: COP31",
+   "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "I",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-11-035",
+   "date": "19 Nov",
+   "headline": "ICJ on Myanmar",
+   "facts": "The International Court of Justice ruled that Myanmar committed genocide against the Rohingya",
+   "why": "International law",
+   "source": "Wikipedia: 2026",
+   "url": "https://en.wikipedia.org/wiki/2026",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "I",
+   "cat": 8
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "The Constitution (132nd Amendment) Bill, 2026, introduced on 30 November, proposes a maximum Lok Sabha strength of:",
+   "options": [
+    "650",
+    "750",
+    "850",
+    "950"
+   ],
+   "answer": 2,
+   "exp": "It also raises the Assembly ceiling from 500 to 650 and freezes State shares until 2051."
+  },
+  {
+   "q": "COP31 was held in November 2026 at:",
+   "options": [
+    "Adelaide",
+    "Antalya",
+    "Addis Ababa",
+    "Belem"
+   ],
+   "answer": 1,
+   "exp": "Turkey hosted; Australia led the negotiations; COP32 goes to Addis Ababa."
+  },
+  {
+   "q": "The Quad Leaders' Summit of November 2026 was held at:",
+   "options": [
+    "Tokyo",
+    "New Delhi",
+    "Manila",
+    "Sydney"
+   ],
+   "answer": 2,
+   "exp": "It was held on 17 November alongside the ASEAN meetings."
+  },
+  {
+   "q": "Consider the statements about the changed Agnipath scheme:\nI. 25% of Agniveers get regular posts.\nII. The remaining 75% serve two more years.\nIII. The scheme has been scrapped.\nWhich are correct?",
+   "options": [
+    "I only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1,
+   "exp": "The scheme continues with changed terms."
+  },
+  {
+   "q": "As per the RBI Handbook released on 30 November 2026, Andhra Pradesh's per capita income for 2025-26 is:",
+   "options": [
+    "Rs 2,19,575",
+    "Rs 2,66,699",
+    "Rs 2,94,507",
+    "Rs 4,18,000"
+   ],
+   "answer": 2,
+   "exp": "Rs 2,19,575 is the national figure."
+  },
+  {
+   "q": "Jyothi Yarraji, who received the Arjuna Award in November 2026, is associated with:",
+   "options": [
+    "Badminton",
+    "Hurdles",
+    "Boxing",
+    "Archery"
+   ],
+   "answer": 1,
+   "exp": "She holds the national record in the 100 m hurdles."
+  },
+  {
+   "q": "BPCL's greenfield refinery approved in November 2026 is to come up at:",
+   "options": [
+    "Krishnapatnam",
+    "Ramayapatnam",
+    "Kakinada",
+    "Machilipatnam"
+   ],
+   "answer": 1,
+   "exp": "The approved investment is Rs 1,26,656 crore."
+  },
+  {
+   "q": "The AP Cabinet approved a \"Right to Business\" Bill in November 2026 for:",
+   "options": [
+    "Start-ups",
+    "MSMEs",
+    "Farmer producer organisations",
+    "Street vendors"
+   ],
+   "answer": 1,
+   "exp": "It aims to remove delays in clearances."
+  },
+  {
+   "q": "The 31st CII Partnership Summit was held in November 2026 at:",
+   "options": [
+    "Vijayawada",
+    "Tirupati",
+    "Visakhapatnam",
+    "Amaravati"
+   ],
+   "answer": 2,
+   "exp": "It was held on 12-13 November."
+  },
+  {
+   "q": "In November 2026 the International Court of Justice ruled on genocide against the Rohingya by:",
+   "options": [
+    "Bangladesh",
+    "Myanmar",
+    "Sri Lanka",
+    "Thailand"
+   ],
+   "answer": 1,
+   "exp": "The ruling came on 19 November."
+  }
+ ],
+ "revise": [
+  "GDP Q2 2026-27: 7.9%; nominal 12.5%.",
+  "132nd Amendment Bill (30 November): Lok Sabha ceiling 850; Assembly ceiling 650; shares frozen to 2051.",
+  "Fast Track Special Courts extended to 2031; 850 courts.",
+  "Agnipath: 25% retained; 75% serve two more years.",
+  "PM at the 23rd India-ASEAN Summit and 21st East Asia Summit, Manila; Quad Summit on 17 November.",
+  "Nepal PM Balendra Shah visited India.",
+  "National Sports Awards 2025 presented on 13 November; Arjuna for Jyothi Yarraji.",
+  "COP31: Antalya, Turkey, 9-20 November; COP32 at Addis Ababa.",
+  "ICJ ruled Myanmar committed genocide against the Rohingya (19 November).",
+  "UN Secretary-General: not yet chosen; Rebeca Grynspan led the 5 November straw poll.",
+  "AP per capita income 2025-26: Rs 2,94,507 (national Rs 2,19,575).",
+  "AP: 31st CII Partnership Summit, Visakhapatnam, 12-13 November.",
+  "AP: BPCL refinery at Ramayapatnam, Rs 1,26,656 crore.",
+  "AP: MSME (Right to Business) Bill; AVGC-XR Policy 2026-31; Robotics and Physical AI Policy 2026-2036.",
+  "AP: Ramoji Rao's birth anniversary (16 November) a State festival; Cyclone Akvan watch."
+ ]
+}

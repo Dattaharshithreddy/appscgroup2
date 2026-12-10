@@ -1,0 +1,290 @@
+{
+ "month": "2026-12",
+ "items": [
+  {
+   "id": "CA-2026-12-001",
+   "date": "30 Nov-3 Dec",
+   "headline": "Parliament sitting",
+   "facts": "The session resumed on 30 November; Lok Sabha was to sit until 3 December. The fate of the 132nd Amendment and Delimitation (Second) Bills was not found in the sources read by 8 December",
+   "why": "Check the outcome before the exam",
+   "source": "PRS Monthly Policy Review",
+   "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+   "status": "UNCERTAIN",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-12-002",
+   "date": "4 Dec",
+   "headline": "UNESCO inscribes henna",
+   "facts": "India joined the multinational inscription of \"Henna: Rituals, Aesthetic and Social Practices\" on the Representative List; India now has 17 elements on UNESCO's intangible heritage lists",
+   "why": "UNESCO count",
+   "source": "News On Air",
+   "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-12-003",
+   "date": "14-15 Dec (scheduled)",
+   "headline": "G20 Summit, Miami",
+   "facts": "To be hosted by the United States at Doral, Florida; South Africa was not invited. This is after the cut-off date of this file",
+   "why": "Upcoming summit",
+   "source": "Wikipedia: 2026 G20 Miami summit",
+   "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-12-004",
+   "date": "5 Dec",
+   "headline": "Conference of DGPs and IGPs",
+   "facts": "The 61st all-India conference of police chiefs began at IISER Tirupati",
+   "why": "National security meeting held in AP",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-12-005",
+   "date": "5 Dec",
+   "headline": "Roads and bridges",
+   "facts": "Rs 818.11 crore allocated, including Rs 735.91 crore to rebuild 95 old bridges",
+   "why": "AP infrastructure",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-006",
+   "date": "4 Dec",
+   "headline": "DHARA air-to-water machine",
+   "facts": "Inspected by the CM at Vijayawada during a public finance conference",
+   "why": "Technology in news",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-12-007",
+   "date": "8 Dec",
+   "headline": "Krishna River Management Board",
+   "facts": "A committee allotted 4.4 TMC of Nagarjuna Sagar water each to AP and Telangana for drinking water",
+   "why": "Inter-State water sharing",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-12-008",
+   "date": "30 Nov-1 Dec",
+   "headline": "Seaweed farming patent",
+   "facts": "ICAR-CMFRI patented a raft-based offshore seaweed farming method for 10-15 m depths",
+   "why": "Marine science",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-12-009",
+   "date": "6 Dec",
+   "headline": "Stroke-care network",
+   "facts": "Hub-and-spoke stroke care extended to six more government hospitals",
+   "why": "AP health",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-12-010",
+   "date": "3 Dec",
+   "headline": "Rafale Marine jets at INS Dega",
+   "facts": "Vice Admiral Sanjay Bhalla, Eastern Naval Command, said INS Dega at Visakhapatnam will base the Rafale Marine jets",
+   "why": "Naval aviation in AP",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-12-011",
+   "date": "5 Dec",
+   "headline": "Police chiefs' conference at Tirupati",
+   "facts": "See National, Defence and security",
+   "why": "Event in AP",
+   "source": "GKToday AP news index",
+   "url": "https://www.gktoday.in/andhra-pradesh-current-affairs-february-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-12-012",
+   "date": "Early Dec",
+   "headline": "UN Secretary-General",
+   "facts": "No selection announced in the sources read by 8 December",
+   "why": "Pending decision",
+   "source": "Wikipedia: 2026 UN Secretary-General selection",
+   "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 4
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "In December 2026 UNESCO inscribed which practice, with India as part of a multinational nomination?",
+   "options": [
+    "Rangoli",
+    "Henna rituals and practices",
+    "Kolam",
+    "Block printing"
+   ],
+   "answer": 1,
+   "exp": "India now has 17 elements on UNESCO's intangible heritage lists."
+  },
+  {
+   "q": "The 61st all-India conference of DGPs and IGPs began on 5 December 2026 at:",
+   "options": [
+    "Visakhapatnam",
+    "Tirupati",
+    "Amaravati",
+    "Vijayawada"
+   ],
+   "answer": 1,
+   "exp": "It was held at IISER Tirupati."
+  },
+  {
+   "q": "The G20 Summit of December 2026 is scheduled at:",
+   "options": [
+    "Johannesburg",
+    "Miami",
+    "London",
+    "Riyadh"
+   ],
+   "answer": 1,
+   "exp": "The United States holds the 2026 presidency."
+  },
+  {
+   "q": "Rafale Marine jets are to be based at which naval air station in Andhra Pradesh?",
+   "options": [
+    "INS Rajali",
+    "INS Dega",
+    "INS Hansa",
+    "INS Garuda"
+   ],
+   "answer": 1,
+   "exp": "INS Dega is at Visakhapatnam."
+  },
+  {
+   "q": "Year revision. Arrange in order of time: I. AP Reorganisation (Amendment) Act. II. Bhogapuram airport inauguration. III. Amaravati Quantum Valley foundation. IV. Nethanna Sevalo launch.",
+   "options": [
+    "III, I, II, IV",
+    "I, III, II, IV",
+    "III, II, I, IV",
+    "I, II, III, IV"
+   ],
+   "answer": 0,
+   "exp": "7 February, 1 April, 1 August, 7 August."
+  },
+  {
+   "q": "Year revision. Match the index with India's 2026 rank: A. World Happiness Report, B. Global Innovation Index, C. World Press Freedom Index with I. 38, II. 116, III. 157",
+   "options": [
+    "A-II, B-I, C-III",
+    "A-I, B-II, C-III",
+    "A-III, B-I, C-II",
+    "A-II, B-III, C-I"
+   ],
+   "answer": 0,
+   "exp": "Global Hunger Index 103; Corruption Perceptions Index 91."
+  },
+  {
+   "q": "Year revision. Which pair is correctly matched?",
+   "options": [
+    "99th Ramsar site - Glaw Lake",
+    "100th Ramsar site - Surha Tal",
+    "101st Ramsar site - Shekha Jheel",
+    "98th Ramsar site - Surha Tal"
+   ],
+   "answer": 1,
+   "exp": "99th Shekha Jheel; 100th Surha Tal (JP Narayan Bird Sanctuary); 101st Glaw Lake."
+  },
+  {
+   "q": "Year revision. The RBI repo rate at the start of 2026 and after the October policy was:",
+   "options": [
+    "5.5% and 5.25%",
+    "5.25% and 5.5%",
+    "5.0% and 5.25%",
+    "5.25% and 5.75%"
+   ],
+   "answer": 1,
+   "exp": "It was held at 5.25% from February to August."
+  },
+  {
+   "q": "Year revision. Which summit of 2026 was NOT hosted by India?",
+   "options": [
+    "India AI Impact Summit",
+    "18th BRICS Summit",
+    "Quad Leaders' Summit",
+    "International Fleet Review"
+   ],
+   "answer": 2,
+   "exp": "The Quad Summit was held at Manila on 17 November."
+  },
+  {
+   "q": "Year revision. Which scheme is correctly matched with its launch month in Andhra Pradesh in 2026?",
+   "options": [
+    "Divyang Shakti - March",
+    "Nethanna Sevalo - April",
+    "Mee Intiki Mee Doctor - August",
+    "Free power to weavers - May"
+   ],
+   "answer": 0,
+   "exp": "Free power to weavers: April; Mee Intiki Mee Doctor: May; Nethanna Sevalo: August."
+  }
+ ],
+ "revise": [
+  "This month runs only to 8 December 2026.",
+  "UNESCO inscribed henna rituals (4 December); India has 17 intangible heritage elements.",
+  "61st DGPs and IGPs conference at IISER Tirupati from 5 December.",
+  "INS Dega, Visakhapatnam, to base Rafale Marine jets.",
+  "KRMB: 4.4 TMC of Nagarjuna Sagar water each to AP and Telangana (8 December).",
+  "G20 Summit scheduled at Miami on 14-15 December; South Africa not invited.",
+  "Delimitation Bills (132nd Amendment): outcome to be checked.",
+  "UN Secretary-General: not yet chosen as of early December.",
+  "Year check: repo 5.25% till August, 5.5% from October.",
+  "Year check: GDP 2025-26 7.7%; Q1 2026-27 7.8%; Q2 7.9%.",
+  "Year check: Ramsar 98 (January), 99 (April), 100 (June), 101 (August).",
+  "Year check: new CMs in Manipur, Bihar, West Bengal, Tamil Nadu, Kerala.",
+  "Year check AP: Budget 14 February; Reorganisation Amendment 1 April; airport 1 August.",
+  "Year check AP: Divyang Shakti (March), weavers' free power (April), Mee Intiki Mee Doctor (May), Talliki Vandanam (July), Nethanna Sevalo (August).",
+  "Year check world: Iran war from 28 February; FIFA World Cup to Spain; COP31 at Antalya."
+ ]
+}

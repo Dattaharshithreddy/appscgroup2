@@ -1,0 +1,39 @@
+{
+  "verifiedOn": "2026-12-10",
+  "verificationLevel": "SECONDARY",
+  "verificationNote": "The official APPSC portal could be read only as a list of syllabus titles. Notification number, dates and the syllabus text below come from coaching and job sites and are not yet confirmed against the official notification PDF. Confirm on psc.ap.gov.in.",
+  "notification": { "number": "37/2026", "date": "2026-11-10", "status": "From one job site; not confirmed on the official site" },
+  "syllabusVersion": "Syllabus for the recruitment to the posts of Group-II Services, published by APPSC on 27/04/2023 (title confirmed on the official syllabus page; text taken from a secondary summary)",
+  "screeningDate": "2027-02-21",
+  "stages": [
+    { "id": "SCR", "name": "Screening Test", "te": "స్క్రీనింగ్ టెస్ట్", "role": "Shortlists candidates for Mains. Marks are not counted for final merit.", "papers": [
+      { "id": "SCR", "name": "General Studies and Mental Ability", "questions": 150, "marks": 150, "minutes": 150, "negative": 0.3333,
+        "sections": [ { "subject": "H", "questions": 30 }, { "subject": "G", "questions": 30 }, { "subject": "S", "questions": 30 }, { "subject": "C", "questions": 30 }, { "subject": "M", "questions": 30 } ] } ] },
+    { "id": "MAINS", "name": "Main Examination", "te": "మెయిన్స్", "role": "Two objective papers, 300 marks in total. Final merit is based on Mains.", "papers": [
+      { "id": "P1", "name": "Paper I: Social and Cultural History of Andhra Pradesh; Indian Constitution", "questions": 150, "marks": 150, "minutes": 150, "negative": 0.3333,
+        "sections": [ { "subject": "AH", "questions": 75 }, { "subject": "IC", "questions": 75 } ] },
+      { "id": "P2", "name": "Paper II: Indian and AP Economy; Science and Technology", "questions": 150, "marks": 150, "minutes": 150, "negative": 0.3333,
+        "sections": [ { "subject": "EC", "questions": 75 }, { "subject": "ST", "questions": 75 } ] } ] },
+    { "id": "CPT", "name": "Computer Proficiency Test", "te": "కంప్యూటర్ ప్రొఫిషియెన్సీ టెస్ట్", "role": "Qualifying test for the posts where the notification applies it. 100 marks, 60 minutes. Part A (about 20%): MCQs on computer basics. Part B (about 80%): practical tasks in word processing, spreadsheets and presentations. Qualifying marks reported: SC/ST/PH 30, BC 35, OC 40.", "papers": [] }
+  ],
+  "negativeMarking": "One-third of the marks of a question is deducted for each wrong answer. Unanswered questions carry no penalty.",
+  "medium": "Question papers are bilingual (English and Telugu) as per earlier Group-II papers. Confirm in the 2026 notification.",
+  "sources": [
+    { "name": "APPSC syllabus page (titles only)", "url": "https://portal-psc.ap.gov.in/HomePages/GroupsSyllabus" },
+    { "name": "FreeJobAlert: Group 2 screening test date and notification number", "url": "https://www.freejobalert.com/articles/appsc-group-2-prelims-exam-date-2026-3080144" },
+    { "name": "Adda247: Group 2 syllabus summary", "url": "https://www.adda247.com/exams/andhra-pradesh/appsc-group-2-syllabus/" },
+    { "name": "Prepp: Group 2 exam pattern", "url": "https://prepp.in/appsc-group-ii-exam/exam-pattern" }
+  ],
+  "subjects": {
+    "H": { "name": "Indian History", "te": "భారతదేశ చరిత్ర", "paper": "SCR" },
+    "G": { "name": "Geography", "te": "భూగోళ శాస్త్రం", "paper": "SCR" },
+    "S": { "name": "Indian Society", "te": "భారతీయ సమాజం", "paper": "SCR" },
+    "C": { "name": "Current Affairs", "te": "వర్తమాన అంశాలు", "paper": "SCR" },
+    "M": { "name": "Mental Ability", "te": "మానసిక సామర్థ్యం", "paper": "SCR" },
+    "AH": { "name": "Social and Cultural History of Andhra Pradesh", "te": "ఆంధ్రప్రదేశ్ సామాజిక, సాంస్కృతిక చరిత్ర", "paper": "P1" },
+    "IC": { "name": "Indian Constitution", "te": "భారత రాజ్యాంగం", "paper": "P1" },
+    "EC": { "name": "Indian and AP Economy", "te": "భారత, ఆంధ్రప్రదేశ్ ఆర్థిక వ్యవస్థ", "paper": "P2" },
+    "ST": { "name": "Science and Technology", "te": "శాస్త్ర సాంకేతిక రంగం", "paper": "P2" },
+    "CP": { "name": "Computer Proficiency Test", "te": "కంప్యూటర్ ప్రొఫిషియెన్సీ", "paper": "CPT" }
+  }
+}

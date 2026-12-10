@@ -1,0 +1,119 @@
+@ Syllogism
+Statements: All pens are books. All books are bags. Which conclusion follows?
+* All pens are bags
+- All bags are pens ~ "All A are C" does not convert to "All C are A".
+- No pen is a bag ~ Contradicts the statements.
+- Some bags are not books ~ Possible, but not certain from the statements.
+= All A are B and all B are C give all A are C.
+
+@ Syllogism
+Statements: Some cats are dogs. All dogs are cows. Which conclusion definitely follows?
+* Some cats are cows
+- All cats are cows ~ Only some cats are dogs, so only some are surely cows.
+- All cows are dogs ~ Reverses the second statement wrongly.
+- No cat is a cow ~ Contradicts the statements.
+= The cats that are dogs are also cows.
+
+@ Syllogism
+Statements: No fruit is a vegetable. All mangoes are fruits. Which conclusion follows?
+* No mango is a vegetable
+- Some mangoes are vegetables ~ Contradicts the statements.
+- All fruits are mangoes ~ Reverses the second statement wrongly.
+- Some vegetables are fruits ~ Contradicts the first statement.
+= Mangoes lie inside fruits, and fruits are wholly outside vegetables.
+
+@ Conversion
+If "All teachers are graduates" is true, which of the following must be true?
+* Some graduates are teachers
+- All graduates are teachers ~ Not given; other graduates may exist.
+- No graduate is a teacher ~ Contradicts the statement.
+- Some teachers are not graduates ~ Contradicts the statement.
+= "All A are B" converts only to "Some B are A".
+
+@ Assumptions
+Statement: "Use brand X toothpaste for stronger teeth," says an advertisement. Which assumption is implicit?
+* People want stronger teeth
+- Brand X is the only toothpaste in the market ~ Extreme and not needed for the statement.
+- All other toothpastes damage teeth ~ Not implied.
+- People do not read advertisements ~ The opposite is assumed.
+= An advertisement assumes people desire the benefit it promises.
+
+@ Assumptions
+Statement: The municipality put up a notice: "Do not throw waste on the road; use the bins." Which assumption is implicit?
+* People are likely to read and follow the notice
+- There are no bins in the city ~ The notice refers to bins, so they exist.
+- Everyone throws waste on the road ~ Too extreme.
+- Bins are emptied every hour ~ Not needed for the notice.
+= Any notice assumes that it will be read and can be followed.
+
+@ Assumptions
+Statement: "If you want to pass the test, practise mock papers daily." What does the speaker assume?
+* Practising mock papers helps in passing the test
+- Nobody passes without coaching ~ Not stated or needed.
+- The test is very easy ~ Not implied.
+- Mock papers are costly ~ Irrelevant.
+= The advice makes sense only if practice improves the chance of passing.
+
+@ Arguments
+Statement: Should plastic carry bags be banned? Which is a strong argument?
+* Yes, they block drains and harm animals and soil
+- Yes, many other countries have banned them ~ Following others is not a reason in itself.
+- No, people like them ~ A mere preference, not a significant reason.
+- No, bans never work ~ A sweeping, unsupported claim.
+= It gives a direct, significant harm linked to the issue.
+
+@ Arguments
+Statement: Should the retirement age of government employees be raised? Which is a weak argument?
+* No, because my uncle disliked working after 58
+- Yes, experienced staff can serve longer and pension costs are deferred ~ A relevant reason, so strong.
+- No, it reduces openings for young job seekers ~ A relevant consequence, so strong.
+- Yes, life expectancy and fitness have improved ~ A relevant reason, so strong.
+= A single personal example is not a general reason.
+
+@ Conclusions
+Statement: "Only good singers are invited to the concert. No one without a sweet voice is a good singer." Which conclusion follows?
+* All those invited to the concert have a sweet voice
+- All those with a sweet voice are invited ~ A sweet voice is necessary, not sufficient.
+- Some invited people are not good singers ~ Contradicts "only good singers".
+- No good singer is invited ~ Contradicts the statement.
+= Invited implies good singer, and good singer implies sweet voice.
+
+@ Conclusions
+Statement: "Sales of electric scooters in the town doubled this year, while petrol prices rose sharply." Which conclusion can be drawn with certainty?
+* More electric scooters were sold this year than last year
+- Petrol scooters are no longer sold ~ Not stated.
+- The price rise was the only cause of higher sales ~ A cause is suggested, not proved.
+- Everyone in the town owns an electric scooter ~ Far beyond the statement.
+= Only the doubling of sales is stated as fact.
+
+@ Courses of action
+Statement: Several children fell ill after eating the midday meal in a school. Which course of action should follow?
+* Send the children for treatment and test the food samples
+- Close all schools in the State permanently ~ Extreme and out of proportion.
+- Stop the midday meal scheme everywhere ~ Punishes all for one incident.
+- Ignore it, as such cases are common ~ Does not address the problem.
+= It deals with the immediate harm and finds the cause.
+
+@ Courses of action
+Statement: A village's only bridge was washed away by floods, cutting off supplies. Which course of action is appropriate?
+* Arrange boats or a temporary bridge and send essential supplies
+- Ask villagers to shift permanently to the city ~ Impractical and extreme.
+- Wait for the next budget to plan a bridge ~ Ignores the urgent need.
+- Ban travel to the village ~ Worsens the problem.
+= A practical, immediate step within the administration's power.
+
+@ Types of reasoning
+"The grass is wet this morning, so it probably rained last night." This is an example of:
+* Abductive reasoning
+- Deductive reasoning ~ That gives a certain conclusion from a general rule.
+- Inductive reasoning ~ That builds a general rule from many cases.
+- Circular reasoning ~ That assumes what it tries to prove.
+= Abduction infers the most likely explanation for an observation.
+
+@ Syllogism
+Statements: Some doctors are singers. Some singers are dancers. Which conclusion follows?
+* No definite conclusion about doctors and dancers
+- Some doctors are dancers ~ The singers who are doctors may differ from those who are dancers.
+- All doctors are dancers ~ Not supported.
+- No doctor is a dancer ~ Not supported either.
+= Two particular premises give no certain conclusion.

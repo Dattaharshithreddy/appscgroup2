@@ -1,0 +1,63 @@
+# End-to-end test report
+
+Run on 2026-12-10T07:17:36.119Z in headless Chrome, 390x844, against the production build, with the update server blocked.
+
+- PASS  first launch opens onboarding
+- PASS  onboarding creates the plan and opens home
+- PASS  screen /exam renders content  (2158 chars)
+- PASS  screen /syllabus renders content  (2721 chars)
+- PASS  screen /audit renders content  (3105 chars)
+- PASS  screen /tests renders content  (1749 chars)
+- PASS  screen /bank renders content  (2658 chars)
+- PASS  screen /pyq renders content  (835 chars)
+- PASS  screen /mistakes renders content  (227 chars)
+- PASS  screen /weak renders content  (199 chars)
+- PASS  screen /results renders content  (119 chars)
+- PASS  screen /ca renders content  (4769 chars)
+- PASS  screen /ca?scope=A renders content  (2303 chars)
+- PASS  screen /search renders content  (119 chars)
+- PASS  screen /plan renders content  (481 chars)
+- PASS  screen /revise renders content  (864 chars)
+- PASS  screen /cards renders content  (59 chars)
+- PASS  screen /cpt renders content  (845 chars)
+- PASS  screen /saved renders content  (149 chars)
+- PASS  screen /offline renders content  (756 chars)
+- PASS  screen /reminders renders content  (170 chars)
+- PASS  screen /settings renders content  (500 chars)
+- PASS  screen /sources renders content  (3175 chars)
+- PASS  screen /backup renders content  (343 chars)
+- PASS  screen /more renders content  (1195 chars)
+- PASS  screen /sheet?topic=H1 renders content  (725 chars)
+- PASS  all 47 topic pages show a lesson, a feed link or an honest pending notice
+- PASS  lesson quick depth shows only the quick sheet
+- PASS  lesson detailed depth shows the detailed section
+- PASS  practice mode reveals the answer and explanation at once
+- PASS  topic test produces a result with review
+- PASS  mock starts with a 150-minute clock
+- PASS  an interrupted test is offered for resume after a restart
+- PASS  resume returns to the same question with answers kept
+- PASS  palette shows answered and marked questions
+- PASS  submit asks for confirmation with counts
+- PASS  mock result applies negative marking
+- PASS  wrong answers appear in the mistake notebook
+- PASS  analytics show accuracy by subject and history
+- PASS  planner ticks the daily quiz automatically once taken
+- PASS  planner ticks persist after a restart
+- PASS  current affairs filter by Andhra Pradesh, with source links
+- PASS  weekly view groups entries
+- PASS  search finds current affairs offline
+- PASS  search finds lesson and question text
+- PASS  flashcards advance after grading
+- PASS  spreadsheet practice accepts a correct formula
+- PASS  spreadsheet practice rejects a typed constant
+- PASS  typing practice measures accuracy
+- PASS  bookmarks and notes are listed
+- PASS  a failed update check says so and keeps content
+- PASS  dark mode applies
+- PASS  Telugu labels apply to navigation
+- PASS  backup export contains progress
+- PASS  erase returns the app to first launch
+- PASS  restored backup brings back test history
+- PASS  no runtime errors in the console
+
+**57 passed, 0 failed.**
