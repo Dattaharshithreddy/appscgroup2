@@ -1,0 +1,94 @@
+## Simple
+The story of Andhra begins with Stone Age people in the Kurnool caves and megalith builders across the Deccan. The first great Andhra dynasty was the Satavahanas, who ruled the Deccan for about four centuries and under whom Buddhism and sea trade flourished at Amaravati. The Ikshvakus followed at Nagarjunakonda, then the Vishnukundins, and from 624 the Eastern Chalukyas of Vengi, who ruled for more than four hundred years. Under them Telugu became a language of inscriptions and literature: Nannaya began the Telugu Mahabharata at the court of Rajaraja Narendra.
+
+## Detailed
+**Pre-history.** Palaeolithic tools occur in the Kurnool and Kadapa basins; the Billasurgam and other Kurnool caves yielded Upper Palaeolithic bone tools. Jwalapuram (Kurnool district) preserves tools below and above the Toba volcanic ash. Neolithic ash mounds occur in the south-west (for example Palavoy in Anantapur district). The Iron Age megalithic culture left burials such as cairn circles and dolmens.
+
+**Satavahanas (about 1st century BCE to early 3rd century CE).** The Puranas call them Andhras. Simuka founded the line; the capitals were Pratishthana (Paithan) and later Dhanyakataka (Amaravati). The Naneghat inscription of queen Naganika describes Satakarni I. Hala, the 17th king, compiled the Gathasaptasati in Prakrit. Gautamiputra Satakarni, the greatest ruler, defeated the Saka ruler Nahapana; the Nasik prashasti of his mother Gautami Balasri praises him. Vasishthiputra Pulumavi and Yajna Sri Satakarni (whose coins show a ship) came later. Features: kings used their mothers' names (matronymics); official language Prakrit in Brahmi script; coins of lead, potin and copper; the earliest recorded royal land grants to Brahmins and Buddhist monks; trade with Rome through ports such as Ghantasala. Gunadhya wrote the Brihatkatha in Paisachi. Art: the Amaravati stupa and its white limestone reliefs (Amaravati school), chaityas and viharas in the western Deccan. Acharya Nagarjuna, founder of the Madhyamika school, is linked with the later Satavahanas.
+
+**Ikshvakus (3rd century CE).** Vasishthiputra Chamtamula founded the dynasty with the capital at Vijayapuri (Nagarjunakonda). Virapurushadatta's reign was the high point of Buddhism; royal women such as Chamtisri financed the Mahachaitya. The kings performed Vedic sacrifices while the women supported Buddhism.
+
+**Vishnukundins (5th-7th centuries).** They ruled from Indrapalanagara, Denduluru and Amarapura. Madhavavarma II was the greatest ruler. They are linked with the rock-cut caves at Undavalli, Mogalrajapuram and Bhairavakonda and revived Vedic religion.
+
+**Eastern Chalukyas of Vengi (624 to about 1075).** Kubja Vishnuvardhana, brother of Pulakesin II of Badami, founded the line; the capital moved from Vengi to Rajamahendravaram. Gunaga Vijayaditya III was the great conqueror. Chalukya Bhima I built the Bhimeswara temple at Draksharama. Rajaraja Narendra (1019-1061) was the patron of Nannaya, the Adikavi, who began the Andhra Mahabharatam with the help of Narayana Bhatta. The dynasty merged with the Cholas through marriage: Kulottunga I was a Chalukya-Chola.
+
+**Rise of Telugu.** The Renati Cholas (Andhra or Telugu Cholas) of the Kadapa region were the first to use Telugu in inscriptions: the Kalamalla inscription of Dhananjaya (about 575 CE) is regarded as the earliest wholly Telugu inscription. The Addanki inscription of Pandaranga (848), general of Gunaga Vijayaditya, contains the first Telugu verse (in taruvoja metre). The Bezawada inscription of Yuddhamalla has verses in madhyakkara.
+
+## Key facts
+- Satavahana founder: Simuka. Greatest: Gautamiputra Satakarni.
+- Gathasaptasati: Hala. Brihatkatha: Gunadhya.
+- Nasik prashasti: Gautami Balasri.
+- Ikshvaku capital: Vijayapuri (Nagarjunakonda).
+- Eastern Chalukya founder: Kubja Vishnuvardhana, 624.
+- Nannaya: Adikavi; patron Rajaraja Narendra.
+- Earliest Telugu inscription: Kalamalla (Renati Chola Dhananjaya).
+
+## Chronology
+- c. 1st century BCE: Satavahanas rise
+- 2nd century CE: Gautamiputra Satakarni
+- 3rd century: Ikshvakus at Vijayapuri
+- 5th-7th centuries: Vishnukundins
+- c. 575: Kalamalla inscription
+- 624: Eastern Chalukyas founded
+- 848: Addanki inscription
+- 1019-1061: Rajaraja Narendra; Nannaya
+
+## Compare
+| Dynasty | Capital | Remembered for |
+| --- | --- | --- |
+| Satavahanas | Pratishthana, Dhanyakataka | Amaravati stupa, Prakrit, sea trade |
+| Ikshvakus | Vijayapuri | Nagarjunakonda Buddhist sites |
+| Vishnukundins | Denduluru, Amarapura | Undavalli caves |
+| Eastern Chalukyas | Vengi, Rajamahendravaram | Telugu literature, Nannaya |
+
+| Inscription | Issued by | Importance |
+| --- | --- | --- |
+| Naneghat | Naganika | Satakarni I's sacrifices |
+| Nasik | Gautami Balasri | Gautamiputra's conquests |
+| Kalamalla | Dhananjaya | Earliest Telugu inscription |
+| Addanki | Pandaranga | First Telugu verse |
+
+## Mnemonics
+- Dynasty order: **S**ome **I**ndians **V**isit **E**ast = Satavahana, Ikshvaku, Vishnukundin, Eastern Chalukya.
+- "Hala's hundreds": Hala - Gathasaptasati (700 verses).
+
+## Confusions
+- Naneghat is Naganika's inscription; Nasik is Gautami Balasri's.
+- Acharya Nagarjuna the philosopher is linked with the Satavahanas, though the site Nagarjunakonda was the Ikshvaku capital.
+- Nannaya began the Mahabharata; Tikkana and Errana completed it later.
+
+## Traps
+- The Satavahana court language was Prakrit, not Sanskrit or Telugu.
+- Kubja Vishnuvardhana was the brother of Pulakesin II, not his son.
+- The first Telugu verse is in the Addanki inscription, but the earliest Telugu inscription is Kalamalla.
+- The Gathasaptasati is in Prakrit, not Paisachi (that is the Brihatkatha).
+
+## Current link
+Excavations at Buddhist sites, the Amaravati heritage projects and museum news appear in the Andhra Pradesh feed, as do anniversaries connected with Nannaya and Rajamahendravaram.
+
+## Quick sheet
+- Prehistory: Kurnool caves, Jwalapuram, megaliths.
+- Satavahanas: Simuka; Hala; Gautamiputra; Pulumavi; Yajna Sri (ship coins). Prakrit, matronymics, lead coins.
+- Ikshvakus: Chamtamula; Vijayapuri; women patrons.
+- Vishnukundins: Madhavavarma II; Undavalli.
+- Eastern Chalukyas: 624 Kubja Vishnuvardhana; Gunaga Vijayaditya; Rajaraja Narendra - Nannaya.
+- Telugu: Kalamalla (c. 575), Addanki (848), Bezawada.
+
+## Flashcards
+Who founded the Satavahana dynasty? :: Simuka
+Who compiled the Gathasaptasati? :: Hala
+Whose achievements does the Nasik prashasti record? :: Gautamiputra Satakarni
+What was the Ikshvaku capital? :: Vijayapuri (Nagarjunakonda)
+Which caves are linked with the Vishnukundins? :: Undavalli and Mogalrajapuram
+Who founded the Eastern Chalukya dynasty? :: Kubja Vishnuvardhana
+Who was Nannaya's patron? :: Rajaraja Narendra
+Which is the earliest Telugu inscription? :: Kalamalla inscription of Dhananjaya
+Which inscription has the first Telugu verse? :: Addanki inscription of Pandaranga
+Who wrote the Brihatkatha? :: Gunadhya
+
+## Telugu
+- Dynasty :: రాజవంశం
+- Inscription :: శాసనం
+- Stupa :: స్తూపం
+- First poet :: ఆదికవి
+- Capital :: రాజధాని
