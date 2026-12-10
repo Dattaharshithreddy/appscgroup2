@@ -1,0 +1,119 @@
+@ Census history
+The first synchronous census of India was conducted in:
+* 1881
+- 1872 ~ That was the first, non-synchronous census.
+- 1901 ~ Not the first.
+- 1951 ~ That was the first census after independence.
+= The 1881 census under Lord Ripon was the first held at the same time across India.
+
+@ Census history
+Which year is known as the "Year of the Great Divide" in India's population history?
+* 1921
+- 1911 ~ Growth was still irregular around then.
+- 1951 ~ It marks the start of rapid growth, not the divide.
+- 1981 ~ It marks the peak growth phase.
+= The 1911-21 decade was the last to record a fall in population.
+
+@ Census 2011
+According to Census 2011, the child sex ratio (ages 0-6) of India was:
+* 919
+- 943 ~ That was the overall sex ratio in 2011.
+- 927 ~ That was the child sex ratio in 2001.
+- 933 ~ That was the overall sex ratio in 2001.
+= The child sex ratio fell from 927 in 2001 to 919 in 2011.
+
+@ Census 2011
+Which state had the highest density of population in Census 2011?
+* Bihar
+- West Bengal ~ It was second among states.
+- Kerala ~ It was third among states.
+- Uttar Pradesh ~ It has the largest population but not the highest density.
+= Bihar had 1,106 persons per sq km.
+
+@ Census 2011
+Which state had the lowest literacy rate in Census 2011?
+* Bihar
+- Rajasthan ~ It was low but above Bihar.
+- Arunachal Pradesh ~ It was low but above Bihar.
+- Jharkhand ~ It was above Bihar.
+= Bihar's literacy rate was 61.8%.
+
+@ Andhra Pradesh, Census 2011
+The population of the present (residual) state of Andhra Pradesh in Census 2011 was about:
+* 4.96 crore
+- 8.46 crore ~ That was the undivided state including Telangana.
+- 3.50 crore ~ That is close to Telangana's figure.
+- 6.10 crore ~ No census figure for AP matches this.
+= The 13 districts of residual AP had about 4.96 crore people.
+
+@ Human Development Index
+Which of the following is NOT a dimension of the Human Development Index?
+* Political freedom
+- A long and healthy life ~ Measured by life expectancy at birth.
+- Knowledge ~ Measured by mean and expected years of schooling.
+- A decent standard of living ~ Measured by GNI per capita.
+= The HDI covers health, education and income only.
+
+@ Human Development Index
+The Human Development Report is published by the:
+* United Nations Development Programme
+- World Bank ~ It publishes the World Development Report.
+- International Monetary Fund ~ It publishes the World Economic Outlook.
+- World Economic Forum ~ It publishes the Global Gender Gap Report.
+= The UNDP has published the report since 1990.
+
+@ Demographic terms
+The infant mortality rate is the number of deaths of children under one year per:
+* 1,000 live births
+- 1,000 population ~ That base is used for birth and death rates.
+- 100,000 live births ~ That base is used for the maternal mortality ratio.
+- 100 live births ~ Not the convention.
+= IMR is expressed per 1,000 live births in a year.
+
+@ Demographic terms
+The replacement level of fertility is a total fertility rate of about:
+* 2.1
+- 1.0 ~ Population would halve each generation.
+- 3.0 ~ Population would grow fast.
+- 2.5 ~ Above replacement.
+= At 2.1 children per woman a population replaces itself.
+
+@ Urbanisation
+Under the census definition, a place is a town if its population density is at least:
+* 400 persons per sq km
+- 100 persons per sq km ~ Too low for the census test.
+- 1,000 persons per sq km ~ Higher than the census test.
+- 5,000 persons per sq km ~ 5,000 is the minimum population, not the density.
+= The three tests are 5,000 population, 75% non-farm male workers and density of 400.
+
+@ Tribes
+The Chenchu tribe lives mainly in the:
+* Nallamala hills
+- Nilgiri hills ~ The Todas live there.
+- Araku valley ~ Tribes there include the Bagata and Konda Dora.
+- Bastar plateau ~ The Gonds and Marias live there.
+= The Chenchus are a particularly vulnerable tribal group of the Nallamala forests.
+
+@ Tribes
+Which state has the largest Scheduled Tribe population in India?
+* Madhya Pradesh
+- Mizoram ~ It has the highest share, not the largest number.
+- Odisha ~ It is among the largest but behind Madhya Pradesh.
+- Jharkhand ~ It is behind Madhya Pradesh.
+= Madhya Pradesh has the largest number of tribal people.
+
+@ Languages
+Telugu belongs to which language family?
+* Dravidian
+- Indo-Aryan ~ Hindi, Bengali and Marathi belong to it.
+- Austro-Asiatic ~ Santali and Khasi belong to it.
+- Tibeto-Burman ~ Manipuri and Bodo belong to it.
+= Telugu, Tamil, Kannada and Malayalam are the major Dravidian languages.
+
+@ Languages
+How many languages are listed in the Eighth Schedule of the Constitution?
+* 22
+- 14 ~ That was the original number in 1950.
+- 18 ~ That was the number after the 71st Amendment.
+- 24 ~ No amendment has taken it to 24.
+= The 92nd Amendment (2003) raised the number to 22.

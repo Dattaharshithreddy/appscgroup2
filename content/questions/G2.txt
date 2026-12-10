@@ -1,0 +1,119 @@
+@ Composition of the atmosphere
+Which is the third most abundant gas in dry air?
+* Argon
+- Carbon dioxide ~ It is only about 0.04%.
+- Oxygen ~ It is the second most abundant, about 21%.
+- Hydrogen ~ It is present only in traces.
+= Argon forms about 0.93% of dry air, after nitrogen and oxygen.
+
+@ Layers of the atmosphere
+All weather phenomena occur in the:
+* Troposphere
+- Stratosphere ~ It is calm and almost free of clouds.
+- Mesosphere ~ It is too thin and cold for weather.
+- Thermosphere ~ It holds the ionosphere, not weather.
+= The troposphere contains nearly all water vapour and clouds.
+
+@ Layers of the atmosphere
+Temperature rises with height in the stratosphere because:
+* Ozone absorbs ultraviolet radiation
+- It is closer to the Sun ~ The small difference in distance has no effect.
+- Carbon dioxide is concentrated there ~ Carbon dioxide is mostly in the lower atmosphere.
+- Air pressure is higher there ~ Pressure falls with height.
+= Absorption of ultraviolet rays by ozone heats the stratosphere.
+
+@ Layers of the atmosphere
+The height of the troposphere is greatest:
+* At the equator
+- At the poles ~ It is lowest there, about 8 km.
+- At 45 degrees latitude ~ It is intermediate there.
+- Over the oceans everywhere ~ Height depends on latitude and heating, not on sea or land.
+= Strong heating and convection lift the tropopause to about 18 km at the equator.
+
+@ Pressure belts
+The "horse latitudes" are the:
+* Subtropical high-pressure belts
+- Equatorial low-pressure belt ~ That is the doldrums.
+- Subpolar low-pressure belts ~ They lie near 60 degrees.
+- Polar highs ~ They lie at the poles.
+= Horse latitudes lie near 30 degrees north and south.
+
+@ Planetary winds
+Winds blowing from the subtropical highs towards the equator are the:
+* Trade winds
+- Westerlies ~ They blow from the subtropical highs towards the subpolar lows.
+- Polar easterlies ~ They blow from the polar highs.
+- Monsoons ~ They are seasonal, not planetary, winds.
+= Trade winds are north-easterly in the northern hemisphere and south-easterly in the southern.
+
+@ Coriolis force
+Because of the Coriolis force, winds in the southern hemisphere are deflected:
+* To the left
+- To the right ~ That happens in the northern hemisphere.
+- Upward ~ The force acts horizontally on moving air.
+- Not at all ~ Deflection is zero only at the equator.
+= Ferrel's law: right in the north, left in the south.
+
+@ Local winds
+Which of these is a cold local wind?
+* Mistral
+- Chinook ~ It is a warm, dry wind of the Rockies.
+- Foehn ~ It is a warm, dry wind of the Alps.
+- Sirocco ~ It is a hot wind from the Sahara.
+= The Mistral blows cold down the Rhone valley in France.
+
+@ Rainfall
+Rainfall on the windward side of a mountain range is called:
+* Orographic rainfall
+- Convectional rainfall ~ That is caused by strong surface heating.
+- Cyclonic rainfall ~ That is caused by fronts and depressions.
+- Frontal rainfall ~ That is another name for cyclonic rain.
+= Moist air forced up a slope cools and gives orographic (relief) rain.
+
+@ Tides
+Neap tides occur when:
+* The Sun and the Moon are at right angles to the Earth
+- The Sun, Moon and Earth are in a straight line ~ That gives spring tides.
+- The Moon is nearest to the Earth ~ That gives a perigean tide with a larger range.
+- There is a lunar eclipse ~ That is a full moon, so a spring tide.
+= At the first and third quarters the two pulls partly cancel.
+
+@ Tides
+The time between two successive high tides at a place is about:
+* 12 hours 25 minutes
+- 6 hours 12 minutes ~ That is the gap between a high tide and the next low tide.
+- 24 hours 50 minutes ~ That is the full tidal day with two high tides.
+- 12 hours exactly ~ The Moon's own motion adds about 25 minutes.
+= Two high tides occur in a lunar day of about 24 hours 50 minutes.
+
+@ Ocean currents
+Which of the following is a warm current?
+* Kuroshio
+- Oyashio ~ It is the cold current off north-east Japan.
+- Benguela ~ It is the cold current off south-west Africa.
+- Humboldt ~ It is the cold current off Peru.
+= The Kuroshio is the warm current off Japan.
+
+@ Ocean currents
+The Grand Banks fishing ground lies where the Gulf Stream meets the:
+* Labrador Current
+- Canary Current ~ It flows off north-west Africa.
+- Benguela Current ~ It is in the South Atlantic.
+- Oyashio Current ~ It is in the Pacific.
+= The warm Gulf Stream and the cold Labrador Current meet off Newfoundland.
+
+@ Salinity
+The average salinity of sea water is about:
+* 35 parts per thousand
+- 3.5 parts per thousand ~ That is ten times too low.
+- 35 parts per hundred ~ That is ten times too high.
+- 350 parts per thousand ~ Sea water is not that salty.
+= Average salinity is 35 grams of salt in 1,000 grams of water.
+
+@ El Nino
+El Nino refers to the unusual warming of surface water in the:
+* Eastern Pacific Ocean off Peru
+- North Atlantic Ocean ~ El Nino is a Pacific phenomenon.
+- Arabian Sea ~ The Indian Ocean has its own dipole.
+- Southern Ocean ~ Not the region concerned.
+= El Nino warms the central and eastern equatorial Pacific and often weakens the Indian monsoon.
