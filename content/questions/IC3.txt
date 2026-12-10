@@ -1,0 +1,119 @@
+@ Division of powers
+The three legislative lists are contained in which Schedule of the Constitution?
+* Seventh Schedule
+- Fifth Schedule ~ It deals with Scheduled Areas.
+- Ninth Schedule ~ It protects certain laws from judicial review.
+- Tenth Schedule ~ It contains the anti-defection law.
+= The Seventh Schedule has the Union, State and Concurrent Lists.
+
+@ Division of powers
+Residuary powers of legislation in India are vested in:
+* Parliament
+- The state legislatures ~ That is the position in the USA and Australia, not India.
+- The President ~ He has no independent legislative field.
+- The Supreme Court ~ Courts do not legislate.
+= Article 248 and entry 97 of the Union List give residuary powers to Parliament.
+
+@ Division of powers
+"Police" and "public order" are subjects in the:
+* State List
+- Union List ~ The Union has central forces, but police is a State subject.
+- Concurrent List ~ Criminal law is concurrent, police is not.
+- Residuary field ~ They are expressly listed.
+= Public order and police are entries 1 and 2 of the State List.
+
+@ Division of powers
+Education was moved from the State List to the Concurrent List by the:
+* 42nd Amendment
+- 44th Amendment ~ It did not move subjects between lists.
+- 73rd Amendment ~ It dealt with Panchayats.
+- 86th Amendment ~ It made education a Fundamental Right.
+= The 42nd Amendment (1976) moved education, forests and three other subjects.
+
+@ Inter-state relations
+Adjudication of disputes over inter-state river waters is dealt with in:
+* Article 262
+- Article 263 ~ It provides for the Inter-State Council.
+- Article 131 ~ It is the Supreme Court's original jurisdiction, which Article 262 can exclude.
+- Article 280 ~ It provides for the Finance Commission.
+= Under Article 262 Parliament passed the Inter-State River Water Disputes Act, 1956.
+
+@ Financial relations
+The Finance Commission is constituted by the:
+* President
+- Prime Minister ~ He does not constitute it.
+- Parliament ~ It lays down qualifications by law but does not appoint.
+- Finance Minister ~ He does not constitute it.
+= Under Article 280 the President constitutes a Finance Commission every five years.
+
+@ Financial relations
+The 15th Finance Commission recommended that the States' share in the divisible pool of central taxes be:
+* 41%
+- 32% ~ That was the 13th Commission's figure.
+- 42% ~ That was the 14th Commission's figure.
+- 50% ~ States have asked for this, but it was not recommended.
+= The share was reduced from 42% to 41% after Jammu and Kashmir became a Union Territory.
+
+@ GST
+In the GST Council, a decision requires a majority of at least:
+* Three-fourths of the weighted votes
+- A simple majority ~ The Constitution requires a higher threshold.
+- Two-thirds of the weighted votes ~ Two-thirds is the States' total weight, not the threshold.
+- Unanimity ~ Not required by Article 279A.
+= The Centre has one-third of the weight and the States two-thirds; three-fourths is needed.
+
+@ Constitutional bodies
+The Chief Election Commissioner can be removed from office:
+* In the same manner as a judge of the Supreme Court
+- By the President at his pleasure ~ He is protected from arbitrary removal.
+- By a resolution of the Rajya Sabha alone ~ Both Houses must act.
+- By the Prime Minister ~ He has no such power.
+= Article 324(5) gives the CEC the same protection as a Supreme Court judge.
+
+@ Constitutional bodies
+The Comptroller and Auditor General of India is appointed under:
+* Article 148
+- Article 76 ~ It concerns the Attorney General.
+- Article 280 ~ It concerns the Finance Commission.
+- Article 315 ~ It concerns Public Service Commissions.
+= The CAG holds office for six years or until the age of 65.
+
+@ Constitutional bodies
+Which of the following is NOT a constitutional body?
+* National Human Rights Commission
+- Election Commission ~ It is created by Article 324.
+- Union Public Service Commission ~ It is created by Article 315.
+- Finance Commission ~ It is created by Article 280.
+= The NHRC was created by an Act of Parliament in 1993.
+
+@ Constitutional bodies
+The National Commission for Scheduled Tribes is provided for under:
+* Article 338A
+- Article 338 ~ It now concerns the Commission for Scheduled Castes.
+- Article 338B ~ It concerns the Commission for Backward Classes.
+- Article 340 ~ It concerns a commission to investigate backward classes.
+= The 89th Amendment created a separate commission under Article 338A.
+
+@ RTI
+Under the Right to Information Act, 2005, information concerning the life or liberty of a person must be provided within:
+* 48 hours
+- 24 hours ~ The Act gives a longer period.
+- 7 days ~ Not a period under the Act.
+- 30 days ~ That is the normal time limit.
+= The normal limit is 30 days; for life or liberty it is 48 hours.
+
+@ Human rights
+The National Human Rights Commission cannot inquire into a matter after the expiry of:
+* One year from the date of the alleged violation
+- Six months ~ The limit is longer.
+- Three years ~ The limit is shorter.
+- Five years ~ The limit is shorter.
+= Section 36 of the 1993 Act sets a one-year limit.
+
+@ Lokpal
+The Lokpal and Lokayuktas Act was passed in:
+* 2013
+- 2005 ~ The RTI Act was passed that year.
+- 1993 ~ The Protection of Human Rights Act was passed that year.
+- 2019 ~ The first Lokpal was appointed that year.
+= The Act was passed in 2013 and came into force in January 2014.

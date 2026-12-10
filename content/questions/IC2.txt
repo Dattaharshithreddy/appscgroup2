@@ -1,0 +1,119 @@
+@ Parliament
+Parliament of India consists of:
+* The President, the Rajya Sabha and the Lok Sabha
+- The Rajya Sabha and the Lok Sabha only ~ Article 79 includes the President.
+- The Prime Minister and the two Houses ~ The Prime Minister is a member of a House, not a separate part.
+- The President, Vice-President and the two Houses ~ The Vice-President is not named as a part of Parliament.
+= Article 79 defines Parliament as the President and the two Houses.
+
+@ Rajya Sabha
+The term of a member of the Rajya Sabha is:
+* Six years
+- Five years ~ That is the term of the Lok Sabha.
+- Two years ~ One-third of members retire every two years.
+- Four years ~ No House has this term.
+= Members serve six years; the House itself is never dissolved.
+
+@ Rajya Sabha
+How many members does the President nominate to the Rajya Sabha?
+* 12
+- 2 ~ That was the number of Anglo-Indian nominees to the Lok Sabha earlier.
+- 10 ~ Not the number fixed by Article 80.
+- 14 ~ Not the number fixed by Article 80.
+= Twelve members are nominated for literature, science, art and social service.
+
+@ Money Bill
+Who decides whether a bill is a Money Bill?
+* The Speaker of the Lok Sabha
+- The President ~ He recommends its introduction but does not certify it.
+- The Finance Minister ~ He introduces it but does not certify it.
+- The Chairman of the Rajya Sabha ~ He has no role in certification.
+= The Speaker's certificate under Article 110 is final.
+
+@ Joint sitting
+A joint sitting of the two Houses of Parliament is presided over by the:
+* Speaker of the Lok Sabha
+- President ~ He summons the sitting but does not preside.
+- Vice-President ~ He is not a member of either House for this purpose.
+- Prime Minister ~ He is the leader of the House, not the presiding officer.
+= Under Article 118 rules the Speaker presides; in his absence the Deputy Speaker.
+
+@ Rajya Sabha powers
+Under which Article can the Rajya Sabha authorise Parliament to make laws on a State List subject in the national interest?
+* Article 249
+- Article 312 ~ It concerns the creation of All-India Services.
+- Article 356 ~ It concerns President's Rule.
+- Article 252 ~ It concerns legislation for two or more states by their consent.
+= A resolution passed by two-thirds of members present and voting is required under Article 249.
+
+@ State legislatures
+Which of the following states does NOT have a Legislative Council?
+* Tamil Nadu
+- Bihar ~ It has a Council.
+- Karnataka ~ It has a Council.
+- Telangana ~ It has a Council.
+= Tamil Nadu abolished its Council in 1986.
+
+@ State legislatures
+A Legislative Council can be created or abolished by:
+* Parliament by law, after a resolution of the state Assembly
+- The Governor by order ~ The Governor has no such power.
+- The state Assembly alone ~ Its resolution only starts the process.
+- A constitutional amendment under Article 368 ~ Article 169 says such a law is not an amendment.
+= Article 169 requires an Assembly resolution by special majority and then a law of Parliament.
+
+@ President
+Who does NOT take part in the election of the President?
+* Nominated members of Parliament
+- Elected members of the Lok Sabha ~ They are part of the electoral college.
+- Elected members of the Rajya Sabha ~ They are part of the electoral college.
+- Elected members of state Legislative Assemblies ~ They are part of the electoral college.
+= Only elected members of Parliament and the Assemblies vote.
+
+@ President
+The President can be removed from office by:
+* Impeachment for violation of the Constitution
+- A no-confidence motion in the Lok Sabha ~ That applies to the Council of Ministers.
+- A resolution of the Rajya Sabha alone ~ That begins the removal of the Vice-President.
+- An order of the Supreme Court ~ The court has no such power.
+= Article 61 requires a two-thirds majority of the total membership of each House.
+
+@ Council of Ministers
+The Council of Ministers is collectively responsible to the:
+* Lok Sabha
+- Rajya Sabha ~ It cannot vote out the government.
+- President ~ Ministers hold office during his pleasure, but responsibility is to the House.
+- Parliament as a whole ~ Article 75 names the House of the People.
+= Article 75(3) makes ministers collectively responsible to the Lok Sabha.
+
+@ Council of Ministers
+The 91st Amendment limits the size of the Union Council of Ministers to:
+* 15% of the strength of the Lok Sabha
+- 10% of the strength of the Lok Sabha ~ The limit is higher.
+- 15% of the strength of both Houses ~ Only the Lok Sabha is counted.
+- 12 ministers at the minimum ~ Twelve is the minimum for smaller states, not the Union cap.
+= The 2003 amendment fixed the ceiling at 15%, including the Prime Minister.
+
+@ Supreme Court
+The advisory jurisdiction of the Supreme Court is given in:
+* Article 143
+- Article 131 ~ It gives original jurisdiction.
+- Article 136 ~ It gives special leave to appeal.
+- Article 32 ~ It gives writ jurisdiction.
+= The President may refer a question of law or fact to the court under Article 143.
+
+@ Judiciary
+Judges of a High Court retire at the age of:
+* 62
+- 60 ~ That was the age before the 15th Amendment.
+- 65 ~ That is the age for Supreme Court judges.
+- 70 ~ No judge serves to that age.
+= High Court judges retire at 62 and Supreme Court judges at 65.
+
+@ Judicial activism
+Public interest litigation in India is associated mainly with:
+* Justices P. N. Bhagwati and V. R. Krishna Iyer
+- Justices H. J. Kania and Patanjali Sastri ~ They were the earliest Chief Justices.
+- Justices Fazl Ali and Mukherjea ~ They belonged to the first decade of the court.
+- Justices Sikri and Hegde ~ They are linked with the Kesavananda Bharati judgment.
+= Bhagwati and Krishna Iyer relaxed locus standi in the late 1970s and 1980s.

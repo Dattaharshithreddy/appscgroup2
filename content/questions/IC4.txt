@@ -1,0 +1,119 @@
+@ Federalism
+Which of the following is a unitary feature of the Indian Constitution?
+* Appointment of Governors by the President
+- A written Constitution ~ That is a federal feature.
+- Division of powers between the Union and the States ~ That is a federal feature.
+- An independent judiciary ~ That is a federal feature.
+= Governors appointed by the Centre show the unitary tilt.
+
+@ Federalism
+Who described the Indian Constitution as "quasi-federal"?
+* K. C. Wheare
+- Granville Austin ~ He called it cooperative federalism.
+- Ivor Jennings ~ He spoke of a federation with a strong centralising tendency.
+- B. R. Ambedkar ~ He called it a Union that is federal in normal times and unitary in emergencies.
+= K. C. Wheare used the term quasi-federal.
+
+@ Centre-State relations
+The Rajamannar Committee on Centre-State relations was appointed by the Government of:
+* Tamil Nadu
+- West Bengal ~ It submitted a memorandum in 1977.
+- Punjab ~ The Anandpur Sahib Resolution came from the Akali Dal.
+- India ~ The Centre appointed the Sarkaria and Punchhi Commissions.
+= The DMK government of Tamil Nadu appointed it in 1969.
+
+@ Centre-State relations
+The Inter-State Council was set up in 1990 on the recommendation of the:
+* Sarkaria Commission
+- Punchhi Commission ~ It reported in 2010.
+- Rajamannar Committee ~ It recommended one, but the 1990 council followed Sarkaria.
+- Fazl Ali Commission ~ It dealt with reorganisation of states.
+= The Sarkaria Commission recommended a permanent council under Article 263.
+
+@ Centre-State relations
+A fixed five-year tenure for Governors and removal only through an impeachment-like process was recommended by the:
+* Punchhi Commission
+- Sarkaria Commission ~ It said Governors should not be removed before five years except for compelling reasons.
+- Rajamannar Committee ~ It wanted Governors appointed in consultation with the state.
+- Swaran Singh Committee ~ It dealt with Fundamental Duties.
+= The Punchhi Commission (2010) recommended fixed tenure and impeachment by the state legislature.
+
+@ Article 356
+In which case did the Supreme Court hold that the majority of a state government must be tested on the floor of the House?
+* S. R. Bommai v. Union of India
+- Kesavananda Bharati v. State of Kerala ~ It laid down the basic structure doctrine.
+- Kihoto Hollohan v. Zachillhu ~ It dealt with the anti-defection law.
+- Minerva Mills v. Union of India ~ It dealt with the limits of the amending power.
+= The 1994 Bommai judgment made Article 356 proclamations reviewable.
+
+@ Party system
+The phrase "Congress system" for the period of one-party dominance was coined by:
+* Rajni Kothari
+- Morris-Jones ~ He described "one-party dominance".
+- Myron Weiner ~ He wrote on party building.
+- Paul Brass ~ He wrote on factional politics.
+= Rajni Kothari used "Congress system" for 1952-67.
+
+@ Recognition of parties
+Political parties are recognised and allotted symbols by the:
+* Election Commission of India
+- Speaker of the Lok Sabha ~ He recognises parties and groups inside the House only.
+- President ~ He has no role in recognition.
+- Supreme Court ~ It only hears disputes.
+= The Commission acts under the Election Symbols Order, 1968.
+
+@ Recognition of parties
+A party recognised as a state party in at least how many states becomes a national party?
+* Four
+- Two ~ Fewer than the rule requires.
+- Three ~ Three states is part of a different test linked to Lok Sabha seats.
+- Five ~ More than the rule requires.
+= Recognition as a state party in four states is one of the three alternative tests.
+
+@ Elections
+The voting age was reduced from 21 to 18 by the:
+* 61st Amendment
+- 42nd Amendment ~ It did not deal with the voting age.
+- 52nd Amendment ~ It added the anti-defection law.
+- 73rd Amendment ~ It dealt with Panchayats.
+= The 61st Amendment (1988) amended Article 326.
+
+@ Elections
+Which Article provides for elections on the basis of adult suffrage?
+* Article 326
+- Article 324 ~ It sets up the Election Commission.
+- Article 325 ~ It provides for a single general electoral roll.
+- Article 329 ~ It bars courts from interfering in electoral matters.
+= Article 326 gives every citizen aged 18 or above the right to vote.
+
+@ Electoral reforms
+The Indrajit Gupta Committee (1998) dealt with:
+* State funding of elections
+- Criminalisation of politics ~ That was the Vohra Committee.
+- Electoral rolls ~ No committee of this name dealt with rolls.
+- Delimitation ~ That is done by the Delimitation Commission.
+= The committee supported partial state funding in kind.
+
+@ Electoral reforms
+The option of "None of the Above" (NOTA) was introduced following a Supreme Court judgment in:
+* 2013
+- 2004 ~ EVMs were used nationwide that year.
+- 2009 ~ No such change that year.
+- 2019 ~ VVPATs were used in all booths that year.
+= The PUCL judgment of September 2013 led to NOTA.
+
+@ Anti-defection law
+The Tenth Schedule was added to the Constitution by the:
+* 52nd Amendment
+- 44th Amendment ~ It reversed Emergency-era changes.
+- 61st Amendment ~ It lowered the voting age.
+- 91st Amendment ~ It tightened the law in 2003 but did not create it.
+= The 52nd Amendment (1985) introduced the anti-defection law.
+
+@ Anti-defection law
+Under the Tenth Schedule as amended in 2003, members are protected from disqualification if:
+* Two-thirds of the legislature party agree to a merger
+- One-third of the legislature party split away ~ The split exception was removed by the 91st Amendment.
+- A simple majority of the party leaves ~ That does not meet the two-thirds test.
+- The party president permits it in writing ~ Permission applies only to a single vote against the whip.
+= Only a merger backed by two-thirds of the members is protected.
