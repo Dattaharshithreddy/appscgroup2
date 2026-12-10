@@ -1,0 +1,1099 @@
+{
+ "paper": "APPSC Group 2 Screening Test held on 26 February 2017 (notification of 2016), booklet series A",
+ "pages": "20-39",
+ "questions": [
+  {
+   "no": 67,
+   "q": "As per the Fifth Schedule of the Constitution, how many members shall be there in Tribes Advisory Council to be constituted by a State ?",
+   "options": [
+    "Upto 10",
+    "Upto 20",
+    "Upto 25",
+    "Upto 50"
+   ],
+   "answer": 1,
+   "exp": "Para 4 of the Fifth Schedule says the Tribes Advisory Council shall consist of not more than twenty members, about three-fourths of them ST members of the State Assembly.",
+   "topic": "IC3"
+  },
+  {
+   "no": 68,
+   "q": "The regulations with regard for peace and good government in a Scheduled Area would be issued by",
+   "options": [
+    "The President",
+    "The Parliament",
+    "The State Assembly",
+    "The Governor"
+   ],
+   "answer": 3,
+   "exp": "Under Para 5(2) of the Fifth Schedule the Governor may make regulations for the peace and good government of a Scheduled Area (they take effect after the President's assent).",
+   "topic": "IC3"
+  },
+  {
+   "no": 69,
+   "q": "Who can alter the boundary of a Scheduled Area ?",
+   "options": [
+    "The President",
+    "The Parliament",
+    "The Governor",
+    "The State Assembly"
+   ],
+   "answer": 0,
+   "exp": "Para 6 of the Fifth Schedule empowers the President to declare, increase, decrease or alter the boundaries of Scheduled Areas by order.",
+   "topic": "IC3"
+  },
+  {
+   "no": 70,
+   "q": "An autonomous region is",
+   "options": [
+    "A federation of autonomous districts",
+    "An autonomous unit within an autonomous district",
+    "A block of 3 autonomous districts",
+    "An autonomous district"
+   ],
+   "answer": 1,
+   "exp": "Under the Sixth Schedule, where an autonomous district has different Scheduled Tribes, the Governor may divide it into autonomous regions, so a region is a unit within an autonomous district.",
+   "topic": "IC3"
+  },
+  {
+   "no": 71,
+   "q": "Even during Emergency, the following rights cannot be suspended :",
+   "options": [
+    "Right under Article 21",
+    "Right under Article 19",
+    "Right under Article 14",
+    "Right under Article 22"
+   ],
+   "answer": 0,
+   "exp": "After the 44th Amendment, Article 359 does not allow suspension of the enforcement of Articles 20 and 21 even during an Emergency.",
+   "topic": "IC1"
+  },
+  {
+   "no": 72,
+   "q": "What is the amount of grant-in-aid recommended by the 14th Finance Commission to the Panchayats during 2015 – 2020 ?",
+   "options": [
+    "₹ 250,292.20 Cr",
+    "₹ 300,292.20 Cr",
+    "₹ 200,292.20 Cr",
+    "₹ 275,292.20 Cr"
+   ],
+   "answer": 2,
+   "exp": "The 14th Finance Commission recommended ₹ 2,00,292.20 crore for Gram Panchayats for 2015-20 (out of ₹ 2,87,436 crore for all local bodies).",
+   "topic": "IC5"
+  },
+  {
+   "no": 73,
+   "q": "Cultivation of opium is an item in the",
+   "options": [
+    "Union List",
+    "State List",
+    "Concurrent List",
+    "Residuary item"
+   ],
+   "answer": 0,
+   "exp": "Entry 59 of the Union List covers cultivation, manufacture and sale for export of opium.",
+   "topic": "IC3"
+  },
+  {
+   "no": 74,
+   "q": "The power of Parliament to amend the Constitution is limited by the",
+   "options": [
+    "Supreme Court",
+    "Civil Society",
+    "States",
+    "Constitution"
+   ],
+   "answer": null,
+   "exp": "No answer set: two options are defensible. The limit is the basic structure doctrine laid down by the Supreme Court (Kesavananda Bharati), but the Court held that the limit flows from the Constitution itself (Article 368, Minerva Mills).",
+   "topic": "IC1"
+  },
+  {
+   "no": 75,
+   "q": "Which Article of the Constitution directs to provide instruction in mother tongue at the primary education stage to the children of linguistic minority groups ?",
+   "options": [
+    "Article 350A",
+    "Article 300A",
+    "Article 351A",
+    "Article 301A"
+   ],
+   "answer": 0,
+   "exp": "Article 350A, added by the 7th Amendment (1956), asks every State to provide facilities for instruction in the mother tongue at the primary stage to children of linguistic minority groups.",
+   "topic": "IC1"
+  },
+  {
+   "no": 76,
+   "q": "The power of Judicial Review is exercised by the Supreme Court through which Article of the Constitution ?",
+   "options": [
+    "Article 131",
+    "Article 132",
+    "Article 32",
+    "Article 134"
+   ],
+   "answer": 2,
+   "exp": "The Supreme Court strikes down laws that violate Fundamental Rights through its writ jurisdiction under Article 32 (read with Article 13); Articles 131, 132 and 134 deal with original and appellate jurisdiction.",
+   "topic": "IC2"
+  },
+  {
+   "no": 77,
+   "q": "As per Article 164 of the Constitution, a Minister for Tribal Welfare is compulsory for which State ?",
+   "options": [
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Rajasthan",
+    "Himachal Pradesh"
+   ],
+   "answer": 0,
+   "exp": "The proviso to Article 164(1) requires a Minister in charge of tribal welfare in Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha.",
+   "topic": "IC2"
+  },
+  {
+   "no": 78,
+   "q": "The aim of Pradhan Mantri Ujjwala Yojana is to",
+   "options": [
+    "Improve coverage of rural electrification",
+    "Impart skills to girl child",
+    "Improve female literacy",
+    "Provide LPG connections to BPL households"
+   ],
+   "answer": 3,
+   "exp": "Pradhan Mantri Ujjwala Yojana (launched 1 May 2016 at Ballia) gives free LPG connections to women of BPL households.",
+   "topic": "S3"
+  },
+  {
+   "no": 79,
+   "q": "Who chaired the 27th Southern Zonal Council Meeting held at Thiruvananthapuram on 28th December, 2016 ?",
+   "options": [
+    "Pinarayi Vijayan",
+    "Rajnath Singh",
+    "Arun Jaitley",
+    "Kiran Bedi"
+   ],
+   "answer": 1,
+   "exp": "Zonal Councils are chaired by the Union Home Minister; Rajnath Singh chaired the 27th Southern Zonal Council meeting at Thiruvananthapuram.",
+   "topic": "C2"
+  },
+  {
+   "no": 80,
+   "q": "Arrange the countries in descending order according to total medals won in the latest Olympics ?",
+   "options": [
+    "USA, Great Britain, China, Russia",
+    "USA, China, Great Britain, Russia",
+    "USA, Russia, Great Britain, China",
+    "Russia, Great Britain, USA, China"
+   ],
+   "answer": 1,
+   "exp": "At Rio 2016 the total medals were USA 121, China 70, Great Britain 67 and Russia 56 (Great Britain was ahead of China only on gold medals).",
+   "topic": "C1"
+  },
+  {
+   "no": 81,
+   "q": "For which area of study in Economics, did Oliver Hart win the Nobel Prize in 2016 ?",
+   "options": [
+    "Theory of Foreign Trade",
+    "Analysis of Economic Growth",
+    "Study of Inflation",
+    "Contribution to Contract Theory"
+   ],
+   "answer": 3,
+   "exp": "Oliver Hart and Bengt Holmström shared the 2016 Economics Nobel for their contributions to contract theory.",
+   "topic": "C1"
+  },
+  {
+   "no": 82,
+   "q": "Nobel Peace Prize, 2016 was awarded to a",
+   "options": [
+    "Non-Governmental Organisation",
+    "Missionary",
+    "Head of a State",
+    "Rebel party leader"
+   ],
+   "answer": 2,
+   "exp": "The 2016 Nobel Peace Prize went to Juan Manuel Santos, President of Colombia, for his efforts to end the civil war with FARC.",
+   "topic": "C1"
+  },
+  {
+   "no": 83,
+   "q": "Nobel Prize, 2016, in Medicine was awarded for work in the area of",
+   "options": [
+    "Malaria therapy",
+    "Infections by parasites",
+    "Infections by viruses",
+    "Cell autophagy mechanism"
+   ],
+   "answer": 3,
+   "exp": "Yoshinori Ohsumi of Japan won the 2016 Medicine Nobel for discovering the mechanisms of autophagy.",
+   "topic": "C1"
+  },
+  {
+   "no": 84,
+   "q": "As per the awards given by Flightstats for 2016, winner of first place as best performing airline for being on time is",
+   "options": [
+    "Singapore Airlines",
+    "Quantas",
+    "KLM",
+    "Delta Airlines"
+   ],
+   "answer": 2,
+   "exp": "KLM topped the international mainline airlines list in the FlightStats On-time Performance Service Awards for 2016.",
+   "topic": "C1"
+  },
+  {
+   "no": 85,
+   "q": "Why did Alauddin Khilji introduce a market policy of fixed prices for food grains ?",
+   "options": [
+    "For better return to the farmers",
+    "To ensure that consumers can directly purchase from farmers",
+    "To ensure that the market price is equal to the fair price",
+    "To ensure that soldiers can live comfortably with low salary"
+   ],
+   "answer": 3,
+   "exp": "Alauddin fixed prices so that he could maintain a large standing army on low cash salaries.",
+   "topic": "H3"
+  },
+  {
+   "no": 86,
+   "q": "The decline of trade and commerce in North India between 7th and 10th centuries was partly due to the",
+   "options": [
+    "Collapse of West Roman Empire",
+    "Collapse of China",
+    "Collapse of South East Asia",
+    "Decline in skills of Indian artisans"
+   ],
+   "answer": 0,
+   "exp": "The fall of the Western Roman Empire ended the flourishing trade with the West and the inflow of gold, which contributed to the decline of trade in this period.",
+   "topic": "H3"
+  },
+  {
+   "no": 87,
+   "q": "Which of these Sultans set up a Department of Public Works to look after building programmes ?",
+   "options": [
+    "Firoz Tughlaq",
+    "Jalaluddin Tughlaq",
+    "Muhammad Bin Tughlaq",
+    "Ghiyasuddin Tughlaq"
+   ],
+   "answer": 0,
+   "exp": "Firoz Shah Tughlaq set up a public works department that built canals, towns (Firozabad, Hissar, Jaunpur) and repaired old monuments.",
+   "topic": "H3"
+  },
+  {
+   "no": 88,
+   "q": "The Silver Rupiya, which remained a standard currency for centuries was introduced by",
+   "options": [
+    "Akbar",
+    "Sher Shah Suri",
+    "Jahangir",
+    "Humayun"
+   ],
+   "answer": 1,
+   "exp": "Sher Shah Suri issued the silver Rupiya of about 178 grains, which remained the standard coin through the Mughal period and after.",
+   "topic": "H4"
+  },
+  {
+   "no": 89,
+   "q": "The “Dahsala” system developed by Raja Todar Mal was for",
+   "options": [
+    "Collection of land revenue at standard rate which was valid for 10 years",
+    "Measurement of land once in 10 years for fixing area of assessment",
+    "Collection of revenue on the basis of average of produce and prices in the last 10 years",
+    "Sharing of crop between the farmer and the State for 10 years"
+   ],
+   "answer": 2,
+   "exp": "Under Dahsala (1580) the average produce and average prices of the last ten years were worked out and one-third of the average produce was fixed as the State's share in cash.",
+   "topic": "H4"
+  },
+  {
+   "no": 90,
+   "q": "The class of traders who specialized in carrying bulk goods over long distances during Mughal period were called",
+   "options": [
+    "Beoparis",
+    "Baniks",
+    "Sarafs",
+    "Banjaras"
+   ],
+   "answer": 3,
+   "exp": "The Banjaras moved grain, salt and other bulk goods over long distances on thousands of pack oxen; sarafs were money changers and bankers.",
+   "topic": "H4"
+  },
+  {
+   "no": 91,
+   "q": "During Mughal period, approximately how much percentage of rural agricultural produce was marketed ?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ],
+   "answer": null,
+   "exp": "No answer set: this depends on a modern estimate quoted in one textbook (often cited as about 20%), which could not be verified with confidence.",
+   "topic": "H4"
+  },
+  {
+   "no": 92,
+   "q": "Who said the following about 18th century India, “Bear in mind that the commerce of India is the commerce of the world” ?",
+   "options": [
+    "Peter the Great, of Russia",
+    "Vasco da Gama",
+    "Robert Clive",
+    "Dupleix, the French Governor General"
+   ],
+   "answer": 0,
+   "exp": "The remark is attributed to Peter the Great of Russia, who added that whoever can exclusively command it is the dictator of Europe.",
+   "topic": "H4"
+  },
+  {
+   "no": 93,
+   "q": "Which of these Nawabs of Bengal abolished all duties on internal trade ?",
+   "options": [
+    "Mir Jafar",
+    "Siraj-ud-Daulah",
+    "Mir Qasim",
+    "Nizam-ud-Daulah"
+   ],
+   "answer": 2,
+   "exp": "Mir Qasim abolished all inland duties so that Indian merchants could trade on the same terms as the Company's servants who misused dastaks; this led to the war of 1763-64.",
+   "topic": "H5"
+  },
+  {
+   "no": 94,
+   "q": "The Industrial Revolution in Britain led to",
+   "options": [
+    "Increase in export of raw cotton from India",
+    "Increase in export of textiles from India",
+    "Liberalization of textile trade with India",
+    "No change in textile trade from India"
+   ],
+   "answer": 0,
+   "exp": "British mills needed raw material, so India was turned into an exporter of raw cotton and an importer of machine-made cloth while its textile exports collapsed.",
+   "topic": "H5"
+  },
+  {
+   "no": 95,
+   "q": "In 1750, approximately how much percentage of the manufacturing goods of the world were manufactured in India ?",
+   "options": [
+    "24.5%",
+    "14.5%",
+    "11.5%",
+    "9.5%"
+   ],
+   "answer": 0,
+   "exp": "Paul Bairoch's widely quoted estimate puts India's share of world manufacturing output in 1750 at about 24.5%.",
+   "topic": "H5"
+  },
+  {
+   "no": 96,
+   "q": "Which Five Year Plan laid emphasis on heavy industry led development ?",
+   "options": [
+    "Fifth",
+    "Fourth",
+    "Second",
+    "Sixth"
+   ],
+   "answer": 2,
+   "exp": "The Second Five Year Plan (1956-61), based on the Mahalanobis model, gave priority to heavy and basic industries.",
+   "topic": "EC1"
+  },
+  {
+   "no": 97,
+   "q": "Which enactment deals with withdrawal of currency notes from being legal tender ?",
+   "options": [
+    "Prevention of Money Laundering Act",
+    "Reserve Bank of India Act",
+    "Banking Regulation Act",
+    "Indian Paper Currency Order"
+   ],
+   "answer": 1,
+   "exp": "Section 26(2) of the Reserve Bank of India Act, 1934 lets the Central Government declare that any series of bank notes shall cease to be legal tender; it was used on 8 November 2016.",
+   "topic": "EC2"
+  },
+  {
+   "no": 98,
+   "q": "Which name is not associated with Green Revolution in India ?",
+   "options": [
+    "C. Subramaniam",
+    "Dr. M.S. Swaminathan",
+    "Sardar Swaran Singh",
+    "Norman Borlaug"
+   ],
+   "answer": 2,
+   "exp": "C. Subramaniam (Agriculture Minister), M.S. Swaminathan and Norman Borlaug were the main figures of the Green Revolution; Swaran Singh is known as External Affairs and Defence Minister.",
+   "topic": "EC3"
+  },
+  {
+   "no": 99,
+   "q": "Budget of the Government of India used to be presented as per tradition at 5 : 30 p.m. in the Lok Sabha. In which year, was the time of presentation shifted to 11 : 00 a.m. ?",
+   "options": [
+    "1999",
+    "2000",
+    "2010",
+    "2001"
+   ],
+   "answer": 0,
+   "exp": "Finance Minister Yashwant Sinha presented the 1999 Budget at 11 a.m., ending the colonial practice of an evening presentation.",
+   "topic": "EC2"
+  },
+  {
+   "no": 100,
+   "q": "Fiscal Deficit of the Government of India is closest to",
+   "options": [
+    "Excess of revenue expenditure over revenue receipts",
+    "Interest bearing borrowings during a financial year",
+    "Excess of revenue and capital expenditure over tax revenue",
+    "Accumulated public debt at the end of the financial year"
+   ],
+   "answer": 1,
+   "exp": "Fiscal deficit is total expenditure minus total receipts other than borrowings, so it equals the Government's borrowing requirement for the year. Option 1 is the revenue deficit.",
+   "topic": "EC2"
+  },
+  {
+   "no": 101,
+   "q": "The share of Central taxes to States recommended by the 14th Finance Commission is",
+   "options": [
+    "42%",
+    "36%",
+    "32.5%",
+    "29.5%"
+   ],
+   "answer": 0,
+   "exp": "The 14th Finance Commission (Y.V. Reddy) raised the States' share in the divisible pool of Central taxes from 32% to 42%.",
+   "topic": "EC2"
+  },
+  {
+   "no": 102,
+   "q": "Green Revolution primarily aimed at",
+   "options": [
+    "Increasing production through redistribution of land",
+    "Planned export of food grains",
+    "Cash crop cultivation",
+    "Increasing production of food grains through high yielding varieties"
+   ],
+   "answer": 3,
+   "exp": "The Green Revolution raised food grain output through high yielding variety seeds, fertilisers and assured irrigation.",
+   "topic": "EC3"
+  },
+  {
+   "no": 103,
+   "q": "In 1991 economic reform, which policy measure was not undertaken ?",
+   "options": [
+    "Devaluation",
+    "Shifting gold from RBI vaults overseas",
+    "Demonetisation",
+    "Partial convertibility of Rupee"
+   ],
+   "answer": 2,
+   "exp": "In 1991 the rupee was devalued, gold was shipped abroad as collateral and partial convertibility followed in 1992; there was no demonetisation (that happened in 1946, 1978 and 2016).",
+   "topic": "EC2"
+  },
+  {
+   "no": 104,
+   "q": "Which policy measure has not been a part of Liberalisation, Privatisation and Globalisation ?",
+   "options": [
+    "FDI in defence sector",
+    "Capital account convertibility",
+    "FDI in retail sector",
+    "Disinvestment"
+   ],
+   "answer": 1,
+   "exp": "FDI in defence and retail and disinvestment have all been carried out; the rupee is fully convertible only on the current account, and full capital account convertibility has not been adopted.",
+   "topic": "EC2"
+  },
+  {
+   "no": 105,
+   "q": "Out of the following crops, Green Revolution produced maximum increase in the production of",
+   "options": [
+    "Paddy",
+    "Wheat",
+    "Pulses",
+    "Millets"
+   ],
+   "answer": 1,
+   "exp": "The Green Revolution was most successful in wheat, whose output more than doubled within a few years in Punjab, Haryana and western Uttar Pradesh.",
+   "topic": "EC3"
+  },
+  {
+   "no": 106,
+   "q": "What is the Minimum Support Price in Rupees per Quintal of Common Paddy announced by the Government of India for Kharif 2016 – 17 season ?",
+   "options": [
+    "₹ 1,470",
+    "₹ 1,510",
+    "₹ 1,625",
+    "₹ 1,650"
+   ],
+   "answer": 0,
+   "exp": "The MSP for common paddy for Kharif 2016-17 was ₹ 1,470 per quintal (₹ 1,510 was for Grade A paddy).",
+   "topic": "EC3"
+  },
+  {
+   "no": 107,
+   "q": "The target growth rate of agricultural sector as per National Agricultural Policy, 2000 was in excess of",
+   "options": [
+    "2%",
+    "2.5%",
+    "3%",
+    "4%"
+   ],
+   "answer": 3,
+   "exp": "The National Agriculture Policy 2000 aimed at a growth rate in excess of 4 per cent per annum in the agriculture sector.",
+   "topic": "EC3"
+  },
+  {
+   "no": 108,
+   "q": "“Garibi Hatao” was introduced during which Five Year Plan?",
+   "options": [
+    "4th Five Year Plan",
+    "5th Five Year Plan",
+    "6th Five Year Plan",
+    "3rd Five Year Plan"
+   ],
+   "answer": 1,
+   "exp": "Removal of poverty (Garibi Hatao) was the main objective of the Fifth Five Year Plan (1974-79), which is the standard textbook answer; the slogan itself was first raised in the 1971 election campaign.",
+   "topic": "EC1"
+  },
+  {
+   "no": 109,
+   "q": "Fiscal Responsibility and Budget Management (FRBM) Act does not",
+   "options": [
+    "Prescribe limits for fiscal and revenue deficits",
+    "Prescribe certain vision statements to be laid along with the budgets",
+    "Provide for penal provisions if deficit targets are not met",
+    "Apply both at Central and State level"
+   ],
+   "answer": null,
+   "exp": "No answer set: two options are defensible. The FRBM Act, 2003 has no penal provisions for missing targets, and it also applies only to the Central Government (States have their own fiscal responsibility laws).",
+   "topic": "EC2"
+  },
+  {
+   "no": 110,
+   "q": "Integrated Child Development Scheme (ICDS)",
+   "options": [
+    "has shared funding by Central and State governments",
+    "is fully funded by respective State governments",
+    "is fully funded by Central government",
+    "is a fully externally aided scheme"
+   ],
+   "answer": 0,
+   "exp": "ICDS is a centrally sponsored scheme whose cost is shared between the Centre and the States.",
+   "topic": "S3"
+  },
+  {
+   "no": 111,
+   "q": "Industrial Policy resolution, 1977 focussed on",
+   "options": [
+    "Heavy industry",
+    "Small scale and village industry",
+    "Foreign Direct Investment",
+    "Mining"
+   ],
+   "answer": 1,
+   "exp": "The Janata Government's Industrial Policy of 1977 stressed small scale, cottage and village industries and set up District Industries Centres.",
+   "topic": "EC3"
+  },
+  {
+   "no": 112,
+   "q": "The implementation agency for Prime Minister Rozgar Yojana (PMRY) is",
+   "options": [
+    "Nationalised Bank",
+    "Small Industry Service Institute",
+    "District Industries Centre",
+    "District Employment Exchange"
+   ],
+   "answer": 2,
+   "exp": "PMRY (1993), a self-employment scheme for educated unemployed youth, was implemented through the District Industries Centres.",
+   "topic": "S3"
+  },
+  {
+   "no": 113,
+   "q": "At present, in India, Foreign Direct Investment is completely prohibited in which sector ?",
+   "options": [
+    "Petroleum refining",
+    "Cable networks",
+    "Newspapers",
+    "Chit funds"
+   ],
+   "answer": 3,
+   "exp": "Chit funds are on the list of sectors where FDI is prohibited (with lottery, gambling, Nidhi companies and others); the other three sectors allow FDI within limits.",
+   "topic": "EC2"
+  },
+  {
+   "no": 114,
+   "q": "As per the present policy, what is the percentage of Foreign Direct Investment permitted in total equity for Multi-Brand Retail Trading Sector ?",
+   "options": [
+    "51%",
+    "49%",
+    "26%",
+    "100%"
+   ],
+   "answer": 0,
+   "exp": "FDI up to 51% is permitted in multi-brand retail trading under the government approval route (policy of 2012).",
+   "topic": "EC2"
+  },
+  {
+   "no": 115,
+   "q": "Which of the following is not registered as a Geographical Indication in India as per details available till November, 2016 ?",
+   "options": [
+    "Tirupati Laddu",
+    "Uppada Jamdani Saree",
+    "Guntur Sannam Chilli",
+    "Bandaru Laddu"
+   ],
+   "answer": 3,
+   "exp": "Tirupati Laddu, Uppada Jamdani sarees and Guntur Sannam chilli were registered by 2010; Bandar Laddu got its GI tag only in 2017.",
+   "topic": "C3"
+  },
+  {
+   "no": 116,
+   "q": "As per the vision of National Manufacturing Policy, 2011 how many additional jobs have to be created in the manufacturing sector by 2022 ?",
+   "options": [
+    "200 million",
+    "100 million",
+    "75 million",
+    "50 million"
+   ],
+   "answer": 1,
+   "exp": "The National Manufacturing Policy 2011 aims to raise manufacturing to 25% of GDP and create 100 million additional jobs by 2022.",
+   "topic": "EC3"
+  },
+  {
+   "no": 117,
+   "q": "What is the mandate of MGNREGA scheme in terms of days of guaranteed wage employment for those who volunteer to work in a financial year ?",
+   "options": [
+    "100 days to every adult in the village",
+    "150 days to every adult in the village",
+    "100 days to every household in the village whose adult members volunteer to work",
+    "150 days work to every household in the village whose adult members volunteer to work"
+   ],
+   "answer": 2,
+   "exp": "MGNREGA guarantees at least 100 days of wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work.",
+   "topic": "S3"
+  },
+  {
+   "no": 118,
+   "q": "Under the Pradhan Mantri Suraksha Bima Yojana, what is the annual premium to be paid by the policy holder to get accidental insurance cover ?",
+   "options": [
+    "₹ 12 exclusive of service tax",
+    "₹ 12 inclusive of service tax",
+    "₹ 330 exclusive of service tax",
+    "₹ 330 inclusive of service tax"
+   ],
+   "answer": null,
+   "exp": "No answer set: the premium was ₹ 12 a year (₹ 330 was for PMJJBY), but whether the paper intended inclusive or exclusive of service tax could not be confirmed, since the scheme was exempted from service tax.",
+   "topic": "S3"
+  },
+  {
+   "no": 119,
+   "q": "What is the annual rate of interest recommended by the Central Board of Trustees of EPF for the financial year 2016 – 17 on EPFO deposits ?",
+   "options": [
+    "8.8%",
+    "8.75%",
+    "8.7%",
+    "8.65%"
+   ],
+   "answer": 3,
+   "exp": "In December 2016 the EPFO's Central Board of Trustees recommended 8.65% for 2016-17, down from 8.8% for 2015-16.",
+   "topic": "C2"
+  },
+  {
+   "no": 120,
+   "q": "The Maternity Benefits (Amendment) Bill, 2016, proposes to increase the maternity leave available to mothers with less than 2 surviving children from 12 weeks to",
+   "options": [
+    "18 weeks",
+    "22 weeks",
+    "26 weeks",
+    "30 weeks"
+   ],
+   "answer": 2,
+   "exp": "The amendment raised paid maternity leave from 12 to 26 weeks for women with fewer than two surviving children.",
+   "topic": "C2"
+  },
+  {
+   "no": 121,
+   "q": "The upper threshold wage limit per month for an employee to avail benefits of ESI scheme is",
+   "options": [
+    "₹ 15,000",
+    "₹ 21,000",
+    "₹ 25,000",
+    "₹ 27,000"
+   ],
+   "answer": 1,
+   "exp": "The ESI wage ceiling was raised from ₹ 15,000 to ₹ 21,000 a month with effect from 1 January 2017.",
+   "topic": "C2"
+  },
+  {
+   "no": 122,
+   "q": "As per the 28th QES (Quarterly Report on Changes in Employment) Report of Labour Bureau, the largest contributor to job growth in the year 2015 was",
+   "options": [
+    "IT/BPO sector",
+    "Textiles & Apparels sector",
+    "Metals sector",
+    "Automobile sector"
+   ],
+   "answer": null,
+   "exp": "No answer set: depends on figures in a specific Labour Bureau report of that year which could not be verified with confidence.",
+   "topic": "C2"
+  },
+  {
+   "no": 123,
+   "q": "As per Census 2011, how much percentage (rounded off to nearest integer) of ST households have walls made of burnt bricks or concrete ?",
+   "options": [
+    "22%",
+    "23%",
+    "24%",
+    "25%"
+   ],
+   "answer": null,
+   "exp": "No answer set: the options are one percentage point apart and the exact Census 2011 housing figure for ST households could not be verified.",
+   "topic": "G6"
+  },
+  {
+   "no": 124,
+   "q": "With what objective was CAPART established ?",
+   "options": [
+    "Development of supercomputers",
+    "Export promotion",
+    "Rural development",
+    "Pollution control"
+   ],
+   "answer": 2,
+   "exp": "CAPART (Council for Advancement of People's Action and Rural Technology, 1986) works under the Ministry of Rural Development to support voluntary action in rural development.",
+   "topic": "S3"
+  },
+  {
+   "no": 125,
+   "q": "As per the Agricultural Census 2010 – 11, the average size of operated land holdings in hectares in 2010 – 11 held by all classes together, Scheduled Castes and Scheduled Tribes in that order are",
+   "options": [
+    "1.15; 0.80; 1.52",
+    "1.52; 1.15; 0.80",
+    "1.52; 0.80; 1.15",
+    "1.15; 1.52; 0.80"
+   ],
+   "answer": 0,
+   "exp": "Agriculture Census 2010-11 gives the average holding as 1.15 ha for all groups, 0.80 ha for Scheduled Castes and 1.52 ha for Scheduled Tribes.",
+   "topic": "EC3"
+  },
+  {
+   "no": 126,
+   "q": "As per the Agricultural Census, 2010 – 11, small and medium holdings constitute about 85% of the total number of holdings in India but the operated area of these holdings out of the total operated area is only",
+   "options": [
+    "54.58%",
+    "44.58%",
+    "34.58%",
+    "24.58%"
+   ],
+   "answer": 1,
+   "exp": "Agriculture Census 2010-11: small and marginal holdings (below 2 ha) were 85.01% of all holdings but operated only 44.58% of the area. (The paper prints 'small and medium'; the census figure is for small and marginal holdings.)",
+   "topic": "EC3"
+  },
+  {
+   "no": 127,
+   "q": "In its surveys, the indicator used by NSSO to measure economic inequality amongst households is",
+   "options": [
+    "Income",
+    "Consumption",
+    "Wealth",
+    "Social status"
+   ],
+   "answer": 1,
+   "exp": "NSSO uses household consumer expenditure (monthly per capita consumption expenditure) from its surveys, as reliable income data is not collected.",
+   "topic": "EC1"
+  },
+  {
+   "no": 128,
+   "q": "Who was the chief guest for the 2016 Republic Day parade ?",
+   "options": [
+    "Barack Obama",
+    "David Cameron",
+    "François Hollande",
+    "Shinzo Abe"
+   ],
+   "answer": 2,
+   "exp": "French President François Hollande was the chief guest on 26 January 2016 (Barack Obama was the guest in 2015).",
+   "topic": "C2"
+  },
+  {
+   "no": 129,
+   "q": "The annual growth rate of real GDP of India in 2014 – 15 is",
+   "options": [
+    "7.3%",
+    "7.8%",
+    "7%",
+    "7.5%"
+   ],
+   "answer": null,
+   "exp": "No answer set: the official figure for 2014-15 was revised several times (7.3% provisional, later 7.2% and then 7.4%), so the answer depends on which estimate the paper used.",
+   "topic": "EC1"
+  },
+  {
+   "no": 130,
+   "q": "The place Aleppo which was recently in the news is located in",
+   "options": [
+    "Israel",
+    "Syria",
+    "Ukraine",
+    "Palestine"
+   ],
+   "answer": 1,
+   "exp": "Aleppo is a city in northern Syria; government forces retook it in December 2016 during the civil war.",
+   "topic": "C1"
+  },
+  {
+   "no": 131,
+   "q": "The country which demonetised its currency after India but immediately backtracked was",
+   "options": [
+    "Colombia",
+    "Venezuela",
+    "Brazil",
+    "Chile"
+   ],
+   "answer": 1,
+   "exp": "In December 2016 Venezuela withdrew its 100 bolivar note and then postponed the move after protests and cash shortages.",
+   "topic": "C1"
+  },
+  {
+   "no": 132,
+   "q": "The pair of SuperView – 1 remote sensing satellites were launched by",
+   "options": [
+    "USA",
+    "Russia",
+    "France",
+    "China"
+   ],
+   "answer": 3,
+   "exp": "China launched the SuperView-1 01 and 02 commercial high-resolution remote sensing satellites on 28 December 2016 from Taiyuan.",
+   "topic": "ST1"
+  },
+  {
+   "no": 133,
+   "q": "The theme of World Human Rights Day observed in December, 2016 was",
+   "options": [
+    "My Voice Counts",
+    "Our Rights, Our Freedoms, Always",
+    "Stand up for someone’s rights today",
+    "#Rights 365"
+   ],
+   "answer": 2,
+   "exp": "The theme of Human Rights Day, 10 December 2016, was 'Stand up for someone's rights today'.",
+   "topic": "C1"
+  },
+  {
+   "no": 134,
+   "q": "Hornbill festival is celebrated showcasing the cultural heritage of",
+   "options": [
+    "Nagaland",
+    "Mizoram",
+    "Manipur",
+    "Meghalaya"
+   ],
+   "answer": 0,
+   "exp": "The Hornbill Festival is held every December at Kisama near Kohima to showcase the culture of the Naga tribes.",
+   "topic": "C2"
+  },
+  {
+   "no": 135,
+   "q": "The reason for celebrating National Technology Day on 11th May is because on this day",
+   "options": [
+    "PARAM supercomputer was inaugurated",
+    "ISRO launched its first PSLV rocket",
+    "The first nuclear reactor went critical",
+    "Nuclear tests were successfully conducted at Pokhran"
+   ],
+   "answer": 3,
+   "exp": "National Technology Day marks the Pokhran-II nuclear tests (Operation Shakti) of 11 May 1998.",
+   "topic": "ST1"
+  },
+  {
+   "no": 136,
+   "q": "“Santhara” is a ritual of fasting to death amongst",
+   "options": [
+    "Buddhists",
+    "Jains",
+    "Sufis",
+    "Parsis"
+   ],
+   "answer": 1,
+   "exp": "Santhara or Sallekhana is the Jain vow of voluntarily fasting to death.",
+   "topic": "S1"
+  },
+  {
+   "no": 137,
+   "q": "Magnus Carlsen, the world Chess Champion is from",
+   "options": [
+    "Sweden",
+    "Canada",
+    "Norway",
+    "Great Britain"
+   ],
+   "answer": 2,
+   "exp": "Magnus Carlsen is from Norway; he retained the world title against Sergey Karjakin in November 2016.",
+   "topic": "C1"
+  },
+  {
+   "no": 138,
+   "q": "FICN is the common acronym of",
+   "options": [
+    "Foreign Investor Confidence Note",
+    "Federal Investigation of Crimes Noticed",
+    "Fake Indian Currency Note",
+    "Federation of Inter Continental Nations"
+   ],
+   "answer": 2,
+   "exp": "FICN stands for Fake Indian Currency Note, a term much used around the demonetisation of November 2016.",
+   "topic": "EC2"
+  },
+  {
+   "no": 139,
+   "q": "The share of Andhra Pradesh in Central taxes as recommended by the 14th Finance Commission is",
+   "options": [
+    "4.305%",
+    "3.083%",
+    "2.503%",
+    "5.521%"
+   ],
+   "answer": 0,
+   "exp": "The 14th Finance Commission fixed Andhra Pradesh's inter se share in the divisible pool at 4.305%.",
+   "topic": "EC4"
+  },
+  {
+   "no": 140,
+   "q": "The United Nations Convention on Climate Change held at Paris in December, 2015 agreed on",
+   "options": [
+    "Centrally determined contributions",
+    "Capacity based determination of contributions",
+    "UNO determined contributions",
+    "Nationally determined contributions"
+   ],
+   "answer": 3,
+   "exp": "Under the Paris Agreement (COP 21) each country sets its own Nationally Determined Contributions for cutting emissions.",
+   "topic": "ST5"
+  },
+  {
+   "no": 141,
+   "q": "The proposed gravitational-wave observation project in India would be run by the consortium of research institutions known under the English acronym",
+   "options": [
+    "IndIGO",
+    "ILIGO",
+    "IndLIGO",
+    "InIGO"
+   ],
+   "answer": 0,
+   "exp": "The LIGO-India project is driven by IndIGO, the Indian Initiative in Gravitational-wave Observations consortium.",
+   "topic": "ST1"
+  },
+  {
+   "no": 142,
+   "q": "The National Atmospheric Research Laboratory is located near",
+   "options": [
+    "Thiruvananthapuram",
+    "Chandigarh",
+    "Tirupati",
+    "Bengaluru"
+   ],
+   "answer": 2,
+   "exp": "The National Atmospheric Research Laboratory (NARL) of the Department of Space is at Gadanki near Tirupati in Andhra Pradesh.",
+   "topic": "ST1"
+  },
+  {
+   "no": 143,
+   "q": "The theme of the Nobel Prize winning book, “Secondhand Time” is",
+   "options": [
+    "Concept of time in Science",
+    "Society and Politics of Soviet Union",
+    "Management of time",
+    "History of different times"
+   ],
+   "answer": 1,
+   "exp": "Svetlana Alexievich (Literature Nobel 2015) wrote 'Secondhand Time', an oral history of Soviet and post-Soviet society.",
+   "topic": "C1"
+  },
+  {
+   "no": 144,
+   "q": "The 104th Indian Science Congress was held at",
+   "options": [
+    "Chennai",
+    "Tirupati",
+    "Mysore",
+    "Kolkata"
+   ],
+   "answer": 1,
+   "exp": "The 104th Indian Science Congress was held at Sri Venkateswara University, Tirupati, in January 2017 (the 103rd was at Mysore).",
+   "topic": "C3"
+  },
+  {
+   "no": 145,
+   "q": "Which of the following is not counted in Human Development Index (HDI) ?",
+   "options": [
+    "Per capita income",
+    "Number of years of schooling",
+    "Ownership of basic assets",
+    "Life expectancy at birth"
+   ],
+   "answer": 2,
+   "exp": "HDI uses life expectancy at birth, mean and expected years of schooling and GNI per capita; ownership of assets is not part of it.",
+   "topic": "G6"
+  },
+  {
+   "no": 146,
+   "q": "T.M. Krishna was awarded Magsaysay Award, 2016 for",
+   "options": [
+    "Excellence in music",
+    "Public service",
+    "Working for world peace",
+    "Ensuring social inclusiveness in culture"
+   ],
+   "answer": 3,
+   "exp": "Carnatic vocalist T.M. Krishna received the 2016 Ramon Magsaysay Award (Emergent Leadership) for 'ensuring social inclusiveness in culture'.",
+   "topic": "C2"
+  },
+  {
+   "no": 147,
+   "q": "Out of the persons mentioned below, who is one of the founders of “Safai Karmachari Andolan” ?",
+   "options": [
+    "Kailash Satyarthi",
+    "Bezwada Wilson",
+    "Bindeshwar Pathak",
+    "Kamlaben Gurjar"
+   ],
+   "answer": 1,
+   "exp": "Bezwada Wilson, a founder and national convenor of the Safai Karmachari Andolan against manual scavenging, won the Magsaysay Award in 2016.",
+   "topic": "S2"
+  },
+  {
+   "no": 148,
+   "q": "Dilma Rousseff was in news because",
+   "options": [
+    "She won the second term as the President of Brazil",
+    "She won an international award for peace",
+    "She was impeached from office by the Senate",
+    "She was ousted from power in a coup"
+   ],
+   "answer": 2,
+   "exp": "Brazil's Senate voted on 31 August 2016 to remove President Dilma Rousseff from office in impeachment proceedings.",
+   "topic": "C1"
+  },
+  {
+   "no": 149,
+   "q": "After Brexit referendum results, the following did not happen in UK :",
+   "options": [
+    "There was a change of Prime Minister",
+    "The opposition party came to power",
+    "The new Prime Minister is a lady",
+    "The Home Secretary became the new Conservative leader"
+   ],
+   "answer": 1,
+   "exp": "David Cameron resigned and Home Secretary Theresa May became Conservative leader and Prime Minister; the Conservatives stayed in power.",
+   "topic": "C1"
+  },
+  {
+   "no": 150,
+   "q": "The referendum in Greece in June, 2015 was to decide on whether",
+   "options": [
+    "Currency should be devalued",
+    "To curtail powers of the Parliament or not",
+    "To leave EU or not",
+    "To accept bail out conditions by EU and IMF or not"
+   ],
+   "answer": 3,
+   "exp": "The referendum, called in June and held on 5 July 2015, asked Greeks whether to accept the bailout terms proposed by the EU, ECB and IMF; they voted No.",
+   "topic": "C1"
+  }
+ ],
+ "skipped": []
+}

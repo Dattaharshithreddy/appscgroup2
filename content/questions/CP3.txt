@@ -1,0 +1,119 @@
+@ AVERAGE
+Cells B2 to B6 hold 40, 55, 70, 35 and 60. What does the formula =AVERAGE(B2:B6) return?
+* 52
+- 260 ~ That is the total given by SUM.
+- 70 ~ That is the largest value given by MAX.
+- 5 ~ That is the number of values given by COUNT.
+= The total is 260 and there are 5 values, so the average is 52.
+
+@ COUNT
+Cells A1 to A5 hold 10, 20, the word Ravi, an empty cell and 30. What does =COUNT(A1:A5) return?
+* 3
+- 4 ~ That is the COUNTA result, which also counts the text cell.
+- 5 ~ COUNT does not count text or empty cells.
+- 60 ~ That is the sum of the numbers.
+= COUNT counts only the cells that contain numbers: 10, 20 and 30.
+
+@ COUNTA
+Cells A1 to A5 hold 10, 20, the word Ravi, an empty cell and 30. What does =COUNTA(A1:A5) return?
+* 4
+- 3 ~ That is the COUNT result, which ignores the text cell.
+- 5 ~ The empty cell is not counted.
+- 1 ~ That is only the number of text cells.
+= COUNTA counts every non-empty cell, so three numbers and one text cell make 4.
+
+@ COUNTIF
+Cells B2 to B6 hold 40, 55, 70, 35 and 60. What does =COUNTIF(B2:B6,">=50") return?
+* 3
+- 2 ~ Three values are 50 or more, not two.
+- 185 ~ That is the sum of the matching values, which SUMIF would give.
+- 5 ~ That counts all cells without the condition.
+= The values 55, 70 and 60 meet the condition, so the count is 3.
+
+@ IF
+Cell B2 holds 35. What does =IF(B2>=35,"Pass","Fail") show?
+* Pass
+- Fail ~ 35 is equal to 35, so the test is true.
+- TRUE ~ IF shows the value given for true, not the word TRUE.
+- 35 ~ The formula returns text, not the mark.
+= The test B2>=35 is true, so the second part, Pass, is shown.
+
+@ ROUND
+What does the formula =ROUND(45.678,1) return?
+* 45.7
+- 45.6 ~ The next digit is 7, so the value rounds up.
+- 46 ~ That is rounding to zero decimal places.
+- 45.68 ~ That is rounding to two decimal places.
+= The second part, 1, asks for one decimal place, and 45.678 rounds up to 45.7.
+
+@ Cell references
+Which of these is an absolute reference to cell A1?
+* $A$1
+- A1 ~ This is a relative reference.
+- $A1 ~ This is mixed; only the column is fixed.
+- A$1 ~ This is mixed; only the row is fixed.
+= Dollar signs before both the column letter and the row number fix the whole reference.
+
+@ Cell references
+Cell C1 holds the formula =A1+B1. It is copied to cell C2. The formula in C2 is:
+* The formula =A2+B2
+- The formula =A1+B1 ~ Relative references change when copied to another row.
+- The formula =B1+C1 ~ That would result from copying one column to the right.
+- The formula =$A$1+$B$1 ~ Copying does not add dollar signs.
+= Relative references shift by one row when the formula is copied one row down.
+
+@ VLOOKUP
+In the formula =VLOOKUP(E2,A2:C10,3,FALSE), the word FALSE means:
+* Find an exact match only
+- Find the nearest value ~ That is what TRUE asks for.
+- Search in the third column ~ The search is always in the first column of the table.
+- Return nothing if found ~ FALSE sets the match type, not the result.
+= FALSE as the last part tells VLOOKUP to return a result only for an exact match.
+
+@ SUMIF
+Which function adds only those cells that meet a given condition?
+* SUMIF
+- COUNTIF ~ It counts matching cells; it does not add them.
+- SUM ~ It adds every number in the range.
+- IF ~ It returns one of two values for a single test.
+= SUMIF takes a range, a condition and, if needed, a separate range to add.
+
+@ Chart types
+Which chart best shows the share of each department in one total budget?
+* Pie chart
+- Line chart ~ Best for a trend over time.
+- Scatter chart ~ Best for the relation between two sets of numbers.
+- Stock chart ~ Used for opening, high, low and closing prices.
+= A pie chart shows each part as a slice of one whole.
+
+@ Chart types
+Which chart best shows how monthly rainfall changed over twelve months?
+* Line chart
+- Pie chart ~ It shows parts of a whole, not change over time.
+- Scatter chart ~ It is for the relation between two number sets, not a simple time series.
+- Doughnut chart ~ Like a pie chart, it shows shares.
+= A line chart joins points in time order, so a rise or fall is easy to see.
+
+@ Errors
+A formula divides a number by an empty cell. Which error appears?
+* #DIV/0!
+- #NAME? ~ Appears when a function name is spelt wrongly.
+- #REF! ~ Appears when a referenced cell has been deleted.
+- #N/A ~ Appears when a lookup finds no match.
+= An empty cell counts as zero, and division by zero gives #DIV/0!.
+
+@ Conditional formatting
+Conditional formatting is used to:
+* Change the look of cells automatically when their values meet a rule
+- Hide rows that do not meet a rule ~ That is filtering.
+- Arrange rows in ascending order ~ That is sorting.
+- Protect cells with a password ~ That is sheet protection.
+= For example, marks below 35 can be shown with a red fill without formatting each cell by hand.
+
+@ Sort and filter
+After a filter is applied to a list, the rows that do not match are:
+* Hidden until the filter is cleared
+- Deleted from the sheet ~ Filtering never deletes data.
+- Moved to another sheet ~ The rows stay in place.
+- Sorted to the bottom ~ That would be sorting, not filtering.
+= A filter only hides rows; clearing it shows all rows again.

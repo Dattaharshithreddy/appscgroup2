@@ -1,0 +1,119 @@
+@ Energy sources
+Which of the following is a non-renewable source of energy?
+* Natural gas
+- Wind ~ It is renewable.
+- Tidal energy ~ It is renewable.
+- Biomass ~ It is renewable.
+= Natural gas is a fossil fuel.
+
+@ Energy mix
+The largest share of electricity generated in India comes from:
+* Coal
+- Hydro ~ Its share of generation is about one-tenth.
+- Solar ~ It is growing fast but remains well below coal.
+- Nuclear ~ Its share is about 3%.
+= Coal-based plants generate about 70% of India's electricity.
+
+@ Climate pledges
+India has pledged to reach net zero emissions by:
+* 2070
+- 2030 ~ That is the year for the 500 GW and intensity targets.
+- 2050 ~ That is the target of many developed countries.
+- 2060 ~ That is China's target.
+= The net zero pledge for 2070 was made at COP26 in Glasgow.
+
+@ Climate pledges
+Under its updated Nationally Determined Contribution, India aims to reduce the emissions intensity of GDP by 2030, from the 2005 level, by:
+* 45%
+- 20-25% ~ That was the 2020 voluntary goal.
+- 33-35% ~ That was the original 2015 commitment.
+- 60% ~ No such commitment has been made.
+= The 2022 update raised the target to 45%.
+
+@ Energy conservation
+The Bureau of Energy Efficiency was set up under the:
+* Energy Conservation Act, 2001
+- Electricity Act, 2003 ~ It set up the regulatory framework for power.
+- Environment (Protection) Act, 1986 ~ It is the umbrella environmental law.
+- Atomic Energy Act, 1962 ~ It governs nuclear energy.
+= The BEE was established in 2002 under the 2001 Act.
+
+@ Energy conservation
+The "Perform, Achieve and Trade" scheme relates to:
+* Energy efficiency in energy-intensive industries
+- Ethanol blending in petrol ~ That is under the biofuels policy.
+- Rooftop solar for households ~ That is PM Surya Ghar.
+- Electric vehicle subsidies ~ That is FAME and PM E-DRIVE.
+= PAT sets energy-saving targets and lets firms trade savings certificates.
+
+@ Biofuels
+Under the amended National Policy on Biofuels, the target of 20% ethanol blending in petrol is to be reached by:
+* 2025-26
+- 2030 ~ That was the original target year.
+- 2022 ~ That was the earlier 10% milestone.
+- 2047 ~ Not a blending target year.
+= The 2022 amendment advanced E20 from 2030 to 2025-26.
+
+@ Biofuels
+Second-generation ethanol is produced from:
+* Crop residues and other lignocellulosic biomass
+- Sugarcane molasses ~ That gives first-generation ethanol.
+- Algae ~ That is third-generation biofuel.
+- Crude oil ~ That is a fossil fuel.
+= Second-generation ethanol uses residues such as rice straw.
+
+@ Bharat Stage norms
+India moved directly from BS-IV to BS-VI emission norms on:
+* 1 April 2020
+- 1 April 2017 ~ BS-IV became nationwide on that date.
+- 1 April 2023 ~ Real driving emission norms began then.
+- 1 April 2010 ~ BS-IV began in selected cities then.
+= BS-VI applied nationwide from 1 April 2020, skipping BS-V.
+
+@ Bharat Stage norms
+The maximum sulphur content of BS-VI fuel is:
+* 10 parts per million
+- 50 parts per million ~ That was the BS-IV limit.
+- 150 parts per million ~ That was the BS-III petrol limit.
+- 350 parts per million ~ That was the BS-III diesel limit.
+= BS-VI fuel has one-fifth the sulphur of BS-IV fuel.
+
+@ Renewable energy
+The Jawaharlal Nehru National Solar Mission was launched in:
+* 2010
+- 2001 ~ The Energy Conservation Act was passed that year.
+- 2015 ~ The International Solar Alliance was launched that year.
+- 2019 ~ PM-KUSUM was launched that year.
+= The mission began in January 2010 under the National Action Plan on Climate Change.
+
+@ Renewable energy
+The International Solar Alliance has its headquarters at:
+* Gurugram
+- Paris ~ The alliance was announced there in 2015.
+- Abu Dhabi ~ IRENA has its headquarters there.
+- Nairobi ~ UNEP has its headquarters there.
+= The ISA secretariat is at Gurugram in Haryana.
+
+@ Renewable energy schemes
+PM-KUSUM is a scheme for:
+* Solar pumps and solar power for farmers
+- LED bulbs for households ~ That is UJALA.
+- LPG connections for poor women ~ That is Ujjwala.
+- Rural electrification ~ That was Saubhagya and DDUGJY.
+= PM-KUSUM (2019) supports solar pumps and decentralised solar plants on farm land.
+
+@ Green hydrogen
+The National Green Hydrogen Mission aims at an annual production capacity by 2030 of at least:
+* 5 million tonnes
+- 1 million tonnes ~ The target is higher.
+- 20 million tonnes ~ The target is lower.
+- 50 million tonnes ~ The target is lower.
+= The mission, approved in January 2023, targets 5 million tonnes a year.
+
+@ Energy in Andhra Pradesh
+A 1,000 MW ultra mega solar park in Andhra Pradesh is located in the district of:
+* Kurnool
+- Srikakulam ~ A nuclear plant is planned at Kovvada there.
+- Krishna ~ It has a thermal station near Vijayawada.
+- Visakhapatnam ~ It has the Simhadri thermal station.
+= The Kurnool Ultra Mega Solar Park is at Panyam.

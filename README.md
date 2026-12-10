@@ -2,7 +2,7 @@
 
 An offline-first Android app (React + TypeScript, wrapped with Capacitor) for the APPSC Group-II examination. All progress stays on the phone. There is no account, no server and no API key in the app.
 
-**Read `TASKS.md` first: it lists what is finished and what is still pending.** 14 of 47 syllabus topics have content today.
+**Read `TASKS.md` first: it lists what is finished and what is still pending.** All 47 syllabus topics have a lesson and practice questions, and three previous-year papers are included. None of it has been reviewed by a subject expert yet.
 
 ## Get the APK
 Every push to `main` runs `.github/workflows/android.yml`, which tests, builds and publishes a debug APK:

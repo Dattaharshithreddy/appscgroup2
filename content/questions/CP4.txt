@@ -1,0 +1,119 @@
+@ Slide show shortcuts
+Which key starts a slide show from the first slide in PowerPoint and Impress?
+* F5
+- F7 ~ Starts the spelling check.
+- F2 ~ It does not start a slide show.
+- F12 ~ It does not start a slide show.
+= F5 runs the show from the beginning.
+
+@ Slide show shortcuts
+Which shortcut starts the slide show from the slide that is currently selected?
+* Shift+F5
+- Ctrl+M ~ Adds a new slide.
+- Ctrl+S ~ Saves the file.
+- Alt+Tab ~ Switches between open windows.
+= Shift+F5 starts from the current slide; F5 alone starts from the first slide.
+
+@ Slide show shortcuts
+Which key ends a running slide show?
+* Esc
+- Enter ~ Moves to the next slide.
+- Space ~ Moves to the next slide.
+- Backspace ~ Moves to the previous slide.
+= Esc stops the show and returns to the editing view.
+
+@ New slide
+Which shortcut adds a new slide to the presentation?
+* Ctrl+M
+- Ctrl+N ~ Creates a new presentation, not a new slide.
+- Ctrl+O ~ Opens an existing file.
+- Ctrl+P ~ Opens Print.
+= Ctrl+M inserts a new slide after the current one in PowerPoint and Impress.
+
+@ Transitions
+A slide transition is:
+* The effect shown when one slide changes to the next
+- The effect applied to a picture inside a slide ~ That is an animation.
+- The arrangement of placeholders on a slide ~ That is a layout.
+- The notes typed for the presenter ~ Those are speaker notes.
+= Transitions such as Fade or Push belong to the whole slide, not to an object on it.
+
+@ Animations
+A candidate wants the bullet points on a slide to appear one by one. This needs:
+* An animation
+- A transition ~ It works between slides, not on single points.
+- A slide master ~ It sets the common design, not the order of appearance.
+- A new layout ~ It only arranges placeholders.
+= An entrance animation on the text makes each point appear in turn.
+
+@ Animations
+Which kind of animation effect makes an object leave the slide?
+* Exit
+- Entrance ~ Brings the object onto the slide.
+- Emphasis ~ Draws attention to an object that stays on the slide.
+- Motion path ~ Moves the object along a line; it need not leave.
+= Exit effects such as Fly Out remove the object from view.
+
+@ Animations
+Which start option plays an animation automatically as soon as the earlier effect has finished?
+* After Previous
+- On Click ~ Waits for a mouse click.
+- With Previous ~ Plays at the same time as the earlier effect.
+- Rehearse Timings ~ Records how long each slide is shown; it is not a start option.
+= After Previous starts the effect when the one before it ends, with no click needed.
+
+@ Slide master
+The slide master is used to:
+* Set the common fonts, colours and logo for all slides in one place
+- Run the slide show ~ That is done with F5.
+- Add speaker notes ~ Notes are typed in the notes pane.
+- Check spelling ~ That is the spelling check.
+= A change on the master appears on every slide that is based on it.
+
+@ Views
+Which view shows small thumbnails of all slides so that they can be dragged into a new order?
+* Slide Sorter
+- Notes Page ~ Shows one slide with its notes.
+- Slide Show ~ Shows slides full screen for the audience.
+- Slide Master ~ Shows the master design, not the slides in sequence.
+= Slide Sorter view is made for reordering, copying and deleting whole slides.
+
+@ Speaker notes
+Speaker notes in a presentation are:
+* Reminders for the presenter that the audience does not see during the show
+- Text shown at the bottom of every slide to the audience ~ That is a footer.
+- Comments added by a reviewer ~ Those are comments, a separate feature.
+- The title of each slide ~ The title is part of the slide itself.
+= Notes are typed in the notes pane below the slide and help the presenter speak.
+
+@ Slide show shortcuts
+During a slide show, pressing the B key:
+* Turns the screen black
+- Goes back one slide ~ P, the Left arrow or Backspace does that.
+- Ends the show ~ Esc does that.
+- Makes the text bold ~ Ctrl+B does that in the editing view, not in a show.
+= B blanks the screen to black; pressing it again returns to the slide.
+
+@ Layouts
+Which layout is normally used for the first slide of a presentation?
+* Title Slide
+- Blank ~ It has no placeholders at all.
+- Two Content ~ It has a title and two content boxes side by side.
+- Title Only ~ It has no subtitle placeholder.
+= The Title Slide layout has a title and a subtitle placeholder.
+
+@ File types
+The default file extension of a LibreOffice Impress presentation is:
+* .odp
+- .ods ~ That is a Calc spreadsheet.
+- .odt ~ That is a Writer document.
+- .pptx ~ That is the PowerPoint format.
+= Impress saves in the OpenDocument Presentation format, .odp.
+
+@ Inserting media
+In PowerPoint, the commands to add a picture, audio or video to a slide are on which tab?
+* Insert
+- Transitions ~ Holds effects between slides.
+- Review ~ Holds spelling and comments.
+- Slide Show ~ Holds commands for running the show.
+= Pictures, and Video and Audio in the Media group, are on the Insert tab.

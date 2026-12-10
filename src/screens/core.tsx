@@ -103,7 +103,7 @@ export function Lesson() {
   const practise = (mode: 'practice' | 'exam') => { if (start(builders.topic(id, 15, mode))) nav('/test'); };
   return (<Page title={`${x.id} ${x.title}`} right={<Star k={'l:' + id} />}>
     <p className="small mute">{tt(subjectName(x.subject), B.exam.subjects[x.subject].te)} · {x.te}</p>
-    <div className="card"><h3>Official syllabus wording</h3><p className="small">{x.official}</p><p className="small mute">Wording comes from a secondary summary of the 27/04/2023 syllabus and is not yet checked against the official PDF.</p></div>
+    <div className="card"><h3>Official syllabus wording</h3><p className="small">{x.official}</p><p className="small mute">Text from the official APPSC syllabus for Group-II Services.</p></div>
     {x.feed && <div className="card"><p>This topic is taught through the current-affairs feed, which carries dated entries with source links, monthly revision lists and monthly tests.</p><Link className="btn pri" to={x.id === 'C3' ? '/ca?scope=A' : '/ca'}>Open current affairs</Link></div>}
     {!x.lesson && !x.feed && <div className="banner warn"><b>Lesson pending.</b> This topic is mapped from the syllabus but its lesson has not been written yet. It is listed in the content audit and is not counted as complete.</div>}
     {x.lesson && <>
@@ -127,7 +127,7 @@ export function Audit() {
   return (<Page title={t('Content audit')}>
     <div className="grid2"><div className="stat"><b>{B.topics.length}</b><span className="small mute">syllabus topics mapped</span></div><div className="stat"><b>{c}</b><span className="small mute">complete</span></div>
       <div className="stat"><b>{rows.filter((r) => r.st.hasLesson).length}</b><span className="small mute">with a lesson</span></div><div className="stat"><b>{rows.filter((r) => r.st.hasQ).length}</b><span className="small mute">with enough practice</span></div>
-      <div className="stat"><b>{B.questions.length}</b><span className="small mute">questions in the bank</span></div><div className="stat"><b>{pyq}</b><span className="small mute">verified previous-year questions</span></div></div>
+      <div className="stat"><b>{B.questions.length}</b><span className="small mute">questions in the bank</span></div><div className="stat"><b>{pyq}</b><span className="small mute">previous-year questions</span></div></div>
     <p className="small mute" style={{ marginTop: 10 }}>A topic is complete when it has a lesson and at least 15 questions (or a question generator). Bundle {B.version}, built {B.builtAt.slice(0, 10)}.</p>
     <div className="scroll"><table><thead><tr><th>Topic</th><th>Lesson</th><th>Questions</th><th>Status</th></tr></thead><tbody>
       {rows.map(({ x, st }) => <tr key={x.id}><td><Link to={`/lesson/${x.id}`}>{x.id}</Link> {x.title}</td><td>{x.feed ? 'feed' : st.hasLesson ? 'yes' : 'no'}</td><td>{x.generated ? 'generated' : st.n}</td><td><span className={'pill ' + (st.complete ? 'ok' : 'warn')}>{st.complete ? 'Complete' : 'Pending'}</span></td></tr>)}</tbody></table></div>

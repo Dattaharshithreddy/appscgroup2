@@ -1,0 +1,119 @@
+@ Ecology basics
+The term "ecosystem" was coined by:
+* A. G. Tansley
+- Ernst Haeckel ~ He coined "ecology".
+- Charles Elton ~ He developed the ideas of the food chain and niche.
+- Eugene Odum ~ He wrote the standard textbook of ecology.
+= Tansley introduced the term in 1935.
+
+@ Energy flow
+According to the 10% law, the energy passed from one trophic level to the next is about:
+* 10%
+- 1% ~ That is closer to the share of sunlight captured by plants.
+- 50% ~ Far too high.
+- 90% ~ That is roughly the share lost.
+= Lindeman's law says only about one-tenth is transferred.
+
+@ Ecological pyramids
+Which ecological pyramid is always upright?
+* Pyramid of energy
+- Pyramid of numbers ~ It can be inverted, as on a single tree.
+- Pyramid of biomass ~ It is inverted in the sea.
+- Pyramid of numbers in a parasitic chain ~ It is inverted.
+= Energy always decreases at higher trophic levels.
+
+@ Nutrient cycles
+Which nutrient cycle has no significant gaseous phase?
+* Phosphorus cycle
+- Carbon cycle ~ It includes carbon dioxide in the air.
+- Nitrogen cycle ~ It includes atmospheric nitrogen.
+- Water cycle ~ It includes water vapour.
+= Phosphorus moves through rocks, soil and water as a sedimentary cycle.
+
+@ Ecology terms
+The increasing concentration of a persistent chemical at successive trophic levels is called:
+* Biomagnification
+- Eutrophication ~ That is nutrient enrichment of water bodies.
+- Bioremediation ~ That is the use of organisms to clean pollution.
+- Succession ~ That is the orderly change of communities.
+= DDT in fish-eating birds is the classic example.
+
+@ Biodiversity
+How many of the world's biodiversity hotspots extend into India?
+* Four
+- Two ~ An older count listed only the Western Ghats and Eastern Himalaya.
+- Three ~ One short.
+- Six ~ Too many.
+= The Himalaya, Indo-Burma, Western Ghats-Sri Lanka and Sundaland.
+
+@ Biodiversity
+Diversity of species between two different habitats is called:
+* Beta diversity
+- Alpha diversity ~ That is diversity within one habitat.
+- Gamma diversity ~ That is diversity across a whole region.
+- Genetic diversity ~ That is variation within a species.
+= Beta diversity measures the change in species between habitats.
+
+@ Conservation
+Which of the following is an ex-situ method of conservation?
+* Seed bank
+- National park ~ It is in-situ.
+- Biosphere reserve ~ It is in-situ.
+- Sacred grove ~ It is in-situ.
+= Seed banks conserve genetic material outside the natural habitat.
+
+@ International conventions
+CITES is concerned with:
+* International trade in endangered species of wild fauna and flora
+- Protection of wetlands ~ That is the Ramsar Convention.
+- Protection of the ozone layer ~ That is the Vienna Convention and Montreal Protocol.
+- Hazardous wastes ~ That is the Basel Convention.
+= CITES was signed at Washington in 1973 and lists species in three appendices.
+
+@ International conventions
+The Nagoya Protocol under the Convention on Biological Diversity deals with:
+* Access to genetic resources and sharing of benefits
+- Biosafety of living modified organisms ~ That is the Cartagena Protocol.
+- Greenhouse gas emissions ~ That is the Kyoto Protocol.
+- Persistent organic pollutants ~ That is the Stockholm Convention.
+= The Nagoya Protocol was adopted in 2010.
+
+@ Indian law
+The National Biodiversity Authority, set up under the Biological Diversity Act, 2002, is located at:
+* Chennai
+- New Delhi ~ The Environment Ministry is there.
+- Dehradun ~ The Forest Survey of India and Wildlife Institute are there.
+- Kolkata ~ The Zoological and Botanical Surveys are there.
+= The authority has its headquarters at Chennai.
+
+@ Biosphere reserves
+The first biosphere reserve established in India was:
+* Nilgiri
+- Nanda Devi ~ It was set up in 1988.
+- Sundarbans ~ It was set up in 1989.
+- Seshachalam ~ It was set up in 2010.
+= The Nilgiri Biosphere Reserve was set up in 1986.
+
+@ Wildlife projects
+Project Tiger was launched in 1973 from:
+* Corbett National Park
+- Kanha National Park ~ It was among the first nine reserves but not the launch site.
+- Ranthambore ~ It was among the first reserves but not the launch site.
+- Bandipur ~ It was among the first reserves but not the launch site.
+= The project was launched at Corbett on 1 April 1973.
+
+@ Wildlife of Andhra Pradesh
+The critically endangered Jerdon's courser is found in:
+* Sri Lankamalleswara Wildlife Sanctuary
+- Coringa Wildlife Sanctuary ~ It protects mangroves and fishing cats.
+- Nelapattu Bird Sanctuary ~ It is known for pelicans.
+- Kolleru Bird Sanctuary ~ It is a freshwater lake sanctuary.
+= The bird was rediscovered in 1986 in Kadapa district.
+
+@ Wildlife of Andhra Pradesh
+Andhra Pradesh's biosphere reserve is:
+* Seshachalam
+- Nallamala ~ It holds the tiger reserve, not a biosphere reserve.
+- Papikonda ~ It is a national park.
+- Kolleru ~ It is a Ramsar wetland and sanctuary.
+= The Seshachalam hills were declared a biosphere reserve in 2010.

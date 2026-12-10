@@ -1,0 +1,119 @@
+@ Alignment
+Which shortcut justifies the selected paragraph in Word and Writer?
+* Ctrl+J
+- Ctrl+L ~ Aligns the paragraph to the left.
+- Ctrl+E ~ Centres the paragraph.
+- Ctrl+R ~ Aligns the paragraph to the right.
+= Ctrl+J spreads each line so that the text touches both the left and right margins.
+
+@ Alignment
+A candidate must centre the heading of a letter. Which shortcut does this?
+* Ctrl+E
+- Ctrl+C ~ Copies the selection.
+- Ctrl+H ~ Opens Replace.
+- Ctrl+J ~ Justifies the paragraph.
+= Ctrl+E centres the selected paragraph between the margins.
+
+@ Find and replace
+Which shortcut opens the dialog used to replace one word with another throughout a document?
+* Ctrl+H
+- Ctrl+F ~ Only finds text.
+- Ctrl+R ~ Aligns text to the right.
+- Ctrl+P ~ Opens Print.
+= Ctrl+H opens Replace in Word and Find and Replace in Writer.
+
+@ Spell check
+Which function key starts the spelling check in both Word and Writer?
+* F7
+- F5 ~ It does not start the spelling check.
+- F2 ~ It does not start the spelling check.
+- F1 ~ Opens Help.
+= F7 runs the spelling check through the document.
+
+@ Page break
+To start the next text on a new page without pressing Enter many times, press:
+* Ctrl+Enter
+- Shift+Enter ~ Starts a new line inside the same paragraph.
+- Ctrl+S ~ Saves the document.
+- Alt+Tab ~ Switches between open windows.
+= Ctrl+Enter inserts a manual page break in Word and Writer.
+
+@ Header and footer
+Text placed in the header of a document appears:
+* At the top of every page
+- At the bottom of every page ~ That is the footer.
+- Only on the first page ~ A header repeats on all pages by default.
+- In the left margin of each paragraph ~ A header sits above the body text, not beside it.
+= A header is a repeating area in the top margin of each page.
+
+@ Page setup
+In landscape orientation, the page is:
+* Wider than it is tall
+- Taller than it is wide ~ That is portrait.
+- Always square ~ Orientation does not make the paper square.
+- Without margins ~ Orientation does not remove margins.
+= Landscape turns the page so that the long side is horizontal.
+
+@ Tables
+The cursor is in the last cell of a table. What happens when the Tab key is pressed?
+* A new row is added at the end of the table
+- The table is deleted ~ Tab never deletes a table.
+- The cursor leaves the table ~ The cursor moves into a new row inside the table.
+- A new column is added ~ Tab adds a row, not a column.
+= Tab moves to the next cell, and from the last cell it creates a new row.
+
+@ Tables
+Which command joins two or more selected table cells into one cell?
+* Merge Cells
+- Split Cells ~ Divides one cell into several.
+- Sort ~ Rearranges rows in order.
+- AutoFit ~ Changes column width to fit the content.
+= Merge Cells combines the selected cells, which is useful for a heading across columns.
+
+@ Tables
+A table with 4 rows and 3 columns has how many cells?
+* 12
+- 7 ~ That adds rows and columns; cells are rows multiplied by columns.
+- 9 ~ That would be 3 rows and 3 columns.
+- 16 ~ That would be 4 rows and 4 columns.
+= Cells = rows x columns = 4 x 3 = 12.
+
+@ Mail merge
+Mail merge is mainly used to:
+* Send the same letter to many people with each person's own details
+- Join two documents into one file ~ That is inserting or combining files, not mail merge.
+- Check the spelling of a letter ~ That is the spelling check.
+- Send an email with an attachment ~ That is done in an email program.
+= Mail merge fills one main document with names and addresses from a list, one copy per person.
+
+@ Mail merge
+In mail merge, the list of names and addresses is called the:
+* Data source
+- Main document ~ That is the letter that stays the same.
+- Merge field ~ That is the placeholder inside the letter.
+- Header ~ That is the repeating area at the top of a page.
+= The data source, often a spreadsheet or table, supplies one record for each letter.
+
+@ Mail merge
+In Microsoft Word, the mail merge commands are on which tab?
+* Mailings
+- Review ~ Holds spelling and comments.
+- Layout ~ Holds margins and orientation.
+- References ~ Holds footnotes and table of contents.
+= Start Mail Merge, Select Recipients and Finish and Merge are all on the Mailings tab.
+
+@ Line spacing
+In Microsoft Word, which shortcut sets double line spacing for the selected paragraph?
+* Ctrl+2
+- Ctrl+1 ~ Sets single spacing.
+- Ctrl+5 ~ Sets 1.5 line spacing.
+- Ctrl+D ~ Opens the Font dialog.
+= In Word, Ctrl+1, Ctrl+5 and Ctrl+2 give single, 1.5 and double spacing.
+
+@ Indents
+In a hanging indent:
+* The first line stays at the margin and the other lines move in
+- Only the first line moves in ~ That is a first-line indent.
+- All lines move in equally ~ That is a left indent.
+- The paragraph is centred ~ That is alignment, not an indent.
+= A hanging indent is common in numbered lists and reference lists.

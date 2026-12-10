@@ -1,15 +1,15 @@
 # End-to-end test report
 
-Run on 2026-12-10T07:17:36.119Z in headless Chrome, 390x844, against the production build, with the update server blocked.
+Run on 2026-12-10T07:56:43.841Z in headless Chrome, 390x844, against the production build, with the update server blocked.
 
 - PASS  first launch opens onboarding
 - PASS  onboarding creates the plan and opens home
-- PASS  screen /exam renders content  (2158 chars)
-- PASS  screen /syllabus renders content  (2721 chars)
-- PASS  screen /audit renders content  (3105 chars)
-- PASS  screen /tests renders content  (1749 chars)
-- PASS  screen /bank renders content  (2658 chars)
-- PASS  screen /pyq renders content  (835 chars)
+- PASS  screen /exam renders content  (2364 chars)
+- PASS  screen /syllabus renders content  (2701 chars)
+- PASS  screen /audit renders content  (3198 chars)
+- PASS  screen /tests renders content  (1902 chars)
+- PASS  screen /bank renders content  (4637 chars)
+- PASS  screen /pyq renders content  (37594 chars)
 - PASS  screen /mistakes renders content  (227 chars)
 - PASS  screen /weak renders content  (199 chars)
 - PASS  screen /results renders content  (119 chars)
@@ -17,14 +17,14 @@ Run on 2026-12-10T07:17:36.119Z in headless Chrome, 390x844, against the product
 - PASS  screen /ca?scope=A renders content  (2303 chars)
 - PASS  screen /search renders content  (119 chars)
 - PASS  screen /plan renders content  (481 chars)
-- PASS  screen /revise renders content  (864 chars)
+- PASS  screen /revise renders content  (2470 chars)
 - PASS  screen /cards renders content  (59 chars)
-- PASS  screen /cpt renders content  (845 chars)
+- PASS  screen /cpt renders content  (839 chars)
 - PASS  screen /saved renders content  (149 chars)
-- PASS  screen /offline renders content  (756 chars)
+- PASS  screen /offline renders content  (758 chars)
 - PASS  screen /reminders renders content  (170 chars)
 - PASS  screen /settings renders content  (500 chars)
-- PASS  screen /sources renders content  (3175 chars)
+- PASS  screen /sources renders content  (3701 chars)
 - PASS  screen /backup renders content  (343 chars)
 - PASS  screen /more renders content  (1195 chars)
 - PASS  screen /sheet?topic=H1 renders content  (725 chars)

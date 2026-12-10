@@ -91,17 +91,37 @@ for (const f of fs.readdirSync(C('ca')).filter((x) => /^\d{4}-\d{2}\.json$/.test
   ca.months.push({ month: m.month, items: m.items, revise: m.revise });
 }
 
+// previous-year papers: transcribed from scans of the real booklets; answers are not from an official key
+const PAPERS = { 2024: ['Screening Test, 25 February 2024 (series A)', '2024'], 2019: ['Screening Test, 5 May 2019 (series C)', '2019'], 2017: ['Screening Test, 26 February 2017 (series A)', '2017'] };
+const pyq = { papers: [], unkeyed: [] };
+const pyqDir = C('pyq');
+if (fs.existsSync(pyqDir)) for (const [year, [label, short]] of Object.entries(PAPERS)) {
+  const files = fs.readdirSync(pyqDir).filter((f) => f.startsWith(year) && f.endsWith('.json')).sort(); if (!files.length) continue;
+  const byNo = new Map(); const skipped = new Map();
+  for (const f of files) { const d = JSON.parse(fs.readFileSync(path.join(pyqDir, f), 'utf8')); for (const q of d.questions || []) if (Number.isInteger(q.no) && !byNo.has(q.no)) byNo.set(q.no, q); for (const k of d.skipped || []) skipped.set(k.no, k.reason); }
+  let keyed = 0, unkeyed = 0;
+  for (const q of [...byNo.values()].sort((a, b) => a.no - b.no)) {
+    const ok = typeof q.q === 'string' && q.q.trim().length > 8 && Array.isArray(q.options) && q.options.length === 4 && q.options.every((o) => typeof o === 'string' && o.trim()) && new Set(q.options.map((o) => o.trim().toLowerCase())).size === 4;
+    if (!ok) { skipped.set(q.no, 'could not be transcribed cleanly'); continue; }
+    const topic = ids.has(q.topic) ? q.topic : null;
+    if (!topic) { warnings.push(`PYQ ${year} Q${q.no}: unknown topic ${q.topic}`); }
+    if (Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 && topic) { keyed++; questions.push({ id: `PYQ-${year}-${String(q.no).padStart(3, '0')}`, topic, kind: 'pyq', concept: `${short} paper, Q${q.no}`, src: `APPSC Group 2 ${short} Screening Test, Q${q.no}`, year: Number(year), paper: year, q: q.q.trim(), options: q.options.map((o) => o.trim()), answer: q.answer, exp: (q.exp || 'No explanation recorded.').trim(), why: null, stale: /^C[123]$/.test(topic) }); }
+    else { unkeyed++; pyq.unkeyed.push({ paper: year, no: q.no, q: q.q.trim(), options: q.options.map((o) => o.trim()), why: (q.exp || '').trim() }); }
+  }
+  pyq.papers.push({ id: year, label, short, total: 150, keyed, unkeyed, skipped: 150 - keyed - unkeyed });
+}
+
 // duplicates and contradictory keys
 const seen = new Map();
 for (const q of questions) {
   const k = q.q.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-  if (seen.has(k)) errors.push(`duplicate question text: ${q.id} and ${seen.get(k)}`); else seen.set(k, q.id);
+  if (q.kind !== 'pyq') { if (seen.has(k)) errors.push(`duplicate question text: ${q.id} and ${seen.get(k)}`); else seen.set(k, q.id); }
   if (!(q.answer >= 0 && q.answer < 4)) errors.push(`${q.id}: answer index invalid`);
 }
-const count = (tid) => questions.filter((q) => q.topic === tid).length;
+const count = (tid) => questions.filter((q) => q.topic === tid && !q.stale).length;
 for (const r of report) r.bank = count(r.id);
 
-const body = { exam, topics, questions, ca };
+const body = { exam, topics, questions, ca, pyq };
 const version = crypto.createHash('sha1').update(JSON.stringify(body)).digest('hex').slice(0, 12);
 let builtAt = new Date().toISOString();
 try { const prev = JSON.parse(fs.readFileSync(path.join(root, 'content-dist/version.json'), 'utf8')); if (prev.version === version) builtAt = prev.builtAt; } catch { /* first build */ }
@@ -122,9 +142,9 @@ const lines = ['# Content validation report', '', `Bundle version \`${version}\`
   `- Topics still pending: **${topics.length - complete.length}**`,
   `- Hand-written practice questions with validated keys and per-option explanations: **${questions.filter((q) => q.kind === 'practice').length}**`,
   `- Current-affairs questions: **${questions.filter((q) => q.kind === 'current').length}**`,
-  `- Verified previous-year questions: **0** (official papers not yet imported)`,
+  `- Previous-year questions (text from real booklets, answers worked out, no official key): **${questions.filter((q) => q.kind === 'pyq').length}** usable${pyq.papers.map((p) => `; ${p.short}: ${p.keyed} usable, ${p.unkeyed} without a confident answer, ${p.skipped} not transcribed`).join('')}`,
   `- Current-affairs entries: **${caItems}**, without a source URL: **${caNoUrl}**`,
-  `- Syllabus wording: ${exam.verificationLevel} source; ${exam.verificationNote}`, '',
+  `- Exam facts: ${exam.verificationNote}`, '',
   '| Topic | Subject | Lesson | Words | Bank | Status |', '| --- | --- | --- | --- | --- | --- |',
   ...report.map((r) => `| ${r.id} ${r.title} | ${r.subject} | ${r.lesson ? 'yes' : 'no'} | ${r.words || (r.lesson ? 'feed' : 0)} | ${r.generated ? 'generated' : r.bank} | ${r.lesson && adequate(r) ? 'complete' : 'PENDING'} |`), '',
   '## Warnings', ...(warnings.length ? warnings.map((w) => '- ' + w) : ['- none']), '', '## Errors', ...(errors.length ? errors.map((e) => '- ' + e) : ['- none']), ''];

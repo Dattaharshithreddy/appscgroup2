@@ -1,0 +1,987 @@
+{
+ "paper": "APPSC Group 2 Screening Test held on 5 May 2019, booklet series C",
+ "pages": "1-19",
+ "questions": [
+  {
+   "no": 1,
+   "q": "Which State in India is set to establish India's first 'Justice City'?",
+   "options": [
+    "Assam",
+    "Andhra Pradesh",
+    "Uttar Pradesh",
+    "Madhya Pradesh"
+   ],
+   "answer": 1,
+   "exp": "The Justice City was planned as one of the nine theme cities of Amaravati, the capital of Andhra Pradesh.",
+   "topic": "C3"
+  },
+  {
+   "no": 2,
+   "q": "Who propounded the concept of 'Soft Power' in International Relations?",
+   "options": [
+    "James Tully",
+    "Joseph Nye",
+    "Judith Pamela Butler",
+    "Samuel P. Huntington"
+   ],
+   "answer": 1,
+   "exp": "Joseph Nye of Harvard coined the term 'soft power' around 1990 for the ability to attract and persuade rather than coerce.",
+   "topic": "C1"
+  },
+  {
+   "no": 3,
+   "q": "Excise duty is levied on which of the following?",
+   "options": [
+    "Export of goods",
+    "Import of goods",
+    "Sale of goods",
+    "Production of goods"
+   ],
+   "answer": 3,
+   "exp": "Excise duty is a tax on the manufacture or production of goods within the country.",
+   "topic": "EC2"
+  },
+  {
+   "no": 4,
+   "q": "According to a World Bank Report, India has recently surpassed France to become the ______ largest economy in the world.",
+   "options": [
+    "Third",
+    "Fourth",
+    "Fifth",
+    "Sixth"
+   ],
+   "answer": 3,
+   "exp": "World Bank figures for 2017 (released July 2018) placed India's GDP ahead of France, making India the sixth largest economy.",
+   "topic": "C1"
+  },
+  {
+   "no": 5,
+   "q": "Where is the 'International Tsunami Information Centre' located?",
+   "options": [
+    "Honolulu",
+    "Pondicherry",
+    "Jakarta",
+    "Fiji Islands"
+   ],
+   "answer": 0,
+   "exp": "The International Tsunami Information Centre of UNESCO-IOC is located in Honolulu, Hawaii.",
+   "topic": "G4"
+  },
+  {
+   "no": 6,
+   "q": "Which out of the following 'does not' lead to flooding?",
+   "options": [
+    "Melting of snow and ice",
+    "Lack of vegetation",
+    "Broken dams",
+    "Biological disaster"
+   ],
+   "answer": 3,
+   "exp": "Snow melt, loss of vegetation cover and dam failure all cause floods; a biological disaster (epidemic, pest attack) does not.",
+   "topic": "G4"
+  },
+  {
+   "no": 7,
+   "q": "If the deficiency of a particular year's rainfall exceeds 50% of normal, it is termed as",
+   "options": [
+    "Onset of drought",
+    "Moderate drought",
+    "Severe drought",
+    "Extreme drought"
+   ],
+   "answer": 2,
+   "exp": "By the IMD classification a rainfall deficiency of 26-50% is moderate drought and a deficiency of more than 50% is severe drought.",
+   "topic": "G4"
+  },
+  {
+   "no": 8,
+   "q": "In which year did the Parliament of India enact the Environment Protection Act?",
+   "options": [
+    "1984",
+    "1985",
+    "1986",
+    "1987"
+   ],
+   "answer": 2,
+   "exp": "The Environment (Protection) Act was enacted in 1986, after the Bhopal gas tragedy.",
+   "topic": "ST4"
+  },
+  {
+   "no": 9,
+   "q": "______ is the State animal of Andhra Pradesh.",
+   "options": [
+    "Mithun",
+    "Blackbuck",
+    "Sangai",
+    "Elephant"
+   ],
+   "answer": 1,
+   "exp": "The Blackbuck (Krishna Jinka) is the State animal of Andhra Pradesh.",
+   "topic": "ST3"
+  },
+  {
+   "no": 10,
+   "q": "______, with an elevation of 8,586 metres, is the highest peak in India.",
+   "options": [
+    "Nanda Devi",
+    "Kanchenjunga",
+    "Kamet",
+    "Saltoro Kangri"
+   ],
+   "answer": 1,
+   "exp": "Kanchenjunga on the Sikkim-Nepal border is 8,586 m high.",
+   "topic": "G3"
+  },
+  {
+   "no": 11,
+   "q": "'Arwah' caves known for its limestone formations and fossils are located in which State of India?",
+   "options": [
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "exp": "Arwah cave is near Sohra (Cherrapunji) in the East Khasi Hills of Meghalaya.",
+   "topic": "G3"
+  },
+  {
+   "no": 12,
+   "q": "Which Indian river is known as 'Tsangpo'?",
+   "options": [
+    "Brahmaputra",
+    "Ganga",
+    "Luni",
+    "Indus"
+   ],
+   "answer": 0,
+   "exp": "The Brahmaputra is called the Yarlung Tsangpo in Tibet.",
+   "topic": "G3"
+  },
+  {
+   "no": 13,
+   "q": "Which of the following States in India is not crossed by the Tropic of Cancer?",
+   "options": [
+    "Mizoram",
+    "Odisha",
+    "Chhattisgarh",
+    "Jharkhand"
+   ],
+   "answer": 1,
+   "exp": "The Tropic of Cancer passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram; it does not pass through Odisha.",
+   "topic": "G3"
+  },
+  {
+   "no": 14,
+   "q": "°C = 5/9 × (°F − 32)\nIf °C = 25, what is the value of °F?",
+   "options": [
+    "66",
+    "77",
+    "212",
+    "252"
+   ],
+   "answer": 1,
+   "exp": "25 = 5/9 × (F − 32) gives F − 32 = 45, so F = 77.",
+   "topic": "M3"
+  },
+  {
+   "no": 16,
+   "q": "The bar graph shows the number of tickets sold by 6 students A, B, C, D, E and F during a fair. Observe the data and answer the question based on it.\nNumber of tickets sold (as shown on the bars): A - 16, B - 8, C - 20, D - 7, E - 24, F - 14\n\nThe total number of tickets sold by B, D, E and F is",
+   "options": [
+    "49",
+    "51",
+    "53",
+    "57"
+   ],
+   "answer": 2,
+   "exp": "8 + 7 + 24 + 14 = 53.",
+   "topic": "M4"
+  },
+  {
+   "no": 17,
+   "q": "The bar graph shows the number of tickets sold by 6 students A, B, C, D, E and F during a fair. Observe the data and answer the question based on it.\nNumber of tickets sold (as shown on the bars): A - 16, B - 8, C - 20, D - 7, E - 24, F - 14\n\nThe average number of tickets sold equals",
+   "options": [
+    "14·23",
+    "14·83",
+    "15·14",
+    "15·66"
+   ],
+   "answer": 1,
+   "exp": "Total = 16 + 8 + 20 + 7 + 24 + 14 = 89; 89 / 6 = 14.83.",
+   "topic": "M4"
+  },
+  {
+   "no": 18,
+   "q": "The bar graph shows the number of tickets sold by 6 students A, B, C, D, E and F during a fair. Observe the data and answer the question based on it.\nNumber of tickets sold (as shown on the bars): A - 16, B - 8, C - 20, D - 7, E - 24, F - 14\n\nThe second highest number of tickets are sold by",
+   "options": [
+    "A",
+    "C",
+    "E",
+    "F"
+   ],
+   "answer": 1,
+   "exp": "E sold the most (24) and C the second most (20).",
+   "topic": "M4"
+  },
+  {
+   "no": 19,
+   "q": "For a moderately skewed distribution, what is the empirical relationship between Mean, Median and Mode?",
+   "options": [
+    "Median – Mean = 3(Mean – Mode)",
+    "Mean – Mode = 3(Mode – Median)",
+    "Mean – Mode = 3(Mean – Median)",
+    "Mean – Mode = 3(Median – Mean)"
+   ],
+   "answer": 2,
+   "exp": "Karl Pearson's empirical relation is Mean − Mode = 3(Mean − Median), i.e. Mode = 3 Median − 2 Mean.",
+   "topic": "M4"
+  },
+  {
+   "no": 20,
+   "q": "In a class of 56 students, 1/4 are in Team Gold and 3/14 are in Team Silver. Out of the remaining, 1/3 are in Team Bronze and the rest in Team Platinum. How many students are there in Team Platinum?",
+   "options": [
+    "14",
+    "16",
+    "20",
+    "22"
+   ],
+   "answer": 2,
+   "exp": "Gold = 14, Silver = 12, remaining = 30; Bronze = 10, so Platinum = 20.",
+   "topic": "M3"
+  },
+  {
+   "no": 21,
+   "q": "Which of the following is true in relation to workforce in India?",
+   "options": [
+    "Total workforce was around 382 million in the year 2011.",
+    "The growth rate of male workforce was 1·78% during the decade 2001 to 2011.",
+    "The growth rate of female workforce was 1·98% during the decade 2001 to 2011.",
+    "Total male workforce was around 332 million in the year 2011."
+   ],
+   "answer": 3,
+   "exp": "Census 2011 counted about 481.7 million workers in all, of whom about 331.9 million were male and 149.9 million female.",
+   "topic": "G6"
+  },
+  {
+   "no": 22,
+   "q": "In Andhra Pradesh, the revenue actually received through stamp duty and registration fee in 2016 – 17 was",
+   "options": [
+    "₹ 32,484 crore",
+    "₹ 3,476 crore",
+    "₹ 5,180 crore",
+    "₹ 4,645 crore"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: it depends on the exact 2016-17 actuals figure in the AP budget documents, which could not be verified here.",
+   "topic": "EC4"
+  },
+  {
+   "no": 23,
+   "q": "How many nodes were taken up for master planning under Japan International Cooperation Agency assistance for Chennai-Bengaluru Industrial Corridor?",
+   "options": [
+    "Five nodes",
+    "Three nodes",
+    "Four nodes",
+    "Six nodes"
+   ],
+   "answer": 1,
+   "exp": "JICA prepared master plans for three nodes of the corridor: Krishnapatnam (Andhra Pradesh), Tumakuru (Karnataka) and Ponneri (Tamil Nadu).",
+   "topic": "EC5"
+  },
+  {
+   "no": 24,
+   "q": "The right to recover the deferred taxes accrued to the State where the industrial unit is located as per",
+   "options": [
+    "Section 53 (1) of the Act",
+    "Section 51 (1) of the Act",
+    "Section 56 of the Act",
+    "None of the above"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: the question does not name the Act (presumably the AP Reorganisation Act, 2014) and the exact section on deferred taxes could not be verified with confidence.",
+   "topic": "AH5"
+  },
+  {
+   "no": 25,
+   "q": "The Andhra Pradesh Bifurcation Act 2014, Section 31 deals with",
+   "options": [
+    "Water sharing",
+    "High Court",
+    "Finances",
+    "APPSC"
+   ],
+   "answer": 1,
+   "exp": "Sections 30 and 31 of the Andhra Pradesh Reorganisation Act, 2014 deal with the common High Court at Hyderabad and the separate High Court of Andhra Pradesh.",
+   "topic": "AH5"
+  },
+  {
+   "no": 26,
+   "q": "According to which Section of the Andhra Pradesh Bifurcation Act, are backward districts of the State to be funded by Special Package of Central Government?",
+   "options": [
+    "Section 45 (1)",
+    "Section 48 (2)",
+    "Section 49 (5)",
+    "Section 46 (3)"
+   ],
+   "answer": 3,
+   "exp": "Section 46 of the Andhra Pradesh Reorganisation Act, 2014 provides for a special development package for backward areas, with 46(3) naming Rayalaseema and north coastal Andhra.",
+   "topic": "AH5"
+  },
+  {
+   "no": 27,
+   "q": "What is the communication system that links the Secretariat and District Administration?",
+   "options": [
+    "APSWAN",
+    "APSCHE",
+    "APPSC",
+    "APGENCO"
+   ],
+   "answer": 0,
+   "exp": "APSWAN (Andhra Pradesh State Wide Area Network) connects the State Secretariat with district headquarters for voice, data and video.",
+   "topic": "ST1"
+  },
+  {
+   "no": 28,
+   "q": "Which team won the 2017 – 18 La Liga season?",
+   "options": [
+    "Atlético Madrid",
+    "FC Barcelona",
+    "Real Madrid CF",
+    "Sevilla FC"
+   ],
+   "answer": 1,
+   "exp": "FC Barcelona won the 2017-18 La Liga title.",
+   "topic": "C1"
+  },
+  {
+   "no": 29,
+   "q": "With which sports brand did P.V. Sindhu sign a record endorsement deal in the year 2019?",
+   "options": [
+    "Yonex",
+    "Wilson",
+    "Li Ning",
+    "Forza"
+   ],
+   "answer": 2,
+   "exp": "In February 2019 P.V. Sindhu signed a four-year deal with the Chinese brand Li Ning, reported at about Rs 50 crore.",
+   "topic": "C2"
+  },
+  {
+   "no": 30,
+   "q": "Who was the designer of the Indian National Flag?",
+   "options": [
+    "Pingali Venkayya",
+    "Mahatma Gandhi",
+    "U. Muthuramalingam Thevar",
+    "Rabindranath Tagore"
+   ],
+   "answer": 0,
+   "exp": "Pingali Venkayya of Andhra designed the flag on which the Indian National Flag is based.",
+   "topic": "H6"
+  },
+  {
+   "no": 31,
+   "q": "The 2018 Nobel Peace Prize winner Nadia Murad belongs to which country?",
+   "options": [
+    "Syria",
+    "Palestine",
+    "Iraq",
+    "Jordan"
+   ],
+   "answer": 2,
+   "exp": "Nadia Murad is a Yazidi human rights activist from Iraq; she shared the 2018 prize with Denis Mukwege.",
+   "topic": "C1"
+  },
+  {
+   "no": 32,
+   "q": "In which of the following years, did the Indian National Blind Cricket Team win the World Cup?",
+   "options": [
+    "2016",
+    "2010",
+    "2018",
+    "2017"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: India won the Blind Cricket (one-day) World Cup in January 2018 and the Blind T20 World Cup in 2017, so two of the options are defensible.",
+   "topic": "C2"
+  },
+  {
+   "no": 33,
+   "q": "Which female cricketer became the first player in the world to cross the 2000 runs mark in T20 International Cricket?",
+   "options": [
+    "Ellyse Perry",
+    "Suzie Bates",
+    "Harmanpreet Kaur",
+    "Mithali Raj"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: Mithali Raj became the first Indian to reach 2000 T20I runs in June 2018, but she was not the first in the world (Charlotte Edwards and Suzie Bates got there earlier), so the premise is doubtful.",
+   "topic": "C2"
+  },
+  {
+   "no": 34,
+   "q": "Which city is going to host the 2019 G20 Summit?",
+   "options": [
+    "Buenos Aires",
+    "Hamburg",
+    "Osaka",
+    "Riyadh"
+   ],
+   "answer": 2,
+   "exp": "The 2019 G20 Summit was held in Osaka, Japan, in June 2019.",
+   "topic": "C1"
+  },
+  {
+   "no": 35,
+   "q": "On which date is 'World Environment Day' celebrated?",
+   "options": [
+    "4th June",
+    "5th June",
+    "6th June",
+    "7th June"
+   ],
+   "answer": 1,
+   "exp": "World Environment Day is observed on 5 June every year.",
+   "topic": "ST5"
+  },
+  {
+   "no": 36,
+   "q": "Which movie won the Oscar for the Best Film in 2018?",
+   "options": [
+    "The Post",
+    "Dunkirk",
+    "The Revenant",
+    "The Shape of Water"
+   ],
+   "answer": 3,
+   "exp": "The Shape of Water won Best Picture at the 90th Academy Awards held in March 2018.",
+   "topic": "C1"
+  },
+  {
+   "no": 37,
+   "q": "Which company makes the fighter aircraft 'Rafale'?",
+   "options": [
+    "Dassault Aviation",
+    "Lockheed Martin",
+    "Northrop Grumman",
+    "Hawker Beechcraft"
+   ],
+   "answer": 0,
+   "exp": "The Rafale is built by the French company Dassault Aviation.",
+   "topic": "ST1"
+  },
+  {
+   "no": 38,
+   "q": "What is the SI unit of inductance?",
+   "options": [
+    "Farad",
+    "Ohm",
+    "Henry",
+    "Candela"
+   ],
+   "answer": 2,
+   "exp": "The henry (H) is the SI unit of inductance; farad is for capacitance and ohm for resistance.",
+   "topic": "ST1"
+  },
+  {
+   "no": 39,
+   "q": "Researchers of which institute have created a 'metamaterial' that can protect soldiers from detection by enemy Radars?",
+   "options": [
+    "Indian Institute of Technology, Kharagpur",
+    "Indian Institute of Technology, Kanpur",
+    "Indian Institute of Technology, Chennai",
+    "Indian Institute of Technology, Tirupati"
+   ],
+   "answer": 1,
+   "exp": "Researchers at IIT Kanpur reported a textile-based metamaterial absorber in 2019 that helps hide soldiers and vehicles from radar and infrared detection.",
+   "topic": "ST1"
+  },
+  {
+   "no": 40,
+   "q": "In Computer Terminology, MPEG stands for",
+   "options": [
+    "Moving Picture Experts Group",
+    "Moving Picture Electronic Group",
+    "Moving Picture Erasable Group",
+    "Moving Picture Equipment Group"
+   ],
+   "answer": 0,
+   "exp": "MPEG is the Moving Picture Experts Group, which sets audio and video compression standards.",
+   "topic": "ST1"
+  },
+  {
+   "no": 41,
+   "q": "A study of mapping the sea floor is known as",
+   "options": [
+    "Oceanography",
+    "Bathymetry",
+    "Paleontology",
+    "Hydrometeorology"
+   ],
+   "answer": 1,
+   "exp": "Bathymetry is the measurement and mapping of the depth and shape of the ocean floor.",
+   "topic": "G2"
+  },
+  {
+   "no": 42,
+   "q": "Susan Wojcicki is the CEO of which of the following companies?",
+   "options": [
+    "YouTube",
+    "Instagram",
+    "WeWork",
+    "Amazon.com"
+   ],
+   "answer": 0,
+   "exp": "Susan Wojcicki was the CEO of YouTube from 2014 (she held the post when this paper was set in 2019).",
+   "topic": "C1"
+  },
+  {
+   "no": 43,
+   "q": "What represents the frequency of occurrence of specific phenomena that lies within a specific range of values, arranged in consecutive and fixed intervals?",
+   "options": [
+    "Frequency Curve",
+    "Histogram",
+    "Bar Diagram",
+    "Ogive Graph"
+   ],
+   "answer": 1,
+   "exp": "A histogram shows frequencies as adjoining bars over consecutive class intervals of fixed width.",
+   "topic": "M4"
+  },
+  {
+   "no": 44,
+   "q": "DIMM, an Information Technology term, refers to which of the following?",
+   "options": [
+    "Dual In-line Memory Module",
+    "Digital In-line Memory Module",
+    "Daemon In-line Memory Module",
+    "Degauss In-line Memory Module"
+   ],
+   "answer": 0,
+   "exp": "DIMM stands for Dual In-line Memory Module, a type of RAM module.",
+   "topic": "ST1"
+  },
+  {
+   "no": 45,
+   "q": "Match List I with List II and select answers from the codes given below:\nList I (Scientist)\na. Galileo Galilei\nb. Thomas Alva Edison\nc. Alexander Graham Bell\nd. Karl Ferdinand Braun\nList II (Invention)\nI. Telephone\nII. Cathode Ray Tube\nIII. Telescope\nIV. Electric Light Bulb\nCodes:",
+   "options": [
+    "a-I, b-III, c-IV, d-II",
+    "a-III, b-II, c-I, d-IV",
+    "a-I, b-IV, c-II, d-III",
+    "a-III, b-IV, c-I, d-II"
+   ],
+   "answer": 3,
+   "exp": "Galileo - telescope, Edison - electric light bulb, Graham Bell - telephone, Karl Ferdinand Braun - cathode ray tube.",
+   "topic": "ST1"
+  },
+  {
+   "no": 46,
+   "q": "Which was the first unmanned spacecraft to land on the moon?",
+   "options": [
+    "Luna 2",
+    "Ranger 4",
+    "Surveyor 4",
+    "Chang'e 1"
+   ],
+   "answer": 0,
+   "exp": "The Soviet probe Luna 2 reached (impacted) the Moon's surface in September 1959, the first spacecraft to do so.",
+   "topic": "ST1"
+  },
+  {
+   "no": 47,
+   "q": "In Electronic Terminology, 'LED' stands for",
+   "options": [
+    "Light Emitting Device",
+    "Light Electronic Device",
+    "Light Emitting Diode",
+    "Light Electronic Diffuser"
+   ],
+   "answer": 2,
+   "exp": "LED stands for Light Emitting Diode.",
+   "topic": "ST1"
+  },
+  {
+   "no": 48,
+   "q": "In which year did the first Common Effluent Treatment Plant (CETP) of India commence in Andhra Pradesh to cater to the needs of the small-scale industries?",
+   "options": [
+    "1982",
+    "1989",
+    "1996",
+    "2001"
+   ],
+   "answer": null,
+   "exp": "Answer withheld: the transcriber was not fully confident. Their note: India's first CETP, at Jeedimetla near Hyderabad in the then Andhra Pradesh, started working in 1989.",
+   "topic": "ST4"
+  },
+  {
+   "no": 49,
+   "q": "Which e-governance initiative in Andhra Pradesh is a public grievance redressal system?",
+   "options": [
+    "Prajavani",
+    "Prajadhwani",
+    "Prajagaan",
+    "Prajayukti"
+   ],
+   "answer": 0,
+   "exp": "Prajavani was the web-based public grievance redressal initiative of the (undivided) Andhra Pradesh government.",
+   "topic": "ST1"
+  },
+  {
+   "no": 50,
+   "q": "Which Smart City in India has become the first to run on 100% renewable energy during the day time?",
+   "options": [
+    "Surat",
+    "Diu",
+    "Bhubaneshwar",
+    "Visakhapatnam"
+   ],
+   "answer": 1,
+   "exp": "Diu became the first Smart City in India to meet its entire daytime demand from solar power (2018).",
+   "topic": "ST2"
+  },
+  {
+   "no": 51,
+   "q": "Which literary work is of utmost importance for the social and cultural history of Satavahanas?",
+   "options": [
+    "Aitareya Brahmana",
+    "Dharmasutras",
+    "Puranas",
+    "Gathasaptasati of Hala"
+   ],
+   "answer": 3,
+   "exp": "Gathasaptasati, the Prakrit anthology attributed to the Satavahana king Hala, describes the social and rural life of the period.",
+   "topic": "AH1"
+  },
+  {
+   "no": 52,
+   "q": "Polavaram project was initially envisaged with the name Ramapada Sagar by",
+   "options": [
+    "Sir Arthur Cotton",
+    "Dr. K.L. Rao",
+    "Sir Sonti Venkata Ramamurthy",
+    "Sage Gautama"
+   ],
+   "answer": null,
+   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Ramapada Sagar project on the Godavari at Polavaram was proposed in the 1940s under Sir Sonti Venkata Ramamurthy, adviser to the Madras Government.",
+   "topic": "AH3"
+  },
+  {
+   "no": 53,
+   "q": "Which is the biggest canal of Andhra Pradesh that gained commercial importance?",
+   "options": [
+    "K.C. Canal",
+    "Bundar Canal",
+    "Eluru Canal",
+    "Buckingham Canal"
+   ],
+   "answer": 3,
+   "exp": "The Buckingham Canal, running along the coast from Kakinada to Tamil Nadu, was the longest navigation canal and an important trade route.",
+   "topic": "AH3"
+  },
+  {
+   "no": 54,
+   "q": "Who translated into Telugu the 'Ganitasarasangraha' of Mahaviracharya?",
+   "options": [
+    "Nanne Choda",
+    "Nannaya Bhatta",
+    "Narayana Bhatta",
+    "Pavuluri Mallana"
+   ],
+   "answer": 3,
+   "exp": "Pavuluri Mallana rendered Mahaviracharya's Ganitasarasangraha into Telugu verse in the 11th century.",
+   "topic": "AH2"
+  },
+  {
+   "no": 55,
+   "q": "Which inscription proved that Pallavas replaced the Ikshvakus of Vijayapuri?",
+   "options": [
+    "The Manchikallu inscription of Pallava Simhavarman",
+    "Nasic record about Sriparvata",
+    "Inscription from Nagarjunakonda",
+    "Nandampudi Grant"
+   ],
+   "answer": 0,
+   "exp": "The Manchikallu inscription of Pallava Simhavarman, found near Nagarjunakonda, shows the Pallavas had taken over the Ikshvaku territory.",
+   "topic": "AH1"
+  },
+  {
+   "no": 56,
+   "q": "Nannaya Bhatta was assisted by Narayana Bhatta in translating the Mahabharata. The evidence to this fact was",
+   "options": [
+    "Nandampudi Grant",
+    "Maruteru Grant",
+    "Kupama Inscription",
+    "Mangallu Grant"
+   ],
+   "answer": 0,
+   "exp": "The Nandampudi grant of Rajaraja Narendra records the gift of that village to Narayana Bhatta for helping Nannaya.",
+   "topic": "AH2"
+  },
+  {
+   "no": 57,
+   "q": "Which Dynasty of Andhra issued iron coins with a thin coating of copper?",
+   "options": [
+    "Satavahanas",
+    "Ikshvakus",
+    "Salankayanas",
+    "Vishnukundins"
+   ],
+   "answer": 3,
+   "exp": "Vishnukundin coins are typically iron with a thin copper coating.",
+   "topic": "AH1"
+  },
+  {
+   "no": 58,
+   "q": "The credit for establishing Telugu in Andhradesa goes to",
+   "options": [
+    "Renati Cholas",
+    "Dijnaga",
+    "Prithvimula",
+    "Eastern Chalukyas"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: the Renati Cholas issued the earliest Telugu inscriptions, while the Eastern Chalukyas made Telugu a court and literary language, so two options are defensible.",
+   "topic": "AH1"
+  },
+  {
+   "no": 59,
+   "q": "Brahmanical cave temples of Mogalrajapuram and Undavalli are assigned to",
+   "options": [
+    "Ikshvakus",
+    "Salankayanas",
+    "Vishnukundins",
+    "Pallavas"
+   ],
+   "answer": 2,
+   "exp": "The rock-cut cave temples at Undavalli and Mogalrajapuram near Vijayawada are attributed to the Vishnukundins.",
+   "topic": "AH1"
+  },
+  {
+   "no": 60,
+   "q": "Which religion in Andhra served as lubricant to the process of upward social mobility in medieval times?",
+   "options": [
+    "Saivism",
+    "Buddhism",
+    "Jainism",
+    "Vaishnavism"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: the statement is taken from a particular textbook and could not be verified; Saivism (which was dominant in the Kakatiya period) is the likely intended answer but this is not certain.",
+   "topic": "AH2"
+  },
+  {
+   "no": 61,
+   "q": "Under which dynasty in Andhra, the non-Brahmanisation of religion and politics was culminated?",
+   "options": [
+    "Vengi Chalukyas",
+    "Pallavas",
+    "Rashtrakutas",
+    "Kakatiyas"
+   ],
+   "answer": 3,
+   "exp": "The Kakatiyas, who claimed Sudra origin and relied on non-Brahmin warrior chiefs and Saiva sects, mark the peak of this trend.",
+   "topic": "AH2"
+  },
+  {
+   "no": 62,
+   "q": "The Velamas who were intruders into the economic life of Palnadu dominated by the Reddis were defeated and driven out in the",
+   "options": [
+    "Battle of Karempudi",
+    "Battle of Bhimavaram",
+    "Battle of Kandukuru",
+    "Battle of Panagallu"
+   ],
+   "answer": null,
+   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Palnadu war was fought at Karempudi in the 12th century, where the Velama side led by Brahma Naidu was defeated.",
+   "topic": "AH2"
+  },
+  {
+   "no": 63,
+   "q": "The dance sculptures found in the Ramappa temple at Palampet were said to have been based on the principles found in the following work on the art of dance :",
+   "options": [
+    "Ranganatha Ramayana (description on dance)",
+    "Jayapa's Nritta Ratnavali",
+    "A book on dance in the marga style",
+    "A book on dance in the desi style"
+   ],
+   "answer": 1,
+   "exp": "The dance poses carved at Ramappa temple correspond to those described in Nritta Ratnavali by Jayapa Senani, the Kakatiya commander.",
+   "topic": "AH2"
+  },
+  {
+   "no": 64,
+   "q": "Name the Reddi King who levied tax on delivery of a child (Puriti Pannu).",
+   "options": [
+    "Racha Vema",
+    "Kumaragiri",
+    "Kataya Vema",
+    "Allada Reddi"
+   ],
+   "answer": 0,
+   "exp": "Racha Vema, the last Reddi ruler of Kondavidu, imposed the unpopular Puriti Pannu and was killed by one of his subjects.",
+   "topic": "AH2"
+  },
+  {
+   "no": 65,
+   "q": "Who was the composer of \"Subhadra Kalyanam\"?",
+   "options": [
+    "Molla",
+    "Tallapaka Thimmakka",
+    "Veligandla Narayana",
+    "Bhairava"
+   ],
+   "answer": 1,
+   "exp": "Subhadra Kalyanam was written by Tallapaka Thimmakka, wife of Annamacharya and regarded as the first Telugu woman poet.",
+   "topic": "AH2"
+  },
+  {
+   "no": 66,
+   "q": "Who was the pioneer composer of kriti form of Carnatic music?",
+   "options": [
+    "Annamacharya",
+    "Thyagaraya",
+    "Ramayamatya",
+    "Krishna"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: Annamacharya is often credited with first using the pallavi-charanam structure of the kriti, while Thyagaraja is the composer who perfected the kriti, so two options are defensible.",
+   "topic": "AH2"
+  },
+  {
+   "no": 67,
+   "q": "To the delight of public, besides Yakshagana, what was the other form of art available for entertainment in rural Andhra under Vijayanagara rule?",
+   "options": [
+    "Harikathas",
+    "Dramas",
+    "Burrakathas",
+    "Shadow play known as Bommalata"
+   ],
+   "answer": 3,
+   "exp": "Tolu Bommalata, the leather-puppet shadow play, was the popular rural entertainment besides Yakshagana in the Vijayanagara period.",
+   "topic": "AH2"
+  },
+  {
+   "no": 68,
+   "q": "Ghatika Yantra was a time measuring device under the Reddy's rule. What was it called?",
+   "options": [
+    "Gadiyaram",
+    "Ghatikagara",
+    "Nadinalika",
+    "Nadika"
+   ],
+   "answer": null,
+   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The ghatika yantra (water clock) was popularly called gadiyaram, the Telugu word for clock that comes from ghatika.",
+   "topic": "AH2"
+  },
+  {
+   "no": 69,
+   "q": "What was the important part in coastal Andhra where the ship building activity flourished during 16th and 17th centuries?",
+   "options": [
+    "Narsapur",
+    "Cocanada",
+    "Machilipatnam (Masula)",
+    "Madras"
+   ],
+   "answer": 0,
+   "exp": "Narsapur at the mouth of the Vasishta Godavari was the noted ship-building centre of the Andhra coast in that period.",
+   "topic": "AH2"
+  },
+  {
+   "no": 70,
+   "q": "Who was the negotiator between British resident of East India Company at Machilipatnam and Nizam Ali Khan of Hyderabad for the lease of the Northern Circars to the company?",
+   "options": [
+    "Jafar Ali",
+    "Col. Ford",
+    "Francis",
+    "Kandregula Jogipantulu"
+   ],
+   "answer": 3,
+   "exp": "Kandregula Jogipantulu, the Company's dubash, negotiated the 1766 arrangement by which the Nizam gave the Northern Circars to the Company.",
+   "topic": "AH3"
+  },
+  {
+   "no": 71,
+   "q": "The Battle of Padmanabham (1794) decided the fate of",
+   "options": [
+    "Bobbili ruler",
+    "Vijaya Rama Raju, the ruler of Vizianagaram",
+    "Madduva tribal people",
+    "Zamindars of Ganjam"
+   ],
+   "answer": 1,
+   "exp": "Chinna Vijaya Rama Raju of Vizianagaram was killed fighting the Company's troops at Padmanabham in 1794.",
+   "topic": "AH3"
+  },
+  {
+   "no": 72,
+   "q": "Of all the famines that affected South India, which was the most serious one?",
+   "options": [
+    "1781 – 82 Karnataka",
+    "1791 – 92 Ganjam",
+    "1823 Machilipatnam",
+    "1833 Guntur"
+   ],
+   "answer": null,
+   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Guntur famine of 1833 (Nandana or Dokkala Karuvu) wiped out a very large part of the district's population and is described as the most severe.",
+   "topic": "AH3"
+  },
+  {
+   "no": 73,
+   "q": "What was the term 'Gentoo' referred to in 19th century?",
+   "options": [
+    "Another name of Tamil language",
+    "A language referred by the Portuguese",
+    "William Brown in 1817 described Telugu like this",
+    "A Batavian word used by the Dutch"
+   ],
+   "answer": null,
+   "exp": "Answer left blank: 'Gentoo' was the Portuguese-derived name for Telugu and its speakers, and William Brown also published 'A Grammar of the Gentoo Language' in 1817, so options (2) and (3) are both defensible.",
+   "topic": "AH3"
+  },
+  {
+   "no": 74,
+   "q": "Who translated the Bible into Telugu (1746 – 47)?",
+   "options": [
+    "A.D. Campbell",
+    "R. Caldwell",
+    "C.P. Brown",
+    "Benjamin Schultze"
+   ],
+   "answer": 3,
+   "exp": "The German missionary Benjamin Schultze made the first Telugu translation of the Bible in the first half of the 18th century.",
+   "topic": "AH3"
+  },
+  {
+   "no": 75,
+   "q": "Who was the pioneer of the Kisan Movement in Andhra?",
+   "options": [
+    "Madduri Annapurnaiah",
+    "A.K. Kameswara Rao",
+    "P. Sundarayya",
+    "N.G. Ranga"
+   ],
+   "answer": 3,
+   "exp": "Acharya N.G. Ranga organised the Andhra ryots' associations from the 1920s and is regarded as the father of the peasant movement.",
+   "topic": "AH3"
+  },
+  {
+   "no": 76,
+   "q": "The earliest Prarthana Samaj in Andhra was established in 1878 by",
+   "options": [
+    "Pundit Sivanatha Sastry",
+    "Veeresalingam",
+    "Surya Prakasa Rao",
+    "Mokkapati Subbarayudu"
+   ],
+   "answer": 1,
+   "exp": "Kandukuri Veeresalingam founded the Prarthana Samaj at Rajahmundry in 1878.",
+   "topic": "AH3"
+  }
+ ],
+ "skipped": [
+  {
+   "no": 15,
+   "reason": "Asks for the number of triangles in a printed geometric figure that cannot be written out as text."
+  }
+ ]
+}

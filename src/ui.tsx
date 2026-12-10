@@ -22,18 +22,18 @@ export function Md({ text }: { text: string }) {
   }
   return <div className="md">{out}</div>;
 }
-export const KIND: Record<string, [string, string]> = { practice: ['New practice question', ''], current: ['Current-affairs question', ''], generated: ['Generated practice question', ''], pyq: ['Verified previous-year question', 'ok'] };
+export const KIND: Record<string, [string, string]> = { practice: ['New practice question', ''], current: ['Current-affairs question', ''], generated: ['Generated practice question', ''], pyq: ['Previous-year question', 'ok'] };
 export function Star({ k }: { k: string }) { const on = useStore((s) => !!s.marks[k]); return <button className={'icon ghost' + (on ? ' on' : '')} aria-label={on ? 'Remove bookmark' : 'Bookmark'} aria-pressed={on} onClick={() => toggleMark(k)}>{on ? '★' : '☆'}</button>; }
 /** A question with its options. When `reveal` is set it also shows the key and the explanations. */
 export function QView({ q, chosen, onPick, reveal, n }: { q: Question; chosen: number; onPick?: (i: number) => void; reveal?: boolean; n?: number }) {
   return (<div>
-    <div className="row" style={{ marginBottom: 6 }}><span className={'pill ' + KIND[q.kind][1]}>{KIND[q.kind][0]}</span><span className="small mute grow">{q.topic} · {q.concept}</span><Star k={'q:' + q.id} /></div>
+    <div className="row" style={{ marginBottom: 6 }}><span className={'pill ' + KIND[q.kind][1]}>{KIND[q.kind][0]}</span><span className="small mute grow">{q.topic} · {q.src ?? q.concept}</span><Star k={'q:' + q.id} /></div>
     <p style={{ whiteSpace: 'pre-wrap', fontWeight: 600 }}>{n != null ? `${n}. ` : ''}{q.q}</p>
     {q.table && <div className="scroll" style={{ marginBottom: 10 }}><table><thead><tr>{q.table[0].map((c, j) => <th key={j}>{c}</th>)}</tr></thead><tbody>{q.table.slice(1).map((r, a) => <tr key={a}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody></table></div>}
     {q.options.map((o, i) => { const cls = reveal ? (i === q.answer ? ' good' : i === chosen ? ' wrong' : '') : i === chosen ? ' sel' : '';
       return (<div key={i}><button className={'opt' + cls} disabled={!onPick} aria-pressed={i === chosen} onClick={() => onPick?.(i)}><b>{'ABCD'[i]}</b><span>{o}</span></button>
         {reveal && q.why && i !== q.answer && <p className="small mute" style={{ margin: '-4px 0 8px 34px' }}>{'ABCD'[i]} is wrong: {q.why[i]}</p>}</div>); })}
-    {reveal && <div className="banner ok"><b>Answer: {'ABCD'[q.answer]}.</b> {q.exp}</div>}
+    {reveal && <div className="banner ok"><b>Answer: {'ABCD'[q.answer]}.</b> {q.exp}{q.kind === 'pyq' && <span className="small"> (Answer worked out for this app; not the official APPSC key.)</span>}</div>}
   </div>);
 }
 export const pct = (n: number) => `${Math.round(n * 100)}%`;

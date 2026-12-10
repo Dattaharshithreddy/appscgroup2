@@ -1,0 +1,119 @@
+@ Global warming
+Which greenhouse gas has contributed the most to human-caused global warming?
+* Carbon dioxide
+- Methane ~ It traps more heat per molecule but is present in much smaller amounts.
+- Nitrous oxide ~ Its total contribution is smaller than that of carbon dioxide.
+- Sulphur hexafluoride ~ It has a very high warming potential but is emitted in tiny quantities.
+= Carbon dioxide from fossil fuels and land-use change is the largest contributor.
+
+@ Acid rain
+Acid rain is caused mainly by emissions of:
+* Sulphur dioxide and nitrogen oxides
+- Carbon dioxide and methane ~ These are greenhouse gases that drive global warming.
+- Chlorofluorocarbons and halons ~ These deplete the ozone layer.
+- Carbon monoxide and lead ~ These are toxic air pollutants but do not form strong acids in rain.
+= The two gases form sulphuric and nitric acid, taking the pH of rain below 5.6.
+
+@ Ozone layer
+The ozone layer that shields the Earth from ultraviolet rays lies in the:
+* Stratosphere
+- Troposphere ~ Ozone here is a ground-level pollutant, not the protective layer.
+- Mesosphere ~ It lies above the ozone layer.
+- Thermosphere ~ It is far above the ozone layer.
+= Most atmospheric ozone is in the lower stratosphere.
+
+@ Ozone treaties
+The Kigali Amendment (2016) to the Montreal Protocol provides for the phase-down of:
+* Hydrofluorocarbons
+- Chlorofluorocarbons ~ They were already being phased out under the original protocol.
+- Halons ~ They were already controlled under the original protocol.
+- Methane ~ It is not covered by the Montreal Protocol.
+= HFCs do not harm ozone but are powerful greenhouse gases.
+
+@ Ocean acidification
+Ocean acidification is caused mainly by:
+* Absorption of atmospheric carbon dioxide by seawater
+- Acid rain falling on the sea ~ Its effect on the open ocean is minor.
+- Oil spills from tankers ~ They cause oil pollution, not a change in pH.
+- Discharge of hot water from power plants ~ That is thermal pollution.
+= Dissolved carbon dioxide forms carbonic acid and lowers the pH of seawater.
+
+@ Paris Agreement
+The central aim of the Paris Agreement (2015) is to:
+* Hold global warming well below 2 degrees C and pursue 1.5 degrees C
+- Cut emissions of developed countries about 5% below 1990 levels ~ That was the Kyoto Protocol's first-period target.
+- Phase out ozone-depleting substances ~ That is the Montreal Protocol.
+- Protect 30% of land and sea by 2030 ~ That is the Kunming-Montreal biodiversity framework.
+= The temperature goal is measured against pre-industrial levels.
+
+@ Health programmes
+Ayushman Arogya Mandirs are the new name, given in 2023, of:
+* Health and Wellness Centres under Ayushman Bharat
+- Jan Aushadhi Kendras ~ Those sell generic medicines at low prices.
+- Anganwadi centres ~ Those run under the ICDS for young children and mothers.
+- District hospitals ~ Those are secondary care hospitals and were not renamed.
+= Sub-centres and primary health centres upgraded as Health and Wellness Centres were renamed Ayushman Arogya Mandirs in 2023.
+
+@ India's role
+The headquarters of the International Solar Alliance is at:
+* Gurugram
+- New Delhi ~ The Coalition for Disaster Resilient Infrastructure has its secretariat there.
+- Nairobi ~ The UN Environment Programme is headquartered there.
+- Bonn ~ The UNFCCC secretariat is there.
+= India and France launched the alliance in 2015.
+
+@ Climate conferences
+The decision to set up a Loss and Damage Fund was taken at:
+* COP27, Sharm el-Sheikh
+- COP21, Paris ~ It adopted the Paris Agreement.
+- COP26, Glasgow ~ It is known for the coal phase-down text and India's net zero pledge.
+- COP29, Baku ~ It set the new climate finance goal.
+= The fund was agreed in Egypt in 2022.
+
+@ Sustainable development
+The most widely used definition of sustainable development comes from:
+* The Brundtland Report, "Our Common Future"
+- Agenda 21 ~ It is the action plan adopted at the Rio Earth Summit in 1992.
+- "The Limits to Growth" ~ It is a 1972 Club of Rome report on resource limits.
+- "The Future We Want" ~ It is the outcome document of Rio+20 in 2012.
+= The 1987 report speaks of meeting present needs without compromising future generations.
+
+@ Sustainable Development Goals
+Sustainable Development Goal 13 deals with:
+* Climate action
+- Good health and well-being ~ That is Goal 3.
+- Clean water and sanitation ~ That is Goal 6.
+- Life below water ~ That is Goal 14.
+= Goal 13 calls for urgent action to combat climate change and its impacts.
+
+@ Disease burden
+The largest share of deaths in India today is caused by:
+* Non-communicable diseases
+- Communicable diseases ~ Their share has fallen with the epidemiological transition.
+- Injuries ~ They cause a much smaller share of deaths.
+- Nutritional deficiencies ~ They are a major risk factor but directly cause few deaths.
+= Heart disease, stroke, diabetes, cancer and chronic lung disease together cause more than 60% of deaths.
+
+@ Epidemic preparedness
+Which programme, launched in 2004, tracks disease outbreaks across India?
+* Integrated Disease Surveillance Programme
+- Mission Indradhanush ~ It is an immunisation drive launched in 2014.
+- Pradhan Mantri Jan Arogya Yojana ~ It is a health insurance scheme launched in 2018.
+- Ayushman Bharat Digital Mission ~ It builds digital health IDs and records and began in 2021.
+= The programme is run by the National Centre for Disease Control.
+
+@ Healthcare delivery
+As per the population norms, one Primary Health Centre in plain areas serves about:
+* 30,000 people
+- 5,000 people ~ That is the norm for a sub-centre.
+- 1,20,000 people ~ That is the norm for a Community Health Centre.
+- 1,000 people ~ That is the norm for one ASHA worker.
+= The norm is 30,000 in plains and 20,000 in hilly and tribal areas.
+
+@ Public health programmes
+The annual health cover given to each eligible family under Ayushman Bharat PM-JAY is:
+* Rs 5 lakh
+- Rs 30,000 ~ That was the cover under the earlier Rashtriya Swasthya Bima Yojana.
+- Rs 2 lakh ~ That is the life cover under PM Jeevan Jyoti Bima Yojana.
+- Rs 1 lakh ~ The cover is five times this amount.
+= The cover is for secondary and tertiary hospital care.

@@ -107,8 +107,8 @@ export function Bank() {
   const withQ = B.topics.filter((x) => bankFor(x.id).length || hasGenerator(x.id));
   return (<Page title={t('Question bank')}>
     <div className="card"><h3>What is in the bank</h3><div className="scroll"><table><tbody>
-      <tr><td>A. Verified previous-year questions</td><td>{counts.pyq || 0}</td></tr><tr><td>B. Adapted from previous-year questions</td><td>0</td></tr><tr><td>C. New practice questions (written for this app)</td><td>{(counts.practice || 0) + (counts.current || 0)}</td></tr><tr><td>D. Generated mental-ability questions</td><td>unlimited, computed</td></tr></tbody></table></div>
-      <p className="small mute" style={{ margin: '8px 0 0' }}>Every question carries its type. Nothing here is labelled as a previous-year question, because no official paper has been imported yet.</p></div>
+      <tr><td>A. Previous-year questions (text from real booklets; answers not from the official key)</td><td>{counts.pyq || 0}</td></tr><tr><td>B. Adapted from previous-year questions</td><td>0</td></tr><tr><td>C. New practice questions (written for this app)</td><td>{(counts.practice || 0) + (counts.current || 0)}</td></tr><tr><td>D. Generated mental-ability questions</td><td>unlimited, computed</td></tr></tbody></table></div>
+      <p className="small mute" style={{ margin: '8px 0 0' }}>Every question carries its type. A question is labelled as a previous-year question only when its text was transcribed from a real APPSC booklet.</p></div>
     <label htmlFor="tp">Topic</label><select id="tp" value={tid} onChange={(e) => { setTid(e.target.value); setShow(null); }}>{withQ.map((x) => <option key={x.id} value={x.id}>{x.id} {x.title} ({hasGenerator(x.id) && !bankFor(x.id).length ? 'generated' : bankFor(x.id).length})</option>)}</select>
     <div className="row wrap" style={{ margin: '10px 0' }}><button className="pri" onClick={() => go(nav, builders.topic(tid, 15, 'practice'))}>Practise this topic</button><button onClick={() => go(nav, builders.topic(tid, 15, 'exam'))}>Timed test</button></div>
     {qs.length === 0 && <p className="mute">Questions for this topic are generated when you start a practice set.</p>}
@@ -117,12 +117,18 @@ export function Bank() {
 }
 
 export function Pyq() {
-  const n = B.questions.filter((q) => q.kind === 'pyq').length; const nav = useNavigate();
+  const nav = useNavigate(); const papers = B.pyq.papers; const [pid, setPid] = useState(papers[papers.length - 1]?.id ?? ''); const [show, setShow] = useState<string | null>(null); const [tab, setTab] = useState<'keyed' | 'open'>('keyed');
+  const qs = useMemo(() => B.questions.filter((q) => q.kind === 'pyq' && q.paper === pid), [pid]); const open = B.pyq.unkeyed.filter((q) => q.paper === pid); const p = papers.find((x) => x.id === pid);
+  if (!papers.length) return (<Page title={t('Previous-year questions')}><div className="banner warn"><b>No previous-year paper has been imported yet.</b> This section stays empty until a real paper is added.</div><button className="pri" onClick={() => nav('/tests')}>Open tests</button></Page>);
   return (<Page title={t('Previous-year questions')}>
-    <div className="banner warn"><b>{n} verified previous-year questions are in the app.</b> No official APPSC Group 2 paper and key has been imported yet, so this section does not show any question as a previous-year question.</div>
-    <div className="card"><h2>Why it is empty</h2><p>A question is added here only when both the question paper and the final key come from APPSC itself, with the year, paper and question number recorded. The build machine could not download the papers from the official site, and questions recalled from memory or copied from coaching sites are not accepted as verified.</p>
-      <h2>Where to get the papers now</h2><p>APPSC publishes question papers and final keys on its website under the Group 2 notification pages.</p><p><a href="https://psc.ap.gov.in" target="_blank" rel="noreferrer">psc.ap.gov.in</a></p>
-      <h2>What you can do in the app today</h2><p>Use the full-length Screening mock and the topic tests. They follow the same pattern, section sizes and negative marking.</p><button className="pri" onClick={() => nav('/tests')}>Open tests</button></div>
+    <div className="banner warn"><b>Read this first.</b> The questions below are transcribed from scans of the real APPSC booklets. APPSC's official answer keys were not available, so every answer shown here was worked out for this app and may differ from the official key. Questions that depend on a picture, or whose answer could not be settled with confidence, are not used in tests.</div>
+    <div className="tabs">{papers.map((x) => <button key={x.id} className={x.id === pid ? 'on' : ''} onClick={() => { setPid(x.id); setShow(null); }}>{x.short}</button>)}</div>
+    {p && <div className="card"><h2>{p.label}</h2><div className="grid3"><div className="stat"><b>{p.keyed}</b><span className="small mute">usable in tests</span></div><div className="stat"><b>{p.unkeyed}</b><span className="small mute">no confident answer</span></div><div className="stat"><b>{p.skipped}</b><span className="small mute">not transcribed</span></div></div>
+      <button className="pri" style={{ marginTop: 10, width: '100%' }} disabled={!qs.length} onClick={() => go(nav, builders.pyq(pid))}>Take this paper · {qs.length} questions · {qs.length} minutes</button>
+      {pid !== '2024' && <p className="small mute" style={{ margin: '8px 0 0' }}>This paper followed the older pattern, which also asked AP history, polity and economy in the Screening Test, and its current-affairs questions are dated.</p>}</div>}
+    <div className="tabs"><button className={tab === 'keyed' ? 'on' : ''} onClick={() => setTab('keyed')}>With answers ({qs.length})</button><button className={tab === 'open' ? 'on' : ''} onClick={() => setTab('open')}>Without a confident answer ({open.length})</button></div>
+    {tab === 'keyed' && qs.map((q) => <div className="card" key={q.id}>{show === q.id ? <QView q={q} chosen={-1} reveal /> : <><p style={{ fontWeight: 600, whiteSpace: 'pre-wrap' }}>{q.src?.split(', ').pop()}. {q.q}</p><div className="row"><span className="pill">{q.topic}</span><button className="ghost right" onClick={() => setShow(q.id)}>Show answer</button></div></>}</div>)}
+    {tab === 'open' && open.map((q) => <div className="card" key={q.no}><p style={{ fontWeight: 600, whiteSpace: 'pre-wrap' }}>Q{q.no}. {q.q}</p><ol>{q.options.map((o, i) => <li key={i}>{o}</li>)}</ol>{q.why && <p className="small mute">Why no answer is given: {q.why}</p>}</div>)}
   </Page>);
 }
 

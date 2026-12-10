@@ -4,6 +4,8 @@ Andhra Pradesh is one of India's leading states in rice, horticulture, eggs, shr
 ## Detailed
 **Agriculture.** About three-fifths of the population depends on farming. Rice is the main crop, grown chiefly in the Godavari and Krishna deltas under canal irrigation; others are maize, groundnut (Anantapur), cotton, chillies and tobacco (Guntur, Prakasam), sugarcane and pulses. The state has five agro-climatic features that matter: irrigated deltas, the dry Rayalaseema plateau, the north coastal zone, the southern zone and the high-altitude tribal zone. Problems: dependence on the monsoon in Rayalaseema, tenancy (a large share of delta cultivators are tenants) and cyclone damage. Community-managed natural farming (the Rythu Sadhikara Samstha's programme) is a state initiative.
 
+**Rural credit cooperatives and marketing.** Short-term cooperative credit has three tiers: Primary Agricultural Credit Societies (PACS) in villages, District Cooperative Central Banks (DCCBs) and the Andhra Pradesh State Cooperative Bank (APCOB) at the top, refinanced by NABARD. Long-term credit also flows through this structure in the state. Regional Rural Banks were merged in 2025 into one bank for the state, the Andhra Pradesh Grameena Bank. Marketing: regulated market yards run by Agricultural Market Committees under the Markets Act of 1966; Rythu Bazars (1999), where farmers sell directly to consumers; e-NAM links many mandis; Rythu Seva Kendras (earlier Rythu Bharosa Kendras) supply inputs and procure produce at the village level; Markfed and the Civil Supplies Corporation procure at support prices.
+
 **Horticulture.** The state is among the top producers of fruits: mango (Chittoor, Krishna), banana, sweet orange (Anantapur, Kadapa), papaya, and also tomato (Madanapalle market), chillies, oil palm (West Godavari, Eluru; the state leads India in oil palm), cashew and coconut (Konaseema). Micro-irrigation is widely used in Rayalaseema.
 
 **Animal husbandry.** Andhra Pradesh is the largest producer of eggs in India and among the leading states in meat and milk. Indigenous breeds: Ongole and Punganur cattle, Nellore sheep.
@@ -27,6 +29,7 @@ Andhra Pradesh is one of India's leading states in rice, horticulture, eggs, shr
 ## Key facts
 - AP: first in eggs, shrimp and total fish; leads in oil palm.
 - Mulberry silk: second after Karnataka.
+- Cooperative credit: PACS, DCCB, APCOB. Rythu Bazars: 1999.
 - Single Window Act: 2002; Single Desk Portal: clearances in 21 days.
 - Corridors: VCIC, CBIC, HBIC.
 - Nodes: Krishnapatnam (CBIC), Orvakal (HBIC).

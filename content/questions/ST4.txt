@@ -1,0 +1,119 @@
+@ Waste classification
+Under the Bio-Medical Waste Management Rules, 2016, human anatomical waste is collected in which colour-coded container?
+* Yellow
+- Red ~ Red is for contaminated recyclable plastic such as tubing and gloves.
+- White (translucent) ~ White puncture-proof containers are for sharps such as needles.
+- Blue ~ Blue is for glassware and metallic body implants.
+= Anatomical and soiled waste goes into yellow bags and is incinerated or deep-buried.
+
+@ Solid waste rules
+The Solid Waste Management Rules, 2026 require waste to be segregated at source into how many streams?
+* Four
+- Two ~ Wet and dry alone was the older informal practice.
+- Three ~ The 2016 Rules asked for three: wet, dry and domestic hazardous.
+- Six ~ No Indian rule prescribes six streams for households.
+= The 2026 Rules, in force from 1 April 2026, require wet, dry, sanitary and special care waste to be kept apart.
+
+@ Disposal methods
+Thermal decomposition of waste in the absence of oxygen is called:
+* Pyrolysis
+- Incineration ~ It burns waste in the presence of excess oxygen.
+- Composting ~ It is biological breakdown by microbes in the presence of air.
+- Biomethanation ~ It is anaerobic digestion by microbes that yields biogas.
+= Pyrolysis heats waste without oxygen and gives char, oil and gas.
+
+@ Waste management policy
+The principle that makes a manufacturer responsible for collecting and recycling its product after use is:
+* Extended Producer Responsibility
+- Precautionary principle ~ It says lack of full scientific certainty is no reason to delay preventive action.
+- Public trust doctrine ~ It says the State holds natural resources in trust for the people.
+- Sustainable yield ~ It is about harvesting a resource no faster than it regenerates.
+= EPR is built into India's plastic, e-waste and battery waste rules.
+
+@ Plastic waste
+The ban on identified single-use plastic items in India took effect on:
+* 1 July 2022
+- 2 October 2014 ~ That is the launch date of the Swachh Bharat Mission.
+- 1 April 2020 ~ That is when BS-VI fuel norms began nationwide.
+- 1 April 2023 ~ That is when the E-Waste (Management) Rules, 2022 came into force.
+= The ban was notified through an amendment to the Plastic Waste Management Rules.
+
+@ Pollution and health
+Minamata disease is caused by poisoning from:
+* Mercury
+- Cadmium ~ Cadmium causes itai-itai disease.
+- Nitrate ~ Excess nitrate in drinking water causes blue baby syndrome.
+- Fluoride ~ Excess fluoride causes fluorosis of teeth and bones.
+= Methyl mercury in fish poisoned people around Minamata Bay in Japan.
+
+@ Air pollution
+Which of the following is a secondary air pollutant?
+* Ground-level ozone
+- Carbon monoxide ~ It is emitted directly from incomplete combustion.
+- Sulphur dioxide ~ It is emitted directly from burning coal and oil.
+- Nitric oxide ~ It is emitted directly from engines and furnaces.
+= Ozone forms in the air when nitrogen oxides and hydrocarbons react in sunlight.
+
+@ Industrial disasters
+The gas that leaked from the LG Polymers plant at Visakhapatnam in May 2020 was:
+* Styrene
+- Methyl isocyanate ~ That gas leaked at Bhopal in 1984.
+- Chlorine ~ Chlorine was not the gas involved in this accident.
+- Ammonia ~ Ammonia was not the gas involved in this accident.
+= Styrene vapour escaped from a storage tank at the polymer plant.
+
+@ Pollution control law
+The Central Pollution Control Board was constituted under the:
+* Water (Prevention and Control of Pollution) Act, 1974
+- Air (Prevention and Control of Pollution) Act, 1981 ~ It gave the existing boards air pollution duties but did not create them.
+- Environment (Protection) Act, 1986 ~ It is the umbrella law passed after the Bhopal tragedy.
+- National Green Tribunal Act, 2010 ~ It set up a tribunal for environmental cases, not the board.
+= The 1974 Act set up the Central and State Pollution Control Boards.
+
+@ Recent initiatives
+The National Clean Air Programme, launched in 2019, mainly aims to reduce:
+* Particulate matter levels in identified cities
+- Sewage flowing into the Ganga ~ That is the aim of Namami Gange.
+- Use of ozone-depleting substances ~ That is handled under the Montreal Protocol.
+- Plastic litter in the oceans ~ The programme deals with air, not marine litter.
+= NCAP sets city-wise targets to cut PM10 and PM2.5 concentrations.
+
+@ International conventions
+Which convention controls the transboundary movement of hazardous wastes and their disposal?
+* Basel Convention
+- Stockholm Convention ~ It deals with persistent organic pollutants.
+- Rotterdam Convention ~ It deals with prior informed consent in trade of hazardous chemicals.
+- Minamata Convention ~ It deals with mercury.
+= The Basel Convention was adopted in 1989.
+
+@ Transgenics regulation
+Which body approves the environmental release of genetically modified crops in India?
+* Genetic Engineering Appraisal Committee
+- Food Safety and Standards Authority of India ~ It regulates the safety of GM food, not crop release.
+- Review Committee on Genetic Manipulation ~ It oversees research and confined trials under the Department of Biotechnology.
+- National Biodiversity Authority ~ It regulates access to biological resources.
+= GEAC works in the Environment Ministry under the 1989 Rules of the Environment (Protection) Act.
+
+@ Transgenic crops
+Which is the only genetically modified crop approved for commercial cultivation in India?
+* Bt cotton
+- Bt brinjal ~ It has been under a moratorium since 2010.
+- GM mustard DMH-11 ~ It was recommended for environmental release in 2022 but is not in commercial cultivation.
+- Golden rice ~ It has not been approved in India.
+= Bt cotton was approved in 2002.
+
+@ Eco-friendly agriculture
+Which biofertiliser fixes atmospheric nitrogen in the root nodules of legumes?
+* Rhizobium
+- Azotobacter ~ It fixes nitrogen while living free in the soil.
+- Trichoderma ~ It is a fungus used for biological control of plant diseases.
+- Bacillus thuringiensis ~ It is the source of Bt toxin and is used as a biopesticide.
+= Rhizobium lives in symbiosis with pulses and other legumes.
+
+@ Bioremediation
+Oilzapper, used in India to clean oil spills and oily sludge, is:
+* A mix of oil-degrading bacteria developed by TERI
+- A chemical dispersant sprayed from aircraft ~ Dispersants are chemicals, while Oilzapper is biological.
+- A floating barrier that contains spilled oil ~ That describes a boom.
+- A plant grown to absorb heavy metals ~ That is phytoremediation.
+= The bacteria feed on hydrocarbons and convert them into harmless products.

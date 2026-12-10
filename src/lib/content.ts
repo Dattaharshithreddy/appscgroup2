@@ -2,7 +2,7 @@ import bundled from '../generated/bundle.json';
 import type { Bundle, Question, Topic } from './types';
 const KEY = 'ag2.bundle';
 export const REMOTE = 'https://raw.githubusercontent.com/Dattaharshithreddy/appscgroup2/main/content-dist/';
-function valid(b: any): b is Bundle { return !!b && typeof b.version === 'string' && Array.isArray(b.topics) && b.topics.length > 0 && Array.isArray(b.questions) && b.ca && Array.isArray(b.ca.months) && b.exam && Array.isArray(b.exam.stages); }
+function valid(b: any): b is Bundle { return !!b && typeof b.version === 'string' && Array.isArray(b.topics) && b.topics.length > 0 && Array.isArray(b.questions) && b.ca && Array.isArray(b.ca.months) && b.pyq && Array.isArray(b.pyq.papers) && b.exam && Array.isArray(b.exam.stages); }
 function pickInitial(): Bundle {
   try { const raw = localStorage.getItem(KEY); if (raw) { const b = JSON.parse(raw); if (valid(b) && b.builtAt > (bundled as any).builtAt) return b; } } catch { /* use bundled */ }
   return bundled as unknown as Bundle;
@@ -15,7 +15,8 @@ function index() { topicMap = new Map(B.topics.map((t) => [t.id, t])); qMap = ne
 index();
 export const topic = (id: string) => topicMap.get(id);
 export const question = (id: string) => qMap.get(id);
-export const bankFor = (tid: string) => B.questions.filter((q) => q.topic === tid);
+/** Questions used for practice and mocks in a topic. Old current-affairs questions from past papers are left out. */
+export const bankFor = (tid: string) => B.questions.filter((q) => q.topic === tid && !q.stale);
 export const subjectOf = (tid: string) => topic(tid)?.subject ?? tid.replace(/\d+$/, '');
 export const subjectName = (s: string) => B.exam.subjects[s]?.name ?? s;
 export const MIN_Q = 15;
