@@ -117,3 +117,243 @@ Relatives connected through marriage are called:
 - Lineal kin ~ Direct ancestors and descendants.
 - Fictive kin ~ Socially created ties without blood or marriage.
 = In-laws are affinal kin.
+
+@ Nair family
+Consider the following statements about the traditional Nair family of Kerala: 1. The joint household was called the taravad. 2. It was managed by the eldest female member. 3. Inheritance through the female line was called marumakkathayam. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ The taravad was managed by the karanavan, the eldest male, so statement 2 is wrong.
+- 2 and 3 only ~ Statement 2 is wrong; descent was matrilineal but management lay with the eldest male.
+- 1, 2 and 3 ~ Statement 2 is incorrect.
+= The Nair taravad was matrilineal (marumakkathayam) but managed by the karanavan, the senior male, showing that matrilineal is not matriarchal.
+
+@ Khasi
+Consider the following statements about the Khasi: 1. The youngest daughter inherits the ancestral property. 2. Their language belongs to the Austro-Asiatic family. 3. They live mainly in the Nilgiri hills. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ The Khasi live in Meghalaya; the Toda live in the Nilgiris.
+- 1 and 3 only ~ Statement 3 is wrong about their homeland.
+- 1, 2 and 3 ~ Statement 3 is incorrect.
+= The matrilineal Khasi of Meghalaya speak an Austro-Asiatic language and the youngest daughter (Ka Khadduh) inherits the ancestral house.
+
+@ Hindu Marriage Act
+Consider the following statements about the Hindu Marriage Act, 1955: 1. Section 13B provides for divorce by mutual consent. 2. Section 5(v) bars marriage between sapindas unless custom permits it. 3. Section 9 deals with restitution of conjugal rights. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Section 9 covers restitution of conjugal rights.
+- 2 only ~ Statements 1 and 3 are also correct.
+- 1 and 3 only ~ Statement 2 is correct; Section 5(v) contains the sapinda bar.
+= Section 5 lists the conditions of a valid Hindu marriage, Section 9 restitution of conjugal rights, Section 13 divorce and Section 13B divorce by mutual consent.
+
+@ Divorce laws
+Consider the following statements: 1. The Indian Divorce Act, 1869 was the first law in India on the dissolution of marriage. 2. The Parsi Marriage and Divorce Act was enacted in 1869. 3. The Special Marriage Act, 1954 allows a civil marriage irrespective of religion. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ The Parsi Marriage and Divorce Act is of 1936.
+- 2 and 3 only ~ Statement 2 has the wrong year.
+- 1, 2 and 3 ~ Statement 2 is incorrect.
+= The Indian Divorce Act (1869), applying to Christians, was the first divorce law; the Parsi Act dates from 1936 and the Special Marriage Act from 1954.
+
+@ Muslim marriage
+Consider the following statements about Muslim marriage: 1. Mehr is paid by the bride's father to the bridegroom. 2. Nikah is regarded as a civil contract. 3. Khula is divorce at the instance of the wife. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Mehr (dower) is paid by the husband to the wife, so statement 1 is wrong.
+- 1 and 3 only ~ Statement 1 is wrong about who pays mehr.
+- 1, 2 and 3 ~ Statement 1 is incorrect.
+= Nikah is a contract by offer and acceptance; the husband pays mehr to the wife; khula is initiated by the wife and mubarat is by mutual consent.
+
+@ M. N. Srinivas
+Consider the following statements: 1. M. N. Srinivas introduced the term Sanskritisation in his study of the Coorgs (1952). 2. His book "The Remembered Village" is about Rampura. 3. "Caste, Class and Power" was written by M. N. Srinivas. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ "Caste, Class and Power" is by Andre Beteille.
+- 1 and 3 only ~ Statement 3 names the wrong author.
+- 1, 2 and 3 ~ Statement 3 is incorrect.
+= Srinivas wrote "Religion and Society among the Coorgs of South India" and "The Remembered Village"; Beteille wrote "Caste, Class and Power" on Sripuram.
+
+@ Tribal demography
+Consider the following statements based on Census 2011: 1. Madhya Pradesh has the largest Scheduled Tribe population. 2. Punjab and Haryana have no notified Scheduled Tribes. 3. The Bhils are the largest tribal group in India. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 3 only ~ Statement 2 is also correct; Punjab and Haryana have no notified STs.
+- 2 and 3 only ~ Statement 1 is correct; Madhya Pradesh has the largest ST population.
+- 1 and 2 only ~ Statement 3 is correct; the Bhils are the largest group, followed by the Gonds.
+= In Census 2011 Madhya Pradesh had the largest ST population, the Bhils were the largest tribe, and Punjab, Haryana, Delhi, Chandigarh and Puducherry had no notified STs.
+
+@ PVTGs
+Consider the following statements about Particularly Vulnerable Tribal Groups: 1. There are 75 PVTGs in India. 2. Odisha has the largest number of PVTGs. 3. The category was renamed PVTG in 1975. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ The category of Primitive Tribal Groups was created in 1975 and renamed PVTG in 2006.
+- 1 and 3 only ~ Statement 3 has the wrong year for the renaming.
+- 1, 2 and 3 ~ Statement 3 is incorrect.
+= There are 75 PVTGs, 13 of them in Odisha; the Primitive Tribal Group category (1975) was renamed in 2006.
+
+@ Women and the Constitution
+Consider the following statements: 1. Article 15(3) prohibits the State from making special provisions for women. 2. Article 39(d) directs equal pay for equal work for men and women. 3. Article 42 directs provision for maternity relief. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Article 15(3) permits special provisions for women and children; it does not prohibit them.
+- 1 and 3 only ~ Statement 1 reverses the meaning of Article 15(3).
+- 1, 2 and 3 ~ Statement 1 is incorrect.
+= Article 15(3) enables special provisions for women and children; Articles 39(d) and 42 are Directive Principles on equal pay and maternity relief.
+
+@ Women's reservation
+Consider the following statements about the 106th Constitutional Amendment (2023): 1. It reserves one-third of the seats in the Lok Sabha and State Legislative Assemblies for women. 2. It also reserves seats for women in the Rajya Sabha. 3. The reservation is to last for 15 years. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ The amendment does not cover the Rajya Sabha or Legislative Councils.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is incorrect.
+= The 106th Amendment reserves one-third of directly elected seats in the Lok Sabha and Assemblies for 15 years, effective after a census and delimitation.
+
+@ Women in public life
+Consider the following statements: 1. Women first crossed 10% of the Lok Sabha's strength in the 15th Lok Sabha. 2. Jayanti Patnaik was the first chairperson of the National Commission for Women. 3. The report "Towards Equality" was published in 1984. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ "Towards Equality" was published in 1974.
+- 1 and 3 only ~ Statement 3 has the wrong year.
+- 1, 2 and 3 ~ Statement 3 is incorrect.
+= The 15th Lok Sabha (2009) first had more than 10% women; the NCW (1992) was first headed by Jayanti Patnaik; the Committee on the Status of Women reported in 1974.
+
+@ Theories of religion
+Consider the following statements: 1. R. R. Marett explained religion through naturism. 2. E. B. Tylor saw animism as the earliest form of religion. 3. Emile Durkheim defined religion through the distinction between the sacred and the profane. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Marett is linked with animatism (mana); naturism is Max Muller's theory.
+- 1 and 3 only ~ Statement 1 is wrong.
+- 1, 2 and 3 ~ Statement 1 is incorrect.
+= Tylor gave animism, Marett animatism, Max Muller naturism, and Durkheim the sacred and profane in "The Elementary Forms of the Religious Life".
+
+@ Kinship usages
+Consider the following statements: 1. Teknonymy is referring to a person through his or her child. 2. Amitate is the special role of the mother's sister. 3. Couvade is a custom in which the husband imitates the wife's condition at childbirth. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Amitate is the special role of the father's sister, not the mother's sister.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is incorrect.
+= Teknonymy, avunculate (mother's brother), amitate (father's sister), couvade, avoidance and joking relationships are the classic kinship usages.
+
+@ Caste scholars
+Match the following: A. G. S. Ghurye B. Herbert Risley C. J. H. Hutton D. B. R. Ambedkar with 1. Caste and Race in India 2. The People of India 3. Caste in India (mana theory) 4. Annihilation of Caste. Which is the correct match?
+* A-1, B-2, C-3, D-4
+- A-2, B-1, C-3, D-4 ~ Ghurye wrote "Caste and Race in India"; Risley wrote "The People of India".
+- A-1, B-3, C-2, D-4 ~ Hutton, not Risley, gave the mana theory in "Caste in India".
+- A-1, B-2, C-4, D-3 ~ "Annihilation of Caste" (1936) is Ambedkar's work.
+= Ghurye (Caste and Race in India, 1932), Risley (racial theory, The People of India), Hutton (mana theory) and Ambedkar (Annihilation of Caste).
+
+@ Youth dormitories
+Match the following: A. Ghotul B. Dhumkuria C. Morung with 1. Oraon 2. Naga 3. Muria Gond. Which is the correct match?
+* A-3, B-1, C-2
+- A-1, B-3, C-2 ~ The Ghotul belongs to the Muria Gonds of Bastar.
+- A-3, B-2, C-1 ~ The Morung is the Naga dormitory and Dhumkuria the Oraon one.
+- A-2, B-1, C-3 ~ The Naga dormitory is the Morung, not the Ghotul.
+= Ghotul (Muria Gond, studied by Verrier Elwin), Dhumkuria (Oraon) and Morung (Naga) are youth dormitories.
+
+@ Village studies
+Match the following: A. S. C. Dube B. Andre Beteille C. F. G. Bailey D. McKim Marriott with 1. Bisipara 2. Kishan Garhi 3. Shamirpet 4. Sripuram. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Dube studied Shamirpet near Hyderabad and Beteille studied Sripuram in Tanjore.
+- A-3, B-4, C-2, D-1 ~ Bailey studied Bisipara in Orissa and Marriott studied Kishan Garhi.
+- A-3, B-1, C-4, D-2 ~ Beteille's village was Sripuram, not Bisipara.
+= Dube (Shamirpet, "Indian Village"), Beteille (Sripuram), Bailey (Bisipara) and Marriott (Kishan Garhi).
+
+@ Forms of Hindu marriage
+Which one of the following pairs of Manu's forms of marriage is not correctly matched?
+* Paishacha : gift of the bride to a priest
+- Asura : marriage by bride price ~ This pair is correct.
+- Gandharva : marriage by mutual love ~ This pair is correct.
+- Rakshasa : marriage by capture ~ This pair is correct.
+= Paishacha is marriage by deceit, regarded as the lowest form; gift of the bride to a priest is the Daiva form.
+
+@ AP tribes
+Which one of the following pairs of tribe and region of Andhra Pradesh is not correctly matched?
+* Savara : plains of Rayalaseema
+- Chenchu : Nallamala hills ~ This pair is correct.
+- Konda Reddi : Godavari valley and Papikonda hills ~ This pair is correct.
+- Yanadi : Nellore area ~ This pair is correct.
+= The Savaras live in the hills of the north coastal districts such as Srikakulam and Parvathipuram Manyam.
+
+@ Social reformers
+Match the following: A. Kandukuri Veeresalingam B. Durgabai Deshmukh C. Jyotirao Phule with 1. Satyashodhak Samaj 2. Andhra Mahila Sabha 3. Widow remarriage at Rajahmundry in 1881. Which is the correct match?
+* A-3, B-2, C-1
+- A-2, B-3, C-1 ~ Veeresalingam arranged the 1881 widow remarriage; Durgabai founded the Andhra Mahila Sabha.
+- A-3, B-1, C-2 ~ Phule founded the Satyashodhak Samaj in 1873.
+- A-1, B-2, C-3 ~ Veeresalingam did not found the Satyashodhak Samaj.
+= Veeresalingam (first widow remarriage in Andhra, 1881), Durgabai Deshmukh (Andhra Mahila Sabha, 1937) and Phule (Satyashodhak Samaj, 1873).
+
+@ Kerala customs
+The consensual and informal union practised under the matrilineal customs of Kerala among Nairs and Namboothiris was called:
+* Sambandham
+- Taravad ~ That was the matrilineal joint household itself.
+- Niyoga ~ That was an ancient custom concerning procreation.
+- Menarikam ~ That is cross-cousin marriage among Telugus.
+= Sambandham was a loose union, often between Namboothiri men and Nair women, that did not change the woman's taravad.
+
+@ Ancient custom
+The ancient custom that allowed a woman whose husband was dead or impotent to have a child by a designated man is known as:
+* Niyoga
+- Levirate ~ Levirate is full marriage of a widow to her husband's brother.
+- Sororate ~ Sororate is a man marrying his wife's sister.
+- Sati ~ Sati was the burning of a widow on the husband's pyre.
+= Niyoga was limited to the purpose of begetting a child and did not create a marriage.
+
+@ Preferential marriage
+In Telugu society, menarikam refers to marriage of a man with his:
+* Mother's brother's daughter
+- Father's brother's daughter ~ That is a parallel cousin, which Hindus do not marry.
+- Wife's younger sister ~ That is sororate.
+- Elder brother's widow ~ That is levirate.
+= Menarikam is cross-cousin marriage, common in South India, which Karve's Southern kinship zone favours.
+
+@ Ho tribe
+Among the Ho tribe, "Diku Andi" refers to:
+* Marriage by negotiation
+- Marriage by capture ~ It is not marriage by capture.
+- Marriage by service ~ That is a different form, common among the Gonds.
+- Marriage by intrusion ~ That is a different form in Majumdar's list.
+= Diku Andi is the Ho form of arranged marriage by negotiation, which usually involves bride price (gonong).
+
+@ Parsi custom
+The circular structure used by Zoroastrians to expose the dead to the elements and vultures is called:
+* Dakhma
+- Agiary ~ An agiary is a Parsi fire temple.
+- Sarna ~ The Sarna is the sacred grove of the Munda and Oraon.
+- Ghotul ~ The Ghotul is a Muria youth dormitory.
+= The Dakhma, or Tower of Silence, is the Parsi place of excarnation.
+
+@ Religion and death
+Who held that strong personal attachments and the fact of death are perhaps the main sources of religious belief?
+* Bronislaw Malinowski
+- Talcott Parsons ~ The idea is from Malinowski's "Magic, Science and Religion".
+- Emile Durkheim ~ Durkheim based religion on the sacred and the profane and on collective life.
+- Karl Marx ~ Marx called religion the opium of the people.
+= Malinowski saw religion as helping people face life crises, above all death.
+
+@ Women's progress
+Who said, "I measure the progress of a community by the degree of progress which women have achieved"?
+* B. R. Ambedkar
+- Mahatma Gandhi ~ The statement is Ambedkar's.
+- Raja Rammohan Roy ~ The statement is Ambedkar's.
+- Jawaharlal Nehru ~ The statement is Ambedkar's.
+= Ambedkar, who also drafted the Hindu Code Bill, made women's progress the measure of a community's progress.
+
+@ Scheduled Tribes criteria
+Which committee laid down the criteria of primitive traits, distinctive culture, geographical isolation, shyness of contact and backwardness for identifying Scheduled Tribes?
+* Lokur Committee
+- Dhebar Commission ~ It reported on tribal welfare in 1960-61 and noted inequality among tribes.
+- Kalelkar Commission ~ It was the first Backward Classes Commission.
+- Mandal Commission ~ It was the second Backward Classes Commission.
+= The Lokur Committee (1965) gave the five criteria still used to specify Scheduled Tribes.
+
+@ Hindu law schools
+Under which school of Hindu law does a son acquire a right in ancestral property by birth?
+* Mitakshara
+- Dayabhaga ~ Under Dayabhaga, followed in Bengal and Assam, sons inherit only after the father's death.
+- Marumakkathayam ~ That is the matrilineal system of the Nairs.
+- Aliyasantana ~ That is the matrilineal inheritance system of coastal Karnataka communities such as the Bunts.
+= Mitakshara gives a coparcenary right by birth; since the 2005 amendment to the Hindu Succession Act daughters are coparceners too.
+
+@ Consanguineal kin
+A and B are husband and wife. C is their son. D is C's wife, and E is the son of C and D. Between which pair is the kinship consanguineal?
+* A and E
+- A and D ~ D is A's daughter-in-law, an affinal relative.
+- B and D ~ D is B's daughter-in-law, an affinal relative.
+- C and D ~ Husband and wife are affinal kin, linked by marriage.
+= A is E's grandfather, a relation by blood; all relations through marriage are affinal.
+
+@ Language
+According to Census 2011, Telugu ranks where among the mother tongues of India by number of speakers?
+* Fourth
+- Second ~ Bengali is second.
+- Third ~ Marathi is third.
+- Fifth ~ Tamil is fifth.
+= Hindi, Bengali, Marathi and Telugu (about 6.7%) are the four largest mother tongues in Census 2011.

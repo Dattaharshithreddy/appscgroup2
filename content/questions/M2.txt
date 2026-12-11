@@ -1,0 +1,359 @@
+@ Number series: growing differences
+Find the next term: 3, 8, 15, 24, 35, ?
+* 48
+- 46 ~ The differences are 5, 7, 9, 11, so the next difference is 13, not 11.
+- 49 ~ 49 is 7 squared; each term here is one less than a square.
+- 50 ~ The next difference is 13, and 35 + 13 is 48.
+= Differences are 5, 7, 9, 11, so the next is 13: 35 + 13 = 48. Each term is also n squared minus 1 (7 x 7 - 1 = 48).
+
+@ Number series: multiply and add
+Find the next term: 2, 5, 11, 23, 47, ?
+* 95
+- 94 ~ 94 is only 47 x 2; the rule also adds 1.
+- 71 ~ That continues the last difference of 24, but the differences double each time.
+- 96 ~ The rule is x 2 + 1, not x 2 + 2.
+= Each term is the previous term x 2 + 1: 47 x 2 + 1 = 95. The differences 3, 6, 12, 24, 48 also double.
+
+@ Number series: cubes
+Find the next term: 0, 7, 26, 63, 124, ?
+* 215
+- 216 ~ 216 is 6 cubed; each term is one less than a cube.
+- 187 ~ That repeats the last difference of 61 plus 2; the differences are 7, 19, 37, 61, 91.
+- 217 ~ That is 6 cubed plus 1, but the series uses cube minus 1.
+= The terms are 1 cubed - 1, 2 cubed - 1, 3 cubed - 1 and so on. The sixth term is 216 - 1 = 215.
+
+@ Number series: changing multiplier
+Find the next term: 5, 6, 14, 45, 184, ?
+* 925
+- 920 ~ 920 is only 184 x 5; the rule also adds 5.
+- 736 ~ That multiplies by 4 again, but the multiplier rises by 1 at each step.
+- 1104 ~ That multiplies by 6; the next multiplier is 5.
+= The rule is x 1 + 1, x 2 + 2, x 3 + 3, x 4 + 4, so next is 184 x 5 + 5 = 925.
+
+@ Number series: two series mixed
+Find the next term: 3, 10, 6, 13, 9, 16, ?
+* 12
+- 19 ~ 19 would be the next term of the second series (10, 13, 16), but the next place belongs to the first series.
+- 23 ~ Adding 7 fits only the first step; the series does not rise steadily.
+- 13 ~ The odd-place terms 3, 6, 9 rise by 3, giving 12.
+= Two series alternate: 3, 6, 9, ... and 10, 13, 16, ... The seventh term belongs to the first series: 9 + 3 = 12.
+
+@ Number series: wrong term
+One term in the following series is wrong. Find it: 3, 7, 15, 31, 63, 125, 255
+* 125
+- 63 ~ 63 is correct: 31 x 2 + 1 = 63.
+- 31 ~ 31 is correct: 15 x 2 + 1 = 31.
+- 255 ~ 255 is correct once the wrong term is replaced: 127 x 2 + 1 = 255.
+= The rule is x 2 + 1 (each term is a power of 2 minus 1). After 63 the term must be 127, so 125 is wrong.
+
+@ Number series: fractional multiplier
+Find the next term: 6, 4, 5, 8.5, 18, 46, ?
+* 139
+- 116 ~ That is 46 x 2.5 + 1, which repeats the previous multiplier; the multiplier rises by 0.5 each step.
+- 138 ~ 138 is 46 x 3; the rule also adds 1.
+- 93 ~ That is 46 x 2 + 1, but the multiplier for this step is 3.
+= The rule is x 0.5 + 1, x 1 + 1, x 1.5 + 1, x 2 + 1, x 2.5 + 1. Next: 46 x 3 + 1 = 139.
+
+@ Number rule
+If 3 # 4 = 25, 5 # 2 = 29 and 6 # 1 = 37, then 7 # 3 = ?
+* 58
+- 21 ~ That is the product 7 x 3; the product rule fails for 3 # 4 = 25.
+- 52 ~ That is 7 squared + 3; the rule squares both numbers.
+- 100 ~ That is (7 + 3) squared; (3 + 4) squared is 49, not 25.
+= The rule is a squared + b squared: 9 + 16 = 25, 25 + 4 = 29, 36 + 1 = 37. So 7 # 3 = 49 + 9 = 58.
+
+@ Letter series: pairs
+Find the next term: AZ, CX, FU, JQ, ?
+* OL
+- OK ~ The second letter moves back 2, 3, 4, then 5 places: Q back 5 is L, not K.
+- NL ~ The first letter moves forward 2, 3, 4, then 5 places: J + 5 is O, not N.
+- PM ~ That moves the first letter 6 places and the second back 4; the steps are 5 and 5.
+= First letters: A, C, F, J move +2, +3, +4, so next is J + 5 = O. Second letters: Z, X, U, Q move -2, -3, -4, so next is Q - 5 = L.
+
+@ Letter series: positions
+Find the next term: B, E, J, Q, ?
+* Z
+- X ~ X is position 24; the next position is 17 + 9 = 26.
+- Y ~ Y is position 25, which is 5 squared; the terms are square plus 1.
+- W ~ W is position 23, a gap of only 6 from Q; the gaps are 3, 5, 7 and then 9.
+= Positions are 2, 5, 10, 17 (n squared + 1), with gaps 3, 5, 7. The next gap is 9: 17 + 9 = 26 = Z.
+
+@ Letter-number series
+Find the next term: D4, F6, I9, M13, ?
+* R18
+- Q17 ~ The gap grows 2, 3, 4, then 5; M + 5 is R (18), not Q (17).
+- R17 ~ R is the 18th letter, and the number always equals the position of the letter.
+- S19 ~ That uses a gap of 6; the next gap is 5.
+= Each number is the position of its letter. Positions 4, 6, 9, 13 grow by 2, 3, 4, so the next is 13 + 5 = 18 = R.
+
+@ Odd man out: numbers
+Find the odd one out: 64, 125, 144, 216
+* 144
+- 64 ~ 64 is 4 cubed, like the other cubes.
+- 125 ~ 125 is 5 cubed.
+- 216 ~ 216 is 6 cubed.
+= 64, 125 and 216 are perfect cubes (4, 5 and 6 cubed). 144 is 12 squared and is not a cube.
+
+@ Odd man out: letter groups
+Find the odd one out: BDF, HJL, NPR, TVY
+* TVY
+- BDF ~ B, D, F skip one letter each time, like the others.
+- HJL ~ H, J, L skip one letter each time.
+- NPR ~ N, P, R skip one letter each time.
+= In BDF, HJL and NPR each letter is 2 places after the previous one. In TVY the last jump is 3 places (V to Y); it should be TVX.
+
+@ Coding: letter shift
+In a certain code MANGO is written as OCPIQ. How is GRAPE written in that code?
+* ITCRG
+- HSBQF ~ That moves each letter 1 place; the code moves each letter 2 places.
+- EPYNC ~ That moves each letter 2 places backward instead of forward.
+- ITCQG ~ P moved 2 places forward is R, not Q.
+= Each letter moves 2 places forward (M to O, A to C). G-I, R-T, A-C, P-R, E-G gives ITCRG.
+
+@ Coding: opposite letters
+In a certain code TIGER is written as GRTVI. How is LION written in that code?
+* ORLM
+- OLRM ~ The second letter I pairs with R and the third letter O pairs with L, so the order is R then L.
+- MJPO ~ That shifts each letter by 1; the code uses opposite letters whose positions add to 27.
+- NOIL ~ That only reverses the word; the code replaces each letter by its opposite.
+= Each letter is replaced by its opposite (positions add to 27): T-G, I-R, G-T, E-V, R-I. So L-O, I-R, O-L, N-M gives ORLM.
+
+@ Coding: previous and next letters
+In a certain code DOG is written as CENPFH. How is BIRD written in that code?
+* ACHJQSCE
+- ACHJQSDE ~ The last pair is the letters on either side of D, which are C and E.
+- ACGJQSCE ~ The letters on either side of I are H and J.
+- CAJHSQEC ~ The earlier letter comes first in each pair, as in D giving CE.
+= Each letter is replaced by the letter before it and the letter after it: D gives CE, O gives NP, G gives FH. So B-AC, I-HJ, R-QS, D-CE.
+
+@ Coding: letter values
+If A = 1, B = 2, C = 3 and so on up to Z = 26, what is the sum of the values of all the letters in the word AMARAVATI?
+* 86
+- 85 ~ That counts only three of the four A letters.
+- 77 ~ That leaves out the value of I (9).
+- 96 ~ That over-counts by 10; the correct total is 86.
+= A = 1 and occurs four times (4), M = 13, R = 18, V = 22, T = 20, I = 9. Total = 4 + 13 + 18 + 22 + 20 + 9 = 86.
+
+@ Coding: sentence code
+In a code language, "pit na som" means "bring me water", "na jo tod" means "water is life" and "tub od pit" means "give me toy". Which word stands for "bring"?
+* som
+- pit ~ pit is common to the first and third sentences, whose common word is "me".
+- na ~ na is common to the first and second sentences, whose common word is "water".
+- jo ~ jo appears only in the second sentence, which does not contain "bring".
+= "na" is common to sentences 1 and 2, so na = water. "pit" is common to 1 and 3, so pit = me. The remaining word of sentence 1, som, means bring.
+
+@ Coding: reverse and shift
+In a certain code TABLE is written as FMCBU. How is CHAIR written in that code?
+* SJBID
+- DIBJS ~ That shifts each letter by 1 but forgets to reverse the word.
+- RIAHC ~ That only reverses the word; each letter must also move 1 place forward.
+- QHZGB ~ That reverses the word and moves each letter 1 place backward.
+= The word is reversed (ELBAT) and each letter is moved 1 place forward (FMCBU). CHAIR reversed is RIAHC; moving each letter forward gives SJBID.
+
+@ Arrangement: counting
+Study the arrangement: M 4 E T % 5 J 9 I A $ P 2 # B 8 U K 7 @ W 3 Q . How many numbers in the arrangement are each immediately preceded by a consonant and immediately followed by a symbol?
+* 2
+- 1 ~ Both "P 2 #" and "K 7 @" satisfy the condition.
+- 3 ~ Only 2 and 7 qualify; 4, 5, 9, 8 and 3 fail one of the two tests.
+- 4 ~ Check each number: only two of the seven numbers have a consonant before and a symbol after.
+= The numbers are 4, 5, 9, 2, 8, 7, 3. Only 2 (P 2 #) and 7 (K 7 @) have a consonant just before and a symbol just after.
+
+@ Arrangement: position
+Study the arrangement: M 4 E T % 5 J 9 I A $ P 2 # B 8 U K 7 @ W 3 Q . Which element is 7th to the right of the 10th element from the left end?
+* U
+- 8 ~ 8 is the 16th element; 10 + 7 = 17.
+- K ~ K is the 18th element; 10 + 7 = 17.
+- B ~ B is the 15th element; 10 + 7 = 17.
+= 7th to the right of the 10th from the left is the (10 + 7) = 17th element from the left, which is U.
+
+@ Arrangement: group series
+Study the arrangement: M 4 E T % 5 J 9 I A $ P 2 # B 8 U K 7 @ W 3 Q . Based on the arrangement, what comes next in the series: M4E, %5J, IA$, 2#B, ?
+* UK7
+- 8UK ~ After each group of three, one element is skipped; 8 is the skipped element.
+- K7@ ~ That skips two elements (8 and U) instead of one.
+- B8U ~ B belongs to the previous group and 8 is the skipped element.
+= Each term takes three elements in a row and then one element is skipped (T, 9, P, 8 are skipped). After 2#B, skip 8 and take U K 7.
+
+@ Blood relations: pointing
+Pointing to a man, a woman said, "His mother is the only daughter of my mother." How is the woman related to the man?
+* Mother
+- Sister ~ His mother is the woman herself, so she cannot be his sister.
+- Aunt ~ An aunt would be a sister of his mother, but "only daughter" leaves no sister.
+- Grandmother ~ The grandmother is the woman's mother, not the woman.
+= The only daughter of the woman's mother is the woman herself. So the woman is the man's mother.
+
+@ Blood relations: chain
+A is the sister of B. C is the mother of B. D is the father of C. E is the mother of D. How is A related to D?
+* Granddaughter
+- Daughter ~ C, not A, is the child of D.
+- Grandmother ~ D is two generations above A, not below.
+- Great-granddaughter ~ That is A's relation to E, who is one generation above D.
+= A and B are children of C, and C is the child of D. A is female (sister), so A is the granddaughter of D.
+
+@ Blood relations: coded expression
+In a code, P + Q means P is the father of Q; P - Q means P is the mother of Q; P x Q means P is the brother of Q; P / Q means P is the sister of Q. Which expression means that M is the paternal aunt of N?
+* M / K + N
+- M x K + N ~ M is the brother of K, who is the father of N, so M is the paternal uncle.
+- M / K - N ~ M is the sister of K, who is the mother of N, so M is the maternal aunt.
+- M - K + N ~ M is the mother of K, who is the father of N, so M is the paternal grandmother.
+= M / K + N reads: M is the sister of K, and K is the father of N. The father's sister is the paternal aunt.
+
+@ Blood relations: coded expression
+In a code, P + Q means P is the father of Q; P - Q means P is the mother of Q; P x Q means P is the brother of Q; P / Q means P is the sister of Q. In the expression A x B - C / D, how is A related to D?
+* Maternal uncle
+- Paternal uncle ~ B is the mother of C, so A is on the mother's side.
+- Father ~ A is the brother of the mother, not her husband.
+- Maternal grandfather ~ A is in the same generation as the mother B, not one above.
+= A is the brother of B, B is the mother of C, and C is the sister of D, so B is also the mother of D. The mother's brother is the maternal uncle.
+
+@ Blood relations: in-laws
+A and B are a married couple. C and D are brothers. C is the brother of A. How is D related to B?
+* Brother-in-law
+- Brother ~ D is the brother of A, the spouse of B, not of B.
+- Cousin ~ D is the sibling of B's spouse, which is an in-law relation.
+- Uncle ~ D is in the same generation as A and B.
+= C is A's brother and D is C's brother, so D is also A's brother. The brother of one's spouse is a brother-in-law.
+
+@ Directions: distance
+A man walks 10 m towards South, turns left and walks 24 m, then turns left again and walks 17 m. How far and in which direction is he from the starting point?
+* 25 m, North-East
+- 31 m, North-East ~ 31 is 24 + 7 added directly; the straight distance needs Pythagoras.
+- 25 m, South-East ~ He ends 7 m north of the start, not south, because 17 m north exceeds 10 m south.
+- 26 m, North-East ~ 26 is the hypotenuse for 10 and 24, but the net north-south shift is 7 m.
+= Left from South is East, and left from East is North. Net position: 24 m East and 17 - 10 = 7 m North. Distance = root of (24 squared + 7 squared) = root 625 = 25 m, to the North-East.
+
+@ Directions: turns
+A man facing East turns 90 degrees clockwise, then 180 degrees, and then 45 degrees anticlockwise. Which direction is he facing now?
+* North-West
+- North-East ~ From North, 45 degrees anticlockwise is towards West, not East.
+- South-West ~ After the 180 degree turn he faces North, not South.
+- North ~ That ignores the final 45 degree turn.
+= East turned 90 degrees clockwise is South. A 180 degree turn gives North. 45 degrees anticlockwise from North is North-West.
+
+@ Directions: coded
+A $ B means A is to the North of B; A & B means A is to the East of B; "A 6m $ B" means A is 6 m to the North of B. In the expression "P 8m $ Q 15m & R", what is the shortest distance between P and R?
+* 17 m
+- 23 m ~ 23 is 8 + 15, the length of the path, not the straight distance.
+- 7 m ~ 7 is the difference 15 - 8; the two moves are at right angles.
+- 13 m ~ 13 belongs to the 5-12-13 triple; here the sides are 8 and 15.
+= P is 8 m north of Q and Q is 15 m east of R, so P is 15 m east and 8 m north of R. Distance = root of (225 + 64) = root 289 = 17 m.
+
+@ Directions: shadow
+One morning just after sunrise, Ravi was standing facing a pole. His own shadow fell exactly to his right. Which direction was he facing?
+* South
+- North ~ Facing North, his right is East, but a morning shadow falls to the West.
+- East ~ Facing East (the sun), the shadow would fall behind him.
+- West ~ Facing West, the shadow would fall in front of him.
+= In the morning the sun is in the East, so shadows fall to the West. West is to his right only when he faces South.
+
+@ Shapes: triangles in a square
+A square is drawn and both its diagonals are joined. How many triangles are there in the figure?
+* 8
+- 4 ~ That counts only the four small triangles; each diagonal also makes two large ones.
+- 6 ~ There are 4 small triangles and 4 large ones (half-squares), not 2.
+- 10 ~ There are no triangles beyond the 4 small and 4 half-square ones.
+= 4 small triangles meet at the centre. Each pair of adjacent small triangles forms a half-square triangle: 4 more. Total 8.
+
+@ Shapes: triangle with lines from the vertex
+In a triangle, the top vertex is joined by straight lines to 3 different points on the base (other than its ends). How many triangles are there in the figure?
+* 10
+- 4 ~ That counts only the smallest triangles; combinations of them are also triangles.
+- 6 ~ That is the count when 2 points are joined (4 x 3 / 2).
+- 8 ~ With the base cut into 4 parts the count is 4 + 3 + 2 + 1.
+= The base is cut into 4 parts. Every pair of the 5 points on the base, with the top vertex, makes a triangle: 5 x 4 / 2 = 10 (that is 4 + 3 + 2 + 1).
+
+@ Shapes: squares in a grid
+A large square is divided into 16 equal small squares in a 4 by 4 grid. How many squares of all sizes are there in the figure?
+* 30
+- 16 ~ That counts only the smallest squares.
+- 17 ~ That counts the 16 small squares and the one large square only.
+- 29 ~ That misses one size; 16 + 9 + 4 + 1 = 30.
+= Squares of side 1: 16; side 2: 9; side 3: 4; side 4: 1. Total = 16 + 9 + 4 + 1 = 30.
+
+@ Shapes: rectangles in a grid
+A rectangle is divided into 12 equal small squares arranged in 3 rows and 4 columns. How many rectangles (squares included) are there in the figure?
+* 60
+- 12 ~ That counts only the smallest squares.
+- 20 ~ That counts only the squares of all sizes: 12 + 6 + 2.
+- 36 ~ That is the count for a 3 by 3 grid (6 x 6).
+= Choose 2 of the 4 horizontal lines (6 ways) and 2 of the 5 vertical lines (10 ways): 6 x 10 = 60 rectangles.
+
+@ Shapes: painted cube
+A cube of side 4 cm is painted on all its faces and then cut into 64 small cubes of side 1 cm. How many small cubes have exactly two faces painted?
+* 24
+- 8 ~ 8 is the number with three faces painted (the corners).
+- 12 ~ 12 is the number of edges; each edge gives 2 such cubes.
+- 16 ~ Each of the 12 edges has 4 - 2 = 2 such cubes, giving 24.
+= Cubes with exactly two painted faces lie on the edges but not at the corners: 12 x (4 - 2) = 24.
+
+@ Shapes: painted cube
+A cube of side 5 cm is painted on all its faces and then cut into 125 small cubes of side 1 cm. How many small cubes have no face painted?
+* 27
+- 8 ~ 8 is the answer for a cube of side 4 (2 cubed).
+- 54 ~ 54 is the number with exactly one face painted: 6 x 3 x 3.
+- 64 ~ That uses (5 - 1) cubed; one layer must be removed from both sides, giving (5 - 2) cubed.
+= Removing the outer painted layer leaves an inner cube of side 5 - 2 = 3, so 3 x 3 x 3 = 27 cubes have no paint.
+
+@ Shapes: square with diagonals and mid-lines
+A square is drawn. Both its diagonals are joined, and the mid-points of opposite sides are also joined by two straight lines. How many triangles are there in the figure?
+* 16
+- 8 ~ That counts only the 8 smallest triangles.
+- 12 ~ That misses the 4 large triangles that are each half of the square.
+- 20 ~ There are only 8 small, 4 medium and 4 large triangles.
+= 8 smallest triangles; 4 triangles made of two of them (the quarter triangles between the diagonals); 4 triangles made of four of them (half-squares). Total 8 + 4 + 4 = 16.
+
+@ Clock: angle
+What is the angle between the hour hand and the minute hand of a clock at 3:40?
+* 130 degrees
+- 150 degrees ~ That treats the hour hand as fixed at 3; in 40 minutes it moves a further 20 degrees.
+- 120 degrees ~ The minute hand is at 240 degrees and the hour hand at 110 degrees; the gap is 130.
+- 110 degrees ~ 110 degrees is the position of the hour hand, not the gap.
+= Angle = |30 x H - 5.5 x M| = |90 - 220| = 130 degrees.
+
+@ Clock: mirror image
+The mirror image of a clock shows 4:25. What is the actual time?
+* 7:35
+- 8:35 ~ Subtract from 11:60, not from 12:60.
+- 7:25 ~ The minutes also change: 60 - 25 = 35.
+- 4:35 ~ The hour also changes: 11 - 4 = 7.
+= Actual time = 11:60 - mirror time = 11:60 - 4:25 = 7:35.
+
+@ Calendar: next year
+15 August 2023 was a Tuesday. What day of the week was 15 August 2024?
+* Thursday
+- Wednesday ~ That adds only 1 odd day, but 29 February 2024 falls in between, so 2 odd days are added.
+- Friday ~ That adds 3 odd days; 366 days give only 2.
+- Tuesday ~ A date falls on the same weekday next year only if the gap were a multiple of 7 days.
+= From 15 August 2023 to 15 August 2024 there are 366 days because 29 February 2024 falls in between. 366 = 52 weeks + 2 days, so Tuesday + 2 = Thursday.
+
+@ Calendar: several years
+26 January 2025 was a Sunday. What day of the week will 26 January 2030 be?
+* Saturday
+- Friday ~ That counts 5 odd days, forgetting the leap day of 29 February 2028.
+- Sunday ~ That would need 7 odd days; five years with one leap day give 6.
+- Monday ~ That adds 8 odd days; only one leap day (2028) falls in the period.
+= Five years pass, with one leap day (29 February 2028) in between: 5 + 1 = 6 odd days. Sunday + 6 = Saturday.
+
+@ Selection with conditions
+A team of 5 is to be chosen from 8 players. Batsmen: A (fee Rs 5,000), B (Rs 5,500), C (Rs 6,000). Wicketkeepers: D (Rs 5,500), E (Rs 4,500). Bowlers: F (Rs 5,000), G (Rs 6,000), H (Rs 4,500). Conditions: exactly one wicketkeeper is chosen; at least two batsmen and at least two bowlers are chosen; A and C cannot be chosen together; if D is chosen, G must be chosen; F and H cannot be chosen together. Which pair of players must be in every possible team?
+* B and G
+- A and B ~ A can be replaced by C, as in the team B, C, E, G, H.
+- G and H ~ H can be replaced by F, as in the team A, B, E, F, G.
+- B and E ~ E can be replaced by D, as in the team A, B, D, G, H.
+= One wicketkeeper leaves 4 places: 2 batsmen and 2 bowlers. A and C cannot both play, so B is always needed. F and H cannot both play, so G is always needed.
+
+@ Selection with conditions
+A team of 5 is to be chosen from 8 players. Batsmen: A (fee Rs 5,000), B (Rs 5,500), C (Rs 6,000). Wicketkeepers: D (Rs 5,500), E (Rs 4,500). Bowlers: F (Rs 5,000), G (Rs 6,000), H (Rs 4,500). Conditions: exactly one wicketkeeper is chosen; at least two batsmen and at least two bowlers are chosen; A and C cannot be chosen together; if D is chosen, G must be chosen; F and H cannot be chosen together. What is the lowest possible total fee of a valid team?
+* Rs 25,500
+- Rs 24,500 ~ No valid team is that cheap, because B (5,500) and G (6,000) must both play.
+- Rs 26,000 ~ That is the team A, B, E, F, G; replacing F by H saves Rs 500.
+- Rs 26,500 ~ That is the team A, B, D, G, H; the cheaper wicketkeeper E saves Rs 1,000.
+= B and G must play. Add the cheaper batsman A (5,000), the cheaper wicketkeeper E (4,500) and the cheaper bowler H (4,500): 5,500 + 6,000 + 5,000 + 4,500 + 4,500 = Rs 25,500.
+
+@ Ranking
+In a row of students facing North, Ravi is 12th from the left end and 18th from the right end. How many students are there in the row?
+* 29
+- 30 ~ Ravi is counted in both positions, so 1 must be subtracted from 12 + 18.
+- 28 ~ Only 1 is subtracted, not 2.
+- 31 ~ Adding 1 is wrong; the common person must be removed once.
+= Total = left position + right position - 1 = 12 + 18 - 1 = 29.

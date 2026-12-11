@@ -117,3 +117,243 @@ Consider the statements: I. Buddhism denies a permanent soul. II. Jainism believ
 - II and III only ~ Statement I is also correct.
 - I and III only ~ Statement II is also correct.
 = Buddhism teaches anatta, Jainism accepts jiva, and both rejected Vedic authority.
+
+@ Life of Mahavira
+Consider the following statements about Mahavira: 1. He was born at Kundagrama near Vaishali. 2. His mother Trishala was a Lichchhavi princess. 3. He died at Kushinagar. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Mahavira died at Pavapuri, while the Buddha died at Kushinagar.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Trishala was the sister of Chetaka.
+= Mahavira was born at Kundagrama to Siddhartha and Trishala and died at Pavapuri.
+
+@ Life of Mahavira
+Mahavira attained kaivalya under a sal tree at:
+* Jrimbhikagrama on the Rijupalika river
+- Uruvela on the Niranjana river ~ That is where the Buddha attained enlightenment.
+- Pavapuri near Rajagriha ~ That is where Mahavira died.
+- Kundagrama near Vaishali ~ That is where Mahavira was born.
+= After 12 years of austerity Mahavira attained kaivalya at Jrimbhikagrama on the Rijupalika.
+
+@ Jain sects
+Consider the following statements: 1. Bhadrabahu led a group of Jain monks to Shravanabelagola during a famine in Magadha. 2. The monks who stayed in Magadha under Sthulabhadra became the Shvetambaras. 3. Digambara monks wear white clothes. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Digambaras are sky-clad and Shvetambaras wear white.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= The famine split produced the Digambaras (Bhadrabahu's southern group) and the white-clad Shvetambaras (Sthulabhadra's group).
+
+@ Jain councils
+Consider the following statements: 1. The first Jain council met at Pataliputra under Sthulabhadra. 2. The second Jain council met at Vallabhi under Devardhi Kshamashramana. 3. The Jain canon was written in Pali. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Jain canon is in Ardhamagadhi Prakrit.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct.
+= The 12 Angas were compiled at Pataliputra and finally written down at Vallabhi in Ardhamagadhi; Pali is the language of the Buddhist canon.
+
+@ Life of the Buddha
+Who among the following was one of the teachers of Siddhartha before his enlightenment?
+* Alara Kalama
+- Channa ~ He was Siddhartha's charioteer.
+- Ananda ~ He was the Buddha's later disciple and attendant.
+- Upagupta ~ He is linked by tradition with Ashoka, centuries later.
+= Siddhartha studied under Alara Kalama and Uddaka Ramaputta before turning to the Middle Path.
+
+@ Buddhist symbols
+Match the events of the Buddha's life with their symbols: A. Birth B. Great departure C. Enlightenment D. Mahaparinirvana with 1. Bodhi tree 2. Stupa 3. Horse 4. Lotus and bull. Which is the correct match?
+* A-4, B-3, C-1, D-2
+- A-3, B-4, C-1, D-2 ~ The horse stands for the great departure; the lotus and bull for birth.
+- A-4, B-3, C-2, D-1 ~ The bodhi tree marks enlightenment and the stupa marks death.
+- A-4, B-1, C-3, D-2 ~ The horse is the symbol of renunciation, not enlightenment.
+= Birth: lotus and bull; departure: horse; enlightenment: bodhi tree; death: stupa.
+
+@ Buddhist texts
+Consider the following statements about the Tripitaka: 1. The Vinaya Pitaka contains rules for monks. 2. The Jatakas are part of the Abhidhamma Pitaka. 3. The Tripitaka is in Pali. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the Jatakas belong to the Sutta Pitaka.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 and 2 only ~ Statement 2 is wrong and statement 3 is correct.
+= The Vinaya has monastic rules, the Sutta has discourses including the Jatakas, and the canon is in Pali.
+
+@ First Buddhist council
+At the first Buddhist council at Rajagriha, the Vinaya Pitaka was recited by:
+* Upali
+- Ananda ~ He recited the Sutta Pitaka.
+- Mahakassapa ~ He presided over the council.
+- Moggaliputta Tissa ~ He presided over the third council under Ashoka.
+= At Rajagriha, Upali recited the Vinaya and Ananda the Sutta, with Mahakassapa presiding.
+
+@ Fourth Buddhist council
+Consider the following statements about the fourth Buddhist council: 1. It was held in Kashmir under Kanishka. 2. Vasumitra presided over it. 3. The Mahayana school that emerged used Pali as its sacred language. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Mahayana texts used Sanskrit.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Ashvaghosha was the deputy.
+= The council at Kundalvana under Kanishka, with Vasumitra presiding, saw the Hinayana-Mahayana division; Mahayana used Sanskrit.
+
+@ Buddhist architecture
+Match the parts of a stupa: A. Anda B. Harmika C. Chhatra D. Torana with 1. Umbrella 2. Gateway 3. Hemispherical dome 4. Railed box on top of the dome. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The anda is the dome and the harmika the railed box above it.
+- A-3, B-1, C-4, D-2 ~ The chhatra is the umbrella, not the railed box.
+- A-3, B-4, C-2, D-1 ~ The torana is the gateway and the chhatra the umbrella.
+= Anda: dome; harmika: railed box; chhatra: umbrella; torana: gateway.
+
+@ Buddhism in Andhra Pradesh
+Consider the following statements: 1. Nagarjunakonda was the site of Vijayapuri, the Ikshvaku capital. 2. Thotlakonda and Bavikonda are Buddhist sites near Visakhapatnam. 3. Bhattiprolu stupa is in Kurnool district. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Bhattiprolu is in the Krishna delta region, not Kurnool.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= Nagarjunakonda (Vijayapuri), Thotlakonda and Bavikonda are major Buddhist sites; Bhattiprolu is near the Krishna delta.
+
+@ Ashoka and Andhra Pradesh
+At which place in Andhra Pradesh has a set of Ashoka's Major Rock Edicts been found?
+* Erragudi
+- Maski ~ It is in Karnataka and has a Minor Rock Edict.
+- Dhauli ~ It is in Odisha.
+- Girnar ~ It is in Gujarat.
+= Erragudi in Kurnool district has Ashoka's Major Rock Edicts and a Minor Rock Edict; Rajula Mandagiri nearby has a Minor Rock Edict.
+
+@ Ashokan inscriptions
+Consider the following statements: 1. Ashoka's edicts at Shahbazgarhi and Mansehra are in the Kharosthi script. 2. The Kandahar edict is in Greek and Aramaic. 3. The Brahmi script was deciphered by Alexander Cunningham. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; James Prinsep deciphered Brahmi.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= The north-western edicts are in Kharosthi and the Kandahar bilingual is in Greek and Aramaic.
+
+@ Ashokan edicts
+Match the following: A. Major Rock Edict II B. Major Rock Edict XII C. Rummindei pillar inscription D. Separate Kalinga Rock Edicts with 1. Tolerance among all sects 2. Medical care for men and animals 3. "All men are my children" 4. Reduction of Lumbini's tax to one-eighth. Which is the correct match?
+* A-2, B-1, C-4, D-3
+- A-1, B-2, C-4, D-3 ~ Rock Edict II is about medical care and Rock Edict XII about tolerance.
+- A-2, B-1, C-3, D-4 ~ Rummindei records the Lumbini tax cut.
+- A-2, B-3, C-4, D-1 ~ "All men are my children" is in the Separate Kalinga Edicts.
+= RE II: medical care; RE XII: tolerance; Rummindei: Lumbini tax; Kalinga Separate Edicts: all men are my children.
+
+@ Ashokan edicts
+Which Greek ruler is NOT named in Ashoka's Major Rock Edict XIII?
+* Seleucus Nicator
+- Ptolemy II ~ The ruler of Egypt is named.
+- Antigonus Gonatas ~ The ruler of Macedonia is named.
+- Magas ~ The ruler of Cyrene is named.
+= RE XIII names Antiochus II, Ptolemy II, Antigonus Gonatas, Magas and Alexander; Seleucus was Chandragupta's contemporary.
+
+@ Mauryan administration
+Match the following Mauryan officials: A. Samaharta B. Sannidhata C. Sitadhyaksha D. Panyadhyaksha with 1. Crown lands and agriculture 2. Treasurer and keeper of stores 3. Chief collector of revenue 4. Commerce. Which is the correct match?
+* A-3, B-2, C-1, D-4
+- A-2, B-3, C-1, D-4 ~ The samaharta collected revenue and the sannidhata kept the treasury.
+- A-3, B-2, C-4, D-1 ~ The sitadhyaksha looked after crown lands and the panyadhyaksha after trade.
+- A-3, B-1, C-2, D-4 ~ The sannidhata was the treasurer, not the agriculture officer.
+= Samaharta: revenue; sannidhata: treasury; sitadhyaksha: crown lands; panyadhyaksha: commerce.
+
+@ Megasthenes
+Consider the following statements about Megasthenes' account: 1. Pataliputra was run by 30 officials in six boards of five each. 2. He wrote that there was no slavery in India. 3. His Indica survives complete today. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Indica survives only in quotations by later Greek writers.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct as a report of what he wrote, though it was not true.
+= Megasthenes described six boards for Pataliputra and claimed there were no slaves; his book is lost and known through Strabo, Arrian and Diodorus.
+
+@ Mauryan provinces
+Match the following provincial capitals with their provinces: A. Taxila B. Ujjain C. Tosali D. Suvarnagiri with 1. Kalinga 2. Dakshinapatha 3. Uttarapatha 4. Avantirashtra. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Taxila was the capital of Uttarapatha and Ujjain of Avanti.
+- A-3, B-4, C-2, D-1 ~ Tosali was in Kalinga and Suvarnagiri in the south.
+- A-3, B-1, C-4, D-2 ~ Ujjain was the capital of Avanti, not Kalinga.
+= Taxila: Uttarapatha; Ujjain: Avanti; Tosali: Kalinga; Suvarnagiri: Dakshinapatha.
+
+@ Sudarshana lake
+Consider the following statements about the Sudarshana lake in Saurashtra: 1. It was built by Pushyagupta, governor of Chandragupta Maurya. 2. Tushaspa, Ashoka's governor, added canals to it. 3. It was repaired by Parnadatta, governor of Samudragupta. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Parnadatta was Skandagupta's governor.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= Rudradaman's Junagadh inscription credits Pushyagupta and Tushaspa; Skandagupta's inscription records the repair by Parnadatta and Chakrapalita.
+
+@ Mauryan art
+Which of the following pairs of Ashokan pillar site and capital animal is NOT correctly matched?
+* Sankissa - Bull
+- Sarnath - Four lions ~ This pair is correct.
+- Lauriya Nandangarh - Single lion ~ This pair is correct.
+- Rampurva - Bull ~ This pair is correct; Rampurva has a bull capital and a lion capital.
+= The Sankissa pillar is crowned by an elephant, not a bull.
+
+@ Samudragupta
+Consider the following statements about Samudragupta: 1. In the south he followed the policy of capture, release and favour. 2. Some of his gold coins show him playing the veena. 3. He defeated the Shaka ruler Rudrasimha III and annexed Gujarat. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Chandragupta II defeated the Shakas.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= Samudragupta's southern policy was grahana, moksha and anugraha, and his veena coins show his love of music.
+
+@ Samudragupta and Andhra
+Which ruler of Pishtapura (Pithapuram) was defeated by Samudragupta in his southern campaign?
+* Mahendra
+- Hastivarman ~ He was the ruler of Vengi.
+- Kubera ~ He was the ruler of Devarashtra.
+- Vishnugopa ~ He was the ruler of Kanchi.
+= The Prayag prashasti names Mahendra of Pishtapura among the 12 southern kings.
+
+@ Gupta administration
+Match the following: A. Bhukti B. Vishaya C. Sandhivigrahika D. Dandapashika with 1. District 2. Minister of peace and war 3. Police officer 4. Province. Which is the correct match?
+* A-4, B-1, C-2, D-3
+- A-1, B-4, C-2, D-3 ~ The bhukti was the province and the vishaya the district.
+- A-4, B-1, C-3, D-2 ~ The sandhivigrahika handled peace and war; the dandapashika was police.
+- A-4, B-2, C-1, D-3 ~ The vishaya was a district, not a ministry.
+= Bhukti (under an uparika) was a province and vishaya (under a vishayapati) a district.
+
+@ Gupta society
+The first epigraphic evidence of sati in India comes from the:
+* Eran inscription of Bhanugupta
+- Bhitari pillar inscription ~ It records Skandagupta's war with the Hunas.
+- Mehrauli iron pillar inscription ~ It praises a king called Chandra.
+- Aihole inscription ~ It is Ravikirti's praise of Pulakesin II.
+= The Eran inscription of 510 CE records a wife's sati after her husband died in battle.
+
+@ Gupta literature
+Match the following: A. Shudraka B. Vishakhadatta C. Kalidasa D. Vishnu Sharma with 1. Panchatantra 2. Mrichchhakatika 3. Devichandraguptam 4. Malavikagnimitram. Which is the correct match?
+* A-2, B-3, C-4, D-1
+- A-3, B-2, C-4, D-1 ~ Shudraka wrote the Mrichchhakatika and Vishakhadatta the Devichandraguptam.
+- A-2, B-3, C-1, D-4 ~ Vishnu Sharma wrote the Panchatantra; Malavikagnimitram is Kalidasa's.
+- A-2, B-4, C-3, D-1 ~ Malavikagnimitram is by Kalidasa, not Vishakhadatta.
+= Shudraka: Mrichchhakatika; Vishakhadatta: Devichandraguptam; Kalidasa: Malavikagnimitram; Vishnu Sharma: Panchatantra.
+
+@ Gupta architecture
+Consider the following statements: 1. The Dashavatara temple at Deogarh shows an early shikhara. 2. The Gupta temple at Bhitargaon is built of brick. 3. Gupta temples were mostly large Dravida-style temples with tall gopurams. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Gupta temples were small and gopurams belong to later south Indian temples.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= Deogarh has an early shikhara and Bhitargaon is a brick temple; Gupta shrines were modest in size.
+
+@ Harsha
+Consider the following statements: 1. Harsha's elder brother Rajyavardhana was killed by Shashanka of Gauda. 2. Grahavarman, husband of Harsha's sister Rajyashri, was a Maukhari king of Kanauj. 3. The Harsha era began in 606 CE. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 and 3 only ~ Statement 2 is also correct.
+= Shashanka killed Rajyavardhana, Grahavarman was the Maukhari king, and Harsha's era starts in 606 CE.
+
+@ Hiuen Tsang
+Consider the following statements about Hiuen Tsang: 1. He wrote the Si-yu-ki. 2. He studied at Nalanda under Shilabhadra. 3. He visited India during the reign of Chandragupta II. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; he came during Harsha's reign.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= Hiuen Tsang, author of the Si-yu-ki, studied at Nalanda under Shilabhadra in Harsha's time.
+
+@ Harsha's assemblies
+Harsha's quinquennial assembly, at which he gave away his treasure, was held at:
+* Prayag
+- Kanauj ~ The Kanauj assembly of 643 CE honoured Hiuen Tsang and was not the five-yearly one.
+- Thanesar ~ It was his family's earlier capital.
+- Nalanda ~ It was a monastery-university, not the site of this assembly.
+= Every five years Harsha held the Mahamoksha Parishad at Prayag, at the confluence.
+
+@ Gupta science
+The Pancha Siddhantika, a summary of five astronomical systems, was written by:
+* Varahamihira
+- Aryabhata ~ He wrote the Aryabhatiya.
+- Brahmagupta ~ He wrote the Brahmasphuta Siddhanta.
+- Amarasimha ~ He compiled the Amarakosha.
+= Varahamihira's Pancha Siddhantika includes the Romaka and Paulisha Siddhantas.

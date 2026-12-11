@@ -117,3 +117,243 @@ El Nino refers to the unusual warming of surface water in the:
 - Arabian Sea ~ The Indian Ocean has its own dipole.
 - Southern Ocean ~ Not the region concerned.
 = El Nino warms the central and eastern equatorial Pacific and often weakens the Indian monsoon.
+
+@ Composition of the atmosphere
+Consider the following statements: 1. Carbon dioxide and water vapour are found only up to about 90 km. 2. Oxygen becomes almost negligible at a height of about 120 km. 3. About 99% of the mass of the atmosphere lies within 32 km of the surface. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct: 99% of the mass is within 32 km.
+- 2 and 3 only ~ Statement 1 is also correct: carbon dioxide and water vapour are found only up to 90 km.
+- 1 and 3 only ~ Statement 2 is also correct: oxygen is almost negligible at 120 km.
+= All three are standard NCERT facts on the vertical distribution of gases in the atmosphere.
+
+@ Troposphere
+Consider the following statements: 1. In the troposphere temperature falls by about 1 degree C for every 165 m of height. 2. The tropopause is colder over the poles than over the Equator. 3. Almost all the water vapour of the atmosphere is in the troposphere. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: the tropopause is about minus 80 degrees C over the Equator and about minus 45 degrees C over the poles.
+- 3 only ~ Statement 1 is also correct; it is the normal lapse rate.
+- 1, 2 and 3 ~ Statement 2 is wrong because the tropopause is colder over the Equator, where it is much higher.
+= The lapse rate is 1 degree C per 165 m (6.5 per km), the troposphere holds the water vapour, and the tropopause is coldest over the Equator.
+
+@ Ionosphere
+Consider the following statements: 1. The ionosphere lies roughly between 80 and 400 km above the surface. 2. It reflects radio waves back to the Earth. 3. Ozone is most concentrated in the ionosphere. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 only ~ Statement 1 is also correct: the ionosphere lies between about 80 and 400 km.
+- 2 and 3 only ~ Statement 3 is wrong: the ozone layer is in the stratosphere.
+- 1, 2 and 3 ~ Ozone is concentrated in the stratosphere, so statement 3 is wrong.
+= The ionosphere, with electrically charged particles, lies between about 80 and 400 km and reflects radio waves; ozone lies mainly between 10 and 50 km.
+
+@ Heat budget
+Consider the following statements about the heat budget of the Earth, taking 100 units of insolation: 1. About 35 units are reflected back to space before reaching or heating the surface. 2. The Earth's surface absorbs about 51 units. 3. Most of the reflected energy is reflected by snow and ice. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: the surface absorbs 51 units.
+- 2 and 3 only ~ Statement 3 is wrong: 27 of the 35 units are reflected from the tops of clouds and only 2 from snow and ice.
+- 1, 2 and 3 ~ Clouds, not snow and ice, reflect most of the energy.
+= Of 100 units, 35 are reflected (27 clouds, 6 scattering, 2 snow and ice), 14 are absorbed by the atmosphere and 51 by the surface.
+
+@ Insolation
+Consider the following statements: 1. The Equator receives the maximum insolation on the Earth. 2. The subtropical deserts receive the maximum insolation. 3. The amount of insolation depends on the angle of the Sun's rays. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 3 only ~ Statement 1 is wrong: the Equator gets a little less than the tropics because of its heavy cloud.
+- 3 only ~ Statement 2 is also correct; the subtropical deserts have the least cloud.
+- 1, 2 and 3 ~ Statements 1 and 2 contradict each other, and it is statement 1 that is wrong.
+= Insolation depends on the angle of rays, day length, transparency of the air and cloudiness; the clear subtropical deserts receive the most.
+
+@ Pressure belts
+Consider the following statements: 1. The equatorial low pressure belt is thermally induced. 2. The subtropical high pressure belts are dynamically induced. 3. The polar high pressure belts are dynamically induced. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: the subtropical highs form from sinking air.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ The polar highs are thermal in origin (intense cold), so statement 3 is wrong.
+= The equatorial low and polar highs are thermal; the subtropical highs and subpolar lows are dynamic.
+
+@ Tropical cyclones
+Consider the following statements: 1. Tropical cyclones form over seas with a surface temperature above about 27 degrees C. 2. They form most often right on the Equator. 3. Their main source of energy is the latent heat released by condensation. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: the Coriolis force is zero at the Equator, so cyclones do not form there.
+- 3 only ~ Statement 1 is also correct; warm seas are needed.
+- 1, 2 and 3 ~ Cyclones need the Coriolis force, which is absent at the Equator, so statement 2 is wrong.
+= Warm seas, the Coriolis force and latent heat of condensation drive tropical cyclones; they form away from the Equator.
+
+@ Temperature inversion
+Consider the following statements about inversion of temperature: 1. Temperature increases with height in the inversion layer. 2. Long winter nights and clear skies favour it. 3. Windy and cloudy nights favour it. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 only ~ Statement 1 is also correct; that is the meaning of inversion.
+- 1 and 3 only ~ Statement 3 is wrong: wind mixes the air and cloud keeps the ground warm.
+- 1, 2 and 3 ~ Statement 3 is wrong; calm, clear nights favour inversion.
+= Inversion forms when the ground loses heat fast on long, clear, calm nights, leaving cold air below warmer air.
+
+@ Ocean floor relief
+Consider the following statements: 1. The continental shelf has an average width of about 80 km. 2. The deep sea plains are the flattest and smoothest regions of the world. 3. The Siberian shelf in the Arctic Ocean is the widest continental shelf. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct: the Siberian shelf is the widest.
+- 2 only ~ Statements 1 and 3 are also correct.
+- 1 and 3 only ~ Statement 2 is also correct; the abyssal plains are the flattest regions.
+= The shelf averages about 80 km in width (widest off Siberia), and the deep sea plains are the flattest surfaces on the Earth.
+
+@ Salinity
+Consider the following statements: 1. The Bay of Bengal is less saline than the Arabian Sea. 2. The Baltic Sea has very high salinity. 3. The Red Sea has high salinity. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: the Baltic is diluted by rivers and has low salinity.
+- 3 only ~ Statement 1 is also correct: the Bay of Bengal receives large river inflow.
+- 1, 2 and 3 ~ The Baltic Sea has low salinity, so statement 2 is wrong.
+= River water lowers salinity in the Bay of Bengal and the Baltic; high evaporation raises it in the Red Sea.
+
+@ Tides
+Consider the following statements: 1. The tidal range is greater when the Moon is at perigee. 2. There is a gap of about seven days between a spring tide and a neap tide. 3. Mixed tides, with unequal heights, are found on the west coast of North America. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; NCERT cites the west coast of North America for mixed tides.
+- 2 and 3 only ~ Statement 1 is also correct: the Moon's pull is stronger at perigee.
+- 1 only ~ Statements 2 and 3 are also correct.
+= Perigee raises the tidal range, spring and neap tides are about seven days apart, and mixed tides occur on the west coast of North America.
+
+@ Ocean currents
+Consider the following statements: 1. The North Atlantic Drift keeps the ports of north-west Europe free of ice. 2. The Atacama Desert lies beside the cold Benguela Current. 3. The Sargasso Sea lies within the North Atlantic gyre. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: the Atacama lies beside the Humboldt (Peru) Current; the Benguela flanks the Namib.
+- 3 only ~ Statement 1 is also correct; the warm Drift keeps ports ice-free.
+- 1, 2 and 3 ~ Statement 2 is wrong because the Atacama is next to the Humboldt Current.
+= The warm North Atlantic Drift warms north-west Europe, the Sargasso Sea is the calm centre of the North Atlantic gyre, and the Atacama is next to the cold Humboldt Current.
+
+@ El Nino and La Nina
+Consider the following statements: 1. During El Nino the upwelling of cold water off Peru is weakened. 2. La Nina usually weakens the Indian monsoon. 3. ENSO is the linked occurrence of El Nino and the Southern Oscillation. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: La Nina usually favours a good Indian monsoon.
+- 3 only ~ Statement 1 is also correct; warm water stops the upwelling.
+- 1, 2 and 3 ~ It is El Nino, not La Nina, that tends to weaken the Indian monsoon.
+= El Nino warms the eastern Pacific and checks upwelling; with the Southern Oscillation it forms ENSO; La Nina tends to help the Indian monsoon.
+
+@ Waves
+Consider the following statements: 1. In a wave, water particles move in small circles while the wave form travels forward. 2. The amplitude of a wave is half its height. 3. The fetch of a wave is the depth of the water below it. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 only ~ Statement 1 is also correct; the water itself does not travel with the wave.
+- 2 and 3 only ~ Statement 3 is wrong: fetch is the distance of open water over which the wind blows.
+- 1, 2 and 3 ~ Fetch is a distance across the water surface, not depth.
+= Waves move energy, not water; amplitude is half the height from trough to crest; fetch is the stretch of open water the wind acts on.
+
+@ Local winds
+Match the following: A. Harmattan B. Zonda C. Bora D. Santa Ana with 1. Adriatic coast 2. California 3. West Africa 4. Argentina. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The Harmattan blows in West Africa and the Zonda in Argentina.
+- A-3, B-4, C-2, D-1 ~ The Bora is the cold wind of the Adriatic; the Santa Ana is Californian.
+- A-3, B-1, C-4, D-2 ~ The Zonda is an Argentine wind, the Bora an Adriatic one.
+= Harmattan is the dry wind of West Africa, Zonda a warm wind of Argentina, Bora a cold wind of the Adriatic and Santa Ana a hot wind of California.
+
+@ Clouds
+Match the following: A. Cirrus B. Cumulus C. Stratus D. Nimbus with 1. Layered sheets covering large parts of the sky 2. Dark dense rain clouds 3. High, thin and feathery 4. Like cotton wool with a flat base. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Cirrus are high and feathery; cumulus look like cotton wool.
+- A-3, B-4, C-2, D-1 ~ Stratus are layered sheets; nimbus are dark rain clouds.
+- A-3, B-1, C-4, D-2 ~ Cumulus have the cotton-wool look; stratus are sheets.
+= Cirrus are high and feathery (8,000 to 12,000 m), cumulus are puffy with flat bases, stratus are layered, and nimbus are dark rain-bearing clouds.
+
+@ Temperate grasslands
+Match the following: A. Pampas B. Veld C. Downs D. Steppes with 1. Australia 2. Eurasia 3. Argentina 4. South Africa. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The Pampas are in Argentina and the Veld in South Africa.
+- A-3, B-4, C-2, D-1 ~ The Downs are Australian; the Steppes are Eurasian.
+- A-3, B-1, C-4, D-2 ~ The Veld is South African and the Downs Australian.
+= Pampas (Argentina), Veld (South Africa), Downs (Australia) and Steppes (Eurasia) are all temperate grasslands, like the Prairies.
+
+@ Ocean currents
+Which of the following pairs of ocean current and its nature is not correctly matched?
+* Canary : Warm
+- Agulhas : Warm ~ The Agulhas off south-east Africa is warm, so this pair is correct.
+- Oyashio : Cold ~ The Oyashio (Kurile) Current is cold, so this pair is correct.
+- Falkland : Cold ~ The Falkland Current is cold, so this pair is correct.
+= The Canary Current off north-west Africa is cold; the Sahara lies beside it.
+
+@ Koppen climate types
+Match the following: A. Am B. Aw C. Cs D. ET with 1. Mediterranean 2. Tundra 3. Tropical monsoon 4. Tropical wet and dry (savanna). Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ m stands for monsoon and w for a dry winter, as in the savanna.
+- A-3, B-4, C-2, D-1 ~ Cs is the summer-dry Mediterranean type; ET is tundra.
+- A-3, B-1, C-4, D-2 ~ Aw is savanna; Cs is Mediterranean.
+= In Koppen's scheme m means monsoon, w a dry winter, s a dry summer, and ET the polar tundra.
+
+@ Tropical cyclone names
+Which of the following pairs is not correctly matched?
+* Typhoon : Caribbean Sea
+- Hurricane : Atlantic Ocean ~ Atlantic tropical cyclones are called hurricanes, so this pair is correct.
+- Willy-willy : Western Australia ~ This is correct.
+- Cyclone : Indian Ocean ~ This is correct.
+= Typhoons occur in the western Pacific and South China Sea; Caribbean storms are hurricanes.
+
+@ Heating of the atmosphere
+The hot "loo" of north India in summer is an example of the transfer of heat by:
+* Advection
+- Conduction ~ Conduction heats only the air in direct contact with the ground.
+- Convection ~ Convection moves heat vertically, not horizontally.
+- Radiation ~ The loo carries heat horizontally by moving air.
+= Advection is the horizontal transfer of heat by wind; the loo is the standard textbook example.
+
+@ Atmospheric pressure
+The normal atmospheric pressure at sea level is about:
+* 1,013 millibars
+- 760 millibars ~ 760 is the reading in millimetres of mercury, not millibars.
+- 1,113 millibars ~ Too high for normal sea-level pressure.
+- 913 millibars ~ Too low; pressure near this value is found well above sea level or in deep cyclones.
+= Mean sea-level pressure is about 1,013 mb, equal to 760 mm of mercury.
+
+@ Winds around a cyclone
+In the northern hemisphere, winds around a low pressure centre (cyclone) blow:
+* Anticlockwise
+- Clockwise ~ That is the direction around a cyclone in the southern hemisphere.
+- Straight into the centre ~ The Coriolis force deflects them, so they spiral.
+- Straight out from the centre ~ Air flows into a low, not out of it.
+= Because of the Coriolis force, winds spiral anticlockwise into a northern-hemisphere cyclone and clockwise in the southern.
+
+@ Humidity
+The temperature at which air becomes saturated with water vapour is called the:
+* Dew point
+- Lapse rate ~ The rate of fall of temperature with height.
+- Relative humidity ~ The percentage of moisture held compared with the full capacity.
+- Freezing point ~ The temperature at which water turns to ice.
+= When air cools to its dew point it is saturated, and further cooling causes condensation.
+
+@ Ocean floor relief
+A seamount with a flat top is called a:
+* Guyot
+- Atoll ~ A ring-shaped coral reef round a lagoon.
+- Trench ~ A long, deep depression of the ocean floor.
+- Continental shelf ~ The shallow margin of a continent.
+= Guyots are flat-topped seamounts, thought to have been levelled by erosion before subsiding.
+
+@ Salinity
+Lines joining places of equal salinity on a map are called:
+* Isohalines
+- Isohyets ~ They join places of equal rainfall.
+- Isobars ~ They join places of equal pressure.
+- Isotherms ~ They join places of equal temperature.
+= Isohalines show the spread of salinity in the oceans.
+
+@ Tides
+The highest tides in the world are recorded at the:
+* Bay of Fundy in Canada
+- Gulf of Khambhat in India ~ Has a large tidal range, but less than the Bay of Fundy.
+- Mariana Trench in the Pacific ~ The deepest part of the ocean, not a tidal site.
+- Sargasso Sea in the Atlantic ~ A calm sea within the North Atlantic gyre.
+= The Bay of Fundy in Nova Scotia has tides of about 15 to 16 m.
+
+@ Ozone layer
+The international agreement to control substances that deplete the ozone layer is the:
+* Montreal Protocol of 1987
+- Kyoto Protocol of 1997 ~ It deals with greenhouse gas emissions.
+- Paris Agreement of 2015 ~ It deals with climate change targets.
+- Rio Declaration of 1992 ~ Rio produced the climate change convention, not the ozone treaty.
+= The Montreal Protocol (1987) phases out chlorofluorocarbons and other ozone-depleting substances.
+
+@ Cyclones of Andhra Pradesh
+Cyclone Hudhud of October 2014 made landfall near:
+* Visakhapatnam
+- Machilipatnam ~ Hudhud struck the north coast of Andhra Pradesh.
+- Nellore ~ Nellore is on the south coast; Hudhud crossed at Visakhapatnam.
+- Kakinada ~ Hudhud's landfall was at Visakhapatnam.
+= Hudhud crossed the coast at Visakhapatnam on 12 October 2014 and caused heavy damage there.
+
+@ Tsunami
+Which of the following can cause a tsunami?
+* An undersea earthquake
+- A strong onshore wind ~ Wind causes ordinary waves, not tsunamis.
+- A spring tide ~ Tides are caused by the Moon and the Sun, not by sea-floor movement.
+- A warm ocean current ~ Currents do not cause tsunamis.
+= Tsunamis are caused by sudden movement of the sea floor in earthquakes, as well as undersea eruptions or landslides.

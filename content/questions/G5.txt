@@ -117,3 +117,243 @@ The Satish Dhawan Space Centre is located at:
 - Chandipur ~ It is a missile test range in Odisha.
 - Mahendragiri ~ It has the propulsion complex in Tamil Nadu.
 = Sriharikota, on the AP coast, is ISRO's launch centre.
+
+@ Iron ore
+Consider the following statements: 1. Magnetite is the finest iron ore, with up to about 70 per cent iron. 2. Hematite is the iron ore used in the largest quantity by industry. 3. Limonite is richer in iron than magnetite. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong because limonite is a poorer ore than magnetite.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; hematite is the most used ore.
+= Magnetite has the highest iron content and hematite is the most important ore by use; limonite and siderite are poorer ores.
+
+@ Coal
+Consider the following statements: 1. Most of India's coal reserves are of Gondwana age. 2. Tertiary coal occurs mainly in the north-eastern states. 3. Jharia is the largest coalfield of India. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Jharia is the largest coalfield.
+- 2 and 3 only ~ Statement 1 is also correct; Gondwana coal forms the bulk of reserves.
+- 1 and 3 only ~ Statement 2 is also correct; Tertiary coal is found in Meghalaya, Assam, Arunachal Pradesh and Nagaland.
+= Gondwana coal of the Damodar, Son, Mahanadi and Godavari valleys dominates, Jharia being the largest field, while younger Tertiary coal lies in the North-East.
+
+@ Mineral belts
+Consider the following statements: 1. The South-Western Plateau belt has large deposits of bituminous coal. 2. The North-Eastern Plateau belt includes the Chotanagpur plateau. 3. The Aravalli belt is known for copper, lead and zinc. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong; the south-western belt has no coal except Neyveli lignite.
+- 1, 2 and 3 ~ Statement 1 is wrong because that belt lacks coal.
+- 3 only ~ Statement 2 is also correct; Chotanagpur is the core of the north-eastern belt.
+= The south-western belt has iron ore, manganese and limestone but no coal apart from lignite; Chotanagpur lies in the north-eastern belt and the Aravallis hold non-ferrous metals.
+
+@ HVJ gas pipeline
+Consider the following statements about the Hazira-Vijaipur-Jagdishpur (HVJ) pipeline: 1. It carries natural gas from Mumbai High and Bassein. 2. It passes through Maharashtra. 3. It mainly supplies fertiliser and power plants. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the pipeline does not pass through Maharashtra.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 3 only ~ Statement 1 is also correct; the gas comes from Mumbai High and Bassein.
+= The HVJ pipeline runs through Gujarat, Madhya Pradesh, Rajasthan and Uttar Pradesh, carrying western offshore gas to fertiliser and power plants.
+
+@ Minerals of Andhra Pradesh
+Consider the following statements about minerals of Andhra Pradesh: 1. Asbestos is mined at Pulivendula. 2. Kimberlite pipes with diamonds occur at Vajrakarur. 3. Black galaxy granite is quarried at Chimakurthy. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Chimakurthy in Prakasam is famous for black galaxy granite.
+- 2 and 3 only ~ Statement 1 is also correct; Pulivendula in Kadapa has asbestos.
+- 1 and 3 only ~ Statement 2 is also correct; Vajrakarur in Anantapur has kimberlite pipes.
+= Pulivendula (asbestos), Vajrakarur (diamond-bearing kimberlite) and Chimakurthy (black granite) are all Andhra Pradesh mineral sites.
+
+@ Bauxite in Andhra Pradesh
+Consider the following statements: 1. Andhra Pradesh has bauxite in the agency areas of the Eastern Ghats. 2. This bauxite is being mined on a large scale today. 3. Its mining has been opposed on tribal and environmental grounds. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the deposits are not being mined.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 and 2 only ~ Statement 2 is wrong and statement 3 is correct.
+= The khondalite bauxite of the Visakhapatnam and East Godavari agency areas remains unmined because of tribal and environmental objections.
+
+@ Cropping seasons
+Consider the following statements: 1. Rabi crops benefit from winter rain brought by western disturbances. 2. Groundnut is mainly a kharif crop. 3. Zaid crops are grown between the rabi and kharif seasons. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; zaid is the short summer season between them.
+- 2 and 3 only ~ Statement 1 is also correct; western disturbances help rabi crops.
+- 1 only ~ Statements 2 and 3 are also correct.
+= Winter rain from western disturbances helps wheat and other rabi crops, groundnut is a kharif oilseed, and zaid crops fill the summer gap.
+
+@ Plantation crops
+Consider the following statements: 1. Rubber needs rainfall of more than 200 cm. 2. Arabica coffee was first grown on the Baba Budan Hills. 3. Tea plantations in India were started first in the Nilgiris. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; tea plantations began in the Brahmaputra valley of Assam.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; rubber is an equatorial crop needing heavy rain.
+= Rubber needs over 200 cm of rain, coffee began on the Baba Budan Hills of Karnataka, and the British began tea plantations in Assam's Brahmaputra valley in the first half of the 19th century.
+
+@ Green Revolution
+Consider the following statements: 1. The High Yielding Varieties Programme began in 1966-67. 2. It spread first in Punjab, Haryana and western Uttar Pradesh. 3. It benefited rain-fed dry regions more than irrigated regions. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; it favoured irrigated regions and widened regional gaps.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; the north-western plains led.
+= The HYV programme of 1966-67 needed assured irrigation and fertiliser, so it helped the irrigated north-western plains most.
+
+@ Sugar industry
+Consider the following statements: 1. Sugar mills are tending to shift to the southern states. 2. Cane in the peninsula has higher sucrose content. 3. The crushing season in the south is shorter than in the north. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the crushing season in the south is longer.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; peninsular cane is richer in sucrose.
+= Southern cane has more sucrose, the frost-free climate gives a longer crushing season, and cooperatives are strong, so the industry is shifting south.
+
+@ Industrial regions
+Consider the following statements about the Visakhapatnam-Guntur industrial region: 1. It is based on the ports of Visakhapatnam and Machilipatnam. 2. It extends to Kurnool and Prakasam districts. 3. Shipbuilding and petroleum refining are among its industries. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 3 only ~ Statement 2 is also correct; the region reaches Kurnool and Prakasam.
+- 1 and 2 only ~ Statement 3 is also correct; Visakhapatnam has a shipyard and a refinery.
+- 2 and 3 only ~ Statement 1 is also correct; the two ports are its base.
+= NCERT describes this region as stretching from Visakhapatnam to Kurnool and Prakasam, based on two ports, delta agriculture and Godavari coal, with shipbuilding, refining, steel and fertilisers.
+
+@ Industries of Visakhapatnam
+Consider the following statements: 1. Hindustan Shipyard began as the Scindia shipyard in 1941. 2. Jawaharlal Nehru Pharma City is at Parawada. 3. The Dredging Corporation of India has its headquarters at Kolkata. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Dredging Corporation is headquartered at Visakhapatnam.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; the pharma city is at Parawada.
+= The shipyard was founded by the Scindia company in 1941, the pharma city is at Parawada, and the Dredging Corporation of India is based in Visakhapatnam.
+
+@ Irrigation in Andhra Pradesh
+Consider the following statements: 1. The Kurnool-Cuddapah Canal links the Tungabhadra with the Penna. 2. Pulichintala is named K. L. Rao Sagar. 3. The Pattiseema scheme lifts Krishna water into the Godavari. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Pattiseema lifts Godavari water towards the Krishna.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Pulichintala is K. L. Rao Sagar.
+= The KC Canal joins the Tungabhadra and Penna, Pulichintala is K. L. Rao Sagar, and Pattiseema carries Godavari water through the Polavaram right canal to the Krishna.
+
+@ Ports
+Consider the following statements: 1. Kandla was developed after Karachi went to Pakistan at Partition. 2. Jawaharlal Nehru Port was built to relieve congestion at Mumbai. 3. Kolkata is a riverine port on the Hugli. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Kolkata lies on the Hugli.
+- 2 and 3 only ~ Statement 1 is also correct; Kandla replaced Karachi for north-western India.
+- 1 and 3 only ~ Statement 2 is also correct; Nhava Sheva was built to decongest Mumbai.
+= Kandla (now Deendayal) was built after Partition, Nhava Sheva relieves Mumbai, and Kolkata is an inland riverine port, with Haldia built downstream.
+
+@ Communication
+Consider the following statements: 1. The PIN code system was introduced in 1972. 2. Radio broadcasting in India began in 1923. 3. Doordarshan was separated from All India Radio in 1959. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; television began in 1959 but Doordarshan was separated in 1976.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; radio broadcasting began in 1923.
+= PIN codes came in 1972 and radio in 1923; television started in Delhi in 1959 and Doordarshan became separate from radio in 1976.
+
+@ AP minerals match
+Match the following: A. Garividi B. Gudur C. Jammalamadugu D. Pulivendula with 1. Mica 2. Asbestos 3. Manganese 4. Limestone. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ Garividi has manganese and Gudur has mica, not the other way round.
+- A-3, B-1, C-2, D-4 ~ Jammalamadugu has limestone and Pulivendula asbestos.
+- A-4, B-1, C-3, D-2 ~ Garividi is a manganese centre, not limestone.
+= Garividi (Vizianagaram) gives manganese, Gudur (Nellore) mica, Jammalamadugu (Kadapa) limestone and Pulivendula asbestos.
+
+@ Shifting cultivation
+Match the following: A. Jhum B. Podu C. Bewar D. Kumari with 1. Andhra Pradesh 2. Western Ghats 3. North-eastern states 4. Madhya Pradesh. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ Jhum is North-Eastern and podu is the Andhra name.
+- A-3, B-1, C-2, D-4 ~ Bewar is in Madhya Pradesh and kumari in the Western Ghats.
+- A-3, B-4, C-1, D-2 ~ Podu belongs to Andhra Pradesh, not Madhya Pradesh.
+= Shifting cultivation is jhum in the North-East, podu in Andhra Pradesh, bewar or dahiya in Madhya Pradesh and kumari in the Western Ghats.
+
+@ Railway zones
+Match the following: A. East Coast B. South Western C. North Western D. West Central with 1. Jaipur 2. Jabalpur 3. Bhubaneswar 4. Hubballi. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ East Coast is at Bhubaneswar and South Western at Hubballi.
+- A-3, B-4, C-2, D-1 ~ North Western is at Jaipur and West Central at Jabalpur.
+- A-3, B-1, C-4, D-2 ~ South Western is at Hubballi, not Jaipur.
+= East Coast Railway is headquartered at Bhubaneswar, South Western at Hubballi, North Western at Jaipur and West Central at Jabalpur.
+
+@ Steel plants
+Which of the following pairs of steel plant and state is NOT correctly matched?
+* Bokaro - Chhattisgarh
+- Bhilai - Chhattisgarh ~ This pair is correct; Bhilai is in Durg district, Chhattisgarh.
+- Durgapur - West Bengal ~ This pair is correct; Durgapur is in West Bengal.
+- Rourkela - Odisha ~ This pair is correct; Rourkela is in Sundargarh, Odisha.
+= Bokaro is in Jharkhand, built with Soviet help; Bhilai is the Chhattisgarh plant.
+
+@ AP beaches
+Match the following: A. Uppada B. Vodarevu C. Mypadu D. Kalingapatnam with 1. Chirala 2. Nellore 3. Kakinada 4. Srikakulam. Which is the correct match?
+* A-3, B-1, C-2, D-4
+- A-1, B-3, C-2, D-4 ~ Uppada is near Kakinada and Vodarevu near Chirala.
+- A-3, B-1, C-4, D-2 ~ Mypadu is near Nellore and Kalingapatnam near Srikakulam.
+- A-3, B-2, C-1, D-4 ~ Vodarevu is near Chirala, not Nellore.
+= Uppada lies near Kakinada, Vodarevu near Chirala, Mypadu near Nellore and Kalingapatnam near Srikakulam.
+
+@ National waterways
+Which of the following pairs of National Waterway and route is NOT correctly matched?
+* NW 3 - Sadiya to Dhubri
+- NW 1 - Prayagraj to Haldia ~ This pair is correct; NW 1 is on the Ganga.
+- NW 2 - Brahmaputra ~ This pair is correct; NW 2 runs from Sadiya to Dhubri on the Brahmaputra.
+- NW 4 - Kakinada-Puducherry canals with the Godavari and Krishna ~ This pair is correct.
+= Sadiya to Dhubri on the Brahmaputra is NW 2; NW 3 is the West Coast Canal in Kerala.
+
+@ Iron ore mines
+Bailadila iron ore, exported to Japan through Visakhapatnam port, is located in:
+* Bastar, Chhattisgarh
+- Ballari, Karnataka ~ Ballari is in the Karnataka iron ore belt, not Bailadila.
+- Kendujhar, Odisha ~ Kendujhar has the Badampahar and Kiruburu mines.
+- Singhbhum, Jharkhand ~ Singhbhum has Gua and Noamundi.
+= The Bailadila range of Bastar has very high grade hematite exported through Visakhapatnam.
+
+@ Chromite
+Almost all of India's chromite comes from the:
+* Sukinda valley, Odisha
+- Khetri, Rajasthan ~ Khetri is known for copper.
+- Zawar, Rajasthan ~ Zawar is known for lead and zinc.
+- Balaghat, Madhya Pradesh ~ Balaghat is known for manganese and copper.
+= The Sukinda valley of Jajpur, Odisha, holds almost all of India's chromite.
+
+@ Energy firsts
+India's first nuclear power station was commissioned in 1969 at:
+* Tarapur, Maharashtra
+- Rawatbhata, Rajasthan ~ Rawatbhata came later, with Canadian design reactors.
+- Kalpakkam, Tamil Nadu ~ Kalpakkam started in the 1980s.
+- Narora, Uttar Pradesh ~ Narora started in 1991.
+= The Tarapur Atomic Power Station began operating in 1969.
+
+@ Geothermal energy
+Manikaran, a site for geothermal energy, is in the:
+* Parvati valley, Himachal Pradesh
+- Puga valley, Ladakh ~ Puga is the other geothermal site, in Ladakh.
+- Gulf of Khambhat, Gujarat ~ Khambhat has tidal energy potential.
+- Muppandal, Tamil Nadu ~ Muppandal is a wind farm.
+= Manikaran in the Parvati valley of Himachal Pradesh has hot springs used for geothermal energy.
+
+@ Agriculture of Andhra Pradesh
+In which crop does Andhra Pradesh lead the country, with its main area around Eluru?
+* Oil palm
+- Rubber ~ Kerala leads in rubber.
+- Tea ~ Assam leads in tea.
+- Jute ~ West Bengal leads in jute.
+= Andhra Pradesh has the largest oil palm area and output; the Indian Institute of Oil Palm Research is at Pedavegi near Eluru.
+
+@ Livestock of Andhra Pradesh
+The dwarf Punganur breed of cattle belongs to which district region of Andhra Pradesh?
+* Chittoor
+- Prakasam ~ Prakasam is home to the Ongole breed.
+- Srikakulam ~ Srikakulam is not the home of any famous dwarf breed.
+- Kurnool ~ Kurnool is not the home tract of Punganur cattle.
+= Punganur cattle, among the smallest in the world, come from Punganur in Chittoor district.
+
+@ Industrial corridors
+India's first coastal economic corridor, supported by the Asian Development Bank, is the:
+* Visakhapatnam-Chennai Industrial Corridor
+- Delhi-Mumbai Industrial Corridor ~ It is an inland corridor supported by Japan.
+- Chennai-Bengaluru Industrial Corridor ~ It is an inland corridor.
+- Amritsar-Kolkata Industrial Corridor ~ It runs along the Eastern Dedicated Freight Corridor, not the coast.
+= The VCIC is the first phase of the East Coast Economic Corridor, supported by the ADB.
+
+@ Cement industry
+India's first cement plant was set up in 1904 at:
+* Chennai
+- Katni ~ Katni is a later cement centre in Madhya Pradesh.
+- Porbandar ~ Porbandar got a cement plant about a decade later.
+- Tadipatri ~ Tadipatri is a modern cement centre in Andhra Pradesh.
+= The first cement plant came up at Madras (Chennai) in 1904.
+
+@ Tourism
+The Belum caves of Andhra Pradesh are in which district?
+* Nandyal
+- Alluri Sitharama Raju ~ That district has the Borra caves of the Ananthagiri hills.
+- Anantapur ~ Anantapur has Lepakshi, not the Belum caves.
+- Prakasam ~ Prakasam has no major cave system of this kind.
+= The Belum caves, one of the longest cave systems on the plains of India, are near Kolimigundla in Nandyal district, which was carved out of Kurnool.

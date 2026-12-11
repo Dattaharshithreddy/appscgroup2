@@ -1,0 +1,359 @@
+@ Divisibility by 11
+For which digit k is the number 4k712 exactly divisible by 11?
+* 1
+- 2 ~ With k = 2 the alternate-digit difference is 10, not 0 or 11.
+- 4 ~ With k = 4 the difference is 8, so 44712 is not divisible by 11.
+- 7 ~ With k = 7 the difference is 5, so 47712 is not divisible by 11.
+= Alternate sums: (4 + 7 + 2) - (k + 1) = 12 - k. This must be 0 or 11; k = 1 gives 11. Check: 41712 = 11 x 3792.
+
+@ Unit digit
+What is the unit digit of 3^47 + 7^32?
+* 8
+- 0 ~ This adds unit digits 3 and 7, ignoring the powers.
+- 4 ~ This takes 3^47 as ending in 3; it ends in 7.
+- 6 ~ This takes 7^32 as ending in 9; it ends in 1.
+= Cycles of 4: 47 leaves remainder 3, so 3^47 ends in 7; 32 leaves remainder 0, so 7^32 ends in 1. 7 + 1 = 8.
+
+@ HCF and LCM
+The HCF of two numbers is 12 and their LCM is 360. If one number is 72, what is the other?
+* 60
+- 30 ~ This divides the LCM by 12 instead of using HCF x LCM = product.
+- 5 ~ This is 360 / 72, forgetting to multiply by the HCF.
+- 120 ~ 72 and 120 have HCF 24, not 12.
+= Other number = HCF x LCM / given number = 12 x 360 / 72 = 60.
+
+@ HCF, same remainder
+What is the greatest number that divides 97, 152 and 207 leaving the same remainder in each case?
+* 55
+- 11 ~ 11 works but is not the greatest such number.
+- 5 ~ 5 works but is not the greatest such number.
+- 42 ~ 42 is the common remainder, not the divisor.
+= Take the differences: 152 - 97 = 55, 207 - 152 = 55, 207 - 97 = 110. Their HCF is 55, and each number leaves remainder 42.
+
+@ LCM with remainder
+What is the least number which when divided by 8, 12 and 15 leaves a remainder of 3 in each case?
+* 123
+- 120 ~ 120 is the LCM itself and leaves remainder 0.
+- 117 ~ This subtracts 3 from the LCM instead of adding it.
+- 243 ~ 243 also leaves remainder 3 but is not the least.
+= LCM of 8, 12 and 15 is 120. Required number = 120 + 3 = 123.
+
+@ Number of factors
+How many factors (divisors) does 540 have, including 1 and 540?
+* 24
+- 18 ~ This multiplies the powers plus one wrongly as 3 x 3 x 2.
+- 12 ~ This uses 2 x 3 x 2 without adding 1 to each power.
+- 6 ~ This multiplies the powers 2 x 3 x 1 only.
+= 540 = 2^2 x 3^3 x 5. Number of factors = (2+1)(3+1)(1+1) = 24.
+
+@ Trailing zeros
+How many zeros are there at the end of 75! (factorial 75)?
+* 18
+- 15 ~ This counts only 75/5 and misses the extra fives in 25, 50 and 75.
+- 17 ~ This adds only two of the three multiples of 25.
+- 7 ~ This counts tens only.
+= Zeros = 75/5 + 75/25 = 15 + 3 = 18.
+
+@ Remainder
+What is the remainder when 2^100 is divided by 7?
+* 2
+- 1 ~ 2^99 leaves remainder 1; 2^100 has one more factor of 2.
+- 4 ~ 4 is the remainder of 2^2 or 2^101, not of 2^100.
+- 0 ~ A power of 2 is never divisible by 7.
+= 2^3 = 8 leaves remainder 1 on division by 7. 2^100 = (2^3)^33 x 2, so the remainder is 1 x 2 = 2.
+
+@ Order of magnitude
+A State announces an outlay of Rs 4.5 lakh crore. How much is this in billions of rupees?
+* 4,500 billion
+- 450 billion ~ This takes 1 billion as 1,000 crore; it is 100 crore.
+- 45 billion ~ This takes 1 lakh crore as 10 billion; it is 1,000 billion.
+- 45,000 billion ~ This takes 1 billion as 10 crore; it is 100 crore.
+= 1 lakh crore = 10^12 = 1 trillion = 1,000 billion. So 4.5 lakh crore = 4,500 billion.
+
+@ Order of magnitude
+A country has a national income of Rs 280 lakh crore and a population of 140 crore. What is the income per person?
+* Rs 2 lakh
+- Rs 20,000 ~ This loses one power of ten in the division.
+- Rs 20 lakh ~ This gains one power of ten in the division.
+- Rs 2,000 ~ This treats 1 lakh crore as 10^10.
+= 280 lakh crore = 2.8 x 10^14 and 140 crore = 1.4 x 10^9. Dividing gives 2 x 10^5 = Rs 2 lakh.
+
+@ Ordering fractions
+Which of the following is the correct ascending order of the fractions 3/5, 5/8, 7/11 and 2/3?
+* 3/5, 5/8, 7/11, 2/3
+- 3/5, 7/11, 5/8, 2/3 ~ 5/8 = 0.625 is smaller than 7/11 = 0.636.
+- 5/8, 3/5, 7/11, 2/3 ~ 3/5 = 0.6 is smaller than 5/8 = 0.625.
+- 2/3, 7/11, 5/8, 3/5 ~ This is the descending order.
+= As decimals: 3/5 = 0.600, 5/8 = 0.625, 7/11 = 0.636, 2/3 = 0.667.
+
+@ Comparing powers
+Which of the following numbers is the largest: 2^30, 3^20, 5^12 or 6^10?
+* 3^20
+- 2^30 ~ 2^30 = 8^10, which is less than 9^10.
+- 5^12 ~ 5^12 is about 2.4 x 10^8, less than 3^20 which is about 3.5 x 10^9.
+- 6^10 ~ 6^10 is less than 8^10 and 9^10.
+= Write as tenth powers: 2^30 = 8^10, 3^20 = 9^10, 6^10 = 6^10, and 5^12 is about 6.9^10. The largest base is 9, so 3^20 is the largest.
+
+@ Powers of ten
+What is the value of (6 x 10^8) divided by (3 x 10^-4)?
+* 2 lakh crore
+- 2 crore ~ This subtracts 4 from 8 and then drops further powers.
+- 20,000 ~ This subtracts the power 4 instead of adding it: 10^(8-4).
+- 200 crore ~ This gives 2 x 10^9, losing three powers of ten.
+= 6/3 = 2 and 10^8 / 10^-4 = 10^12. So the value is 2 x 10^12 = 2 trillion = 2 lakh crore.
+
+@ Average of consecutive numbers
+The average of five consecutive odd numbers is 27. What is the largest of them?
+* 31
+- 29 ~ 29 is the fourth number, not the largest.
+- 33 ~ That would need the middle number to be 29.
+- 35 ~ The numbers differ by 2, not by 4.
+= The average of consecutive odd numbers is the middle one. The numbers are 23, 25, 27, 29, 31.
+
+@ Average after a new score
+A batsman has an average of 42 runs in 9 innings. After the 10th innings his average becomes 45. How many runs did he score in the 10th innings?
+* 72
+- 45 ~ 45 is the new average, not the score.
+- 48 ~ This adds twice the rise of 3 to 42.
+- 69 ~ This uses 9 x 3 instead of 10 x 3 for the rise.
+= Total after 10 innings = 450; total after 9 innings = 378. Score = 450 - 378 = 72.
+
+@ Average with one more
+The average weight of 25 students is 40 kg. When the teacher is included, the average becomes 41 kg. What is the weight of the teacher?
+* 66 kg
+- 65 kg ~ This adds 25 to 40, forgetting the teacher also counts.
+- 41 kg ~ 41 kg is the new average, not the teacher's weight.
+- 81 kg ~ This adds the two averages.
+= New total = 26 x 41 = 1,066; old total = 25 x 40 = 1,000. Teacher = 66 kg.
+
+@ Overlapping averages
+The average of 11 numbers is 30. The average of the first six is 28 and of the last six is 33. What is the sixth number?
+* 36
+- 30 ~ 30 is the overall average.
+- 28 ~ 28 is the average of the first six.
+- 33 ~ 33 is the average of the last six.
+= First six sum to 168 and last six to 198, total 366. All eleven sum to 330. The sixth number is counted twice: 366 - 330 = 36.
+
+@ Compound ratio and sharing
+A:B = 3:4 and B:C = 6:7. If Rs 10,500 is divided among A, B and C in this ratio, what is the share of C?
+* Rs 4,200
+- Rs 3,600 ~ Rs 3,600 is the share of B.
+- Rs 2,700 ~ Rs 2,700 is the share of A.
+- Rs 5,250 ~ This takes the ratio as 3:4:7.
+= Make B equal to 12: A:B:C = 9:12:14, total 35 parts of Rs 300 each. C gets 14 x 300 = Rs 4,200.
+
+@ Ratio of ages
+The present ages of two brothers are in the ratio 5:7. Six years ago the ratio was 2:3. What is the sum of their present ages?
+* 72 years
+- 60 years ~ 60 is the sum of their ages six years ago.
+- 84 years ~ This takes the multiplier as 7 instead of 6.
+- 48 years ~ This takes the multiplier as 4 instead of 6.
+= (5x - 6)/(7x - 6) = 2/3 gives 15x - 18 = 14x - 12, so x = 6. Ages are 30 and 42, sum 72.
+
+@ Partnership
+A starts a business with Rs 30,000. After 4 months B joins with Rs 60,000. If the profit at the end of the year is Rs 28,000, what is the share of B?
+* Rs 16,000
+- Rs 12,000 ~ Rs 12,000 is the share of A.
+- Rs 18,667 ~ This shares in the ratio of capital 1:2, ignoring time.
+- Rs 14,000 ~ This shares equally, ignoring capital and time.
+= A: 30,000 x 12 = 3,60,000. B: 60,000 x 8 = 4,80,000. Ratio 3:4. B gets 4/7 of 28,000 = Rs 16,000.
+
+@ Alligation
+In what ratio must rice at Rs 40 per kg be mixed with rice at Rs 55 per kg so that the mixture costs Rs 46 per kg?
+* 3:2
+- 2:3 ~ This reverses the ratio; more of the cheaper rice is needed.
+- 8:11 ~ This is just the ratio of the two prices.
+- 1:1 ~ Equal quantities would cost Rs 47.50 per kg.
+= Cheaper : dearer = (55 - 46) : (46 - 40) = 9:6 = 3:2. Check: (3 x 40 + 2 x 55)/5 = 46.
+
+@ Chain of percentages
+Ravi earns Rs 80,000 a month. Household expenses (H) are 65% of the salary, medical expenses (M) are 15% of H, and donations (D) are 10% of M. The rest is saved. What are his monthly savings?
+* Rs 19,420
+- Rs 8,000 ~ This takes M and D as 15% and 10% of the salary.
+- Rs 20,200 ~ This leaves out the donations.
+- Rs 28,000 ~ This subtracts only the household expenses.
+= H = 52,000; M = 15% of 52,000 = 7,800; D = 10% of 7,800 = 780. Savings = 80,000 - 60,580 = Rs 19,420.
+
+@ Successive percentage change
+A town has 2,00,000 people. The population rises by 10% in the first year, falls by 5% in the second and rises by 20% in the third. What is the population after three years?
+* 2,50,800
+- 2,50,000 ~ This adds the changes: +10 - 5 + 20 = 25%.
+- 2,64,000 ~ This leaves out the 5% fall.
+- 2,09,000 ~ This leaves out the 20% rise.
+= 2,00,000 x 1.10 = 2,20,000; x 0.95 = 2,09,000; x 1.20 = 2,50,800.
+
+@ Percentage comparison
+The income of A is 20% less than the income of B. By what percent is the income of B more than that of A?
+* 25%
+- 20% ~ The base changes from B to A, so the percentage changes.
+- 16.67% ~ This is the answer when A is 20% more than B.
+- 80% ~ 80% is A as a percentage of B.
+= Let B = 100, then A = 80. B is more than A by 20/80 x 100 = 25%.
+
+@ Pass marks
+A candidate needs 40% of the maximum marks to pass. He gets 210 marks and fails by 30 marks. What are the maximum marks?
+* 600
+- 525 ~ This takes 210 as 40% of the maximum.
+- 450 ~ This takes 180 as 40% of the maximum.
+- 750 ~ This takes 300 as the pass mark.
+= Pass mark = 210 + 30 = 240 = 40% of maximum. Maximum = 240 / 0.40 = 600.
+
+@ Price and quantity
+When the price of sugar falls by 20%, a family can buy 5 kg more for Rs 800. What was the original price per kg?
+* Rs 40
+- Rs 32 ~ Rs 32 is the reduced price, not the original.
+- Rs 50 ~ At Rs 50 the extra quantity would be 4 kg.
+- Rs 160 ~ This divides Rs 800 by 5 kg.
+= The saving is 20% of 800 = Rs 160, which buys 5 kg at the new price, so new price = Rs 32 and original price = 32/0.8 = Rs 40.
+
+@ Election arithmetic
+A constituency has 8,000 voters and 75% of them vote. 2% of the votes cast are invalid. In a two-candidate contest the winner gets 60% of the valid votes. By how many votes does he win?
+* 1,176
+- 1,200 ~ This forgets to remove the invalid votes.
+- 1,568 ~ This takes all 8,000 voters as having voted.
+- 3,528 ~ 3,528 is the number of votes the winner received.
+= Votes cast = 6,000; valid = 98% = 5,880. Margin = 60% - 40% = 20% of 5,880 = 1,176.
+
+@ Mark-up with unsold stock
+A shopkeeper buys 30 pens and 20 notebooks. A notebook costs Rs 50 and a pen costs 40% of that. He marks up each pen by 25% and each notebook by Rs 10. He sells 80% of the pens and 15 notebooks, and gets nothing for the unsold items. What is his overall result?
+* Loss of Rs 100
+- Profit of Rs 270 ~ This counts only the cost of the items sold.
+- Profit of Rs 350 ~ This assumes every item was sold.
+- Loss of Rs 220 ~ This sells the pens at cost, ignoring their mark-up of Rs 5 each.
+= Pen cost = Rs 20, selling price Rs 25; notebook selling price Rs 60. Total cost = 600 + 1,000 = 1,600. Receipts = 24 x 25 + 15 x 60 = 1,500. Loss = Rs 100.
+
+@ Same selling price
+A dealer sells two phones at Rs 9,900 each. On one he gains 10% and on the other he loses 10%. What is his overall result?
+* Loss of Rs 200
+- No profit, no loss ~ Equal percentages on different cost prices do not cancel.
+- Loss of Rs 198 ~ This takes 1% of the selling price instead of working from the cost prices.
+- Profit of Rs 200 ~ The result is always a loss in this situation.
+= Cost prices: 9,900/1.1 = 9,000 and 9,900/0.9 = 11,000, total 20,000. Selling price 19,800. Loss = Rs 200 (1%).
+
+@ Simple interest, two amounts
+A sum at simple interest amounts to Rs 5,600 in 2 years and to Rs 6,500 in 5 years. What is the rate of interest per annum?
+* 6%
+- 5% ~ At 5% on Rs 5,000 the yearly interest would be Rs 250, not Rs 300.
+- 5.36% ~ This divides the yearly interest by Rs 5,600 instead of the principal.
+- 9% ~ This treats the Rs 900 as one year's interest on a larger sum.
+= Interest for 3 years = 6,500 - 5,600 = 900, so Rs 300 a year. Principal = 5,600 - 600 = 5,000. Rate = 300/5,000 = 6%.
+
+@ Quarterly compounding
+What is the compound interest on Rs 16,000 at 20% per annum for 9 months, compounded quarterly?
+* Rs 2,522
+- Rs 2,400 ~ This is the simple interest for 9 months.
+- Rs 3,200 ~ This is a full year of simple interest at 20%.
+- Rs 11,648 ~ This applies 20% for three periods instead of 5%.
+= Rate per quarter = 5%, 3 quarters. Amount = 16,000 x 1.05^3 = 18,522. CI = Rs 2,522.
+
+@ Compounding every 4 months
+Rs 27,000 is lent at 10% per annum for 1 year, with interest compounded every 4 months. What is the compound interest?
+* Rs 2,791
+- Rs 2,700 ~ This is the interest with yearly compounding.
+- Rs 2,768 ~ This is close to half-yearly compounding (Rs 2,767.50), not four-monthly.
+- Rs 8,937 ~ This applies 10% in each of the three periods.
+= Rate per 4 months = 10/3 % = 1/30; periods = 3. Amount = 27,000 x (31/30)^3 = 29,791. CI = Rs 2,791.
+
+@ CI minus SI, three years
+The difference between compound interest and simple interest on a sum for 3 years at 10% per annum is Rs 310. What is the sum?
+* Rs 10,000
+- Rs 31,000 ~ This uses the 2-year formula P(R/100)^2.
+- Rs 3,100 ~ This divides 310 by 10%.
+- Rs 1,033 ~ This divides 310 by 0.3, as if the difference were three times the 2-year figure.
+= Difference for 3 years = P x (0.1)^2 x (3 + 0.1) = 0.031 P. So P = 310/0.031 = Rs 10,000.
+
+@ Two rates of interest
+Rs 12,000 is lent in two parts, one at 8% and the other at 10% simple interest. If the total interest for one year is Rs 1,080, how much was lent at 8%?
+* Rs 6,000
+- Rs 4,800 ~ That split would earn Rs 1,104 in a year.
+- Rs 8,000 ~ That split would earn Rs 1,040 in a year.
+- Rs 7,200 ~ That split would earn Rs 1,056 in a year.
+= If all were at 10% the interest would be 1,200. The shortfall of 120 is 2% of the 8% part, so that part = 120/0.02 = Rs 6,000.
+
+@ Work in pairs
+A and B together finish a work in 12 days, B and C in 15 days, and C and A in 20 days. In how many days can A alone finish it?
+* 30 days
+- 10 days ~ 10 days is the time for all three together.
+- 20 days ~ 20 days is the time B alone would take.
+- 60 days ~ 60 days is the time C alone would take.
+= Adding the three rates: 2(A + B + C) = 1/12 + 1/15 + 1/20 = 1/5, so together 1/10. A = 1/10 - 1/15 = 1/30, so 30 days.
+
+@ Efficiency
+A is twice as efficient as B. Working together they finish a job in 14 days. In how many days can A alone finish it?
+* 21 days
+- 42 days ~ 42 days is the time B alone would take.
+- 28 days ~ This doubles the joint time.
+- 7 days ~ This halves the joint time.
+= Rates are 2 units and 1 unit, 3 units a day together. Work = 14 x 3 = 42 units. A alone takes 42/2 = 21 days.
+
+@ Men and women
+10 men or 15 women can finish a work in 24 days. In how many days can 8 men and 6 women finish it?
+* 20 days
+- 24 days ~ That is the time for 10 men, or for 6 men with 6 women.
+- 18 days ~ This takes 8 men and 6 women as equal to 20 women.
+- 30 days ~ This takes the group as equal to only 12 women.
+= 10 men = 15 women, so 1 man = 1.5 women. 8 men + 6 women = 18 women. 15 women take 24 days, so 18 women take 15 x 24/18 = 20 days.
+
+@ Pipes and cisterns
+Pipe A fills a tank in 12 hours and pipe B in 15 hours. Both are opened together and after 4 hours A is closed. How many more hours will B take to fill the tank?
+* 6 hours
+- 10 hours ~ 10 hours is the total time B runs, not the extra time.
+- 4 hours ~ This assumes B fills at the same rate as A.
+- 2.67 hours ~ This keeps both pipes open for the remaining work.
+= Tank = 60 units; A fills 5 and B fills 4 an hour. In 4 hours they fill 36. The remaining 24 units take B 6 hours.
+
+@ Sharing wages
+A, B and C can do a piece of work in 6, 8 and 12 days. They do it together and earn Rs 1,350. What is the share of C?
+* Rs 300
+- Rs 450 ~ Rs 450 is the share of B.
+- Rs 600 ~ Rs 600 is the share of A, the fastest worker.
+- Rs 623 ~ This shares in the ratio of days 6:8:12, giving the slowest worker the most.
+= Rates are 1/6 : 1/8 : 1/12 = 4:3:2. C gets 2/9 of 1,350 = Rs 300.
+
+@ Meeting with a head start
+Towns X and Y are 620 km apart. A leaves X at 40 km/h towards Y. Three hours later B leaves Y at 60 km/h towards X. How far from Y do they meet?
+* 300 km
+- 320 km ~ 320 km is the distance from X, not from Y.
+- 372 km ~ This ignores the head start and splits 620 km in the ratio 2:3.
+- 248 km ~ This is 620 km split 2:3 measured from X, ignoring the head start.
+= A covers 120 km in 3 hours. The remaining 500 km closes at 100 km/h in 5 hours. B travels 5 x 60 = 300 km from Y.
+
+@ Trains in opposite directions
+Two trains 180 m and 220 m long run on parallel tracks in opposite directions at 50 km/h and 40 km/h. In how many seconds do they cross each other?
+* 16 seconds
+- 144 seconds ~ This uses the difference of speeds, as for the same direction.
+- 4.4 seconds ~ This forgets to convert km/h into m/s.
+- 8.8 seconds ~ This uses only the length of the longer train.
+= Relative speed = 90 km/h = 25 m/s. Distance = 180 + 220 = 400 m. Time = 400/25 = 16 seconds.
+
+@ Overtaking train
+A train 200 m long running at 72 km/h overtakes another train 250 m long running at 54 km/h in the same direction. How long does it take to pass it completely?
+* 90 seconds
+- 40 seconds ~ This uses only the length of the faster train.
+- 25 seconds ~ This divides 450 m by 18 as if km/h were m/s.
+- 12.9 seconds ~ This adds the speeds, as for opposite directions.
+= Relative speed = 18 km/h = 5 m/s. Distance = 200 + 250 = 450 m. Time = 450/5 = 90 seconds.
+
+@ Boats and streams
+A boat has a speed of 15 km/h in still water and the stream flows at 3 km/h. How long does it take to go 36 km downstream and come back?
+* 5 hours
+- 4.8 hours ~ This divides 72 km by 15 km/h, ignoring the stream.
+- 4 hours ~ This uses the downstream speed both ways.
+- 6 hours ~ This uses the upstream speed both ways.
+= Downstream at 18 km/h takes 2 hours; upstream at 12 km/h takes 3 hours. Total 5 hours.
+
+@ Two halves of a journey
+A man completes a journey in 10 hours. He covers the first half of the distance at 21 km/h and the second half at 24 km/h. What is the length of the journey?
+* 224 km
+- 225 km ~ This uses the simple average speed of 22.5 km/h.
+- 210 km ~ This uses 21 km/h throughout.
+- 240 km ~ This uses 24 km/h throughout.
+= Average speed = 2 x 21 x 24/(21 + 24) = 22.4 km/h. Distance = 22.4 x 10 = 224 km.
+
+@ Speed and time
+Walking at three-fourths of his usual speed, a man reaches his office 20 minutes late. What is his usual time for the journey?
+* 60 minutes
+- 80 minutes ~ 80 minutes is the time at the reduced speed.
+- 15 minutes ~ This takes three-fourths of 20 minutes.
+- 40 minutes ~ This simply doubles the 20-minute delay.
+= At 3/4 of the speed the time is 4/3 of the usual. The extra 1/3 of the usual time is 20 minutes, so the usual time is 60 minutes.

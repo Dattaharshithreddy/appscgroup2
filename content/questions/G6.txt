@@ -117,3 +117,243 @@ How many languages are listed in the Eighth Schedule of the Constitution?
 - 18 ~ That was the number after the 71st Amendment.
 - 24 ~ No amendment has taken it to 24.
 = The 92nd Amendment (2003) raised the number to 22.
+
+@ Census history
+Consider the following statements: 1. Census 2011 was the 15th census of India. 2. It was the 7th census after independence. 3. It was conducted under the Census Act, 1948. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; the census is taken under the Census Act, 1948.
+- 2 and 3 only ~ Statement 1 is also correct; 2011 was the 15th census.
+- 1 and 3 only ~ Statement 2 is also correct; it was the 7th after 1947.
+= Census 2011 was the 15th census overall and the 7th since independence, conducted by the Registrar General under the Census Act, 1948.
+
+@ Phases of population growth
+Consider the following statements: 1. The decade 1911-1921 recorded negative population growth. 2. The highest decadal growth rate was recorded in 1971-1981. 3. The period 1951-1981 is called the period of population explosion. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the highest growth was in 1961-1971.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 only ~ Statement 3 is also correct; 1951-1981 was the explosive phase.
+= Growth was negative in 1911-21 after the influenza epidemic, peaked at about 24.8 per cent in 1961-71, and 1951-81 is the population explosion phase.
+
+@ Census 2011 rankings
+Consider the following statements regarding Census 2011: 1. Meghalaya recorded the highest decadal growth among states. 2. Nagaland recorded negative decadal growth. 3. Dadra and Nagar Haveli recorded the highest decadal growth among union territories. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Dadra and Nagar Haveli grew by about 55.9 per cent.
+- 2 and 3 only ~ Statement 1 is also correct; Meghalaya's growth was about 27.9 per cent.
+- 1 only ~ Statements 2 and 3 are also correct.
+= Meghalaya grew fastest among states, Nagaland shrank slightly (about minus 0.6 per cent), and Dadra and Nagar Haveli grew fastest among union territories.
+
+@ Sex ratio
+Consider the following statements about Census 2011: 1. Haryana had the lowest sex ratio among states. 2. Daman and Diu had the lowest sex ratio among all states and union territories. 3. Puducherry had a sex ratio above 1,000. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Puducherry's ratio was 1,037.
+- 1 and 3 only ~ Statement 2 is also correct; Daman and Diu had 618.
+- 2 and 3 only ~ Statement 1 is also correct; Haryana had 879.
+= Haryana (879) was lowest among states, Daman and Diu (618) lowest overall, and Puducherry (1,037) second only to Kerala.
+
+@ Literacy
+Consider the following statements about Census 2011: 1. The literacy rate is calculated for people aged seven years and above. 2. Female literacy was about 64.6 per cent. 3. Mizoram had higher literacy than Kerala. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Kerala (94.0) was ahead of Mizoram (91.3).
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; female literacy was 64.6 per cent.
+= Literacy counts those aged 7 and above; female literacy was 64.6 per cent, and Kerala topped with Lakshadweep and Mizoram following.
+
+@ Urbanisation
+Consider the following statements: 1. In 2011 there were 53 million-plus urban agglomerations. 2. Greater Mumbai was the largest urban agglomeration. 3. Himachal Pradesh was the most urbanised state. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Himachal Pradesh was the least urbanised state and Goa the most.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Greater Mumbai had about 1.84 crore people.
+= India had 53 million-plus UAs in 2011, led by Greater Mumbai; Goa was the most urbanised state and Himachal Pradesh the least.
+
+@ Human Development Index
+Consider the following statements: 1. The first Human Development Report was published in 1990. 2. Since 2010 the HDI is calculated as a geometric mean of its dimension indices. 3. Mean years of schooling is measured for adults aged 25 years and above. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; mean years of schooling is for those aged 25 and above.
+- 2 and 3 only ~ Statement 1 is also correct; the first report came out in 1990.
+- 1 and 3 only ~ Statement 2 is also correct; the geometric mean replaced the arithmetic mean in 2010.
+= The UNDP's first report came in 1990; since 2010 the index is a geometric mean, and education uses mean years of schooling (25 plus) and expected years of schooling.
+
+@ UNDP indices
+Consider the following statements: 1. The Gender Inequality Index includes reproductive health, empowerment and the labour market. 2. The global Multidimensional Poverty Index is prepared by the UNDP with the Oxford Poverty and Human Development Initiative. 3. The Human Capital Index is published by the UNDP. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Human Capital Index is a World Bank measure.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; the MPI is a UNDP-OPHI product.
+= The GII has three dimensions, the MPI is made by UNDP and OPHI, while the Human Capital Index comes from the World Bank.
+
+@ Demographic transition
+Consider the following statements about demographic transition theory: 1. In the first stage both birth and death rates are high. 2. In the second stage the birth rate falls faster than the death rate. 3. In the last stage both birth and death rates are low. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; in the second stage the death rate falls while birth rate stays high.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 and 2 only ~ Statement 2 is wrong and statement 3 is correct.
+= Stage one has high birth and death rates, stage two a falling death rate with a high birth rate, and the final stage low rates of both.
+
+@ Migration
+Consider the following statements based on the census: 1. Rural-to-rural is the largest migration stream in India. 2. Marriage is the main reason for migration among women. 3. Work and employment is the main reason for migration among men. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; men migrate mostly for work.
+- 2 and 3 only ~ Statement 1 is also correct; rural-to-rural is the biggest stream.
+- 1 and 3 only ~ Statement 2 is also correct; marriage dominates female migration.
+= Rural-to-rural migration, mostly of women moving on marriage, is the largest stream; men move mainly for work.
+
+@ Scheduled Tribes
+Consider the following statements: 1. Scheduled Tribes are notified by the President under Article 342. 2. No Scheduled Tribe is notified in Punjab and Haryana. 3. The Sixth Schedule applies to tribal areas of Andhra Pradesh. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Andhra Pradesh has Fifth Schedule areas, not Sixth Schedule areas.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Punjab and Haryana have no notified tribes.
+= Article 342 governs notification; Punjab, Haryana, Delhi, Chandigarh and Puducherry have no STs; the Sixth Schedule covers only Assam, Meghalaya, Tripura and Mizoram.
+
+@ Eighth Schedule
+Consider the following statements: 1. Sindhi was added to the Eighth Schedule by the 21st Amendment. 2. Konkani, Manipuri and Nepali were added by the 71st Amendment. 3. Bodo, Dogri, Maithili and Santhali were added by the 92nd Amendment. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; the 92nd Amendment of 2003 added four languages.
+- 2 and 3 only ~ Statement 1 is also correct; Sindhi came in 1967.
+- 1 and 3 only ~ Statement 2 is also correct; the 71st Amendment was in 1992.
+= The schedule grew from 14 to 22 languages through the 21st (1967), 71st (1992) and 92nd (2003) Amendments.
+
+@ Tribes of Andhra Pradesh
+Consider the following statements: 1. The Savara speak a language of the Munda family. 2. The Konda Reddis live mainly in the Papikondalu hills along the Godavari. 3. The Yanadis live mainly in the Nallamala forest. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Nallamala is the home of the Chenchus, while Yanadis live in the Nellore coastal plain.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; Savara (Sora) is an Austro-Asiatic Munda language.
+= Savara is a Munda language, the Konda Reddis inhabit the Godavari gorge hills, and the Yanadis are a Nellore and Sriharikota coast tribe.
+
+@ Tribes and states
+Match the following: A. Tharu B. Toda C. Khasi D. Baiga with 1. Meghalaya 2. Nilgiris, Tamil Nadu 3. Uttarakhand-Uttar Pradesh terai 4. Madhya Pradesh-Chhattisgarh. Which is the correct match?
+* A-3, B-2, C-1, D-4
+- A-2, B-3, C-1, D-4 ~ The Tharu live in the terai and the Toda in the Nilgiris.
+- A-3, B-2, C-4, D-1 ~ The Khasi are in Meghalaya and the Baiga in central India.
+- A-3, B-1, C-2, D-4 ~ The Toda are a Nilgiri tribe, not of Meghalaya.
+= The Tharu live in the terai, the Toda in the Nilgiris, the Khasi in Meghalaya and the Baiga in Madhya Pradesh and Chhattisgarh.
+
+@ Racial groups
+Match the following: A. Negrito B. Proto-Australoid C. Western Brachycephals D. Mongoloid with 1. Parsis (Armenoid) 2. Onge and Jarawa 3. Bhutia and Lepcha 4. Munda and Santhal. Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ Onge and Jarawa are Negrito, and Munda and Santhal Proto-Australoid.
+- A-2, B-4, C-3, D-1 ~ Parsis are cited as Armenoid Western Brachycephals, and Bhutia and Lepcha as Mongoloid.
+- A-2, B-1, C-4, D-3 ~ Munda and Santhal are Proto-Australoid, not Western Brachycephals.
+= In Guha's scheme, Andaman tribes are Negrito, Munda and Santhal Proto-Australoid, Parsis Armenoid (Western Brachycephal), and Bhutia and Lepcha Mongoloid.
+
+@ Functional towns
+Match the following: A. Roorkee B. Mhow C. Digboi D. Mughal Sarai with 1. Mining town 2. Transport town 3. Educational town 4. Garrison town. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Roorkee is educational and Mhow a garrison town.
+- A-3, B-4, C-2, D-1 ~ Digboi is an oil mining town and Mughal Sarai a railway junction.
+- A-3, B-1, C-4, D-2 ~ Mhow is a cantonment, not a mining town.
+= NCERT classes Roorkee as educational, Mhow as garrison, Digboi as mining and Mughal Sarai as a transport town.
+
+@ Classical languages
+Which of the following pairs of classical language and year of declaration is NOT correctly matched?
+* Malayalam - 2008
+- Tamil - 2004 ~ This pair is correct; Tamil was the first classical language.
+- Telugu - 2008 ~ This pair is correct; Telugu and Kannada were declared in 2008.
+- Odia - 2014 ~ This pair is correct; Odia was declared in 2014.
+= Malayalam was declared a classical language in 2013, not 2008.
+
+@ Religious groups
+Which of the following pairs of state or union territory and its majority religion (Census 2011) is NOT correctly matched?
+* Sikkim - Christianity
+- Nagaland - Christianity ~ This pair is correct; about 88 per cent of Nagaland is Christian.
+- Punjab - Sikhism ~ This pair is correct; Sikhs are about 58 per cent of Punjab.
+- Lakshadweep - Islam ~ This pair is correct; about 97 per cent are Muslims.
+= Sikkim has a Hindu majority with a large Buddhist minority; Christians are a majority in Nagaland, Mizoram and Meghalaya.
+
+@ Language families
+Match the following: A. Indo-Aryan B. Dravidian C. Austro-Asiatic D. Tibeto-Burman with 1. Bodo 2. Santhali 3. Kannada 4. Marathi. Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ Marathi is Indo-Aryan and Kannada Dravidian.
+- A-4, B-3, C-1, D-2 ~ Santhali is Austro-Asiatic and Bodo Tibeto-Burman.
+- A-4, B-2, C-3, D-1 ~ Kannada is Dravidian, not Austro-Asiatic.
+= Marathi is Indo-Aryan, Kannada Dravidian, Santhali an Austro-Asiatic Munda language and Bodo Tibeto-Burman.
+
+@ Census history
+The first synchronous census of 1881 was held under which Viceroy?
+* Lord Ripon
+- Lord Mayo ~ The first, non-synchronous census of 1872 is linked to Lord Mayo.
+- Lord Lytton ~ Lytton's time is remembered for the famine of 1876-78.
+- Lord Curzon ~ Curzon came much later, in 1899.
+= The first synchronous census was held on 17 February 1881 during Lord Ripon's viceroyalty.
+
+@ Census 2011
+According to Census 2011, India's urban population as a share of the total was about:
+* 31.2 per cent
+- 27.8 per cent ~ That was the urban share in 2001.
+- 37.7 per cent ~ 37.7 crore was the urban population in number, not the share.
+- 42.0 per cent ~ This is far above the 2011 level.
+= In 2011 about 37.7 crore people, or 31.2 per cent, lived in urban areas.
+
+@ Scheduled Castes
+Which state had the highest proportion of Scheduled Castes in Census 2011?
+* Punjab
+- Uttar Pradesh ~ Uttar Pradesh had the largest number, not the highest share.
+- West Bengal ~ West Bengal's share is high but below Punjab's.
+- Himachal Pradesh ~ Its share is about a quarter, below Punjab's.
+= Scheduled Castes formed about 31.9 per cent of Punjab's population, the highest of any state.
+
+@ Tribes
+Which is the largest tribe of India by population?
+* Bhil
+- Gond ~ The Gond are second.
+- Santhal ~ The Santhal are third.
+- Munda ~ The Munda are much smaller in number.
+= The Bhil, spread over Rajasthan, Madhya Pradesh, Gujarat and Maharashtra, are the largest tribe.
+
+@ PVTGs
+How many Particularly Vulnerable Tribal Groups are there in India?
+* 75
+- 62 ~ This does not match the official list.
+- 52 ~ This does not match the official list.
+- 90 ~ This exceeds the official count.
+= The Ministry of Tribal Affairs lists 75 PVTGs in 18 states and one union territory, the most in Odisha.
+
+@ Fertility
+According to NFHS-5 (2019-21), the total fertility rate of Andhra Pradesh was about:
+* 1.7
+- 2.0 ~ That was the national figure.
+- 2.4 ~ This is above the replacement level, which the state has crossed.
+- 3.0 ~ This was close to Bihar's figure, the highest in India.
+= Andhra Pradesh's TFR in NFHS-5 was about 1.7, below the replacement level of 2.1 and the national 2.0.
+
+@ Andhra Pradesh urbanisation
+Which two urban agglomerations of the present Andhra Pradesh had a population of over one million in Census 2011?
+* Visakhapatnam and Vijayawada
+- Visakhapatnam and Guntur ~ Guntur was below one million in 2011.
+- Vijayawada and Tirupati ~ Tirupati was well below one million.
+- Nellore and Kurnool ~ Neither had crossed one million.
+= Greater Visakhapatnam (about 17 lakh) and Vijayawada (about 15 lakh) were the state's million-plus agglomerations in 2011.
+
+@ Scheduled Tribe criteria
+The criteria of primitive traits, distinctive culture, geographical isolation, shyness of contact and backwardness for identifying Scheduled Tribes were given by the:
+* Lokur Committee
+- Dhebar Commission ~ The Dhebar Commission (1960-61) is linked to identifying primitive tribal groups.
+- Bhuria Commission ~ The Bhuria Commission (2002-04) reviewed tribal welfare.
+- Xaxa Committee ~ The Xaxa Committee (2014) reported on tribal socio-economic status.
+= The Lokur Committee of 1965 laid down the five criteria still used for scheduling tribes.
+
+@ Tribal welfare in Andhra Pradesh
+The Girijan Cooperative Corporation of Andhra Pradesh, which procures minor forest produce from tribals, is headquartered at:
+* Visakhapatnam
+- Rampachodavaram ~ Rampachodavaram is an ITDA headquarters.
+- Srisailam ~ Srisailam has the ITDA for Chenchus.
+- Amaravati ~ The corporation is not based in the capital region.
+= The Girijan Cooperative Corporation is based at Visakhapatnam, near the north coastal agency areas.
+
+@ Racial classification
+Who classified the people of India into seven racial types on the basis of the 1901 census?
+* H. H. Risley
+- B. S. Guha ~ Guha gave six groups from the 1931 census data.
+- J. H. Hutton ~ Hutton was Census Commissioner of 1931 and wrote on caste.
+- A. C. Haddon ~ Haddon was a British anthropologist, not author of this scheme.
+= Sir Herbert Risley grouped Indians into seven types, such as Turko-Iranian, Indo-Aryan and Dravidian, in the 1901 census.
+
+@ Sex ratio measurement
+The census of India expresses sex ratio as the number of:
+* Females per 1,000 males
+- Males per 1,000 females ~ This is the reverse of India's convention.
+- Males per 100 females ~ This is the international convention, not the census one.
+- Females per 100 persons ~ This is a percentage share, not the sex ratio.
+= Indian censuses report sex ratio as females per 1,000 males, so a higher number means more women.

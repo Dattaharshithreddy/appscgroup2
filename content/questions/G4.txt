@@ -117,3 +117,243 @@ Cyclone Hudhud (October 2014) made landfall near:
 - Chennai ~ Hudhud did not strike Tamil Nadu.
 - Puri ~ Cyclone Fani struck there in 2019.
 = Hudhud struck Visakhapatnam on 12 October 2014.
+
+@ Monsoon mechanism
+Consider the following statements: 1. Monsoons are seasonal winds that reverse direction, not permanent planetary winds. 2. In July the ITCZ shifts to about 20 to 25 degrees North over the Ganga plain, where it is called the monsoon trough. 3. El Nino years are generally linked with stronger than normal Indian monsoons. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ Statement 3 is wrong because El Nino is usually linked with weak monsoons.
+- 1 only ~ Statement 2 is also correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= El Nino, the warming of the eastern Pacific, tends to weaken the Indian monsoon; La Nina tends to favour it.
+
+@ Jet streams
+Consider the following statements: 1. The tropical easterly jet develops over peninsular India in winter. 2. In winter the subtropical westerly jet flows south of the Himalayas. 3. Western disturbances are steered into India by the westerly jet. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong because the tropical easterly jet is a summer feature.
+- 1 and 3 only ~ Statement 1 is wrong.
+- 1, 2 and 3 ~ Statement 1 is wrong.
+= The westerly jet controls winter weather and moves north of the Himalayas in June; the easterly jet appears over the peninsula in summer.
+
+@ Monsoon branches
+Consider the following statements: 1. Rainfall in the Ganga plain increases from east to west. 2. Part of the Arabian Sea branch passes over Rajasthan almost parallel to the Aravallis and gives little rain. 3. The funnel-shaped Khasi hills help Mawsynram receive very heavy rainfall. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong because rainfall decreases from east to west along the Ganga plain.
+- 1 and 3 only ~ Statement 1 is wrong.
+- 3 only ~ Statement 2 is also correct.
+= The Bay of Bengal branch turns west along the Himalayas and weakens as it moves up the plain.
+
+@ Koppen classification
+Consider the following statements: 1. Koppen's As type, with a dry summer and winter rain, covers the Coromandel coast. 2. The BWhw (hot desert) type is found in extreme western Rajasthan. 3. The Dfc type is found in Kerala. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ Statement 3 is wrong because Dfc is found in Arunachal Pradesh.
+- 1 only ~ Statement 2 is also correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= Kerala's coast is Amw; Dfc (cold humid winter with short summer) is found in Arunachal Pradesh.
+
+@ Climate of Andhra Pradesh
+Consider the following statements: 1. The north-east monsoon is the main source of rain for the Nellore region. 2. Coastal Andhra Pradesh falls in Koppen's BWhw (hot desert) type. 3. Rainfall in the State generally decreases from Srikakulam towards Anantapur. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong; most of the State is tropical savanna (Aw).
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= Rainfall falls from the north-east to the south-west of the State; south coastal Andhra depends on the October-December monsoon.
+
+@ Black soil
+Consider the following statements: 1. Black soil is poor in phosphorus. 2. Black soil develops deep cracks when dry and is called self-ploughing. 3. Black soil is rich in lime, iron, magnesia and potash. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 only ~ Statements 1 and 3 are also correct.
+= Regur is rich in lime, iron, magnesia and potash, poor in nitrogen, phosphorus and organic matter, and cracks deeply in the dry season.
+
+@ Laterite soil
+Consider the following statements: 1. The word laterite comes from the Latin "later", meaning brick. 2. Laterite soils are rich in oxides of iron and aluminium. 3. Laterite soils are rich in nitrogen and calcium. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ Statement 3 is wrong because laterite is poor in nitrogen and calcium.
+- 1 only ~ Statement 2 is also correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= Leaching removes lime and silica and leaves iron and aluminium oxides; the soil is poor in nitrogen, phosphate and calcium.
+
+@ Other soils
+Consider the following statements: 1. Saline soils can be reclaimed by adding gypsum. 2. Peaty soils occur in the Kottayam and Alappuzha areas of Kerala. 3. Arid soils often have a kankar layer that restricts the downward movement of water. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 only ~ Statements 2 and 3 are also correct.
+= All three describe NCERT's saline, peaty and arid soil groups correctly.
+
+@ Natural vegetation
+Consider the following statements: 1. Sholas are temperate forests of the higher Nilgiri, Anaimalai and Palani hills. 2. Tropical evergreen forests are the most widespread forests of India. 3. The Sundarbans are named after the sundari tree. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong because tropical deciduous forests are the most widespread.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= Tropical deciduous (monsoon) forests cover the largest area; sholas and the sundari-dominated Sundarbans are correctly described.
+
+@ Forest cover
+Consider the following statements: 1. According to ISFR 2023, forest cover is about 21.76 per cent of India's geographical area. 2. Madhya Pradesh has the largest forest cover by area. 3. The National Forest Policy, 1988 aims to bring half of the country's area under forest. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ Statement 3 is wrong because the goal is one-third of the area.
+- 1 only ~ Statement 2 is also correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= The 1988 policy aims at one-third of the area under forest, and two-thirds in the hills.
+
+@ Disaster Management Act
+Consider the following statements: 1. The National Institute of Disaster Management is located in Hyderabad. 2. The National Executive Committee under the Act is chaired by the Union Home Secretary. 3. District Disaster Management Authorities are chaired by the District Collector. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong because NIDM is in New Delhi.
+- 1 and 3 only ~ Statement 1 is wrong.
+- 1, 2 and 3 ~ Statement 1 is wrong.
+= NIDM, the training and research body set up under the 2005 Act, is located in New Delhi.
+
+@ Sendai Framework
+Consider the following statements: 1. The Sendai Framework was adopted at the Third UN World Conference on Disaster Risk Reduction in March 2015. 2. It succeeded the Hyogo Framework for Action. 3. It has four targets and seven priorities for action. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ Statement 3 is wrong; it has seven targets and four priorities.
+- 1 only ~ Statement 2 is also correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= The Sendai Framework (2015-2030) replaced Hyogo (2005-2015) and has seven global targets and four priorities.
+
+@ Tsunami
+Consider the following statements: 1. The tsunami of 26 December 2004 was triggered by an undersea earthquake off Sumatra. 2. The Andhra Pradesh coast escaped the 2004 tsunami entirely. 3. The Indian Tsunami Early Warning Centre functions at INCOIS, Hyderabad. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong; the tsunami hit the Krishna, Prakasam and Nellore coasts.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= The 2004 tsunami struck the Andhra coast too; the warning centre at INCOIS was set up in 2007.
+
+@ Local storms
+Match the following: A. Mango showers B. Blossom showers C. Tea showers D. Andhi with 1. Assam 2. Dust storms of Rajasthan 3. Coffee areas of Kerala and Karnataka 4. Ripening of mangoes in Kerala and coastal Karnataka. Which is the correct match?
+* A-4, B-3, C-1, D-2
+- A-3, B-4, C-1, D-2 ~ Mango showers help mangoes ripen; blossom showers help coffee flower.
+- A-4, B-3, C-2, D-1 ~ Tea showers are the Nor'westers of Assam; andhi are Rajasthan dust storms.
+- A-1, B-2, C-3, D-4 ~ None of these pairs is right.
+= Mango showers (Kerala, Karnataka), blossom showers (coffee areas), tea showers (Assam's name for Nor'westers), andhi (dust storms).
+
+@ Cyclone categories
+Match the following IMD categories with wind speed: A. Deep depression B. Cyclonic storm C. Severe cyclonic storm D. Super cyclonic storm with 1. 222 km/h or more 2. 89-117 km/h 3. 62-88 km/h 4. 50-61 km/h. Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ A deep depression is 50-61 km/h and a cyclonic storm 62-88 km/h.
+- A-4, B-2, C-3, D-1 ~ A cyclonic storm is 62-88 km/h and a severe cyclonic storm 89-117 km/h.
+- A-1, B-2, C-3, D-4 ~ None of these pairs is right.
+= A system is named once it reaches the cyclonic storm stage at 62 km/h.
+
+@ Cyclones of Andhra Pradesh
+Match the following: A. Diviseema cyclone B. Titli C. Phethai D. Michaung with 1. Bapatla, 2023 2. Kakinada, 2018 3. Palasa, Srikakulam, 2018 4. Krishna delta, 1977. Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-4, B-2, C-3, D-1 ~ Titli crossed near Palasa and Phethai near Kakinada.
+- A-1, B-3, C-2, D-4 ~ The Diviseema cyclone was in 1977 and Michaung crossed near Bapatla in 2023.
+- A-2, B-1, C-4, D-3 ~ None of these pairs is right.
+= Diviseema (1977), Titli (October 2018, Palasa), Phethai (December 2018, Kakinada), Michaung (December 2023, Bapatla).
+
+@ Forests and trees
+Match the following: A. Tropical evergreen B. Moist deciduous C. Thorn and scrub D. Montane with 1. Deodar 2. Khejri 3. Sal 4. Mahogany. Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ Mahogany grows in evergreen forest and sal in moist deciduous forest.
+- A-4, B-3, C-1, D-2 ~ Khejri is a desert tree and deodar a mountain conifer.
+- A-2, B-1, C-4, D-3 ~ None of these pairs is right.
+= Mahogany (evergreen), sal (moist deciduous), khejri (thorn forest of Rajasthan), deodar (montane).
+
+@ Disaster management bodies
+Which one of the following pairs is NOT correctly matched?
+* NDRF: Chief of the Army Staff
+- National Executive Committee: Union Home Secretary ~ This pair is correct.
+- State Disaster Management Authority: Chief Minister ~ This pair is correct.
+- District Disaster Management Authority: District Collector ~ This pair is correct.
+= The NDRF is headed by a Director-General and works under the Ministry of Home Affairs, drawing battalions from the central armed police forces.
+
+@ Earthquakes in India
+Which one of the following pairs of earthquake and year is NOT correctly matched?
+* Jabalpur: 2005
+- Uttarkashi: 1991 ~ This pair is correct.
+- Latur (Killari): 1993 ~ This pair is correct.
+- Bhuj: 2001 ~ This pair is correct.
+= The Jabalpur earthquake occurred in 1997.
+
+@ Seasons
+Which one of the following pairs of season and feature is NOT correctly matched?
+* Cold weather season: Loo winds over the northern plains
+- Retreating monsoon season: October heat ~ This pair is correct.
+- Hot weather season: Kalbaisakhi in West Bengal ~ This pair is correct.
+- Cold weather season: Western disturbances in the north-west ~ This pair is correct.
+= The Loo is a hot, dry wind of May-June, part of the hot weather season.
+
+@ Retreating monsoon
+The "October heat" in India is mainly caused by:
+* High temperature combined with high humidity after the monsoon withdraws
+- Western disturbances ~ They bring winter rain and lower temperatures.
+- The Loo ~ It blows in May-June over the northern plains.
+- Super cyclones ~ They bring heavy rain and winds, not general heat.
+= Clear skies and moist ground after the monsoon retreats make October hot and oppressive.
+
+@ Monsoon advance
+By about which date does the south-west monsoon normally cover the whole of India?
+* 8 July
+- 1 June ~ That is the normal onset date over Kerala.
+- 15 May ~ The monsoon has not reached the mainland by then.
+- 15 September ~ By then withdrawal has begun in the north-west.
+= Under IMD's revised normal dates the monsoon covers the entire country by about 8 July.
+
+@ Monsoon rainfall
+The IMD long period average of India's south-west monsoon rainfall on the 1971-2020 base is about:
+* 87 cm
+- 50 cm ~ That is far below the national average.
+- 120 cm ~ That is closer to the annual total of the country, not the June-September average.
+- 200 cm ~ Only the wettest regions get this much.
+= Monsoon rainfall within 96 to 104 per cent of the 87 cm LPA is called normal.
+
+@ Climate of Andhra Pradesh
+Lambasingi, known as the "Kashmir of Andhra" for its near-freezing winter temperatures, is in:
+* Alluri Sitarama Raju district
+- Anantapur district ~ It is the driest district, not a cold hill station.
+- Tirupati district ~ It has the Seshachalam hills but not Lambasingi.
+- Nellore district ~ It is a coastal district with mild winters.
+= Lambasingi lies in the Eastern Ghats hill tract of Alluri Sitarama Raju district.
+
+@ Vegetation of Andhra Pradesh
+Red sanders (Pterocarpus santalinus) is endemic to the:
+* Southern Eastern Ghats of Andhra Pradesh, such as the Seshachalam hills
+- Western Ghats of Kerala ~ It does not grow naturally there.
+- Sundarbans delta ~ That is a mangrove region.
+- Thar desert ~ That supports thorn vegetation.
+= Red sanders grows in the Seshachalam, Lankamala, Palakonda and Velikonda hills.
+
+@ Vegetation of Andhra Pradesh
+The Nagarjunasagar-Srisailam Tiger Reserve, the largest tiger reserve in India by area, lies in the:
+* Nallamala forests
+- Seshachalam forests ~ They form Sri Venkateswara National Park.
+- Papikonda hills ~ They form Papikonda National Park on the Godavari.
+- Coringa mangroves ~ They form a wildlife sanctuary near Kakinada.
+= The reserve spreads over the Nallamala hills on both sides of the Krishna.
+
+@ Floods
+According to the Rashtriya Barh Ayog (1976), the flood-prone area of India is about:
+* 40 million hectares
+- 4 million hectares ~ That greatly understates the estimate.
+- 100 million hectares ~ That would be about a third of India's area.
+- 15 million hectares ~ That is not the commission's figure.
+= The National Flood Commission estimated about 40 million hectares as prone to floods.
+
+@ Floods in Andhra Pradesh
+The floods of September 2024 that submerged large parts of Vijayawada were caused mainly by the:
+* Budameru
+- Penna ~ It flows through Rayalaseema and Nellore.
+- Vamsadhara ~ It flows through Srikakulam district.
+- Gundlakamma ~ It flows through the Prakasam region.
+= The Budameru, a stream that drains towards Kolleru, overflowed into Vijayawada city.
+
+@ Heat waves
+In the plains, the IMD declares a heat wave regardless of the normal temperature when the actual maximum temperature reaches:
+* 45 degrees Celsius or more
+- 35 degrees Celsius ~ That is common summer weather.
+- 38 degrees Celsius ~ That alone does not meet the criterion.
+- 50 degrees Celsius ~ The threshold is lower than this.
+= A heat wave is also declared at 40 degrees or more when the departure from normal is at least 4.5 degrees.
+
+@ Cyclone mitigation
+The first phase of the World Bank-supported National Cyclone Risk Mitigation Project covered:
+* Andhra Pradesh and Odisha
+- Gujarat and Maharashtra ~ West coast States joined in a later phase.
+- Kerala and Karnataka ~ They were not in the first phase.
+- West Bengal and Assam ~ Assam has no coastline.
+= Phase I built cyclone shelters, warning systems and evacuation roads in Andhra Pradesh and Odisha.

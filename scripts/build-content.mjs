@@ -117,7 +117,7 @@ if (fs.existsSync(pyqDir)) for (const [year, [label, short]] of Object.entries(P
 // duplicates and contradictory keys
 const seen = new Map(); const dropped = new Set();
 for (const q of questions) {
-  const k = q.q.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const k = (q.q + ' | ' + q.options.slice().sort().join(' | ')).toLowerCase().replace(/[^a-z0-9|]+/g, ' ').trim();
   if (q.kind !== 'pyq') { if (seen.has(k)) { warnings.push(`duplicate question text dropped: ${q.id} (same as ${seen.get(k)})`); dropped.add(q.id); } else seen.set(k, q.id); }
   if (!(q.answer >= 0 && q.answer < 4)) errors.push(`${q.id}: answer index invalid`);
 }

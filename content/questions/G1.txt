@@ -117,3 +117,243 @@ An ox-bow lake is formed by:
 - Wind removing sand from a hollow ~ That forms a deflation hollow.
 - A volcano's crater filling with water ~ That forms a crater lake.
 = In its lower course a river cuts across the neck of a meander, leaving an ox-bow lake.
+
+@ Origin of the solar system
+Consider the following statements: 1. The nebular hypothesis was put forward by Immanuel Kant and revised by Laplace in 1796. 2. The planetesimal idea, in which a passing star pulled material out of the Sun, was given by Chamberlain and Moulton. 3. Edwin Hubble's observations showed that galaxies are moving closer together. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: Chamberlain and Moulton gave the planetesimal idea in 1900.
+- 2 and 3 only ~ Statement 3 is wrong: Hubble showed galaxies are moving apart, the evidence for an expanding universe.
+- 1, 2 and 3 ~ Statement 3 is wrong because the universe is expanding, not contracting.
+= Kant gave the nebular hypothesis and Laplace revised it in 1796; Chamberlain and Moulton gave the planetesimal idea. Hubble (1920) found galaxies moving apart, supporting the Big Bang.
+
+@ Venus
+Consider the following statements about Venus: 1. It rotates from east to west. 2. Its rotation takes longer than its revolution round the Sun. 3. It has one natural satellite. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: rotation takes about 243 days and revolution about 225 days.
+- 2 and 3 only ~ Statement 3 is wrong: Venus has no moon.
+- 1, 2 and 3 ~ Venus has no natural satellite, so statement 3 is wrong.
+= Venus has retrograde rotation, a rotation period (about 243 days) longer than its year (about 225 days), and no moon.
+
+@ Perihelion and aphelion
+Consider the following statements: 1. The Earth is at perihelion, nearest the Sun, around 3 January. 2. The Earth is at aphelion, farthest from the Sun, around 4 July. 3. The northern hemisphere has summer because the Earth is then nearest the Sun. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: aphelion falls about 4 July.
+- 1, 2 and 3 ~ Statement 3 is wrong: the north has summer in July when the Earth is farthest from the Sun.
+- 3 only ~ Statement 3 is wrong and statements 1 and 2 are correct.
+= Perihelion is about 3 January and aphelion about 4 July. Seasons come from the 23.5 degree tilt of the axis, not from distance.
+
+@ Latitudes and longitudes
+Consider the following statements: 1. Every parallel of latitude is a great circle. 2. All meridians of longitude are of equal length. 3. The distance between two meridians is greatest at the Equator and zero at the poles. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong: only the Equator is a great circle; parallels shrink towards the poles.
+- 3 only ~ Statement 2 is also correct: meridians are semicircles of equal length meeting at the poles.
+- 1, 2 and 3 ~ Statement 1 is wrong because only the Equator is a great circle.
+= Meridians are equal semicircles that converge at the poles, so the gap between them is widest at the Equator. Among parallels, only the Equator is a great circle.
+
+@ The Moon
+Consider the following statements: 1. A lunar eclipse takes place on a new moon day. 2. The period from one new moon to the next is about 29.5 days. 3. We always see the same face of the Moon because its rotation and revolution take the same time. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong: a lunar eclipse occurs on a full moon day.
+- 3 only ~ Statement 2 is also correct: the synodic month is about 29.5 days.
+- 1, 2 and 3 ~ Statement 1 is wrong; a solar eclipse, not a lunar one, occurs on a new moon day.
+= A lunar eclipse needs the Earth between the Sun and the Moon, which happens on full moon. The synodic month is about 29.5 days, and equal rotation and revolution keep one face towards us.
+
+@ Earth's crust
+Consider the following statements: 1. Oceanic crust is thinner than continental crust. 2. Continental crust is called sial because it is rich in silica and aluminium. 3. Oceanic crust is lighter than continental crust. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 only ~ Statement 1 is also correct: oceanic crust averages about 5 km against about 30 km for continents.
+- 2 and 3 only ~ Statement 3 is wrong: basaltic oceanic crust (about 3 g per cubic cm) is denser than granitic continental crust (about 2.7).
+- 1, 2 and 3 ~ Statement 3 is wrong because oceanic crust is denser.
+= Oceanic crust is thin, basaltic and dense (sima); continental crust is thick, granitic and lighter (sial).
+
+@ Mantle and lithosphere
+Consider the following statements: 1. The asthenosphere is the weak upper part of the mantle and is the main source of magma. 2. The lithosphere is made of the crust and the uppermost solid part of the mantle. 3. The mantle makes up more of the Earth's volume than the core. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct: the mantle is about 84% of the Earth's volume and the core about 15%.
+- 2 only ~ Statement 1 is also correct: the asthenosphere (to about 400 km) supplies magma.
+- 1 and 3 only ~ Statement 2 is also correct: the lithosphere includes the uppermost mantle.
+= The asthenosphere is the plastic magma source of the upper mantle; the rigid lithosphere (crust plus uppermost mantle) lies above it; the mantle is by far the largest layer by volume.
+
+@ Seismic waves
+Consider the following statements: 1. P-waves are the fastest and reach a seismograph first. 2. Surface waves arrive last and cause the most destruction. 3. S-waves vibrate parallel to the direction in which they travel. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: surface waves come last and do the most damage.
+- 2 and 3 only ~ Statement 3 is wrong: S-waves vibrate at right angles to their direction of travel.
+- 1, 2 and 3 ~ Statement 3 is wrong; it is P-waves that vibrate parallel to their direction of travel.
+= P-waves are longitudinal and fastest; S-waves are transverse; surface waves arrive last and are the most destructive.
+
+@ Shadow zones
+Consider the following statements: 1. No P-waves are recorded in a belt between 105 and 145 degrees from the epicentre. 2. The shadow zone of S-waves is smaller than that of P-waves. Which of the statements given above is/are correct?
+* 1 only
+- 2 only ~ Statement 2 is wrong: S-waves are absent everywhere beyond 105 degrees, so their shadow zone is much larger.
+- Both 1 and 2 ~ Statement 2 is wrong because the S-wave shadow zone covers over 40% of the surface.
+- Neither 1 nor 2 ~ Statement 1 is correct; the P-wave shadow zone lies between 105 and 145 degrees.
+= The P-wave shadow zone is a band from 105 to 145 degrees, while S-waves are missing beyond 105 degrees, which shows the outer core is liquid.
+
+@ Plate boundaries
+Consider the following statements: 1. New crust is created at a divergent boundary. 2. Crust is destroyed at a transform boundary. 3. The Himalayas were formed at a convergent boundary. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: at a transform boundary crust is neither created nor destroyed.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+- 3 only ~ Statement 1 is also correct: plates move apart and new crust forms at divergent boundaries.
+= Divergent boundaries build crust (Mid-Atlantic Ridge), convergent ones destroy it and raise mountains (Himalayas), and transform boundaries (San Andreas Fault) neither create nor destroy crust.
+
+@ Evidence for continental drift
+Consider the following evidence offered for continental drift: 1. Tillite deposits found in India and the southern continents. 2. Placer gold on the Ghana coast whose source rocks lie in Brazil. 3. Fossils of Mesosaurus found in both South Africa and Brazil. Which of the above support the theory?
+* 1, 2 and 3
+- 1 and 2 only ~ Mesosaurus fossils on both sides of the Atlantic are also evidence.
+- 2 and 3 only ~ Tillite (glacial deposits) of the Gondwana group is also evidence.
+- 1 and 3 only ~ The Ghana gold with its source in Brazil is also evidence.
+= Tillite, the Ghana-Brazil placer gold and Mesosaurus fossils all point to the continents once being joined.
+
+@ Rocks
+Consider the following statements: 1. Basalt is an extrusive igneous rock. 2. Gneiss is a metamorphic rock formed from granite. 3. Coal is a metamorphic rock. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: granite changes into gneiss.
+- 2 and 3 only ~ Statement 3 is wrong: coal is an organically formed sedimentary rock.
+- 1, 2 and 3 ~ Coal is sedimentary, so statement 3 is wrong.
+= Basalt cools quickly at the surface (extrusive), granite turns into gneiss under heat and pressure, and coal is an organic sedimentary rock (it becomes anthracite or graphite when metamorphosed).
+
+@ Andhra Pradesh landforms
+Consider the following statements: 1. The Borra Caves in the Ananthagiri hills are limestone caves with stalactites and stalagmites. 2. The Belum Caves lie in Nandyal district. 3. Erra Matti Dibbalu, the red sand dunes, lie near Tirupati. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: Belum Caves are in Nandyal district.
+- 2 and 3 only ~ Statement 3 is wrong: Erra Matti Dibbalu are near Visakhapatnam.
+- 1, 2 and 3 ~ Erra Matti Dibbalu lie on the coast near Visakhapatnam, not near Tirupati.
+= Borra and Belum are karst caves in limestone. Erra Matti Dibbalu near Visakhapatnam is a national geo-heritage monument; the one near Tirupati is the natural rock arch at Tirumala.
+
+@ Landforms and agents
+Match the following: A. Barchan B. Drumlin C. Tombolo D. Doline with 1. Glacier 2. Groundwater 3. Wind 4. Sea waves. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ Barchans are wind dunes and drumlins are glacial mounds, not the reverse.
+- A-3, B-1, C-2, D-4 ~ A tombolo is a wave-built bar and a doline is a solution hollow made by groundwater.
+- A-4, B-1, C-3, D-2 ~ Barchans are made by wind; tombolos by waves.
+= Barchans are crescent wind dunes, drumlins are oval glacial mounds, tombolos are bars joining an island to land, and dolines are karst hollows.
+
+@ Planets and features
+Match the following: A. Mars B. Jupiter C. Saturn D. Uranus with 1. Least dense planet 2. Axis tilted about 98 degrees 3. Olympus Mons 4. Great Red Spot. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Olympus Mons is on Mars and the Great Red Spot on Jupiter.
+- A-3, B-1, C-4, D-2 ~ Saturn, not Jupiter, is the least dense planet.
+- A-3, B-4, C-2, D-1 ~ Uranus has the extreme tilt; Saturn is the least dense.
+= Mars has Olympus Mons, Jupiter the Great Red Spot, Saturn is lighter than water, and Uranus spins on its side with a tilt of about 98 degrees.
+
+@ Discontinuities
+Match the following: A. Conrad B. Mohorovicic C. Gutenberg D. Lehmann with 1. Mantle and core 2. Upper and lower crust 3. Outer and inner core 4. Crust and mantle. Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ Moho separates crust and mantle; Conrad lies within the crust.
+- A-2, B-4, C-3, D-1 ~ Gutenberg separates mantle and core; Lehmann separates outer and inner core.
+- A-2, B-1, C-4, D-3 ~ Moho is at the base of the crust and Gutenberg at about 2,900 km.
+= From the surface down: Conrad (inside the crust), Moho (crust-mantle), Gutenberg (mantle-core) and Lehmann (outer-inner core).
+
+@ Mountains
+Which of the following pairs is not correctly matched?
+* Appalachians : Young fold mountains
+- Vosges : Block mountains ~ The Vosges are a horst, correctly called block mountains.
+- Fujiyama : Volcanic mountain ~ Fujiyama is a volcanic cone, so this pair is correct.
+- Nilgiris : Residual mountains ~ The Nilgiris are worn-down residual mountains, so this pair is correct.
+= The Appalachians are old fold mountains; young fold mountains include the Himalayas, Alps, Andes and Rockies.
+
+@ Metamorphic rocks
+Which of the following pairs of original rock and its metamorphic form is not correctly matched?
+* Coal : Marble
+- Sandstone : Quartzite ~ Sandstone does become quartzite.
+- Shale : Slate ~ Shale does become slate.
+- Granite : Gneiss ~ Granite does become gneiss.
+= Marble comes from limestone; coal changes into anthracite and graphite.
+
+@ Intrusive igneous forms
+Match the following: A. Sill B. Dyke C. Lopolith D. Laccolith with 1. Saucer-shaped body 2. Dome-shaped body with a level base 3. Horizontal sheet 4. Nearly vertical wall-like body. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ A sill is horizontal and a dyke is vertical, not the reverse.
+- A-3, B-4, C-2, D-1 ~ A lopolith is saucer shaped and a laccolith is a dome with a flat base.
+- A-3, B-1, C-4, D-2 ~ A dyke is wall-like and vertical, not saucer shaped.
+= Sills lie horizontally, dykes cut across vertically, lopoliths sag like saucers and laccoliths bulge as domes over a level floor.
+
+@ Plateaus
+Match the following: A. Tibet B. Deccan C. Patagonia with 1. Piedmont plateau 2. Intermontane plateau 3. Lava plateau. Which is the correct match?
+* A-2, B-3, C-1
+- A-3, B-2, C-1 ~ Tibet is enclosed by mountains (intermontane); the Deccan is built of lava.
+- A-2, B-1, C-3 ~ The Deccan is a lava plateau and Patagonia a piedmont plateau.
+- A-1, B-3, C-2 ~ Tibet is intermontane, not piedmont.
+= Tibet lies between mountain ranges, the Deccan was built by fissure eruptions of lava, and Patagonia lies at the foot of the Andes.
+
+@ Planets
+Which is the densest planet of the solar system?
+* Earth
+- Jupiter ~ The largest planet, but made mostly of gas and of low density.
+- Mercury ~ Dense, but slightly less dense than the Earth.
+- Saturn ~ The least dense planet.
+= The Earth has the highest mean density, about 5.5 g per cubic cm.
+
+@ Dwarf planets
+Which dwarf planet lies in the asteroid belt between Mars and Jupiter?
+* Ceres
+- Pluto ~ Lies in the outer solar system beyond Neptune.
+- Eris ~ Lies far beyond Neptune.
+- Ganymede ~ A moon of Jupiter, not a dwarf planet.
+= Ceres is the largest body of the asteroid belt and is classed as a dwarf planet.
+
+@ Light year
+A light year is a unit of:
+* Distance
+- Time ~ Despite the word "year", it measures how far light travels in a year.
+- Speed ~ The speed of light is fixed; the light year measures distance.
+- Brightness ~ Brightness is measured as magnitude, not in light years.
+= A light year is the distance light travels in one year, about 9.46 x 10^12 km.
+
+@ International Date Line
+A ship crossing the International Date Line from west to east will:
+* Repeat the same date, gaining a day
+- Skip a day, losing a date ~ That happens when crossing from east to west.
+- Change its time by 30 minutes ~ The change at the Date Line is a whole day.
+- Keep the same date and time ~ The date changes on crossing the line.
+= Crossing the Date Line eastward the traveller sets the calendar back one day; crossing westward one day is skipped.
+
+@ Discoveries in order
+Arrange the following in chronological order: 1. Discovery of Neptune 2. Reclassification of Pluto as a dwarf planet 3. Discovery of Uranus by William Herschel
+* 3, 1, 2
+- 1, 3, 2 ~ Uranus (1781) was found before Neptune (1846).
+- 3, 2, 1 ~ Pluto was reclassified in 2006, long after Neptune's discovery.
+- 1, 2, 3 ~ Uranus was the earliest of these, in 1781.
+= Uranus was discovered in 1781, Neptune in 1846, and Pluto was reclassified in 2006.
+
+@ Composition of the crust
+Which is the most abundant element in the Earth's crust by weight?
+* Oxygen
+- Silicon ~ Second most abundant, about 27.7%.
+- Aluminium ~ Third, about 8.1%.
+- Iron ~ Fourth in the crust, about 5%, though most abundant in the whole Earth.
+= Oxygen makes up about 46.6% of the crust by weight.
+
+@ Earthquake scales
+The Mercalli scale measures an earthquake's:
+* Intensity, judged from visible damage, on a scale of 1 to 12
+- Magnitude, the energy released, on a scale of 0 to 10 ~ That is the Richter scale.
+- Depth of focus below the surface ~ Neither scale measures depth.
+- Distance of the epicentre from the seismograph ~ This is worked out from wave arrival times.
+= The Mercalli scale grades intensity by effects (1 to 12); the Richter scale measures magnitude.
+
+@ Sea-floor spreading
+Who proposed the concept of sea-floor spreading in 1961?
+* Harry Hess
+- Arthur Holmes ~ He suggested convection currents in the mantle in the 1930s.
+- Alfred Wegener ~ He proposed continental drift in 1912.
+- W.M. Davis ~ He described the cycle of erosion.
+= Harry Hess proposed that new crust forms at mid-ocean ridges and spreads outward.
+
+@ Volcanoes
+Which is the only active volcano of India?
+* Barren Island
+- Narcondam ~ A dormant volcano in the Andaman Sea.
+- Baratang ~ Known for mud volcanoes, not an active volcano of lava.
+- Dhinodhar ~ An extinct volcanic hill in Gujarat.
+= Barren Island in the Andaman Sea is India's only active volcano.
+
+@ Andhra Pradesh coast
+Pulicat Lake on the Andhra Pradesh-Tamil Nadu border is best described as:
+* A brackish lagoon separated from the sea by the Sriharikota barrier island
+- A freshwater lake between the Krishna and Godavari deltas ~ That describes Kolleru Lake.
+- A crater lake formed by a volcano ~ Pulicat is a coastal lagoon.
+- An ox-bow lake of the Penna river ~ It is a coastal lagoon, not a river cut-off.
+= Pulicat is a brackish lagoon; the barrier island of Sriharikota separates it from the Bay of Bengal.

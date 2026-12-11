@@ -5,7 +5,8 @@ Status on 2026-12-10. This file is the persistent list of what is done and what 
 ## Done and tested
 - [x] Syllabus: all 47 topics carry the official wording, checked against the APPSC syllabus PDF supplied on 2026-12-10
 - [x] Lessons with all sections, flashcards and Telugu glossary for all 47 topics (current affairs is taught through the dated feed)
-- [x] 914 written practice questions with a reason for every wrong option (15 per Screening and CPT topic, 30 per Mains topic), plus question generators for M2, M3, M4
+- [x] 1,560 written practice questions with a reason for every wrong option: 45 per Screening topic (including multi-statement and match-the-following questions in the style of the 2024 paper), 30 per Mains topic, 15 per CPT topic; plus question generators for M2, M3, M4. Mental Ability answers were computed by script
+- [x] Screening lessons expanded (2026-12-11) to roughly 2,000-3,500 words of detailed text each, with sub-headings, 20-25 key facts, chronology, comparison tables and 25 flashcards; Mental Ability lessons have 13-28 worked examples each
 - [x] Second-pass fact check of every lesson and question file by independent AI agents (2026-12-11); about 30 corrections applied
 - [x] Telugu summary and quick sheet in every lesson (AI-written, not reviewed)
 - [x] Automatic headline feed: `.github/workflows/feed.yml` refreshes `content-dist/feed.json` every six hours from news RSS feeds; the app downloads it on launch and shows it under Current affairs > Latest headlines

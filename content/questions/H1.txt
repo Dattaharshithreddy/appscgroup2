@@ -117,3 +117,243 @@ Which deity has the largest number of hymns in the Rig Veda?
 - Varuna ~ Guardian of cosmic order, with far fewer hymns.
 - Prajapati ~ Became supreme only in the later Vedic period.
 = Indra, the war god called Purandara, has about 250 hymns.
+
+@ Mohenjo-daro
+Consider the following statements about Mohenjo-daro: 1. It was excavated by R. D. Banerji in 1922. 2. It lies on the bank of the Ravi. 3. The Great Granary is its largest building. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong; Mohenjo-daro is on the Indus, while Harappa is on the Ravi.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ Statement 2 is wrong; the site is on the Indus in Sindh.
+= R. D. Banerji excavated Mohenjo-daro on the Indus in 1922, and its Great Granary is the largest structure there.
+
+@ Excavators of Harappan sites
+Match the following: A. Kalibangan B. Lothal C. Dholavira D. Ropar with 1. S. R. Rao 2. R. S. Bisht 3. B. B. Lal and B. K. Thapar 4. Y. D. Sharma. Which is the correct match?
+* A-3, B-1, C-2, D-4
+- A-1, B-3, C-2, D-4 ~ S. R. Rao dug Lothal, and Lal and Thapar dug Kalibangan, not the reverse.
+- A-3, B-2, C-1, D-4 ~ R. S. Bisht excavated Dholavira, while S. R. Rao excavated Lothal.
+- A-4, B-1, C-2, D-3 ~ Y. D. Sharma excavated Ropar, not Kalibangan.
+= Kalibangan: Lal and Thapar; Lothal: S. R. Rao; Dholavira: R. S. Bisht; Ropar: Y. D. Sharma.
+
+@ Extent of the civilisation
+The easternmost known site of the Harappan Civilisation is:
+* Alamgirpur
+- Sutkagendor ~ It is the westernmost site, on the Makran coast.
+- Manda ~ It is the northernmost site, in Jammu.
+- Daimabad ~ It is the southernmost site, in Maharashtra.
+= Alamgirpur on the Hindon in Meerut district, Uttar Pradesh, marks the eastern limit.
+
+@ Extent of the civilisation
+Consider the following statements: 1. Manda on the Chenab is the northernmost Harappan site. 2. Daimabad in Maharashtra is the southernmost Harappan site. 3. Sutkagendor is the easternmost Harappan site. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ Statement 3 is wrong; Sutkagendor in Baluchistan is the westernmost site.
+- 1 only ~ Statement 2 is also correct; Daimabad on the Pravara is the southern limit.
+- 1, 2 and 3 ~ Statement 3 is wrong; the easternmost site is Alamgirpur.
+= Manda is the northern limit and Daimabad the southern; Sutkagendor is the western limit.
+
+@ Harappan trade outposts
+Which Harappan settlement in northern Afghanistan served as a trading outpost near the lapis lazuli mines?
+* Shortughai
+- Sutkagendor ~ It is on the Makran coast of Baluchistan in Pakistan.
+- Manda ~ It is in Jammu, on the Chenab.
+- Alamgirpur ~ It is in Uttar Pradesh.
+= Shortughai on the Amu Darya side of Afghanistan gave access to lapis lazuli from Badakhshan.
+
+@ Town planning
+Which major Harappan city had no citadel?
+* Chanhudaro
+- Kalibangan ~ It had a fortified citadel as well as a fortified lower town.
+- Mohenjo-daro ~ Its raised citadel held the Great Bath.
+- Harappa ~ It had a citadel mound on the west.
+= Chanhudaro in Sindh, a bead-making centre, is the only city without a citadel.
+
+@ Town planning
+Consider the following statements about Harappan town planning: 1. Burnt bricks followed a standard ratio of 1:2:4. 2. House doors generally opened on the main streets. 3. Covered street drains had manholes for cleaning. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong; doors generally opened on side lanes.
+- 2 and 3 only ~ Statement 2 is wrong; only at Lothal did some houses open on the main street.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= Standard bricks and covered drains with manholes were typical, and houses opened on side lanes, Lothal being an exception.
+
+@ Harappan sites and finds
+Match the following: A. Ropar B. Surkotada C. Banawali D. Chanhudaro with 1. Terracotta model of a plough 2. Dog buried with a human 3. Bones identified as those of the horse 4. Bead factory and an inkpot. Which is the correct match?
+* A-2, B-3, C-1, D-4
+- A-3, B-2, C-1, D-4 ~ The dog burial is from Ropar and the horse bones from Surkotada.
+- A-2, B-1, C-3, D-4 ~ The plough model is from Banawali, not Surkotada.
+- A-4, B-3, C-1, D-2 ~ The bead factory is at Chanhudaro, and Ropar gave the dog burial.
+= Ropar: dog with human; Surkotada: horse bones; Banawali: plough model; Chanhudaro: bead factory and inkpot.
+
+@ Harappan foreign trade
+Consider the following statements about names in Mesopotamian records: 1. Meluhha refers to the Indus region. 2. Dilmun is identified with Bahrain. 3. Magan is identified with Oman and the Makran coast. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Magan was Oman and Makran.
+- 1 only ~ Statements 2 and 3 are also correct.
+- 2 and 3 only ~ Statement 1 is also correct; Meluhha is the Indus region.
+= Mesopotamian texts trade with Meluhha (Indus) through Dilmun (Bahrain) and Magan (Oman and Makran).
+
+@ Weights and measures
+Consider the following statements about Harappan weights: 1. They were mostly cubical. 2. They were mostly made of chert. 3. The lower weights followed a decimal series. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the lower weights followed a binary series.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; chert was the usual stone.
+= Weights were cubical chert blocks; lower ones went 1, 2, 4, 8, 16, 32 and higher ones followed a decimal series.
+
+@ Harappan religion
+Which animal is NOT shown around the seated figure on the Pashupati seal of Mohenjo-daro?
+* Bull
+- Elephant ~ The elephant is shown on the seal.
+- Tiger ~ The tiger is shown on the seal.
+- Rhinoceros ~ The rhinoceros is shown on the seal.
+= The figure is surrounded by an elephant, a tiger, a rhinoceros and a buffalo, with deer below the seat; no bull appears.
+
+@ Harappan crafts
+The bronze dancing girl of Mohenjo-daro was made by which technique?
+* Lost-wax casting
+- Hammering a copper sheet ~ The figure is a cast image, not beaten metal.
+- Carving in steatite ~ That describes the bearded priest, not the dancing girl.
+- Baking in terracotta ~ Terracotta figurines are clay, not bronze.
+= Harappan bronze images were cast by the lost-wax (cire perdue) method.
+
+@ Decline of the civilisation
+Match the following: A. Mortimer Wheeler B. R. L. Raikes C. H. T. Lambrick D. D. P. Agrawal with 1. Growing aridity 2. Aryan invasion 3. Shift in the course of the Indus 4. Tectonic uplift and flooding. Which is the correct match?
+* A-2, B-4, C-3, D-1
+- A-2, B-3, C-4, D-1 ~ Raikes proposed tectonic uplift, and Lambrick proposed a shift in the Indus.
+- A-1, B-4, C-3, D-2 ~ Wheeler blamed the Aryans; Agrawal stressed aridity.
+- A-4, B-2, C-3, D-1 ~ The invasion theory is Wheeler's, not Raikes's.
+= Wheeler: Aryan invasion; Raikes: tectonic uplift; Lambrick: river shift; Agrawal: aridity.
+
+@ Harappan sites and rivers
+Which of the following pairs is NOT correctly matched?
+* Kalibangan - Sutlej
+- Harappa - Ravi ~ This pair is correct.
+- Mohenjo-daro - Indus ~ This pair is correct.
+- Lothal - Bhogava ~ This pair is correct.
+= Kalibangan lies on the Ghaggar in Rajasthan; Ropar is the site on the Sutlej.
+
+@ Harappan burials
+Consider the following statements: 1. Coffin burial has been found at Harappa. 2. Double (joint) burial has been found at Lothal. 3. Cremation was the most common practice of the Harappans. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; extended burial was the usual practice.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 3 only ~ Statement 3 is the only wrong one.
+= The dead were mostly buried, often with pots and ornaments; Harappa has a coffin burial and Lothal a double burial.
+
+@ Harappan agriculture
+The Harappans are credited with being the earliest people in the world to grow:
+* Cotton
+- Rice ~ Rice was rare; only husk is reported from Lothal and Rangpur.
+- Maize ~ Maize is an American crop that reached India much later.
+- Tea ~ Tea was not grown by the Harappans.
+= The Harappans were the first to grow cotton, which the Greeks later called sindon.
+
+@ History of excavation
+Arrange the excavations of these sites in chronological order: I. Kalibangan II. Harappa III. Chanhudaro IV. Mohenjo-daro
+* II, IV, III, I
+- IV, II, III, I ~ Harappa (1921) was dug a year before Mohenjo-daro (1922).
+- II, IV, I, III ~ Chanhudaro (1931) came well before Kalibangan (1961).
+- II, III, IV, I ~ Mohenjo-daro (1922) came before Chanhudaro (1931).
+= Harappa 1921, Mohenjo-daro 1922, Chanhudaro 1931 and Kalibangan from 1961.
+
+@ Rig Veda
+Consider the following statements about the Rig Veda: 1. Mandalas 2 to 7 are the oldest family books. 2. The ninth mandala is devoted wholly to Soma. 3. The Gayatri mantra was composed by Vasishtha. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Gayatri mantra is credited to Vishvamitra.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= Mandalas 2 to 7 are the family books and the ninth is the Soma mandala; the Gayatri is Vishvamitra's hymn to Savitri.
+
+@ Vedic priests
+Match the following: A. Rig Veda B. Sama Veda C. Yajur Veda D. Atharva Veda with 1. Adhvaryu 2. Brahma 3. Hotri 4. Udgatri. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The Hotri recites the Rig Veda; the Udgatri sings the Sama.
+- A-3, B-1, C-4, D-2 ~ The Adhvaryu performs the Yajur Veda rites.
+- A-2, B-4, C-1, D-3 ~ The Brahma priest belongs to the Atharva Veda.
+= Hotri for the Rig, Udgatri for the Sama, Adhvaryu for the Yajur and Brahma for the Atharva Veda.
+
+@ Brahmanas
+Match the following: A. Aitareya Brahmana B. Shatapatha Brahmana C. Gopatha Brahmana D. Tandya Brahmana with 1. Rig Veda 2. Atharva Veda 3. Shukla Yajur Veda 4. Sama Veda. Which is the correct match?
+* A-1, B-3, C-2, D-4
+- A-3, B-1, C-2, D-4 ~ Aitareya belongs to the Rig and Shatapatha to the Shukla Yajur.
+- A-1, B-3, C-4, D-2 ~ Gopatha belongs to the Atharva and Tandya to the Sama.
+- A-1, B-2, C-3, D-4 ~ Shatapatha is not the Atharva Brahmana.
+= Aitareya: Rig; Shatapatha: Shukla Yajur; Gopatha: Atharva; Tandya (Panchavimsha): Sama.
+
+@ Rig Vedic rivers
+Match the following Rig Vedic names with modern rivers: A. Vitasta B. Asikni C. Vipas D. Shutudri with 1. Chenab 2. Jhelum 3. Sutlej 4. Beas. Which is the correct match?
+* A-2, B-1, C-4, D-3
+- A-1, B-2, C-4, D-3 ~ Vitasta is the Jhelum and Asikni the Chenab.
+- A-2, B-1, C-3, D-4 ~ Vipas is the Beas and Shutudri the Sutlej.
+- A-3, B-1, C-4, D-2 ~ Vitasta is the Jhelum, not the Sutlej.
+= Vitasta: Jhelum; Asikni: Chenab; Vipas: Beas; Shutudri: Sutlej.
+
+@ External evidence for the Vedic people
+Consider the following statements about the Boghazkoi inscription: 1. It was found in Asia Minor (modern Turkey). 2. It names Indra, Varuna, Mitra and the Nasatyas. 3. It is written in the Brahmi script. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; it is a cuneiform treaty.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct.
+= The Hittite-Mitanni treaty of about 1400 BCE at Boghazkoi, in cuneiform, names Vedic gods.
+
+@ Early Vedic polity
+Consider the following statements about the Rig Vedic polity: 1. The vidatha was the oldest assembly and women attended it. 2. Bali was a compulsory tax collected by a standing staff. 3. The samiti was the general assembly of the tribe. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong; bali was then a voluntary offering.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ Statement 2 is wrong; there was no regular tax or tax staff.
+= The vidatha was the oldest assembly, the samiti was the tribal assembly, and bali was voluntary in this period.
+
+@ Later Vedic polity
+Consider the following statements: 1. The vajapeya sacrifice included a chariot race won by the king. 2. The bhagadugha collected the king's share of produce. 3. The sangrahitri was the royal charioteer. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the sangrahitri was the treasurer and the suta was the charioteer.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct.
+= The vajapeya was a chariot race ritual, the bhagadugha collected taxes and the sangrahitri kept the treasury.
+
+@ Rig Vedic society
+Consider the following statements about Rig Vedic society: 1. Women such as Lopamudra and Ghosha composed hymns. 2. Child marriage was common. 3. Niyoga and widow remarriage were allowed. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; there is no evidence of child marriage in this period.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 only ~ Statement 3 is also correct.
+= Women composed hymns and could remarry, and child marriage is not found in the Rig Veda.
+
+@ Upanishads
+Match the following: A. Katha Upanishad B. Chandogya Upanishad C. Brihadaranyaka Upanishad D. Jabala Upanishad with 1. Debate of Yajnavalkya with Gargi 2. Dialogue of Nachiketa and Yama 3. First listing of all four ashramas 4. "Tat tvam asi". Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-1, B-4, C-2, D-3 ~ Nachiketa and Yama belong to the Katha; Gargi debates in the Brihadaranyaka.
+- A-2, B-3, C-1, D-4 ~ "Tat tvam asi" is from the Chandogya; the Jabala lists all four ashramas.
+- A-2, B-1, C-4, D-3 ~ The Gargi debate is in the Brihadaranyaka, not the Chandogya.
+= Katha: Nachiketa; Chandogya: Tat tvam asi; Brihadaranyaka: Yajnavalkya and Gargi; Jabala: four ashramas.
+
+@ Vedangas
+Which of the following is NOT one of the six Vedangas?
+* Ayurveda
+- Nirukta ~ It is the Vedanga of etymology.
+- Kalpa ~ It is the Vedanga of ritual.
+- Jyotisha ~ It is the Vedanga of astronomy.
+= Ayurveda is an Upaveda of the Rig Veda; the Vedangas are Shiksha, Kalpa, Vyakarana, Nirukta, Chhandas and Jyotisha.
+
+@ Rig Vedic geography
+Which river is praised as "naditama" (best of rivers) and is the most sacred river of the Rig Veda?
+* Sarasvati
+- Sindhu ~ It is the river mentioned most often, but not called naditama.
+- Ganga ~ It is named only once in the Rig Veda.
+- Yamuna ~ It is named only a few times.
+= The Sarasvati is the most sacred river of the Rig Veda; the Sindhu is the most frequently mentioned.
+
+@ Use of iron
+In later Vedic texts, iron is referred to as:
+* Shyama ayas
+- Ayas alone ~ In the Rig Veda, ayas meant copper or bronze.
+- Hiranya ~ Hiranya means gold.
+- Nishka ~ The nishka was a gold ornament used as a unit of value.
+= Iron, used from about 1000 BCE, is called shyama ayas or krishna ayas ("black metal").
+
+@ Upavedas
+Consider the following pairs of Upaveda and Veda: 1. Ayurveda - Rig Veda 2. Gandharvaveda - Sama Veda 3. Dhanurveda - Atharva Veda. Which of the pairs given above is/are correctly matched?
+* 1 and 2 only
+- 1, 2 and 3 ~ Pair 3 is wrong; Dhanurveda is attached to the Yajur Veda.
+- 2 and 3 only ~ Pair 3 is wrong and pair 1 is correct.
+- 1 only ~ Pair 2 is also correct; Gandharvaveda (music) goes with the Sama Veda.
+= Ayurveda goes with the Rig, Gandharvaveda with the Sama and Dhanurveda with the Yajur Veda.

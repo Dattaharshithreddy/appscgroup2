@@ -1,14 +1,14 @@
 # End-to-end test report
 
-Run on 2026-12-11T03:27:02.768Z in headless Chrome, 390x844, against the production build, with the update server blocked.
+Run on 2026-12-11T06:24:27.403Z in headless Chrome, 390x844, against the production build, with the update server blocked.
 
 - PASS  first launch opens onboarding
 - PASS  onboarding creates the plan and opens home
 - PASS  screen /exam renders content  (2364 chars)
 - PASS  screen /syllabus renders content  (2701 chars)
 - PASS  screen /audit renders content  (3198 chars)
-- PASS  screen /tests renders content  (1903 chars)
-- PASS  screen /bank renders content  (4614 chars)
+- PASS  screen /tests renders content  (1904 chars)
+- PASS  screen /bank renders content  (11038 chars)
 - PASS  screen /pyq renders content  (37546 chars)
 - PASS  screen /mistakes renders content  (227 chars)
 - PASS  screen /weak renders content  (199 chars)
@@ -27,7 +27,7 @@ Run on 2026-12-11T03:27:02.768Z in headless Chrome, 390x844, against the product
 - PASS  screen /sources renders content  (3666 chars)
 - PASS  screen /backup renders content  (343 chars)
 - PASS  screen /more renders content  (1195 chars)
-- PASS  screen /sheet?topic=H1 renders content  (725 chars)
+- PASS  screen /sheet?topic=H1 renders content  (891 chars)
 - PASS  all 47 topic pages show a lesson, a feed link or an honest pending notice
 - PASS  lesson quick depth shows only the quick sheet
 - PASS  lesson detailed depth shows the detailed section

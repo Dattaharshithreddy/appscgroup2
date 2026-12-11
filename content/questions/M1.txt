@@ -117,3 +117,243 @@ Statements: Some doctors are singers. Some singers are dancers. Which conclusion
 - All doctors are dancers ~ Not supported.
 - No doctor is a dancer ~ Not supported either.
 = Two particular premises give no certain conclusion.
+
+@ Syllogism: two conclusions
+Statements: All roses are flowers. Some flowers are red things. Conclusions: I. Some roses are red things. II. Some red things are flowers. Which conclusion follows?
+* Only conclusion II follows
+- Only conclusion I follows ~ The flowers that are red may all be flowers other than roses, so I is not certain.
+- Both conclusions I and II follow ~ I is not certain because the middle term "flowers" is not distributed in either statement.
+- Neither conclusion I nor II follows ~ II is the valid conversion of "Some flowers are red things".
+= "Some flowers are red things" converts to "Some red things are flowers", so II follows. Nothing links roses to the red flowers, so I does not follow.
+
+@ Syllogism: either-or
+Statements: Some books are pens. No pen is a pencil. Conclusions: I. All books are pencils. II. Some books are not pencils. Which conclusion follows?
+* Only conclusion II follows
+- Only conclusion I follows ~ The books that are pens cannot be pencils, so I is false.
+- Either conclusion I or II follows ~ Either-or is used only when neither conclusion follows by itself; here II follows definitely.
+- Both conclusions I and II follow ~ I and II contradict each other, so both cannot follow.
+= The books that are pens are not pencils (no pen is a pencil). So "Some books are not pencils" is certain, and "All books are pencils" is false.
+
+@ Syllogism: complementary pair
+Statements: Some singers are teachers. Some teachers are dancers. Conclusions: I. Some singers are dancers. II. No singer is a dancer. Which conclusion follows?
+* Either conclusion I or II follows
+- Only conclusion I follows ~ The teachers who sing may be different from the teachers who dance.
+- Only conclusion II follows ~ It is equally possible that some singer is also a dancer.
+- Both conclusions I and II follow ~ I and II contradict each other and can never be true together.
+= Neither I nor II is certain by itself. But they form a complementary pair ("Some A are B" and "No A is B") about the same two terms, so one of them must be true: either I or II follows.
+
+@ Syllogism: three statements
+Statements: All cups are plates. No plate is a spoon. Some spoons are forks. Conclusions: I. No cup is a spoon. II. Some forks are not plates. III. Some forks are cups. Which conclusions follow?
+* Only I and II follow
+- Only I follows ~ II also follows: the forks that are spoons cannot be plates.
+- Only I and III follow ~ III is not certain; the forks that are spoons are certainly not cups.
+- I, II and III all follow ~ III does not follow because nothing places any fork inside cups.
+= Cups lie inside plates and plates are wholly outside spoons, so I follows. The forks that are spoons are outside plates, so II follows. III has no support.
+
+@ Syllogism: possibility
+Statements: Some keys are locks. All locks are doors. Conclusions: I. All keys being doors is a possibility. II. Some doors are keys. Which conclusion follows?
+* Both conclusions I and II follow
+- Only conclusion I follows ~ II also follows: the keys that are locks are doors.
+- Only conclusion II follows ~ I also follows: nothing in the statements stops the remaining keys from being doors.
+- Neither conclusion I nor II follows ~ II is a definite conclusion and I is a valid possibility.
+= Keys that are locks are doors, so some doors are keys (II). A possibility follows when no statement rules it out; nothing says any key is not a door, so I also follows.
+
+@ Syllogism: negative premise
+Statements: No apple is a banana. All bananas are cherries. Conclusions: I. Some cherries are not apples. II. No apple is a cherry. Which conclusion follows?
+* Only conclusion I follows
+- Only conclusion II follows ~ Cherries that are not bananas may still be apples, so II is not certain.
+- Both conclusions I and II follow ~ II is not certain; only the cherries that are bananas are surely not apples.
+- Neither conclusion I nor II follows ~ I is certain: the bananas are cherries and none of them is an apple.
+= All bananas are cherries and no banana is an apple, so those cherries are not apples (I). Other cherries may be apples, so II does not follow.
+
+@ Syllogism: three statements
+Statements: All teachers are readers. No reader is lazy. All lazy persons are sleepers. Conclusions: I. No teacher is lazy. II. Some sleepers are not readers. III. No teacher is a sleeper. Which conclusions follow?
+* Only I and II follow
+- Only I follows ~ II also follows: the lazy persons are sleepers and none of them is a reader.
+- Only I and III follow ~ III is not certain; a sleeper who is not lazy may be a teacher.
+- I, II and III all follow ~ III does not follow because sleepers other than lazy persons are not restricted.
+= Teachers are inside readers and readers are outside lazy persons, so I follows. Lazy persons are sleepers who are not readers, so II follows. III is only a possibility.
+
+@ Assumptions: two given
+Statement: A sign in an office building reads, "In case of fire, do not use the lift; use the staircase." Assumptions: I. Using the lift during a fire may be unsafe. II. The building has a staircase that people can use. Which assumption is implicit?
+* Both I and II are implicit
+- Only I is implicit ~ II is also needed; the instruction to use the staircase makes sense only if one exists.
+- Only II is implicit ~ I is also needed; the lift is forbidden only because it is taken to be unsafe in a fire.
+- Neither I nor II is implicit ~ Negating either one makes the sign pointless.
+= Negate I: if the lift were safe, the ban would be pointless. Negate II: with no usable staircase, the instruction could not be followed. Both are implicit.
+
+@ Assumptions: three given
+Statement: A school has decided to hold extra evening classes for Class X students to improve its board examination results. Assumptions: I. Extra classes can help to improve results. II. Students will attend the evening classes. III. All the teachers of the school are inefficient. Which assumptions are implicit?
+* Only I and II are implicit
+- Only I is implicit ~ II is also needed; classes that nobody attends cannot improve results.
+- Only II and III are implicit ~ III is extreme and not needed, while I is essential to the decision.
+- I, II and III are all implicit ~ III uses the extreme word "all" and the decision does not depend on it.
+= The decision makes sense only if extra classes help (I) and students turn up (II). Nothing in the decision requires that all teachers are inefficient.
+
+@ Assumptions: advice
+Statement: "Book your train tickets at least a month in advance if you want a confirmed berth during the festival season," a travel agent tells a customer. Assumptions: I. The demand for berths is high during the festival season. II. Trains do not run during the festival season. Which assumption is implicit?
+* Only I is implicit
+- Only II is implicit ~ If trains did not run, there would be no berth to book.
+- Both I and II are implicit ~ II contradicts the very advice to book a berth for that season.
+- Neither I nor II is implicit ~ Without high demand (I) the advice to book early would have no basis.
+= Advice to book a month ahead assumes that berths fill up fast in that season. II goes against the statement.
+
+@ Assumptions: "in spite of"
+Statement: "In spite of heavy rain, the match was completed on time." Assumptions: I. Heavy rain usually delays or interrupts a match. II. The match was played in an indoor stadium. Which assumption is implicit?
+* Only I is implicit
+- Only II is implicit ~ The statement says nothing about where the match was played.
+- Both I and II are implicit ~ II is a guess about the reason and is not needed for the statement.
+- Neither I nor II is implicit ~ The words "in spite of" show that the speaker expected rain to disturb the match.
+= "In spite of" signals that the normal effect was expected but did not happen. So the speaker assumes rain normally delays matches.
+
+@ Arguments: two given
+Statement: Should the use of mobile phones by students be banned inside school classrooms? Arguments: I. Yes, because phones distract students from the lesson. II. No, because the mobile phone is a fashionable gadget today. Which argument is strong?
+* Only argument I is strong
+- Only argument II is strong ~ Being fashionable is not a reason connected with learning in a classroom.
+- Both I and II are strong ~ II is trivial and does not deal with the purpose of a classroom.
+- Neither I nor II is strong ~ I gives a direct and important effect on learning.
+= I is directly related to the issue and gives a significant reason. II is a trivial point.
+
+@ Arguments: copying others
+Statement: Should voting be made compulsory for all citizens in India? Arguments: I. Yes, because a few other countries have made voting compulsory. II. No, because compelling a citizen to vote takes away the freedom to choose whether to take part. Which argument is strong?
+* Only argument II is strong
+- Only argument I is strong ~ That others do it is not a reason by itself.
+- Both I and II are strong ~ I merely copies other countries and gives no reason on merits.
+- Neither I nor II is strong ~ II gives a real reason based on a principle directly linked to the issue.
+= An argument that only says "others do it" is weak. II raises a relevant principle, so it is strong.
+
+@ Arguments: both strong
+Statement: Should all government-run city buses be replaced by electric buses? Arguments: I. Yes, because it will reduce air pollution in cities. II. No, because the high initial cost of the buses and charging stations will put a heavy burden on public funds. Which argument is strong?
+* Both I and II are strong
+- Only argument I is strong ~ II also gives a relevant and significant consequence, the cost to public funds.
+- Only argument II is strong ~ I also gives a relevant and significant benefit, cleaner air.
+- Neither I nor II is strong ~ Both arguments are directly related to the issue and give real reasons.
+= An argument is judged on its own merit, not on which side it takes. Each gives a direct, important consequence, so both are strong.
+
+@ Conclusions: data misread
+Statement: In a one-day cricket match, a team scored 200 runs, of which 160 runs were scored by the spinners of the team. Conclusions: I. 80% of the team consists of spinners. II. The opening batsmen of the team were spinners. Which conclusion follows?
+* Neither conclusion I nor II follows
+- Only conclusion I follows ~ 80% is the share of runs, not the share of players.
+- Only conclusion II follows ~ The statement says nothing about who opened the innings.
+- Both conclusions I and II follow ~ Neither the number of spinners nor the batting order is given.
+= 160 out of 200 is 80% of the runs. This tells nothing about how many players are spinners or where they batted.
+
+@ Conclusions: "only" statements
+Statement: Only those candidates who clear the screening test are called for the main examination. Ravi has been called for the main examination. Conclusions: I. Ravi cleared the screening test. II. Everyone who clears the screening test passes the main examination. Which conclusion follows?
+* Only conclusion I follows
+- Only conclusion II follows ~ Being called for the main examination is not the same as passing it.
+- Both conclusions I and II follow ~ II goes beyond the statement, which speaks only of being called.
+- Neither conclusion I nor II follows ~ I must be true because clearing the screening test is a necessary condition for being called.
+= "Only those who clear are called" means called implies cleared. Ravi was called, so he cleared. Nothing is said about passing the main examination.
+
+@ Conclusions: from numbers
+Statement: In a class of 40 students, 30 passed in Mathematics and 28 passed in Science, and every student passed in at least one of the two subjects. Conclusions: I. 18 students passed in both subjects. II. 12 students passed only in Mathematics. Which conclusion follows?
+* Both conclusions I and II follow
+- Only conclusion I follows ~ II also follows: 30 - 18 = 12 passed only in Mathematics.
+- Only conclusion II follows ~ I also follows: 30 + 28 - 40 = 18 passed in both.
+- Neither conclusion I nor II follows ~ Both numbers can be worked out exactly from the statement.
+= Both = 30 + 28 - 40 = 18. Only Mathematics = 30 - 18 = 12. Both conclusions are certain.
+
+@ Conclusions: survey finding
+Statement: A survey found that villages with a working primary health centre reported fewer infant deaths than villages without one. Conclusions: I. Every infant death is caused by the absence of a health centre. II. In the surveyed villages, having a working health centre went together with fewer infant deaths. Which conclusion follows?
+* Only conclusion II follows
+- Only conclusion I follows ~ "Every" is extreme; infant deaths were reported even where centres worked.
+- Both conclusions I and II follow ~ I is an over-generalisation that the survey does not support.
+- Neither conclusion I nor II follows ~ II simply restates the finding and therefore follows.
+= II stays within the finding. I turns an association into a sweeping single cause, which the statement does not say.
+
+@ Courses of action: proportion
+Statement: A large number of passengers were found travelling without tickets on a suburban train route. Courses of action: I. The railways should increase surprise ticket checks on the route. II. The railways should cancel all trains on the route. Which course of action follows?
+* Only I follows
+- Only II follows ~ Cancelling trains punishes honest passengers and does not solve ticketless travel.
+- Both I and II follow ~ II is extreme and out of proportion to the problem.
+- Neither I nor II follows ~ I is a practical step that directly tackles the problem.
+= A course of action must reduce the problem in a practical and proportionate way. Checks do that; cancelling all trains does not.
+
+@ Courses of action: both follow
+Statement: The weather department has warned that a severe cyclone is likely to cross the coast within 48 hours. Courses of action: I. Fishermen should be advised not to go out to sea. II. People living in low-lying coastal areas should be moved to relief shelters. Which course of action follows?
+* Both I and II follow
+- Only I follows ~ II is also a practical preventive step for people in danger.
+- Only II follows ~ I is also a standard preventive step to save lives at sea.
+- Neither I nor II follows ~ A warning calls for preventive action; waiting would risk lives.
+= Both steps are practical, within the power of the administration, and reduce the expected damage. Two courses of action can follow together.
+
+@ Courses of action: three given
+Statement: Dengue cases have risen sharply in a city after the rains. Courses of action: I. The municipal corporation should clear stagnant water and carry out fogging. II. People should be made aware of how to prevent mosquito breeding. III. All hospitals in the city should be closed to avoid crowding. Which courses of action follow?
+* Only I and II follow
+- Only I follows ~ II is also a sensible preventive step.
+- Only II and III follow ~ III would deny treatment to patients and worsen the problem.
+- I, II and III all follow ~ III makes the situation worse instead of solving it.
+= I removes the cause and II prevents further spread. III is harmful and does not address the problem.
+
+@ Types of reasoning: statements
+Consider the following statements: 1. In a valid deductive argument, if the premises are true the conclusion must be true. 2. Inductive reasoning moves from particular observations to a general rule and gives a probable conclusion. 3. Abductive reasoning is also called inference to the best explanation. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; abduction chooses the most likely explanation.
+- 2 and 3 only ~ Statement 1 is also correct; certainty is the defining feature of valid deduction.
+- 1 only ~ Statements 2 and 3 are also correct descriptions of induction and abduction.
+= Deduction gives certainty, induction gives a probable general rule, and abduction gives the best available explanation. All three statements are correct.
+
+@ Conditional statements
+Statement: "If it rains, the ground gets wet." Which of the following must also be true?
+* If the ground is not wet, it has not rained
+- If the ground is wet, it has rained ~ The ground may be wet for another reason, such as a burst pipe.
+- If it does not rain, the ground does not get wet ~ The statement does not say rain is the only cause of a wet ground.
+- The ground gets wet only when it rains ~ That makes rain a necessary condition, which the statement does not claim.
+= "If P then Q" is logically the same as "If not Q then not P" (the contrapositive). The converse and the inverse do not follow.
+
+@ Selection with conditions
+A committee of 4 is to be formed from four men P, Q, R, S and three women T, U, V. Conditions: at least two women must be chosen; P and Q cannot be chosen together; if R is chosen, T must also be chosen; S and U cannot be chosen together. Who must be a member of every possible committee?
+* T
+- U ~ U is absent from the valid committee P, S, T, V.
+- V ~ V is absent from the valid committee P, R, T, U.
+- R ~ R is absent from the valid committee P, T, U, V.
+= Without T, both U and V are needed along with two men. S cannot join U, R needs T, and P and Q cannot go together, so no two men are available. Hence T is in every committee.
+
+@ Selection with conditions
+A committee of 4 is to be formed from four men P, Q, R, S and three women T, U, V. Conditions: at least two women must be chosen; P and Q cannot be chosen together; if R is chosen, T must also be chosen; S and U cannot be chosen together. How many different committees can be formed?
+* 10
+- 8 ~ That misses the two committees R, S, T, V and R, T, U, V.
+- 12 ~ Committees containing both P and Q, or both S and U, are not allowed.
+- 35 ~ 35 is the number of ways to choose 4 from 7 with no conditions.
+= With T, U, V: one man from P, Q, R (3 ways). With T, U: two men without S: PR, QR (2). With T, V: two men: PR, PS, QR, QS, RS (5). U, V without T is impossible. Total 3 + 2 + 5 = 10.
+
+@ Seating: row
+Six friends A, B, C, D, E and F sit in a row facing North. C sits third from the left end. D sits immediately to the right of B. A sits at one of the ends. F sits next to C. E sits immediately to the left of B. Who sits at the right end of the row?
+* D
+- A ~ A sits at the left end.
+- B ~ B sits fifth from the left, just to the left of D.
+- E ~ E sits fourth from the left, just to the left of B.
+= C is third, and E, B, D must sit together in that order. They cannot fit to the left of C, so they take seats 4, 5 and 6. A takes the left end and F sits in seat 2 next to C: A, F, C, E, B, D. D is at the right end.
+
+@ Seating: row
+Six friends A, B, C, D, E and F sit in a row facing North. C sits third from the left end. D sits immediately to the right of B. A sits at one of the ends. F sits next to C. E sits immediately to the left of B. Who sits exactly between C and B?
+* E
+- F ~ F sits between A and C.
+- D ~ D sits at the right end, to the right of B.
+- A ~ A sits at the left end.
+= The only possible order from left to right is A, F, C, E, B, D. E sits between C and B.
+
+@ Seating: circle
+Six persons P, Q, R, S, T and U sit around a circular table facing the centre. P sits opposite S. Q sits to the immediate right of P. T is not a neighbour of Q. U sits to the immediate right of T. Who sits opposite Q?
+* T
+- U ~ U sits opposite R.
+- R ~ R is a neighbour of Q, sitting between Q and S.
+- S ~ S sits opposite P.
+= Going clockwise from P the order is P, U, T, S, R, Q (for persons facing the centre, the right-hand neighbour is the anticlockwise one). T is three seats from Q, so T is opposite Q.
+
+@ Logical deduction: one true statement
+A coin is hidden in one of three boxes. Box 1 is labelled "The coin is in this box." Box 2 is labelled "The coin is not in this box." Box 3 is labelled "The coin is not in Box 1." Exactly one of the three labels is true. Where is the coin?
+* In Box 2
+- In Box 1 ~ Then the labels on Box 1 and Box 2 would both be true.
+- In Box 3 ~ Then the labels on Box 2 and Box 3 would both be true.
+- It cannot be determined ~ Testing the three cases leaves exactly one that fits.
+= If the coin is in Box 2, label 1 is false, label 2 is false and label 3 is true: exactly one true label. The other two cases give two true labels.
+
+@ Logical deduction: ordering
+A is taller than B but shorter than C. D is taller than C. E is shorter than B. If the five stand in order of height, who is in the middle?
+* A
+- B ~ B is fourth: only E is shorter than B.
+- C ~ C is second: only D is taller than C.
+- D ~ D is the tallest.
+= The order from tallest is D, C, A, B, E. The third (middle) person is A.

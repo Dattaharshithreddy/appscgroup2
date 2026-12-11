@@ -1,0 +1,359 @@
+@ Table: percentage change
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. By what percent did the production of P increase from 2020 to 2022?
+* 50%
+- 60% ~ 60 is the increase in thousand units, not the percentage.
+- 33.33% ~ This divides the rise by the 2022 value instead of the 2020 value.
+- 25% ~ 25% is the rise from 2020 to 2021 only.
+= Rise = 180 - 120 = 60 on a base of 120, so 60/120 x 100 = 50%.
+
+@ Table: share of total
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. What percentage of the total production in 2023 was of product Q?
+* 30%
+- 33.33% ~ This is the share of R in 2023.
+- 36.67% ~ This is the share of P in 2023.
+- 27% ~ This divides 135 by 500 instead of the 2023 total of 450.
+= 2023 total = 165 + 135 + 150 = 450. Share of Q = 135/450 x 100 = 30%.
+
+@ Table: average
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. What is the average annual production of R over the four years?
+* 118 thousand units
+- 112 thousand units ~ 112 is the 2022 figure, not the average.
+- 125 thousand units ~ This is the average of the first and last years only.
+- 157.5 thousand units ~ This is the average of P.
+= Sum of R = 100 + 110 + 112 + 150 = 472. Average = 472/4 = 118.
+
+@ Table: highest growth year
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. In which year was the percentage increase in total production over the previous year the highest?
+* 2021
+- 2022 ~ 2022 grew by 50/350 = 14.29%, less than 2021.
+- 2023 ~ 2023 grew by 50/400 = 12.5%, the lowest.
+- 2020 ~ 2020 is the base year and has no previous year in the table.
+= Totals are 300, 350, 400 and 450. Growth: 2021 = 50/300 = 16.67%, 2022 = 14.29%, 2023 = 12.5%. Equal rises on a smaller base give the larger percentage.
+
+@ Table: ratio
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. What is the ratio of the total production of Q over the four years to that of R over the four years?
+* 7:8
+- 8:7 ~ This is the ratio of R to Q, reversed.
+- 9:11 ~ This is the ratio of the 2021 figures only.
+- 4:5 ~ This is the ratio of the 2020 figures only.
+= Q total = 80 + 90 + 108 + 135 = 413; R total = 472. Both are multiples of 59: 413 = 7 x 59 and 472 = 8 x 59, so the ratio is 7:8.
+
+@ Table: fall in production
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. Production of P fell from 2022 to 2023. By what percent?
+* 8.33%
+- 15% ~ 15 is the fall in thousand units.
+- 9.09% ~ This divides the fall by the 2023 value of 165.
+- 10% ~ This takes the base as 150, the 2021 figure.
+= Fall = 180 - 165 = 15 on a base of 180, so 15/180 x 100 = 8.33%.
+
+@ Table: percent more than
+Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 150, 2022 = 180, 2023 = 165. Product Q: 2020 = 80, 2021 = 90, 2022 = 108, 2023 = 135. Product R: 2020 = 100, 2021 = 110, 2022 = 112, 2023 = 150. In 2023, the production of P was what percent more than that of R?
+* 10%
+- 9.09% ~ This takes P as the base: 15/165.
+- 15% ~ 15 is the difference in thousand units.
+- 22.2% ~ This compares P with Q instead of with R.
+= P = 165 and R = 150 in 2023. P is more than R by 15/150 x 100 = 10%.
+
+@ Bar diagram: total
+Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 = 12, 2020 = 15, 2021 = 18, 2022 = 16, 2023 = 20. Science: 2019 = 10, 2020 = 12, 2021 = 14, 2022 = 20, 2023 = 24. What was the total number of students admitted in Science over the five years?
+* 8,000
+- 80 ~ This forgets that figures are in hundreds.
+- 8,100 ~ 8,100 is the total for Arts.
+- 16,100 ~ This adds both streams.
+= Science total = 10 + 12 + 14 + 20 + 24 = 80 hundred = 8,000 students.
+
+@ Bar diagram: years above average
+Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 = 12, 2020 = 15, 2021 = 18, 2022 = 16, 2023 = 20. Science: 2019 = 10, 2020 = 12, 2021 = 14, 2022 = 20, 2023 = 24. In how many years was the Arts admission more than the average Arts admission of the five years?
+* 2
+- 3 ~ The 2022 figure of 16 is below the average of 16.2.
+- 1 ~ Both 2021 and 2023 are above the average.
+- 4 ~ Only 2021 and 2023 exceed the average.
+= Arts average = 81/5 = 16.2 hundred. Only 2021 (18) and 2023 (20) are above it.
+
+@ Bar diagram: first year Science exceeded Arts
+Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 = 12, 2020 = 15, 2021 = 18, 2022 = 16, 2023 = 20. Science: 2019 = 10, 2020 = 12, 2021 = 14, 2022 = 20, 2023 = 24. In which year did Science admissions first exceed Arts admissions, and by how many students?
+* 2022, by 400
+- 2023, by 400 ~ Science had already exceeded Arts in 2022.
+- 2022, by 4 ~ The figures are in hundreds.
+- 2021, by 400 ~ In 2021 Arts (18) was ahead of Science (14).
+= Arts minus Science: 2, 3, 4, -4, -4 hundred. Science first leads in 2022, by 400 students.
+
+@ Bar diagram: percentage growth
+Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 = 12, 2020 = 15, 2021 = 18, 2022 = 16, 2023 = 20. Science: 2019 = 10, 2020 = 12, 2021 = 14, 2022 = 20, 2023 = 24. What is the percentage increase in Science admissions from 2019 to 2023?
+* 140%
+- 240% ~ 240% is 2023 as a percentage of 2019, not the increase.
+- 58.33% ~ This divides the rise by the 2023 figure.
+- 14% ~ This divides the rise of 14 by 100.
+= Rise = 24 - 10 = 14 on a base of 10, so 140%.
+
+@ Bar diagram: ratio
+Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 = 12, 2020 = 15, 2021 = 18, 2022 = 16, 2023 = 20. Science: 2019 = 10, 2020 = 12, 2021 = 14, 2022 = 20, 2023 = 24. What is the ratio of total Arts admissions in 2019 and 2020 together to total Science admissions in 2022 and 2023 together?
+* 27:44
+- 44:27 ~ This reverses the ratio.
+- 3:5 ~ This compares 2019 Arts with 2022 Science only.
+- 27:22 ~ This takes only 2022 Science in the second part.
+= Arts 2019 + 2020 = 27; Science 2022 + 2023 = 44. Ratio 27:44.
+
+@ Bar diagram: share in a year
+Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 = 12, 2020 = 15, 2021 = 18, 2022 = 16, 2023 = 20. Science: 2019 = 10, 2020 = 12, 2021 = 14, 2022 = 20, 2023 = 24. In 2023, Science students were what percentage of all students admitted that year?
+* 54.55%
+- 45.45% ~ 45.45% is the share of Arts in 2023.
+- 120% ~ 120% is Science as a percentage of Arts.
+- 24% ~ 24 is the Science figure in hundreds.
+= 2023 total = 20 + 24 = 44. Science share = 24/44 x 100 = 54.55%.
+
+@ Line graph: profit percent
+Line graph: Income and expenditure of a company (Rs crore). Income: 2019 = 200, 2020 = 240, 2021 = 300, 2022 = 280, 2023 = 360. Expenditure: 2019 = 160, 2020 = 200, 2021 = 250, 2022 = 250, 2023 = 300. In which year was the profit percent (profit as a percent of expenditure) the highest?
+* 2019
+- 2023 ~ 2023 had the largest profit in rupees (60 crore) but a profit percent of only 20%.
+- 2021 ~ 2021 had a profit of 50 crore on 250 crore, which is 20%.
+- 2022 ~ 2022 had the lowest profit percent, 12%.
+= Profit percents: 2019 = 40/160 = 25%, 2020 = 20%, 2021 = 20%, 2022 = 12%, 2023 = 20%. The highest is 2019.
+
+@ Line graph: total profit
+Line graph: Income and expenditure of a company (Rs crore). Income: 2019 = 200, 2020 = 240, 2021 = 300, 2022 = 280, 2023 = 360. Expenditure: 2019 = 160, 2020 = 200, 2021 = 250, 2022 = 250, 2023 = 300. What was the total profit of the company over the five years?
+* Rs 220 crore
+- Rs 1,380 crore ~ 1,380 crore is the total income.
+- Rs 1,160 crore ~ 1,160 crore is the total expenditure.
+- Rs 190 crore ~ This leaves out the profit of 2022.
+= Profits: 40 + 40 + 50 + 30 + 60 = 220. Check: total income 1,380 - total expenditure 1,160 = 220.
+
+@ Line graph: steepest rise
+Line graph: Income and expenditure of a company (Rs crore). Income: 2019 = 200, 2020 = 240, 2021 = 300, 2022 = 280, 2023 = 360. Expenditure: 2019 = 160, 2020 = 200, 2021 = 250, 2022 = 250, 2023 = 300. Between which two consecutive years did income rise by the largest amount?
+* 2022 to 2023
+- 2020 to 2021 ~ Income rose by 60 crore here, less than the 80 crore of 2022 to 2023.
+- 2019 to 2020 ~ Income rose by only 40 crore here.
+- 2021 to 2022 ~ Income fell by 20 crore here.
+= Changes in income: +40, +60, -20, +80. The largest rise is 80 crore, from 2022 to 2023.
+
+@ Line graph: largest percentage rise
+Line graph: Income and expenditure of a company (Rs crore). Income: 2019 = 200, 2020 = 240, 2021 = 300, 2022 = 280, 2023 = 360. Expenditure: 2019 = 160, 2020 = 200, 2021 = 250, 2022 = 250, 2023 = 300. Between which two consecutive years did income rise by the largest percentage?
+* 2022 to 2023
+- 2020 to 2021 ~ This rise was 60/240 = 25%, less than 28.57%.
+- 2019 to 2020 ~ This rise was 40/200 = 20%.
+- 2021 to 2022 ~ Income fell in this period.
+= Percentage rises: 20%, 25%, a fall of 6.67%, and 80/280 = 28.57%. The largest is from 2022 to 2023.
+
+@ Line graph: percent of income
+Line graph: Income and expenditure of a company (Rs crore). Income: 2019 = 200, 2020 = 240, 2021 = 300, 2022 = 280, 2023 = 360. Expenditure: 2019 = 160, 2020 = 200, 2021 = 250, 2022 = 250, 2023 = 300. In 2022, expenditure was what percentage of income?
+* 89.29%
+- 112% ~ 112% is income as a percentage of expenditure.
+- 12% ~ 12% is the profit percent on expenditure.
+- 10.71% ~ 10.71% is profit as a percentage of income.
+= Expenditure 250 / income 280 x 100 = 89.29%.
+
+@ Line graph: average expenditure
+Line graph: Income and expenditure of a company (Rs crore). Income: 2019 = 200, 2020 = 240, 2021 = 300, 2022 = 280, 2023 = 360. Expenditure: 2019 = 160, 2020 = 200, 2021 = 250, 2022 = 250, 2023 = 300. What was the average annual expenditure over the five years?
+* Rs 232 crore
+- Rs 276 crore ~ 276 crore is the average income.
+- Rs 250 crore ~ 250 crore is the middle (median) value, not the mean.
+- Rs 290 crore ~ This divides the total by 4 instead of 5.
+= Total expenditure = 160 + 200 + 250 + 250 + 300 = 1,160. Average = 1,160/5 = 232.
+
+@ Pie chart: angle
+Pie chart: A family's monthly expenditure of Rs 72,000 is shared as Food 25%, House rent 20%, Education 15%, Transport 12.5%, Medical 7.5%, Others 20%. What is the central angle of the sector for Transport?
+* 45 degrees
+- 12.5 degrees ~ 12.5 is the percentage, not the angle.
+- 54 degrees ~ 54 degrees is the angle for Education.
+- 36 degrees ~ 36 degrees would be a 10% share.
+= Angle = 12.5 x 3.6 = 45 degrees.
+
+@ Pie chart: amount
+Pie chart: A family's monthly expenditure of Rs 72,000 is shared as Food 25%, House rent 20%, Education 15%, Transport 12.5%, Medical 7.5%, Others 20%. How much does the family spend on Education in a month?
+* Rs 10,800
+- Rs 18,000 ~ Rs 18,000 is the amount for Food.
+- Rs 14,400 ~ Rs 14,400 is the amount for House rent or Others.
+- Rs 5,400 ~ Rs 5,400 is the amount for Medical.
+= 15% of 72,000 = Rs 10,800.
+
+@ Pie chart: percent more than
+Pie chart: A family's monthly expenditure of Rs 72,000 is shared as Food 25%, House rent 20%, Education 15%, Transport 12.5%, Medical 7.5%, Others 20%. The expenditure on Food is what percent more than the expenditure on House rent?
+* 25%
+- 5% ~ 5 is the difference in percentage points, not the percentage.
+- 20% ~ This takes Food as the base.
+- 125% ~ 125% is Food as a percentage of House rent.
+= Food 25 and rent 20: (25 - 20)/20 x 100 = 25%. The total is not needed within one pie.
+
+@ Pie chart: combined sectors
+Pie chart: A family's monthly expenditure of Rs 72,000 is shared as Food 25%, House rent 20%, Education 15%, Transport 12.5%, Medical 7.5%, Others 20%. What is the combined central angle of the sectors for Medical and Transport?
+* 72 degrees
+- 20 degrees ~ 20 is the combined percentage.
+- 45 degrees ~ 45 degrees is the angle for Transport alone.
+- 90 degrees ~ 90 degrees is the angle for Food.
+= Medical + Transport = 7.5% + 12.5% = 20%; 20 x 3.6 = 72 degrees.
+
+@ Pie chart: two years
+Pie chart: A family's monthly expenditure of Rs 72,000 is shared as Food 25%, House rent 20%, Education 15%, Transport 12.5%, Medical 7.5%, Others 20%. Next year the total rises to Rs 90,000 and House rent becomes 18% of it. By how much does the rent change?
+* Increases by Rs 1,800
+- Decreases by 2% ~ The share fell by 2 percentage points but the amount rose.
+- Decreases by Rs 1,440 ~ This applies the 2-point fall to the old total.
+- Increases by Rs 3,600 ~ This keeps the share at 20% of the new total.
+= Old rent = 20% of 72,000 = 14,400. New rent = 18% of 90,000 = 16,200. Increase = Rs 1,800.
+
+@ Pie chart: ratio
+Pie chart: A family's monthly expenditure of Rs 72,000 is shared as Food 25%, House rent 20%, Education 15%, Transport 12.5%, Medical 7.5%, Others 20%. What is the ratio of the expenditure on Medical to the expenditure on Food?
+* 3:10
+- 10:3 ~ This reverses the ratio.
+- 3:5 ~ This compares Medical with Transport.
+- 1:2 ~ This compares Medical with Education.
+= Medical : Food = 7.5 : 25 = 3:10.
+
+@ Pie chart (angles): number
+Pie chart (angles): A company's 1,800 employees are divided among departments: Production 144 degrees, Sales 90 degrees, Accounts 36 degrees, HR 18 degrees, Research 72 degrees. How many employees work in Sales?
+* 450
+- 360 ~ 360 employees work in Research.
+- 720 ~ 720 employees work in Production.
+- 500 ~ This divides 1,800 by 3.6, treating the angle as a percentage.
+= Sales = 90/360 x 1,800 = 450.
+
+@ Pie chart (angles): percent
+Pie chart (angles): A company's 1,800 employees are divided among departments: Production 144 degrees, Sales 90 degrees, Accounts 36 degrees, HR 18 degrees, Research 72 degrees. What percentage of the employees work in Research?
+* 20%
+- 72% ~ 72 is the angle, not the percentage.
+- 25% ~ 25% is the share of Sales.
+- 10% ~ 10% is the share of Accounts.
+= Research = 72/360 x 100 = 20%.
+
+@ Pie chart (angles): difference
+Pie chart (angles): A company's 1,800 employees are divided among departments: Production 144 degrees, Sales 90 degrees, Accounts 36 degrees, HR 18 degrees, Research 72 degrees. How many more employees work in Production than in Accounts and HR together?
+* 450
+- 270 ~ 270 is the number in Accounts and HR together.
+- 540 ~ This compares Production with Accounts only.
+- 90 ~ 90 is the difference in degrees, not employees.
+= Production 144 degrees; Accounts + HR = 54 degrees. Difference = 90 degrees = 90/360 x 1,800 = 450.
+
+@ Caselet: literates
+Caselet: A village has 5,000 people, of whom 60% are adults. Among adults, 70% are literate; among children, 80% are literate. How many people in the village are literate?
+* 3,700
+- 3,750 ~ This uses the simple average of 70% and 80%.
+- 2,100 ~ 2,100 is the number of literate adults only.
+- 1,600 ~ 1,600 is the number of literate children only.
+= Adults 3,000, of whom 2,100 are literate. Children 2,000, of whom 1,600 are literate. Total 3,700.
+
+@ Caselet: literacy rate
+Caselet: A village has 5,000 people, of whom 60% are adults. Among adults, 70% are literate; among children, 80% are literate. What is the literacy rate of the village as a whole?
+* 74%
+- 75% ~ 75% is the simple average of the two rates; the groups are unequal.
+- 70% ~ 70% is the adult rate only.
+- 80% ~ 80% is the child rate only.
+= Literates 3,700 of 5,000 = 74%. The weighted average is nearer to the adult rate because adults are the larger group.
+
+@ Mean and variance
+For the data 6, 9, 12, 15, 18, what is the variance (population variance, dividing by n)?
+* 18
+- 12 ~ 12 is the mean, not the variance.
+- 4.24 ~ 4.24 is the standard deviation, the square root of the variance.
+- 22.5 ~ This divides by n - 1 = 4 instead of n = 5.
+= Mean = 60/5 = 12. Deviations -6, -3, 0, 3, 6; squares 36, 9, 0, 9, 36; sum 90. Variance = 90/5 = 18.
+
+@ Coefficient of variation
+For the data 6, 9, 12, 15, 18 (mean 12, standard deviation 4.24), what is the coefficient of variation?
+* 35.36%
+- 150% ~ 150% is the variance divided by the mean.
+- 2.83% ~ This divides the mean by the standard deviation and drops the percentage.
+- 4.24% ~ 4.24 is the standard deviation itself.
+= CV = SD/mean x 100 = 4.2426/12 x 100 = 35.36%.
+
+@ Median, even count
+What is the median of 14, 8, 21, 5, 17, 11, 25, 9?
+* 12.5
+- 17 ~ 17 is the fourth value of the unsorted list.
+- 13.75 ~ 13.75 is the mean, not the median.
+- 11 ~ 11 is only the lower of the two middle values.
+= Sorted: 5, 8, 9, 11, 14, 17, 21, 25. The two middle values are 11 and 14, so the median is 12.5.
+
+@ Frequency table: mean
+A frequency table shows marks of 20 students: 10 marks by 3 students, 20 marks by 5 students, 30 marks by 8 students, 40 marks by 4 students. What is the mean mark?
+* 26.5
+- 25 ~ 25 is the average of the four mark values, ignoring frequencies.
+- 30 ~ 30 is the mode.
+- 132.5 ~ This divides by 4 instead of the 20 students.
+= Sum = 30 + 100 + 240 + 160 = 530. Mean = 530/20 = 26.5.
+
+@ Frequency table: median
+A frequency table shows marks of 20 students: 10 marks by 3 students, 20 marks by 5 students, 30 marks by 8 students, 40 marks by 4 students. What is the median mark?
+* 30
+- 25 ~ 25 is the middle of the mark values 10 to 40, not of the data.
+- 20 ~ The 10th and 11th students both scored 30, not 20.
+- 26.5 ~ 26.5 is the mean.
+= With 20 values the median is the average of the 10th and 11th. Cumulative counts: 3, 8, 16, 20, so both are 30.
+
+@ Mode by empirical formula
+In a moderately skewed distribution the mean is 34 and the median is 31. What is the mode, using the empirical relation?
+* 25
+- 40 ~ This uses 3 Mean - 2 Median.
+- 32.5 ~ This takes the average of mean and median.
+- 28 ~ This uses 2 Median - Mean.
+= Mode = 3 Median - 2 Mean = 93 - 68 = 25.
+
+@ Effect of scaling on spread
+The standard deviation of a set of values is 4. Every value is multiplied by 3 and then 5 is added. What is the new variance?
+* 144
+- 12 ~ 12 is the new standard deviation, not the variance.
+- 17 ~ This adds 5 to the new standard deviation.
+- 48 ~ This multiplies the variance by 3 instead of 9.
+= Multiplying by 3 makes SD = 12; adding 5 does not change spread. Variance = 12^2 = 144.
+
+@ Consistency
+Player A has a mean score of 60 with standard deviation 9; player B has a mean of 45 with standard deviation 6. Which statement is correct?
+* B is more consistent, with CV 13.33% against 15% for A
+- A is more consistent because his mean is higher ~ A higher mean shows a better average, not more consistency.
+- Both are equally consistent ~ Their CVs differ: 15% for A and 13.33% for B.
+- A is more consistent, with CV 13.33% against 15% for B ~ The CVs are swapped: A has 15% and B has 13.33%.
+= CV of A = 9/60 x 100 = 15%; CV of B = 6/45 x 100 = 13.33%. The lower CV means more consistency, so B is more consistent.
+
+@ Range
+The daily maximum temperatures (degrees C) of a town for a week were 34, 37, 31, 39, 36, 33, 35. What is the range?
+* 8 degrees C
+- 35 degrees C ~ 35 is the median, not the range.
+- 4 degrees C ~ This subtracts the two middle-sized values 35 and 31 wrongly.
+- 70 degrees C ~ This adds the largest and smallest values.
+= Range = largest - smallest = 39 - 31 = 8 degrees C.
+
+@ Percentage points
+A party's vote share rose from 32% in one election to 40% in the next. Which description is correct?
+* A rise of 8 percentage points, which is a 25% increase in share
+- A rise of 8%, which is 8 percentage points ~ The rise of 8 points is 25% of the earlier share, not 8%.
+- A rise of 25 percentage points ~ The difference of the two shares is 8 points, not 25.
+- A rise of 20%, which is 8 percentage points ~ 20% measures the rise on the later share (8/40); the base must be the earlier share.
+= Difference = 40 - 32 = 8 percentage points. As a percentage of the earlier share: 8/32 x 100 = 25%.
+
+@ Sub-divided bar: share
+Sub-divided bar diagram: A school's 1,200 students are shown in one bar divided into Class 8 = 480, Class 9 = 420 and Class 10 = 300. If the bar is redrawn as a percentage bar, what percentage does Class 9 occupy?
+* 35%
+- 40% ~ 40% is the share of Class 8.
+- 25% ~ 25% is the share of Class 10.
+- 42% ~ This divides 420 by 1,000 instead of 1,200.
+= Class 9 share = 420/1,200 x 100 = 35%.
+
+@ Sub-divided bar: pass count
+Sub-divided bar diagram: A school's 1,200 students are shown in one bar divided into Class 8 = 480, Class 9 = 420 and Class 10 = 300. If 70% of Class 10 students pass, what percentage of the whole school do the Class 10 passes form?
+* 17.5%
+- 70% ~ 70% is the pass rate within Class 10 only.
+- 25% ~ 25% is the share of all Class 10 students.
+- 21% ~ This takes 70% of 300 as a percentage of 1,000.
+= Passes = 70% of 300 = 210. As a share of the school: 210/1,200 x 100 = 17.5%.
+
+@ Table: missing value
+Table: Monthly sales of a shop (Rs thousand): January = 45, February = x, March = 60, April = 55. The average monthly sale for the four months is 52.5 thousand. What is the value of x?
+* 50
+- 52.5 ~ 52.5 is the average, not the missing value.
+- 55 ~ With x = 55 the average would be 53.75.
+- 160 ~ 160 is the sum of the three known months.
+= Total = 52.5 x 4 = 210. Known months sum to 45 + 60 + 55 = 160, so x = 50.
+
+@ Table: change after missing value
+Table: Monthly sales of a shop (Rs thousand): January = 45, February = x, March = 60, April = 55. The average monthly sale for the four months is 52.5 thousand. By what percent did sales rise from February to March?
+* 20%
+- 16.67% ~ This divides the rise of 10 by the March figure of 60.
+- 10% ~ 10 is the rise in Rs thousand, not the percentage.
+- 33.33% ~ This compares January with March.
+= February x = 50 (since the four-month total is 210). Rise to March = 10 on a base of 50, so 20%.
+
+@ Combined mean of two groups
+Section A has 40 students with mean mark 62 and Section B has 60 students with mean mark 72. What is the mean mark of all 100 students?
+* 68
+- 67 ~ 67 is the simple average of the two means; the sections are unequal.
+- 66 ~ This gives the 60 students the mean of Section A, weighting the wrong way round.
+- 134 ~ This adds the two means.
+= Combined mean = (40 x 62 + 60 x 72)/100 = (2,480 + 4,320)/100 = 68.

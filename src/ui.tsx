@@ -14,6 +14,7 @@ export function Md({ text }: { text: string }) {
   while (i < lines.length) {
     const l = lines[i];
     if (!l.trim()) { i++; continue; }
+    if (l.startsWith('### ')) { out.push(<h3 key={k++} style={{ margin: '14px 0 6px', fontSize: '1rem', color: 'var(--pri)' }}>{l.slice(4)}</h3>); i++; continue; }
     if (l.trim().startsWith('|')) { const rows: string[][] = []; while (i < lines.length && lines[i].trim().startsWith('|')) { const cells = lines[i].trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim()); if (!cells.every((c) => /^:?-+:?$/.test(c))) rows.push(cells); i++; }
       out.push(<div className="scroll" key={k++}><table><thead><tr>{rows[0].map((c, j) => <th key={j}>{inline(c, j)}</th>)}</tr></thead><tbody>{rows.slice(1).map((r, a) => <tr key={a}>{r.map((c, j) => <td key={j}>{inline(c, j)}</td>)}</tr>)}</tbody></table></div>); continue; }
     if (/^[-*] /.test(l)) { const items: string[] = []; while (i < lines.length && /^[-*] /.test(lines[i])) items.push(lines[i++].slice(2)); out.push(<ul key={k++}>{items.map((x, j) => <li key={j}>{inline(x, j)}</li>)}</ul>); continue; }
@@ -22,13 +23,15 @@ export function Md({ text }: { text: string }) {
   }
   return <div className="md">{out}</div>;
 }
+/** Puts numbered statements and list items of a one-line question on their own lines. */
+export const layoutQ = (t: string) => { if (t.includes('\n') || !/statements|^Match|pairs/i.test(t)) return t; let o = t.replace(/\s+(?=[1-6]\.\s)/g, '\n'); if (/^Match/i.test(t)) o = o.replace(/\s+(?=[A-E]\.\s(?![A-Z]\.))/g, '\n').replace(/\s+with(?=\n1\.)/, '\nwith'); return o.replace(/\s+(?=Which (?:of the|is the|one of))/g, '\n'); };
 export const KIND: Record<string, [string, string]> = { practice: ['New practice question', ''], current: ['Current-affairs question', ''], generated: ['Generated practice question', ''], pyq: ['Previous-year question', 'ok'] };
 export function Star({ k }: { k: string }) { const on = useStore((s) => !!s.marks[k]); return <button className={'icon ghost' + (on ? ' on' : '')} aria-label={on ? 'Remove bookmark' : 'Bookmark'} aria-pressed={on} onClick={() => toggleMark(k)}>{on ? '★' : '☆'}</button>; }
 /** A question with its options. When `reveal` is set it also shows the key and the explanations. */
 export function QView({ q, chosen, onPick, reveal, n }: { q: Question; chosen: number; onPick?: (i: number) => void; reveal?: boolean; n?: number }) {
   return (<div>
     <div className="row" style={{ marginBottom: 6 }}><span className={'pill ' + KIND[q.kind][1]}>{KIND[q.kind][0]}</span><span className="small mute grow">{q.topic} · {q.src ?? q.concept}</span><Star k={'q:' + q.id} /></div>
-    <p style={{ whiteSpace: 'pre-wrap', fontWeight: 600 }}>{n != null ? `${n}. ` : ''}{q.q}</p>
+    <p style={{ whiteSpace: 'pre-wrap', fontWeight: 600 }}>{n != null ? `${n}. ` : ''}{layoutQ(q.q)}</p>
     {q.table && <div className="scroll" style={{ marginBottom: 10 }}><table><thead><tr>{q.table[0].map((c, j) => <th key={j}>{c}</th>)}</tr></thead><tbody>{q.table.slice(1).map((r, a) => <tr key={a}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody></table></div>}
     {q.options.map((o, i) => { const cls = reveal ? (i === q.answer ? ' good' : i === chosen ? ' wrong' : '') : i === chosen ? ' sel' : '';
       return (<div key={i}><button className={'opt' + cls} disabled={!onPick} aria-pressed={i === chosen} onClick={() => onPick?.(i)}><b>{'ABCD'[i]}</b><span>{o}</span></button>

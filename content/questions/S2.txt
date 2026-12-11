@@ -117,3 +117,243 @@ The National Youth Policy, 2014 defines youth as persons aged:
 - 18 to 25 years ~ Not the policy definition.
 - 15 to 24 years ~ That is the United Nations definition.
 = The 2014 policy narrowed the age group to 15-29.
+
+@ Thinkers on caste
+Consider the following statements: 1. G. S. Ghurye listed the features of caste in "Caste and Race in India". 2. Louis Dumont explained caste through the opposition of purity and pollution in "Homo Hierarchicus". 3. The term "Sanskritisation" was coined by Rajni Kothari. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct, since Dumont built Homo Hierarchicus on purity and pollution.
+- 2 and 3 only ~ Statement 3 is wrong, because Sanskritisation is M. N. Srinivas's term.
+- 1, 2 and 3 ~ Statement 3 is wrong, because Kothari wrote about the politicisation of caste, not Sanskritisation.
+= Ghurye (1932) and Dumont are correctly described. M. N. Srinivas coined Sanskritisation in his study of the Coorgs (1952).
+
+@ Thinkers on caste
+Match the following: A. M. N. Srinivas B. Rajni Kothari C. B. R. Ambedkar D. Bipan Chandra with 1. Annihilation of Caste 2. Three stages of communalism 3. Caste in Indian Politics 4. Vote bank Which is the correct match?
+* A-4, B-3, C-1, D-2
+- A-3, B-4, C-1, D-2 ~ Vote bank is Srinivas's term and Caste in Indian Politics is Kothari's book, not the other way round.
+- A-4, B-3, C-2, D-1 ~ Ambedkar wrote Annihilation of Caste; the three stages of communalism are Bipan Chandra's.
+- A-1, B-3, C-4, D-2 ~ Srinivas did not write Annihilation of Caste; Ambedkar did in 1936.
+= Srinivas gave "vote bank", Kothari edited "Caste in Indian Politics" (1970), Ambedkar wrote "Annihilation of Caste" (1936) and Bipan Chandra described communalism in three stages.
+
+@ Atrocities Act
+Consider the following statements about the SC and ST (Prevention of Atrocities) Act, 1989: 1. It came into force on 30 January 1990. 2. Section 18 of the Act bars anticipatory bail for accused persons. 3. Section 18A, inserted in 2018, requires a preliminary enquiry before an FIR is registered. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is the reverse of the law: Section 18A says no preliminary enquiry is needed.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Section 18 excludes anticipatory bail.
+= Section 18A was added in 2018 after the Subhash Kashinath Mahajan judgment, and it removed the need for a preliminary enquiry and for approval before arrest.
+
+@ Atrocities Act
+Under the Rules made under the SC and ST (Prevention of Atrocities) Act, an offence under the Act must be investigated by a police officer not below the rank of:
+* Deputy Superintendent of Police
+- Sub-Inspector of Police ~ The Rules require a higher rank than Sub-Inspector for these cases.
+- Inspector of Police ~ The Rules of 1995 fix the rank at Deputy Superintendent, above Inspector.
+- Superintendent of Police ~ The Superintendent supervises, but the minimum rank for the investigating officer is Deputy Superintendent.
+= The Prevention of Atrocities Rules, 1995 require investigation by an officer not below the rank of Deputy Superintendent of Police.
+
+@ Casteism in Andhra Pradesh
+Consider the following statements: 1. The Karamchedu attack on Dalits took place in 1985. 2. The Madiga Reservation Porata Samithi was founded by Manda Krishna Madiga to demand sub-classification of Scheduled Caste reservation. 3. In E. V. Chinnaiah v. State of Andhra Pradesh (2004) the Supreme Court upheld the State's sub-classification law. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Chinnaiah struck down the sub-classification law.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; Karamchedu occurred on 17 July 1985.
+= Chinnaiah (2004) struck down the Andhra Pradesh law, and a seven-judge Bench overruled it in State of Punjab v. Davinder Singh (2024).
+
+@ Manual scavenging
+The law that prohibits employment as manual scavengers and provides for their rehabilitation was passed in:
+* 2013
+- 1993 ~ The 1993 Act banned dry latrines and manual scavenging but did not provide the wider rehabilitation scheme.
+- 1989 ~ 1989 is the year of the Atrocities Act.
+- 2006 ~ 2006 is the year of the Forest Rights Act and the Child Marriage Act.
+= The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 widened the 1993 ban.
+
+@ Communalism
+Consider the following statements about Bipan Chandra's analysis of communalism: 1. In the first stage, followers of a religion believe they share common secular interests. 2. In liberal communalism, the interests of different communities are thought to be different but capable of accommodation. 3. In extreme communalism, the interests of communities are seen as mutually hostile. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; it describes the extreme stage.
+- 2 and 3 only ~ Statement 1 is also correct; it describes communal consciousness.
+- 1 and 3 only ~ Statement 2 is also correct; it describes liberal communalism.
+= Bipan Chandra's stages are communal consciousness, liberal communalism and extreme communalism, in that order.
+
+@ Communal inquiry bodies
+Which of the following pairs is not correctly matched?
+* Sachar Committee : Bombay riots of 1992-93
+- Liberhan Commission : Babri Masjid demolition ~ This pair is correct; Liberhan reported on the demolition in 2009.
+- Nanavati Commission : Anti-Sikh riots of 1984 ~ This pair is correct; Nanavati inquired into the 1984 riots.
+- Srikrishna Commission : Bombay riots of 1992-93 ~ This pair is correct; Justice B. N. Srikrishna inquired into the Bombay riots.
+= The Sachar Committee (2005-06) studied the social, economic and educational status of Muslims, not the Bombay riots.
+
+@ Secularism
+In which case did the Supreme Court hold that secularism is a part of the basic structure of the Constitution?
+* S. R. Bommai v. Union of India
+- Indra Sawhney v. Union of India ~ That case dealt with OBC reservation and the 50% ceiling.
+- Shayara Bano v. Union of India ~ That case struck down instant triple talaq.
+- Shakti Vahini v. Union of India ~ That case dealt with khap panchayats and marriages of consenting adults.
+= In S. R. Bommai (1994) the Court held secularism to be a basic feature while examining the dismissal of State governments.
+
+@ Places of Worship Act
+The Places of Worship (Special Provisions) Act, 1991 maintains the religious character of a place of worship as it existed on:
+* 15 August 1947
+- 26 January 1950 ~ The Act uses Independence Day, not the date the Constitution came into force.
+- 6 December 1992 ~ That is the date of the Babri Masjid demolition, which came after the Act.
+- 1 November 1956 ~ That is the date of the reorganisation of States.
+= The Act freezes the religious character as on 15 August 1947 and exempted the Ayodhya dispute.
+
+@ Reorganisation of States
+Consider the following statements: 1. The Dhar Commission (1948) favoured the reorganisation of States on a linguistic basis. 2. Andhra State was formed on 1 October 1953 with Kurnool as its capital. 3. The States Reorganisation Commission included Fazl Ali, H. N. Kunzru and K. M. Panikkar. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1, 2 and 3 ~ Statement 1 is wrong; the Dhar Commission rejected language as the basis.
+- 1 and 2 only ~ Statement 1 is wrong and statement 3 is correct.
+- 3 only ~ Statement 2 is also correct; Andhra State had Kurnool as capital.
+= The Dhar Commission and the JVP Committee both rejected linguistic reorganisation; the Fazl Ali Commission reported in 1955.
+
+@ Special provisions
+Which of the following pairs of inquiry body and subject is not correctly matched?
+* Article 371A : Sikkim
+- Article 371D : Andhra Pradesh ~ This pair is correct; 371D covers equitable opportunities in Andhra Pradesh.
+- Article 371J : Hyderabad-Karnataka region ~ This pair is correct; it was added by the 98th Amendment, 2012.
+- Article 371G : Mizoram ~ This pair is correct; 371G is the special provision for Mizoram.
+= Article 371A is for Nagaland; Sikkim is covered by Article 371F.
+
+@ Regionalism in Andhra Pradesh
+Arrange the following in chronological order: 1. Gentlemen's Agreement 2. Sri Bagh Pact 3. Six Point Formula 4. Jai Andhra agitation
+* 2, 1, 4, 3
+- 1, 2, 4, 3 ~ The Sri Bagh Pact (1937) came before the Gentlemen's Agreement (1956).
+- 2, 1, 3, 4 ~ The Jai Andhra agitation (1972) came before the Six Point Formula (1973).
+- 2, 4, 1, 3 ~ The Gentlemen's Agreement (1956) came long before the Jai Andhra agitation (1972).
+= Sri Bagh Pact 1937, Gentlemen's Agreement 1956, Jai Andhra 1972 and Six Point Formula 1973.
+
+@ Article 371D
+Consider the following statements: 1. Article 371D was inserted by the 32nd Amendment. 2. It provides for equitable opportunities in public employment and education for people of different parts of the State. 3. Article 371E provides for the establishment of a Central University in the State. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; 371E is about a Central University.
+- 2 and 3 only ~ Statement 1 is also correct; the 32nd Amendment (1973) inserted both Articles.
+- 2 only ~ Statements 1 and 3 are also correct.
+= The 32nd Amendment followed the Six Point Formula of 1973 and inserted Articles 371D and 371E.
+
+@ Dowry law
+Consider the following statements: 1. Section 498A, dealing with cruelty by husband or his relatives, was added to the Indian Penal Code in 1983. 2. A dowry death is an unnatural death of a woman within ten years of marriage. 3. The minimum punishment for dowry death is seven years' imprisonment. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the period is seven years, not ten.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 only ~ Statement 3 is also correct; dowry death carries a minimum of seven years.
+= Section 304B (1986) covers deaths within seven years of marriage preceded by dowry harassment, with a minimum of seven years' imprisonment.
+
+@ Laws on women
+Match the following: A. Commission of Sati (Prevention) Act B. Indecent Representation of Women (Prohibition) Act C. Protection of Women from Domestic Violence Act D. Dowry Prohibition Act with 1. 2005 2. 1961 3. 1987 4. 1986 Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The Sati Act is of 1987 and the Indecent Representation Act of 1986.
+- A-3, B-4, C-2, D-1 ~ The Dowry Act is of 1961 and the Domestic Violence Act of 2005.
+- A-3, B-1, C-4, D-2 ~ The Domestic Violence Act is of 2005, not 1986.
+= Sati 1987 (after the Roop Kanwar case), Indecent Representation 1986, Domestic Violence 2005 and Dowry 1961.
+
+@ Domestic Violence Act
+Consider the following statements about the Protection of Women from Domestic Violence Act, 2005: 1. It covers economic abuse as a form of domestic violence. 2. It protects women in relationships in the nature of marriage. 3. It is enforced mainly through Internal Committees set up by employers. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Internal Committees belong to the workplace harassment law.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; live-in relationships in the nature of marriage are covered.
+= The Act works through Protection Officers and Magistrates, who can pass protection, residence and monetary relief orders.
+
+@ Criminal Law (Amendment) Act, 2013
+Consider the following statements: 1. It followed the report of the Justice J. S. Verma Committee. 2. It made stalking and voyeurism specific offences. 3. It introduced the death penalty for the rape of a girl below 12 years. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the death penalty for rape of a girl below 12 came by the 2018 amendment.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Sections 354C and 354D were added in 2013.
+= The 2013 Act came after the December 2012 Delhi case; the under-12 death penalty was added by the Criminal Law (Amendment) Act, 2018.
+
+@ Workplace harassment
+Under the Sexual Harassment of Women at Workplace Act, 2013, complaints from establishments with fewer than ten workers are heard by the:
+* Local Committee set up by the District Officer
+- Internal Committee set up by the employer ~ An Internal Committee is needed only where there are ten or more workers.
+- National Commission for Women ~ The NCW is not the forum named by the Act for such complaints.
+- Protection Officer under the Domestic Violence Act ~ Protection Officers work under the 2005 Act, not the workplace law.
+= The District Officer constitutes a Local Committee for small establishments and for complaints against the employer.
+
+@ Women's schemes
+Which of the following pairs of Article and State or region is not correctly matched?
+* Beti Bachao Beti Padhao : launched at Hyderabad in 2015
+- Mission Shakti : Sambal and Samarthya ~ This pair is correct; these are its two sub-schemes.
+- Nirbhaya Fund : 2013 ~ This pair is correct; the fund was announced in 2013.
+- National Commission for Women : first Chairperson Jayanti Patnaik ~ This pair is correct.
+= Beti Bachao Beti Padhao was launched on 22 January 2015 at Panipat, Haryana.
+
+@ POCSO Act
+Consider the following statements about the POCSO Act, 2012: 1. Failure to report an offence under the Act is itself punishable. 2. Trials are held in Special Courts in camera. 3. The Act protects only girl children. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Act is gender-neutral.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; Section 21 punishes failure to report.
+= Section 19 makes reporting mandatory and Section 21 punishes failure to report; the Act protects every person below 18.
+
+@ Juvenile Justice Act
+Match the following: A. Juvenile Justice Board B. Child Welfare Committee C. Central Adoption Resource Authority with 1. Regulates adoption 2. Child in need of care and protection 3. Child in conflict with law Which is the correct match?
+* A-3, B-2, C-1
+- A-2, B-3, C-1 ~ The Board handles children in conflict with law; the Committee handles children in need of care.
+- A-3, B-1, C-2 ~ Adoption is regulated by CARA, not the Child Welfare Committee.
+- A-1, B-2, C-3 ~ The Juvenile Justice Board does not regulate adoption.
+= Under the JJ Act, 2015 the Board deals with children in conflict with law, the Committee with children in need of care, and CARA with adoption.
+
+@ Child marriage
+Consider the following statements: 1. The Child Marriage Restraint Act, 1929 is also known as the Sarda Act. 2. Under the Prohibition of Child Marriage Act, 2006 a child marriage is void from the start in every case. 3. The 2006 Act provides for Child Marriage Prohibition Officers. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; a child marriage is generally voidable at the option of the party who was a child.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 only ~ Statement 3 is also correct; the Act appoints Child Marriage Prohibition Officers.
+= The 2006 Act makes a child marriage voidable at the option of the contracting party who was a child, and appoints Prohibition Officers.
+
+@ Child labour law
+Consider the following statements about the Child and Adolescent Labour (Prohibition and Regulation) Act, as amended in 2016: 1. An adolescent is a person between 14 and 18 years. 2. Parents are not punished for a first offence. 3. A child below 14 may help in a family enterprise after school hours. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; family help after school hours is allowed.
+- 2 and 3 only ~ Statement 1 is also correct; adolescents are 14 to 18.
+- 1 and 3 only ~ Statement 2 is also correct; parents are spared on a first offence.
+= The 2016 amendment banned all employment below 14 with two exceptions, barred adolescents from hazardous work and spared parents on a first offence.
+
+@ Child labour
+In which case did the Supreme Court direct employers of child labour to pay Rs 20,000 per child into a welfare fund?
+* M. C. Mehta v. State of Tamil Nadu (1996)
+- Vishaka v. State of Rajasthan (1997) ~ That case dealt with sexual harassment at the workplace.
+- Laxmi v. Union of India (2013) ~ That case dealt with acid attacks and the sale of acid.
+- Olga Tellis v. Bombay Municipal Corporation ~ That case dealt with pavement dwellers and the right to livelihood.
+= The case concerned children in the match and fireworks units of Sivakasi.
+
+@ Child labour
+Consider the following statements: 1. India ratified ILO Conventions 138 and 182 on child labour in 2017. 2. The World Day Against Child Labour is observed on 12 June. 3. Kailash Satyarthi founded the M. V. Foundation. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Satyarthi founded the Bachpan Bachao Andolan.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; both conventions were ratified in 2017.
+= The M. V. Foundation is associated with Shantha Sinha; Kailash Satyarthi founded the Bachpan Bachao Andolan in 1980.
+
+@ Youth unrest theory
+The idea that unrest arises from the gap between what people expect and what they actually get, set out in "Why Men Rebel", is called:
+* Relative deprivation
+- Anomie ~ Anomie (Durkheim, Merton) is normlessness or goals without approved means.
+- Sanskritisation ~ Sanskritisation is the imitation of upper-caste practices for mobility.
+- Dominant caste ~ This is a term for a locally powerful caste.
+= Ted Gurr explained rebellion through relative deprivation in "Why Men Rebel".
+
+@ Youth agitations
+Match the following: A. Nav Nirman movement B. Total Revolution call C. All Assam Students' Union D. Anti-Hindi agitation with 1. Tamil Nadu, 1965 2. Gujarat, 1974 3. Assam movement, 1979-85 4. Jayaprakash Narayan, Bihar, 1974 Which is the correct match?
+* A-2, B-4, C-3, D-1
+- A-4, B-2, C-3, D-1 ~ Nav Nirman was in Gujarat; the Total Revolution call came from J. P. in Bihar.
+- A-2, B-4, C-1, D-3 ~ The AASU led the Assam movement; the anti-Hindi agitation was in Tamil Nadu.
+- A-2, B-3, C-4, D-1 ~ The Total Revolution call was Jayaprakash Narayan's, not the AASU's.
+= Nav Nirman (Gujarat 1974), J. P.'s Total Revolution (Bihar 1974), AASU (Assam 1979-85) and the anti-Hindi agitation (Tamil Nadu 1965).
+
+@ Youth organisations
+Which of the following pairs relating to women's welfare is not correctly matched?
+* National Service Scheme : motto "Unity and Discipline"
+- National Cadet Corps : 1948 ~ This pair is correct; the NCC was raised in 1948.
+- Nehru Yuva Kendras : 1972 ~ This pair is correct.
+- National Youth Day : 12 January ~ This pair is correct; it is Swami Vivekananda's birthday.
+= "Unity and Discipline" is the NCC's motto; the NSS (1969) has the motto "Not Me But You".
+
+@ Women's safety in Andhra Pradesh
+The Andhra Pradesh Disha Bill of 2019 aimed to complete investigation and trial of grave offences against women within:
+* 21 days
+- 60 days ~ The Bill proposed a much shorter period than 60 days.
+- 90 days ~ Ninety days is the inquiry period under the workplace harassment law.
+- One year ~ One year is the time set for POCSO trials, not the Disha Bill.
+= The Disha Bill proposed a 21-day timeline but did not become law, as it did not receive the President's assent.

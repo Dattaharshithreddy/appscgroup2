@@ -117,3 +117,243 @@ Consider the statements: I. The Sixth Schedule applies to tribal areas of Assam,
 - II and III only ~ Statement III is wrong; the NCW is statutory.
 - I, II and III ~ Statement III is wrong.
 = Article 338B is the National Commission for Backward Classes.
+
+@ Promotion safeguards
+Which Constitutional Amendment added a proviso to Article 335 allowing relaxation in qualifying marks and lower standards of evaluation for SCs and STs in matters of promotion?
+* 82nd Amendment
+- 81st Amendment ~ The 81st Amendment dealt with carrying forward backlog vacancies under Article 16(4B).
+- 85th Amendment ~ The 85th Amendment gave consequential seniority in promotion.
+- 93rd Amendment ~ The 93rd Amendment added Article 15(5) on admissions.
+= The 82nd Amendment (2000) inserted the proviso to Article 335.
+
+@ Reservation amendments
+Match the following: A. 81st Amendment B. 85th Amendment C. 77th Amendment D. 104th Amendment with 1. Reservation in promotion 2. Extension of SC and ST seats to 2030 3. Backlog vacancies outside the 50% ceiling 4. Consequential seniority Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The 81st dealt with backlog vacancies and the 85th with consequential seniority.
+- A-3, B-1, C-4, D-2 ~ The 77th introduced reservation in promotion; the 85th added consequential seniority.
+- A-3, B-4, C-2, D-1 ~ The 104th extended legislative seats; it did not deal with promotion.
+= 81st (2000) Article 16(4B), 85th (2001) consequential seniority, 77th (1995) Article 16(4A), 104th (2019) seats to 2030.
+
+@ Promotion case law
+Consider the following statements: 1. In M. Nagaraj (2006) the Supreme Court required quantifiable data on inadequate representation before reservation in promotion. 2. In Jarnail Singh (2018) the Court held that the backwardness of SCs and STs need not be shown by data for promotion quotas. 3. Indra Sawhney (1992) permitted reservation in promotions. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Indra Sawhney barred reservation in promotion.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Jarnail Singh dropped the backwardness requirement.
+= Indra Sawhney limited reservation to initial appointment; the 77th Amendment and later cases dealt with promotion.
+
+@ Tribal welfare minister
+Under the proviso to Article 164(1), a Minister in charge of tribal welfare is compulsory in which of the following States? 1. Madhya Pradesh 2. Bihar 3. Jharkhand 4. Odisha 5. Chhattisgarh
+* 1, 3, 4 and 5 only
+- 1, 2, 3 and 4 only ~ Bihar was removed by the 94th Amendment, 2006, and Chhattisgarh is included.
+- 2, 3, 4 and 5 only ~ Bihar is no longer in the list, while Madhya Pradesh is.
+- 1, 2, 4 and 5 only ~ Bihar is not included, and Jharkhand is.
+= The 94th Amendment (2006) replaced Bihar with Chhattisgarh and Jharkhand; the four States are Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha.
+
+@ Scheduled Tribes
+The criteria of primitive traits, distinctive culture, geographical isolation, shyness of contact and backwardness for identifying Scheduled Tribes were given by the:
+* Lokur Committee
+- Dhebar Commission ~ The Dhebar Commission (1960-61) reported on Scheduled Areas and recommended the PVTG category.
+- Bhuria Commission ~ The Bhuria Commission (2002-04) was the second commission under Article 339.
+- Mandal Commission ~ The Mandal Commission dealt with other backward classes.
+= The Lokur Committee (1965) set out the five criteria still used for Scheduled Tribes.
+
+@ Fifth Schedule
+Consider the following statements about the Fifth Schedule: 1. The Governor may direct that an Act of Parliament shall not apply to a Scheduled Area. 2. The Tribes Advisory Council may have not more than 20 members. 3. Three-fourths of the Council's members should be Scheduled Tribe members of the State Assembly, as far as possible. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; three-fourths of members are ST MLAs as far as possible.
+- 2 and 3 only ~ Statement 1 is also correct; the Governor has this power.
+- 1 and 3 only ~ Statement 2 is also correct; the limit is 20 members.
+= All three describe the Fifth Schedule correctly.
+
+@ Tribal finance
+Grants-in-aid from the Consolidated Fund of India for the welfare of Scheduled Tribes and the administration of Scheduled Areas are provided under:
+* Article 275(1)
+- Article 282 ~ Article 282 allows discretionary grants for any public purpose, not this specific grant.
+- Article 280 ~ Article 280 sets up the Finance Commission.
+- Article 339 ~ Article 339 gives the Union control over Scheduled Area administration.
+= The provisos to Article 275(1) earmark grants for tribal welfare and Scheduled Areas.
+
+@ Commissions on tribes
+Consider the following statements: 1. The U. N. Dhebar Commission was the first commission under Article 339. 2. The Dhebar Commission recommended a separate category for the most backward tribal groups. 3. The Dilip Singh Bhuria Commission was set up in 1953. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the Bhuria Commission worked from 2002 to 2004.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; this category became the PVTGs.
+= Dhebar (1960-61) led to the PVTG category; Bhuria (2002-04) was the second Article 339 commission. 1953 is the year of the Kalelkar Commission.
+
+@ PESA
+Consider the following statements about PESA, 1996: 1. It extends Part IX of the Constitution to Fifth Schedule areas. 2. It gives the gram sabha ownership of minor forest produce. 3. It applies to the Sixth Schedule areas of the North-East. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; PESA covers Fifth Schedule areas only.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; minor forest produce belongs to the gram sabha.
+= PESA extends panchayats to Fifth Schedule areas with strong powers for the gram sabha; Sixth Schedule areas have District Councils.
+
+@ Forest Rights Act
+Consider the following statements about the Forest Rights Act, 2006: 1. Rights are recognised on forest land occupied before 13 December 2005. 2. Individual rights are limited to 4 hectares. 3. Other traditional forest dwellers must prove residence for 75 years. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; three generations are counted as 75 years.
+- 2 and 3 only ~ Statement 1 is also correct; 13 December 2005 is the cut-off.
+- 1 and 3 only ~ Statement 2 is also correct; the ceiling is 4 hectares.
+= All three are correct; the gram sabha starts the process of recognising rights.
+
+@ Tribal land in Andhra Pradesh
+In which case did the Supreme Court hold that leasing land in the Scheduled Areas of Andhra Pradesh to non-tribals for mining was void?
+* Samatha v. State of Andhra Pradesh
+- E. V. Chinnaiah v. State of Andhra Pradesh ~ That case was about sub-classification of Scheduled Castes.
+- State of Madras v. Champakam Dorairajan ~ That case on communal reservation in admissions led to the 1st Amendment.
+- T. M. A. Pai Foundation v. State of Karnataka ~ That case dealt with minority educational institutions.
+= Samatha (1997) protected tribal land in Scheduled Areas from transfer to non-tribals for mining.
+
+@ Scheduled Caste status
+Consider the following statements: 1. Under the Constitution (Scheduled Castes) Order, 1950, Sikhs can be members of a Scheduled Caste. 2. Buddhists were brought within the Order in 1990. 3. The list of Scheduled Castes in a State can be changed by an order of the Governor. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; only Parliament can change the list after the President's notification.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; Sikhs were included in 1956.
+= Under Article 341 the President notifies the list after consulting the Governor, and only Parliament can later include or exclude castes.
+
+@ Backward classes
+Consider the following statements about the Mandal Commission: 1. It was set up in 1979. 2. It identified 3,743 castes as backward. 3. Its recommendation was implemented by an order issued in 1990. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; the order was issued on 13 August 1990.
+- 2 and 3 only ~ Statement 1 is also correct; the commission was set up in 1979.
+- 1 and 3 only ~ Statement 2 is also correct; it listed 3,743 castes.
+= The Mandal Commission (1979) reported in December 1980; the V. P. Singh government acted on it in August 1990.
+
+@ Backward classes
+Consider the following statements: 1. The 102nd Amendment inserted Article 342A. 2. The 105th Amendment restored the power of States to prepare their own lists of backward classes. 3. The Rohini Commission was set up to examine sub-categorisation of OBCs. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; the Rohini Commission (2017) worked on sub-categorisation.
+- 2 and 3 only ~ Statement 1 is also correct; Article 342A came with the 102nd Amendment.
+- 1 only ~ Statements 2 and 3 are also correct.
+= The 105th Amendment (2021) followed the Maratha reservation judgment; the Rohini Commission reported in 2023.
+
+@ EWS reservation
+Consider the following statements: 1. The EWS quota was inserted as Articles 15(6) and 16(6). 2. Persons covered by SC, ST or OBC reservation cannot claim it. 3. The Supreme Court upheld it unanimously in Janhit Abhiyan. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the judgment was by a 3:2 majority.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; the quota excludes groups already covered.
+= Janhit Abhiyan (November 2022) upheld the 103rd Amendment by three judges to two.
+
+@ Minorities
+Consider the following statements: 1. The Constitution defines the term "minority". 2. In T. M. A. Pai Foundation the Supreme Court held that minority status is to be decided State-wise. 3. Jains were notified as a minority community in 2014. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1, 2 and 3 ~ Statement 1 is wrong; the Constitution uses but does not define "minority".
+- 1 and 2 only ~ Statement 1 is wrong and statement 3 is correct.
+- 3 only ~ Statement 2 is also correct; T. M. A. Pai (2002) used the State as the unit.
+= Six communities are notified: Muslims, Christians, Sikhs, Buddhists, Parsis and, from 2014, Jains.
+
+@ Minority provisions
+Match the following: A. Article 29 B. Article 30 C. Article 350A D. Article 350B with 1. Special Officer for Linguistic Minorities 2. Instruction in the mother tongue at the primary stage 3. Right of minorities to establish and administer educational institutions 4. Protection of a distinct language, script or culture Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ Article 29 protects culture; Article 30 is the right to run institutions.
+- A-4, B-3, C-1, D-2 ~ Article 350A is about mother-tongue instruction; 350B is the Special Officer.
+- A-4, B-2, C-3, D-1 ~ Article 30 is about educational institutions, not primary instruction.
+= Articles 29 and 30 are Fundamental Rights; Articles 350A and 350B were added by the 7th Amendment (1956).
+
+@ Minorities data
+According to Census 2011, which of the following pairs of religion and share of India's population is not correctly matched?
+* Christians : 4.3%
+- Hindus : 79.8% ~ This pair is correct as per Census 2011.
+- Muslims : 14.2% ~ This pair is correct as per Census 2011.
+- Sikhs : 1.7% ~ This pair is correct as per Census 2011.
+= Christians formed 2.3% of the population in Census 2011.
+
+@ Minorities programmes
+Which of the following pairs is not correctly matched?
+* Ranganath Misra Commission : Status of Scheduled Tribes in Scheduled Areas
+- Sachar Committee : Social, economic and educational status of Muslims ~ This pair is correct.
+- New 15 Point Programme : Welfare of minorities ~ This pair is correct; it was launched in 2006.
+- National Commission for Minority Educational Institutions : Act of 2004 ~ This pair is correct.
+= The Ranganath Misra Commission was the National Commission for Religious and Linguistic Minorities (report 2007).
+
+@ Women's reservation
+Consider the following statements about the 106th Constitutional Amendment, 2023: 1. It reserves one-third of seats for women in the Lok Sabha and State Assemblies. 2. It also reserves seats for women in the Rajya Sabha. 3. The reservation takes effect after delimitation based on the first census after its commencement. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the Rajya Sabha is not covered.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1 only ~ Statement 3 is also correct; delimitation must come first.
+= The Nari Shakti Vandan Adhiniyam inserted Articles 330A, 332A and 334A and runs for 15 years from commencement.
+
+@ Women in DPSP
+Match the following: A. Article 39(a) B. Article 39(d) C. Article 42 D. Article 51A(e) with 1. Maternity relief 2. Equal pay for equal work 3. Renouncing practices derogatory to the dignity of women 4. Adequate means of livelihood for men and women equally Which is the correct match?
+* A-4, B-2, C-1, D-3
+- A-2, B-4, C-1, D-3 ~ Article 39(a) is livelihood and 39(d) is equal pay.
+- A-4, B-2, C-3, D-1 ~ Article 42 is maternity relief; 51A(e) is a Fundamental Duty about women's dignity.
+- A-4, B-1, C-2, D-3 ~ Article 39(d) is equal pay, not maternity relief.
+= Articles 39(a), 39(d) and 42 are Directive Principles; Article 51A(e) is a Fundamental Duty.
+
+@ Women's laws
+Consider the following statements: 1. After the 2017 amendment the Maternity Benefit Act provides 26 weeks of paid leave. 2. The Hindu Succession (Amendment) Act, 2005 made daughters coparceners by birth. 3. The Equal Remuneration Act, 1976 is now part of the Code on Wages, 2019. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; the Code on Wages subsumed the 1976 Act.
+- 2 and 3 only ~ Statement 1 is also correct; the leave is 26 weeks.
+- 1 only ~ Statements 2 and 3 are also correct.
+= All three are correct.
+
+@ Disability law
+Consider the following statements about the Rights of Persons with Disabilities Act, 2016: 1. A benchmark disability means a disability of at least 40%. 2. It reserves 5% of seats in government and aided institutions of higher education. 3. Acid attack victims are among the recognised disabilities. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; acid attack victims are listed.
+- 2 and 3 only ~ Statement 1 is also correct; the benchmark is 40%.
+- 1 and 3 only ~ Statement 2 is also correct; the higher education quota is 5%.
+= All three are correct; the Act also reserves 4% of government posts.
+
+@ Disability institutions
+Which of the following pairs relating to minority welfare is not correctly matched?
+* National Trust Act : 1995
+- Rehabilitation Council of India Act : 1992 ~ This pair is correct.
+- Accessible India Campaign : 3 December 2015 ~ This pair is correct; it was launched on the International Day of Persons with Disabilities.
+- UN Convention on the Rights of Persons with Disabilities : ratified by India in 2007 ~ This pair is correct.
+= The National Trust Act was passed in 1999; 1995 is the year of the earlier Persons with Disabilities Act.
+
+@ Right to Education
+Consider the following statements about the RTE Act, 2009: 1. It came into force on 1 April 2010. 2. Section 12(1)(c) reserves 25% of entry-level seats in private unaided schools for children of weaker and disadvantaged groups. 3. The 2019 amendment abolished all examinations in elementary classes. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the 2019 amendment allowed States to detain children failing in Classes 5 and 8.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; the Act came into force on 1 April 2010.
+= The 2019 amendment relaxed the no-detention policy rather than abolishing examinations.
+
+@ Children
+Consider the following statements about the PM CARES for Children scheme: 1. It was launched on 29 May 2021. 2. A lump sum of Rs 10 lakh is given when the child reaches 23 years. 3. Children who lost a legal guardian or adoptive parents to COVID-19 are also covered. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; legal guardians and adoptive parents are included.
+- 2 and 3 only ~ Statement 1 is also correct; the scheme was launched on 29 May 2021.
+- 1 and 3 only ~ Statement 2 is also correct; the Rs 10 lakh is paid at 23.
+= The scheme also pays a monthly stipend from 18 to 23 and supports education and health.
+
+@ Welfare programmes
+Match the following: A. National Social Assistance Programme B. Ayushman Bharat PM-JAY C. ICDS D. Stand-Up India with 1. 1975 2. 2016 3. 1995 4. 2018 Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-1, B-4, C-3, D-2 ~ NSAP began in 1995 and ICDS in 1975.
+- A-3, B-2, C-1, D-4 ~ PM-JAY began in 2018 and Stand-Up India in 2016.
+- A-3, B-4, C-2, D-1 ~ ICDS began in 1975, not 2016.
+= NSAP 15 August 1995, PM-JAY 23 September 2018, ICDS 2 October 1975 and Stand-Up India 5 April 2016.
+
+@ Food security
+Consider the following statements about the National Food Security Act, 2013: 1. It covers up to 75% of the rural and 50% of the urban population. 2. Antyodaya households get 35 kg of foodgrains per month. 3. The eldest man of the household is treated as its head for issue of ration cards. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the eldest woman of 18 or above is the head.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1 only ~ Statement 2 is also correct; Antyodaya households get 35 kg.
+= Priority households get 5 kg per person per month; the Act treats the eldest woman as head of household.
+
+@ Andhra Pradesh welfare
+Under the NTR Bharosa pension scheme of Andhra Pradesh (from July 2024), the monthly pension for persons with disabilities is:
+* Rs 6,000
+- Rs 4,000 ~ Rs 4,000 is the pension for the aged, widows and similar categories.
+- Rs 15,000 ~ Rs 15,000 is for the fully disabled or bedridden.
+- Rs 3,000 ~ Rs 3,000 was the earlier general pension amount, raised in 2024.
+= The 2024 revision fixed Rs 4,000 for general categories, Rs 6,000 for persons with disabilities and Rs 15,000 for the fully disabled; check the latest amounts.
+
+@ Senior citizens and transgender persons
+Consider the following statements: 1. Under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007 a senior citizen is a person of 60 years or above. 2. NALSA v. Union of India (2014) recognised transgender persons as a third gender. 3. Under the Transgender Persons Act, 2019 the certificate of identity is issued by the National Commission for Women. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the District Magistrate issues the certificate.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 2 only ~ Statement 1 is also correct; the age is 60 or above.
+= The 2019 Act provides for a certificate of identity from the District Magistrate and set up the National Council for Transgender Persons.
