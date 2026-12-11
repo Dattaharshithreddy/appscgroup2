@@ -11,9 +11,10 @@
     "1823 Machilipatnam",
     "1833 Guntur"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Guntur famine of 1833 (Dokkala Karuvu / Nandana famine) is regarded as the most severe of these, wiping out a large part of the district's population.",
-   "topic": "AH3"
+   "answer": 3,
+   "exp": "",
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 73,
@@ -26,7 +27,8 @@
    ],
    "answer": null,
    "exp": "Gentoo was the European name for Telugu; it comes from Portuguese 'gentio' and William Brown also published a Gentoo (Telugu) grammar in 1817, so options 2 and 3 are both defensible. Answer left open.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": "deleted"
   },
   {
    "no": 74,
@@ -39,7 +41,8 @@
    ],
    "answer": 3,
    "exp": "The German missionary Benjamin Schultze made the first Telugu translation of the Bible in the 18th century.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 75,
@@ -52,7 +55,8 @@
    ],
    "answer": 3,
    "exp": "N.G. Ranga organised the Andhra ryots' associations and is regarded as the father of the peasant movement in Andhra.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 76,
@@ -65,7 +69,8 @@
    ],
    "answer": 1,
    "exp": "Kandukuri Veeresalingam founded the Prarthana Samaj at Rajahmundry in 1878.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 1
   },
   {
    "no": 77,
@@ -78,7 +83,8 @@
    ],
    "answer": 2,
    "exp": "TDP was founded on 29 March 1982, when Bhavanam Venkatram (February to September 1982) was Chief Minister.",
-   "topic": "AH5"
+   "topic": "AH5",
+   "official": 2
   },
   {
    "no": 78,
@@ -89,9 +95,10 @@
     "Siddapuram Kamala",
     "Kuruvar Kannagi"
    ],
-   "answer": null,
-   "exp": "Rukmini Devi Arundale is known for reviving and staging Kuravanji dance dramas, but the other names could not be verified, so the answer is left open.",
-   "topic": "AH2"
+   "answer": 0,
+   "exp": "",
+   "topic": "AH2",
+   "official": 0
   },
   {
    "no": 79,
@@ -104,7 +111,8 @@
    ],
    "answer": 3,
    "exp": "The Gentlemen's Agreement signed on 20 February 1956 between Andhra and Telangana leaders cleared the way for the formation of Andhra Pradesh on 1 November 1956.",
-   "topic": "AH5"
+   "topic": "AH5",
+   "official": 3
   },
   {
    "no": 80,
@@ -117,7 +125,8 @@
    ],
    "answer": 3,
    "exp": "The agitation ended with the Six-Point Formula of September 1973 announced by the Central Government.",
-   "topic": "AH5"
+   "topic": "AH5",
+   "official": 3
   },
   {
    "no": 81,
@@ -130,7 +139,8 @@
    ],
    "answer": null,
    "exp": "The AP Legislative Council has 58 members (raised from 50 after bifurcation), which is not among the options; answer left open.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": "deleted"
   },
   {
    "no": 82,
@@ -143,7 +153,8 @@
    ],
    "answer": 2,
    "exp": "The Preamble speaks of Justice, Liberty, Equality and Fraternity; the word 'Freedom' does not occur.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 2
   },
   {
    "no": 83,
@@ -156,7 +167,8 @@
    ],
    "answer": 2,
    "exp": "Part II (Articles 5 to 11) of the Constitution deals with citizenship.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 2
   },
   {
    "no": 84,
@@ -169,7 +181,8 @@
    ],
    "answer": 2,
    "exp": "These are the words of Article 25(1), which guarantees freedom of conscience and religion.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 2
   },
   {
    "no": 85,
@@ -182,7 +195,8 @@
    ],
    "answer": 3,
    "exp": "Article 46, a Directive Principle, deals with promotion of educational and economic interests of SCs, STs and other weaker sections.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 3
   },
   {
    "no": 86,
@@ -195,7 +209,8 @@
    ],
    "answer": 3,
    "exp": "The Preamble declares India a Sovereign Socialist Secular Democratic Republic; it does not use the words unitary, federal or quasi-federal.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 3
   },
   {
    "no": 87,
@@ -208,7 +223,8 @@
    ],
    "answer": 2,
    "exp": "Under Article 77, all executive action of the Government of India is expressed to be taken in the name of the President.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 2
   },
   {
    "no": 88,
@@ -221,7 +237,8 @@
    ],
    "answer": 0,
    "exp": "Education, including higher education, is in the Concurrent List (since the 42nd Amendment); public health, agriculture, land and water are State subjects.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 0
   },
   {
    "no": 89,
@@ -234,7 +251,8 @@
    ],
    "answer": 1,
    "exp": "Article 20(2) gives protection against double jeopardy.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 1
   },
   {
    "no": 90,
@@ -247,7 +265,8 @@
    ],
    "answer": 1,
    "exp": "(i), (iii) and (iv) are fundamental duties in Article 51A; protecting weaker sections from social injustice is a Directive Principle (Article 46).",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 1
   },
   {
    "no": 91,
@@ -260,7 +279,8 @@
    ],
    "answer": 0,
    "exp": "As the law stood in 2019, the President could nominate two Anglo-Indians to the Lok Sabha (Article 331) but the Governor could nominate only one to the Assembly (Article 333). These nominations were discontinued by the 104th Amendment in 2020.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 0
   },
   {
    "no": 92,
@@ -273,7 +293,8 @@
    ],
    "answer": 1,
    "exp": "Under Article 67(b), the Vice-President is removed by a resolution of the Rajya Sabha agreed to by the Lok Sabha, so it starts only in the Rajya Sabha.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 1
   },
   {
    "no": 93,
@@ -286,7 +307,8 @@
    ],
    "answer": 2,
    "exp": "The Rajya Sabha is a permanent House not subject to dissolution; one-third of its members retire every second year and the 12 members are nominated by the President.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 2
   },
   {
    "no": 94,
@@ -299,7 +321,8 @@
    ],
    "answer": 3,
    "exp": "The Attorney General (Article 76) is the highest law officer of the country.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 3
   },
   {
    "no": 95,
@@ -312,7 +335,8 @@
    ],
    "answer": 3,
    "exp": "The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' as a ground for national emergency.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 3
   },
   {
    "no": 96,
@@ -325,7 +349,8 @@
    ],
    "answer": 0,
    "exp": "Under Article 174, the Governor may dissolve the Legislative Assembly.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 0
   },
   {
    "no": 97,
@@ -338,7 +363,8 @@
    ],
    "answer": 3,
    "exp": "Article 253 allows Parliament to legislate to implement treaties without needing the consent of any State.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 3
   },
   {
    "no": 98,
@@ -351,7 +377,8 @@
    ],
    "answer": 2,
    "exp": "Under Article 266(1), all revenues, loans raised and loan repayments received by the Union form the Consolidated Fund of India.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 2
   },
   {
    "no": 99,
@@ -362,9 +389,10 @@
     "Godavari Basin",
     "Sanganakal"
    ],
-   "answer": null,
-   "exp": "The intended answer is probably the Cuddapah Basin (Proterozoic rocks), but this could not be confirmed against an authoritative source; answer left open.",
-   "topic": "AH1"
+   "answer": 0,
+   "exp": "",
+   "topic": "AH1",
+   "official": 0
   },
   {
    "no": 100,
@@ -377,7 +405,8 @@
    ],
    "answer": 1,
    "exp": "The Amaravati Mahachaitya was the largest Buddhist stupa in Andhra.",
-   "topic": "AH1"
+   "topic": "AH1",
+   "official": 1
   },
   {
    "no": 101,
@@ -390,7 +419,8 @@
    ],
    "answer": 0,
    "exp": "Defence spending is classed as non-development expenditure.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 0
   },
   {
    "no": 102,
@@ -403,7 +433,8 @@
    ],
    "answer": 3,
    "exp": "The 14th Finance Commission (2015-20) was chaired by Y.V. Reddy; Vijay Kelkar chaired the 13th and N.K. Singh the 15th.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 3
   },
   {
    "no": 103,
@@ -416,7 +447,8 @@
    ],
    "answer": 0,
    "exp": "Creditors lose in inflation because the money repaid to them has less purchasing power.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 0
   },
   {
    "no": 104,
@@ -429,7 +461,8 @@
    ],
    "answer": 2,
    "exp": "GST, introduced on 1 July 2017, subsumed many central and state indirect taxes.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 2
   },
   {
    "no": 105,
@@ -442,7 +475,8 @@
    ],
    "answer": 2,
    "exp": "GNP = GDP + net factor income from abroad.",
-   "topic": "EC1"
+   "topic": "EC1",
+   "official": 2
   },
   {
    "no": 106,
@@ -453,9 +487,10 @@
     "9·6",
     "6·9"
    ],
-   "answer": null,
-   "exp": "The CSO's provisional estimates of May 2018 gave 8.6 per cent growth, but the figure was revised in later releases, so the answer is left open.",
-   "topic": "EC1"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC1",
+   "official": 0
   },
   {
    "no": 107,
@@ -468,7 +503,8 @@
    ],
    "answer": 3,
    "exp": "India's HDI rose from 0.427 in 1990 to 0.640 in 2017, an increase of nearly 50 per cent (UNDP HDR 2018).",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 3
   },
   {
    "no": 108,
@@ -481,7 +517,8 @@
    ],
    "answer": 0,
    "exp": "India moved from 100th to 77th in the World Bank's Doing Business report released in 2018, a jump of 23 places.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 0
   },
   {
    "no": 109,
@@ -494,7 +531,8 @@
    ],
    "answer": 0,
    "exp": "National income is the money value of all final goods and services produced in a year.",
-   "topic": "EC1"
+   "topic": "EC1",
+   "official": 0
   },
   {
    "no": 110,
@@ -505,9 +543,10 @@
     "Consumer Price Index for urban workers",
     "National Income Deflator"
    ],
-   "answer": null,
-   "exp": "WPI was the traditional headline measure, but since 2014 the RBI uses CPI (Combined), which is not an option; answer left open.",
-   "topic": "EC2"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC2",
+   "official": 0
   },
   {
    "no": 111,
@@ -520,7 +559,8 @@
    ],
    "answer": 0,
    "exp": "India has a mixed economy in which the public and private sectors co-exist.",
-   "topic": "EC1"
+   "topic": "EC1",
+   "official": 0
   },
   {
    "no": 112,
@@ -531,9 +571,10 @@
     "52%",
     "53%"
    ],
-   "answer": null,
-   "exp": "Depends on the exact estimate of that year (services share of GVA was about 54 per cent), which could not be verified to the decimal; answer left open.",
-   "topic": "EC3"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC3",
+   "official": 0
   },
   {
    "no": 113,
@@ -544,9 +585,10 @@
     "929",
     "849"
    ],
-   "answer": null,
-   "exp": "Census 2011 gives 939 for undivided Andhra Pradesh and 944 for the residual state; neither matches an option exactly, so the answer is left open.",
-   "topic": "G6"
+   "answer": 1,
+   "exp": "",
+   "topic": "G6",
+   "official": 1
   },
   {
    "no": 114,
@@ -557,9 +599,10 @@
     "Scholarships and education related schemes",
     "All of the above"
    ],
-   "answer": null,
-   "exp": "The portal's exact scope as of 2019 could not be verified; answer left open.",
-   "topic": "C3"
+   "answer": 0,
+   "exp": "",
+   "topic": "C3",
+   "official": 0
   },
   {
    "no": 115,
@@ -570,9 +613,10 @@
     "Open Category",
     "All of the above"
    ],
-   "answer": null,
-   "exp": "The scheme's eligible categories as of 2019 could not be verified with confidence; answer left open.",
-   "topic": "C3"
+   "answer": 1,
+   "exp": "",
+   "topic": "C3",
+   "official": 1
   },
   {
    "no": 116,
@@ -585,7 +629,8 @@
    ],
    "answer": 0,
    "exp": "Adarana (Adarana-II) provided modern tools to traditional artisans, mainly from Backward Classes.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 0
   },
   {
    "no": 117,
@@ -598,7 +643,8 @@
    ],
    "answer": 0,
    "exp": "Pasupu Kumkuma gave financial assistance to women members of self-help groups (DWCRA).",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 0
   },
   {
    "no": 118,
@@ -611,7 +657,8 @@
    ],
    "answer": 0,
    "exp": "Jnanabhumi is the AP Government portal for scholarships and education related schemes.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 0
   },
   {
    "no": 119,
@@ -624,7 +671,8 @@
    ],
    "answer": 1,
    "exp": "Chandranna Pelli Kanuka gave Rs 40,000 for SC marriages and Rs 75,000 for SC inter-caste marriages.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 1
   },
   {
    "no": 120,
@@ -635,9 +683,10 @@
     "44·76%",
     "50%"
    ],
-   "answer": null,
-   "exp": "Depends on the exact figure in that year's AP Socio Economic Survey, which could not be verified; answer left open.",
-   "topic": "EC5"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC5",
+   "official": 0
   },
   {
    "no": 121,
@@ -648,9 +697,10 @@
     "22",
     "23"
    ],
-   "answer": null,
-   "exp": "Depends on the count reported in that year's AP Socio Economic Survey, which could not be verified; answer left open.",
-   "topic": "EC5"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC5",
+   "official": 0
   },
   {
    "no": 122,
@@ -661,9 +711,10 @@
     "VIADUVT",
     "VIBDUCT"
    ],
-   "answer": null,
-   "exp": "Could not be verified; answer left open.",
-   "topic": "EC4"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC4",
+   "official": 0
   },
   {
    "no": 123,
@@ -676,7 +727,8 @@
    ],
    "answer": null,
    "exp": "Depends on that year's state ranking data, which could not be verified; answer left open.",
-   "topic": "EC4"
+   "topic": "EC4",
+   "official": "deleted"
   },
   {
    "no": 124,
@@ -687,9 +739,10 @@
     "3",
     "4"
    ],
-   "answer": null,
-   "exp": "Depends on that year's state ranking data, which could not be verified; answer left open.",
-   "topic": "EC4"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC4",
+   "official": 0
   },
   {
    "no": 125,
@@ -700,9 +753,10 @@
     "Krishna",
     "Guntur"
    ],
-   "answer": null,
-   "exp": "Depends on that year's AP Socio Economic Survey district data, which could not be verified; answer left open.",
-   "topic": "EC4"
+   "answer": 2,
+   "exp": "",
+   "topic": "EC4",
+   "official": 2
   },
   {
    "no": 126,
@@ -713,9 +767,10 @@
     "3",
     "4"
    ],
-   "answer": null,
-   "exp": "Depends on the text of the State Government's white paper of that year, which could not be verified; answer left open.",
-   "topic": "C3"
+   "answer": 1,
+   "exp": "",
+   "topic": "C3",
+   "official": 1
   },
   {
    "no": 127,
@@ -728,7 +783,8 @@
    ],
    "answer": null,
    "exp": "Depends on a State Government document of that year, which could not be verified; answer left open.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": "deleted"
   },
   {
    "no": 128,
@@ -741,7 +797,8 @@
    ],
    "answer": 2,
    "exp": "The Global MPI 2018 found Bihar to be the poorest state, with more than half its population multidimensionally poor.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 129,
@@ -754,7 +811,8 @@
    ],
    "answer": 0,
    "exp": "The Global MPI 2018 reported that 271 million people in India moved out of multidimensional poverty between 2005-06 and 2015-16.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 0
   },
   {
    "no": 130,
@@ -767,7 +825,8 @@
    ],
    "answer": 1,
    "exp": "The National Rural Employment Guarantee Act was enacted in 2005 and came into force in February 2006.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 1
   },
   {
    "no": 131,
@@ -778,9 +837,10 @@
     "Improving Maternal Health",
     "Ensuring Environment Sustainability"
    ],
-   "answer": null,
-   "exp": "India met the target of halving extreme poverty (part of Goal 1) but not the hunger target, and also met the drinking water target under Goal 7, so more than one option is defensible; answer left open.",
-   "topic": "ST5"
+   "answer": 0,
+   "exp": "",
+   "topic": "ST5",
+   "official": 0
   },
   {
    "no": 132,
@@ -793,7 +853,8 @@
    ],
    "answer": 2,
    "exp": "Three MDGs are directly about health: Goal 4 (child mortality), Goal 5 (maternal health) and Goal 6 (HIV/AIDS, malaria and other diseases).",
-   "topic": "ST5"
+   "topic": "ST5",
+   "official": 2
   },
   {
    "no": 133,
@@ -804,9 +865,10 @@
     "19",
     "20"
    ],
-   "answer": null,
-   "exp": "There are 17 SDGs, but NITI Aayog's SDG India Index 2018 actually covered 13 of them, which is not an option; answer left open.",
-   "topic": "ST5"
+   "answer": 0,
+   "exp": "",
+   "topic": "ST5",
+   "official": 0
   },
   {
    "no": 134,
@@ -819,7 +881,8 @@
    ],
    "answer": 0,
    "exp": "Kerala and Himachal Pradesh topped NITI Aayog's SDG India Index 2018.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 0
   },
   {
    "no": 135,
@@ -830,9 +893,10 @@
     "Agriculture",
     "Retail"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: Among the listed sectors, telecommunications received by far the largest cumulative FDI inflows (overall it ranks behind only services and computer software).",
-   "topic": "EC2"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC2",
+   "official": 0
   },
   {
    "no": 136,
@@ -845,7 +909,8 @@
    ],
    "answer": 0,
    "exp": "The liberalisation reforms began with the New Economic Policy of July 1991.",
-   "topic": "EC1"
+   "topic": "EC1",
+   "official": 0
   },
   {
    "no": 137,
@@ -858,7 +923,8 @@
    ],
    "answer": 0,
    "exp": "Industrial licensing was largely dismantled by the New Industrial Policy of 1991.",
-   "topic": "EC3"
+   "topic": "EC3",
+   "official": 0
   },
   {
    "no": 138,
@@ -871,7 +937,8 @@
    ],
    "answer": 0,
    "exp": "The Insolvency and Bankruptcy Code was passed in May 2016 and its provisions were brought into force during 2016.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 0
   },
   {
    "no": 139,
@@ -884,7 +951,8 @@
    ],
    "answer": 0,
    "exp": "The National Commission on Farmers chaired by M.S. Swaminathan was set up in November 2004.",
-   "topic": "EC3"
+   "topic": "EC3",
+   "official": 0
   },
   {
    "no": 140,
@@ -897,7 +965,8 @@
    ],
    "answer": 2,
    "exp": "Pradhan Mantri MUDRA Yojana (2015) gives loans up to Rs 10 lakh to non-corporate micro and small enterprises.",
-   "topic": "EC3"
+   "topic": "EC3",
+   "official": 2
   },
   {
    "no": 141,
@@ -910,7 +979,8 @@
    ],
    "answer": 1,
    "exp": "The Competition Act was enacted in 2002, replacing the MRTP Act, 1969.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 1
   },
   {
    "no": 142,
@@ -923,7 +993,8 @@
    ],
    "answer": 0,
    "exp": "1951-81 is the phase of population explosion, when death rates fell sharply while birth rates stayed high.",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 0
   },
   {
    "no": 143,
@@ -936,7 +1007,8 @@
    ],
    "answer": 3,
    "exp": "Himachal Pradesh has the highest share of Hindus, about 95 per cent, in Census 2011.",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 3
   },
   {
    "no": 144,
@@ -949,7 +1021,8 @@
    ],
    "answer": 1,
    "exp": "Demographic dividend comes from a rising share of the working-age population (15-59 years).",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 1
   },
   {
    "no": 145,
@@ -962,7 +1035,8 @@
    ],
    "answer": 3,
    "exp": "Child (under-five) mortality counts deaths before the fifth birthday; deaths before the first birthday are infant mortality.",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 3
   },
   {
    "no": 146,
@@ -973,9 +1047,10 @@
     "23·54%",
     "25%"
    ],
-   "answer": 1,
-   "exp": "India State of Forest Report 2017 put forest cover at 21.54 per cent of the geographical area (24.39 per cent is forest and tree cover together).",
-   "topic": "ST3"
+   "answer": 0,
+   "exp": "",
+   "topic": "ST3",
+   "official": 0
   },
   {
    "no": 147,
@@ -988,7 +1063,8 @@
    ],
    "answer": 2,
    "exp": "Rs 500 and Rs 1,000 notes were demonetised on 8 November 2016.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 2
   },
   {
    "no": 148,
@@ -999,9 +1075,10 @@
     "23",
     "19·25"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: SLR was 19.25 per cent from January 2019 under the RBI's plan to cut it by 25 basis points each quarter (it became 19 per cent from mid-April 2019); the other options are far off.",
-   "topic": "EC2"
+   "answer": 3,
+   "exp": "",
+   "topic": "EC2",
+   "official": 3
   },
   {
    "no": 149,
@@ -1014,7 +1091,8 @@
    ],
    "answer": 0,
    "exp": "Repo rate is the rate at which the RBI lends short-term funds to commercial banks against securities.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 0
   },
   {
    "no": 150,
@@ -1027,7 +1105,8 @@
    ],
    "answer": 3,
    "exp": "MAT (Minimum Alternate Tax), GST and VAT are taxes; SAT is not a tax (it is the Securities Appellate Tribunal).",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 3
   }
  ],
  "skipped": []

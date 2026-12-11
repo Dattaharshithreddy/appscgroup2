@@ -33,7 +33,7 @@ export function QView({ q, chosen, onPick, reveal, n }: { q: Question; chosen: n
     {q.options.map((o, i) => { const cls = reveal ? (i === q.answer ? ' good' : i === chosen ? ' wrong' : '') : i === chosen ? ' sel' : '';
       return (<div key={i}><button className={'opt' + cls} disabled={!onPick} aria-pressed={i === chosen} onClick={() => onPick?.(i)}><b>{'ABCD'[i]}</b><span>{o}</span></button>
         {reveal && q.why && i !== q.answer && <p className="small mute" style={{ margin: '-4px 0 8px 34px' }}>{'ABCD'[i]} is wrong: {q.why[i]}</p>}</div>); })}
-    {reveal && <div className="banner ok"><b>Answer: {'ABCD'[q.answer]}.</b> {q.exp}{q.kind === 'pyq' && <span className="small"> (Answer worked out for this app; not the official APPSC key.)</span>}</div>}
+    {reveal && <div className="banner ok"><b>Answer: {'ABCD'[q.answer]}.</b> {q.exp}</div>}
   </div>);
 }
 export const pct = (n: number) => `${Math.round(n * 100)}%`;

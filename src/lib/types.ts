@@ -1,6 +1,6 @@
 export interface Lesson { sections: Record<string, string>; flashcards: [string, string][]; telugu: [string, string][]; words: number }
 export interface Topic { id: string; subject: string; title: string; te: string; official: string; hours: number; priority: number; prereq: string[]; lesson: Lesson | null; generated?: boolean; feed?: boolean }
-export interface Question { id: string; topic: string; kind: 'practice' | 'current' | 'generated' | 'pyq'; concept: string; q: string; options: string[]; answer: number; exp: string; why: string[] | null; month?: string; table?: string[][]; src?: string; year?: number; paper?: string; stale?: boolean }
+export interface Question { id: string; topic: string; kind: 'practice' | 'current' | 'generated' | 'pyq'; concept: string; q: string; options: string[]; answer: number; exp: string; why: string[] | null; month?: string; table?: string[][]; src?: string; year?: number; paper?: string; stale?: boolean; official?: boolean }
 export interface CaItem { id: string; date: string; headline: string; facts: string; why: string; source: string; url: string; status: string; high: boolean; scope: 'N' | 'A' | 'I'; cat: number }
 export interface CaMonth { month: string; items: CaItem[]; revise: string[] }
 export interface Section { subject: string; questions: number }

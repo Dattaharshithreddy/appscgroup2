@@ -127,7 +127,7 @@ export function Sources() {
       <tr><th>Exam facts</th><td>{B.exam.verificationLevel === 'OFFICIAL' ? 'Official' : 'Secondary sources'}; checked {B.exam.verifiedOn}</td></tr>
       <tr><th>Syllabus wording</th><td>{B.exam.syllabusVersion}</td></tr>
       <tr><th>Lessons and questions</th><td>Written for this app from standard textbook knowledge. Not copied from any paper. Not yet reviewed by a subject expert.</td></tr>
-      <tr><th>Previous-year papers</th><td>{B.pyq.papers.length ? B.pyq.papers.map((p) => `${p.short}: ${p.keyed} of ${p.total} questions usable`).join('; ') + '. Question text is transcribed from scans of the real booklets. No official key was available, so answers were worked out for this app.' : 'None imported'}</td></tr>
+      <tr><th>Previous-year papers</th><td>{B.pyq.papers.length ? B.pyq.papers.map((p) => `${p.short}: ${p.keyed} of ${p.total} questions usable`).join('; ') + '. Question text is transcribed from scans of the real booklets; answers follow the APPSC final keys.' : 'None imported'}</td></tr>
       <tr><th>Current affairs</th><td>Compiled {B.ca.meta.compiledOn} ({age} days ago){age > 7 ? ' · STALE' : ''}; coverage {B.ca.meta.coverage}</td></tr>
       <tr><th>Content bundle</th><td>{B.version}, built {B.builtAt.slice(0, 10)}</td></tr>
       <tr><th>Last update check</th><td>{sync.lastOk ? new Date(sync.lastOk).toLocaleString() : 'never succeeded on this device'}</td></tr></tbody></table></div>

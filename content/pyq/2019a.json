@@ -13,7 +13,8 @@
    ],
    "answer": 1,
    "exp": "The Justice City was planned as one of the nine theme cities of Amaravati, the capital of Andhra Pradesh.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 1
   },
   {
    "no": 2,
@@ -26,7 +27,8 @@
    ],
    "answer": 1,
    "exp": "Joseph Nye of Harvard coined the term 'soft power' around 1990 for the ability to attract and persuade rather than coerce.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 1
   },
   {
    "no": 3,
@@ -39,7 +41,8 @@
    ],
    "answer": 3,
    "exp": "Excise duty is a tax on the manufacture or production of goods within the country.",
-   "topic": "EC2"
+   "topic": "EC2",
+   "official": 3
   },
   {
    "no": 4,
@@ -52,7 +55,8 @@
    ],
    "answer": 3,
    "exp": "World Bank figures for 2017 (released July 2018) placed India's GDP ahead of France, making India the sixth largest economy.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 3
   },
   {
    "no": 5,
@@ -65,7 +69,8 @@
    ],
    "answer": 0,
    "exp": "The International Tsunami Information Centre of UNESCO-IOC is located in Honolulu, Hawaii.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 0
   },
   {
    "no": 6,
@@ -78,7 +83,8 @@
    ],
    "answer": 3,
    "exp": "Snow melt, loss of vegetation cover and dam failure all cause floods; a biological disaster (epidemic, pest attack) does not.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 3
   },
   {
    "no": 7,
@@ -91,7 +97,8 @@
    ],
    "answer": 2,
    "exp": "By the IMD classification a rainfall deficiency of 26-50% is moderate drought and a deficiency of more than 50% is severe drought.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 2
   },
   {
    "no": 8,
@@ -104,7 +111,8 @@
    ],
    "answer": 2,
    "exp": "The Environment (Protection) Act was enacted in 1986, after the Bhopal gas tragedy.",
-   "topic": "ST4"
+   "topic": "ST4",
+   "official": 2
   },
   {
    "no": 9,
@@ -115,9 +123,10 @@
     "Sangai",
     "Elephant"
    ],
-   "answer": 1,
+   "answer": null,
    "exp": "The Blackbuck (Krishna Jinka) is the State animal of Andhra Pradesh.",
-   "topic": "ST3"
+   "topic": "ST3",
+   "official": "deleted"
   },
   {
    "no": 10,
@@ -128,9 +137,10 @@
     "Kamet",
     "Saltoro Kangri"
    ],
-   "answer": 1,
+   "answer": null,
    "exp": "Kanchenjunga on the Sikkim-Nepal border is 8,586 m high.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": "deleted"
   },
   {
    "no": 11,
@@ -143,7 +153,8 @@
    ],
    "answer": 0,
    "exp": "Arwah cave is near Sohra (Cherrapunji) in the East Khasi Hills of Meghalaya.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 0
   },
   {
    "no": 12,
@@ -156,7 +167,8 @@
    ],
    "answer": 0,
    "exp": "The Brahmaputra is called the Yarlung Tsangpo in Tibet.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 0
   },
   {
    "no": 13,
@@ -169,7 +181,8 @@
    ],
    "answer": 1,
    "exp": "The Tropic of Cancer passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram; it does not pass through Odisha.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 1
   },
   {
    "no": 14,
@@ -182,7 +195,8 @@
    ],
    "answer": 1,
    "exp": "25 = 5/9 × (F − 32) gives F − 32 = 45, so F = 77.",
-   "topic": "M3"
+   "topic": "M3",
+   "official": 1
   },
   {
    "no": 16,
@@ -195,7 +209,8 @@
    ],
    "answer": 2,
    "exp": "8 + 7 + 24 + 14 = 53.",
-   "topic": "M4"
+   "topic": "M4",
+   "official": 2
   },
   {
    "no": 17,
@@ -208,7 +223,8 @@
    ],
    "answer": 1,
    "exp": "Total = 16 + 8 + 20 + 7 + 24 + 14 = 89; 89 / 6 = 14.83.",
-   "topic": "M4"
+   "topic": "M4",
+   "official": 1
   },
   {
    "no": 18,
@@ -221,7 +237,8 @@
    ],
    "answer": 1,
    "exp": "E sold the most (24) and C the second most (20).",
-   "topic": "M4"
+   "topic": "M4",
+   "official": 1
   },
   {
    "no": 19,
@@ -234,7 +251,8 @@
    ],
    "answer": 2,
    "exp": "Karl Pearson's empirical relation is Mean − Mode = 3(Mean − Median), i.e. Mode = 3 Median − 2 Mean.",
-   "topic": "M4"
+   "topic": "M4",
+   "official": 2
   },
   {
    "no": 20,
@@ -245,9 +263,10 @@
     "20",
     "22"
    ],
-   "answer": 2,
+   "answer": null,
    "exp": "Gold = 14, Silver = 12, remaining = 30; Bronze = 10, so Platinum = 20.",
-   "topic": "M3"
+   "topic": "M3",
+   "official": "deleted"
   },
   {
    "no": 21,
@@ -260,7 +279,8 @@
    ],
    "answer": 3,
    "exp": "Census 2011 counted about 481.7 million workers in all, of whom about 331.9 million were male and 149.9 million female.",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 3
   },
   {
    "no": 22,
@@ -271,9 +291,10 @@
     "₹ 5,180 crore",
     "₹ 4,645 crore"
    ],
-   "answer": null,
-   "exp": "Answer left blank: it depends on the exact 2016-17 actuals figure in the AP budget documents, which could not be verified here.",
-   "topic": "EC4"
+   "answer": 1,
+   "exp": "",
+   "topic": "EC4",
+   "official": 1
   },
   {
    "no": 23,
@@ -286,7 +307,8 @@
    ],
    "answer": 1,
    "exp": "JICA prepared master plans for three nodes of the corridor: Krishnapatnam (Andhra Pradesh), Tumakuru (Karnataka) and Ponneri (Tamil Nadu).",
-   "topic": "EC5"
+   "topic": "EC5",
+   "official": 1
   },
   {
    "no": 24,
@@ -297,9 +319,10 @@
     "Section 56 of the Act",
     "None of the above"
    ],
-   "answer": null,
-   "exp": "Answer left blank: the question does not name the Act (presumably the AP Reorganisation Act, 2014) and the exact section on deferred taxes could not be verified with confidence.",
-   "topic": "AH5"
+   "answer": 3,
+   "exp": "",
+   "topic": "AH5",
+   "official": 3
   },
   {
    "no": 25,
@@ -312,7 +335,8 @@
    ],
    "answer": 1,
    "exp": "Sections 30 and 31 of the Andhra Pradesh Reorganisation Act, 2014 deal with the common High Court at Hyderabad and the separate High Court of Andhra Pradesh.",
-   "topic": "AH5"
+   "topic": "AH5",
+   "official": 1
   },
   {
    "no": 26,
@@ -325,7 +349,8 @@
    ],
    "answer": 3,
    "exp": "Section 46 of the Andhra Pradesh Reorganisation Act, 2014 provides for a special development package for backward areas, with 46(3) naming Rayalaseema and north coastal Andhra.",
-   "topic": "AH5"
+   "topic": "AH5",
+   "official": 3
   },
   {
    "no": 27,
@@ -338,7 +363,8 @@
    ],
    "answer": 0,
    "exp": "APSWAN (Andhra Pradesh State Wide Area Network) connects the State Secretariat with district headquarters for voice, data and video.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 0
   },
   {
    "no": 28,
@@ -351,7 +377,8 @@
    ],
    "answer": 1,
    "exp": "FC Barcelona won the 2017-18 La Liga title.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 1
   },
   {
    "no": 29,
@@ -364,7 +391,8 @@
    ],
    "answer": 2,
    "exp": "In February 2019 P.V. Sindhu signed a four-year deal with the Chinese brand Li Ning, reported at about Rs 50 crore.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 30,
@@ -377,7 +405,8 @@
    ],
    "answer": 0,
    "exp": "Pingali Venkayya of Andhra designed the flag on which the Indian National Flag is based.",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 0
   },
   {
    "no": 31,
@@ -390,7 +419,8 @@
    ],
    "answer": 2,
    "exp": "Nadia Murad is a Yazidi human rights activist from Iraq; she shared the 2018 prize with Denis Mukwege.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 2
   },
   {
    "no": 32,
@@ -401,9 +431,10 @@
     "2018",
     "2017"
    ],
-   "answer": null,
-   "exp": "Answer left blank: India won the Blind Cricket (one-day) World Cup in January 2018 and the Blind T20 World Cup in 2017, so two of the options are defensible.",
-   "topic": "C2"
+   "answer": 2,
+   "exp": "",
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 33,
@@ -414,9 +445,10 @@
     "Harmanpreet Kaur",
     "Mithali Raj"
    ],
-   "answer": null,
-   "exp": "Answer left blank: Mithali Raj became the first Indian to reach 2000 T20I runs in June 2018, but she was not the first in the world (Charlotte Edwards and Suzie Bates got there earlier), so the premise is doubtful.",
-   "topic": "C2"
+   "answer": 3,
+   "exp": "",
+   "topic": "C2",
+   "official": 3
   },
   {
    "no": 34,
@@ -429,7 +461,8 @@
    ],
    "answer": 2,
    "exp": "The 2019 G20 Summit was held in Osaka, Japan, in June 2019.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 2
   },
   {
    "no": 35,
@@ -442,7 +475,8 @@
    ],
    "answer": 1,
    "exp": "World Environment Day is observed on 5 June every year.",
-   "topic": "ST5"
+   "topic": "ST5",
+   "official": 1
   },
   {
    "no": 36,
@@ -455,7 +489,8 @@
    ],
    "answer": 3,
    "exp": "The Shape of Water won Best Picture at the 90th Academy Awards held in March 2018.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 3
   },
   {
    "no": 37,
@@ -468,7 +503,8 @@
    ],
    "answer": 0,
    "exp": "The Rafale is built by the French company Dassault Aviation.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 0
   },
   {
    "no": 38,
@@ -481,7 +517,8 @@
    ],
    "answer": 2,
    "exp": "The henry (H) is the SI unit of inductance; farad is for capacitance and ohm for resistance.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 2
   },
   {
    "no": 39,
@@ -494,7 +531,8 @@
    ],
    "answer": 1,
    "exp": "Researchers at IIT Kanpur reported a textile-based metamaterial absorber in 2019 that helps hide soldiers and vehicles from radar and infrared detection.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 1
   },
   {
    "no": 40,
@@ -507,7 +545,8 @@
    ],
    "answer": 0,
    "exp": "MPEG is the Moving Picture Experts Group, which sets audio and video compression standards.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 0
   },
   {
    "no": 41,
@@ -520,7 +559,8 @@
    ],
    "answer": 1,
    "exp": "Bathymetry is the measurement and mapping of the depth and shape of the ocean floor.",
-   "topic": "G2"
+   "topic": "G2",
+   "official": 1
   },
   {
    "no": 42,
@@ -533,7 +573,8 @@
    ],
    "answer": 0,
    "exp": "Susan Wojcicki was the CEO of YouTube from 2014 (she held the post when this paper was set in 2019).",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 0
   },
   {
    "no": 43,
@@ -546,7 +587,8 @@
    ],
    "answer": 1,
    "exp": "A histogram shows frequencies as adjoining bars over consecutive class intervals of fixed width.",
-   "topic": "M4"
+   "topic": "M4",
+   "official": 1
   },
   {
    "no": 44,
@@ -559,7 +601,8 @@
    ],
    "answer": 0,
    "exp": "DIMM stands for Dual In-line Memory Module, a type of RAM module.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 0
   },
   {
    "no": 45,
@@ -572,7 +615,8 @@
    ],
    "answer": 3,
    "exp": "Galileo - telescope, Edison - electric light bulb, Graham Bell - telephone, Karl Ferdinand Braun - cathode ray tube.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 3
   },
   {
    "no": 46,
@@ -583,9 +627,10 @@
     "Surveyor 4",
     "Chang'e 1"
    ],
-   "answer": 0,
+   "answer": null,
    "exp": "The Soviet probe Luna 2 reached (impacted) the Moon's surface in September 1959, the first spacecraft to do so.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": "deleted"
   },
   {
    "no": 47,
@@ -598,7 +643,8 @@
    ],
    "answer": 2,
    "exp": "LED stands for Light Emitting Diode.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 2
   },
   {
    "no": 48,
@@ -609,9 +655,10 @@
     "1996",
     "2001"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: India's first CETP, at Jeedimetla near Hyderabad in the then Andhra Pradesh, started working in 1989.",
-   "topic": "ST4"
+   "answer": 1,
+   "exp": "",
+   "topic": "ST4",
+   "official": 1
   },
   {
    "no": 49,
@@ -624,7 +671,8 @@
    ],
    "answer": 0,
    "exp": "Prajavani was the web-based public grievance redressal initiative of the (undivided) Andhra Pradesh government.",
-   "topic": "ST1"
+   "topic": "ST1",
+   "official": 0
   },
   {
    "no": 50,
@@ -637,7 +685,8 @@
    ],
    "answer": 1,
    "exp": "Diu became the first Smart City in India to meet its entire daytime demand from solar power (2018).",
-   "topic": "ST2"
+   "topic": "ST2",
+   "official": 1
   },
   {
    "no": 51,
@@ -650,7 +699,8 @@
    ],
    "answer": 3,
    "exp": "Gathasaptasati, the Prakrit anthology attributed to the Satavahana king Hala, describes the social and rural life of the period.",
-   "topic": "AH1"
+   "topic": "AH1",
+   "official": 3
   },
   {
    "no": 52,
@@ -661,9 +711,10 @@
     "Sir Sonti Venkata Ramamurthy",
     "Sage Gautama"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Ramapada Sagar project on the Godavari at Polavaram was proposed in the 1940s under Sir Sonti Venkata Ramamurthy, adviser to the Madras Government.",
-   "topic": "AH3"
+   "answer": 2,
+   "exp": "",
+   "topic": "AH3",
+   "official": 2
   },
   {
    "no": 53,
@@ -676,7 +727,8 @@
    ],
    "answer": 3,
    "exp": "The Buckingham Canal, running along the coast from Kakinada to Tamil Nadu, was the longest navigation canal and an important trade route.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 54,
@@ -689,7 +741,8 @@
    ],
    "answer": 3,
    "exp": "Pavuluri Mallana rendered Mahaviracharya's Ganitasarasangraha into Telugu verse in the 11th century.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 3
   },
   {
    "no": 55,
@@ -702,7 +755,8 @@
    ],
    "answer": 0,
    "exp": "The Manchikallu inscription of Pallava Simhavarman, found near Nagarjunakonda, shows the Pallavas had taken over the Ikshvaku territory.",
-   "topic": "AH1"
+   "topic": "AH1",
+   "official": 0
   },
   {
    "no": 56,
@@ -715,7 +769,8 @@
    ],
    "answer": 0,
    "exp": "The Nandampudi grant of Rajaraja Narendra records the gift of that village to Narayana Bhatta for helping Nannaya.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 0
   },
   {
    "no": 57,
@@ -728,7 +783,8 @@
    ],
    "answer": 3,
    "exp": "Vishnukundin coins are typically iron with a thin copper coating.",
-   "topic": "AH1"
+   "topic": "AH1",
+   "official": 3
   },
   {
    "no": 58,
@@ -739,9 +795,10 @@
     "Prithvimula",
     "Eastern Chalukyas"
    ],
-   "answer": null,
-   "exp": "Answer left blank: the Renati Cholas issued the earliest Telugu inscriptions, while the Eastern Chalukyas made Telugu a court and literary language, so two options are defensible.",
-   "topic": "AH1"
+   "answer": 3,
+   "exp": "",
+   "topic": "AH1",
+   "official": 3
   },
   {
    "no": 59,
@@ -754,7 +811,8 @@
    ],
    "answer": 2,
    "exp": "The rock-cut cave temples at Undavalli and Mogalrajapuram near Vijayawada are attributed to the Vishnukundins.",
-   "topic": "AH1"
+   "topic": "AH1",
+   "official": 2
   },
   {
    "no": 60,
@@ -767,7 +825,8 @@
    ],
    "answer": null,
    "exp": "Answer left blank: the statement is taken from a particular textbook and could not be verified; Saivism (which was dominant in the Kakatiya period) is the likely intended answer but this is not certain.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": "deleted"
   },
   {
    "no": 61,
@@ -780,7 +839,8 @@
    ],
    "answer": 3,
    "exp": "The Kakatiyas, who claimed Sudra origin and relied on non-Brahmin warrior chiefs and Saiva sects, mark the peak of this trend.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 3
   },
   {
    "no": 62,
@@ -791,9 +851,10 @@
     "Battle of Kandukuru",
     "Battle of Panagallu"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Palnadu war was fought at Karempudi in the 12th century, where the Velama side led by Brahma Naidu was defeated.",
-   "topic": "AH2"
+   "answer": 0,
+   "exp": "",
+   "topic": "AH2",
+   "official": 0
   },
   {
    "no": 63,
@@ -806,7 +867,8 @@
    ],
    "answer": 1,
    "exp": "The dance poses carved at Ramappa temple correspond to those described in Nritta Ratnavali by Jayapa Senani, the Kakatiya commander.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 1
   },
   {
    "no": 64,
@@ -819,7 +881,8 @@
    ],
    "answer": 0,
    "exp": "Racha Vema, the last Reddi ruler of Kondavidu, imposed the unpopular Puriti Pannu and was killed by one of his subjects.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 0
   },
   {
    "no": 65,
@@ -832,7 +895,8 @@
    ],
    "answer": 1,
    "exp": "Subhadra Kalyanam was written by Tallapaka Thimmakka, wife of Annamacharya and regarded as the first Telugu woman poet.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 1
   },
   {
    "no": 66,
@@ -843,9 +907,10 @@
     "Ramayamatya",
     "Krishna"
    ],
-   "answer": null,
-   "exp": "Answer left blank: Annamacharya is often credited with first using the pallavi-charanam structure of the kriti, while Thyagaraja is the composer who perfected the kriti, so two options are defensible.",
-   "topic": "AH2"
+   "answer": 1,
+   "exp": "",
+   "topic": "AH2",
+   "official": 1
   },
   {
    "no": 67,
@@ -858,7 +923,8 @@
    ],
    "answer": 3,
    "exp": "Tolu Bommalata, the leather-puppet shadow play, was the popular rural entertainment besides Yakshagana in the Vijayanagara period.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 3
   },
   {
    "no": 68,
@@ -871,7 +937,8 @@
    ],
    "answer": null,
    "exp": "Answer withheld: the transcriber was not fully confident. Their note: The ghatika yantra (water clock) was popularly called gadiyaram, the Telugu word for clock that comes from ghatika.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": "deleted"
   },
   {
    "no": 69,
@@ -884,7 +951,8 @@
    ],
    "answer": 0,
    "exp": "Narsapur at the mouth of the Vasishta Godavari was the noted ship-building centre of the Andhra coast in that period.",
-   "topic": "AH2"
+   "topic": "AH2",
+   "official": 0
   },
   {
    "no": 70,
@@ -897,7 +965,8 @@
    ],
    "answer": 3,
    "exp": "Kandregula Jogipantulu, the Company's dubash, negotiated the 1766 arrangement by which the Nizam gave the Northern Circars to the Company.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 71,
@@ -910,7 +979,8 @@
    ],
    "answer": 1,
    "exp": "Chinna Vijaya Rama Raju of Vizianagaram was killed fighting the Company's troops at Padmanabham in 1794.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 1
   },
   {
    "no": 72,
@@ -921,9 +991,10 @@
     "1823 Machilipatnam",
     "1833 Guntur"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: The Guntur famine of 1833 (Nandana or Dokkala Karuvu) wiped out a very large part of the district's population and is described as the most severe.",
-   "topic": "AH3"
+   "answer": 3,
+   "exp": "",
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 73,
@@ -936,7 +1007,8 @@
    ],
    "answer": null,
    "exp": "Answer left blank: 'Gentoo' was the Portuguese-derived name for Telugu and its speakers, and William Brown also published 'A Grammar of the Gentoo Language' in 1817, so options (2) and (3) are both defensible.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": "deleted"
   },
   {
    "no": 74,
@@ -949,7 +1021,8 @@
    ],
    "answer": 3,
    "exp": "The German missionary Benjamin Schultze made the first Telugu translation of the Bible in the first half of the 18th century.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 75,
@@ -962,7 +1035,8 @@
    ],
    "answer": 3,
    "exp": "Acharya N.G. Ranga organised the Andhra ryots' associations from the 1920s and is regarded as the father of the peasant movement.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 3
   },
   {
    "no": 76,
@@ -975,7 +1049,8 @@
    ],
    "answer": 1,
    "exp": "Kandukuri Veeresalingam founded the Prarthana Samaj at Rajahmundry in 1878.",
-   "topic": "AH3"
+   "topic": "AH3",
+   "official": 1
   }
  ],
  "skipped": [

@@ -13,7 +13,8 @@
    ],
    "answer": 0,
    "exp": "After leaving India in March 2016, Vijay Mallya was reported to be living at his estate in the village of Tewin in Hertfordshire, England.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 0
   },
   {
    "no": 2,
@@ -26,7 +27,8 @@
    ],
    "answer": 0,
    "exp": "The Fields Medal, awarded every four years by the International Mathematical Union, is popularly regarded as the Nobel Prize of mathematics.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 0
   },
   {
    "no": 3,
@@ -39,7 +41,8 @@
    ],
    "answer": 0,
    "exp": "ObamaCare is the popular name of the US Patient Protection and Affordable Care Act, 2010, a health insurance reform law.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 0
   },
   {
    "no": 4,
@@ -52,7 +55,8 @@
    ],
    "answer": 2,
    "exp": "Antonio Guterres of Portugal took office as the ninth UN Secretary-General on 1 January 2017, succeeding Ban Ki-moon (correct as on the exam date, February 2017).",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 2
   },
   {
    "no": 5,
@@ -65,7 +69,8 @@
    ],
    "answer": 0,
    "exp": "Christine Lagarde was the IMF Managing Director at the time of the exam (2011 to 2019). Kristalina Georgieva succeeded her only in October 2019.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 0
   },
   {
    "no": 6,
@@ -78,7 +83,8 @@
    ],
    "answer": 2,
    "exp": "The Vice-President is the ex-officio Chairman of the Rajya Sabha; in February 2017 this was Hamid Ansari (P.J. Kurien was Deputy Chairman).",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 7,
@@ -91,7 +97,8 @@
    ],
    "answer": 2,
    "exp": "'Half-Lion: How P.V. Narasimha Rao Transformed India' (2016) by Vinay Sitapati is a biography of former Prime Minister P.V. Narasimha Rao.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 8,
@@ -104,7 +111,8 @@
    ],
    "answer": 1,
    "exp": "Akodara in Sabarkantha district of Gujarat, adopted by ICICI Bank, was declared India's first digital village in 2015.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 1
   },
   {
    "no": 9,
@@ -117,7 +125,8 @@
    ],
    "answer": 2,
    "exp": "BHIM, launched on 30 December 2016 by NPCI, works on the Unified Payments Interface (UPI).",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 10,
@@ -130,7 +139,8 @@
    ],
    "answer": 3,
    "exp": "Prime Minister Narendra Modi laid the foundation stone of the country's first Indian Institute of Skills at Kanpur in December 2016.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 3
   },
   {
    "no": 11,
@@ -143,7 +153,8 @@
    ],
    "answer": 1,
    "exp": "The fifth India-Arab Partnership Conference was held in Muscat, Oman, in December 2016.",
-   "topic": "C1"
+   "topic": "C1",
+   "official": 1
   },
   {
    "no": 12,
@@ -156,7 +167,8 @@
    ],
    "answer": 1,
    "exp": "UJALA stands for Unnat Jyoti by Affordable LEDs for All; it distributes LED bulbs at low cost to promote energy-efficient lighting.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 1
   },
   {
    "no": 13,
@@ -169,7 +181,8 @@
    ],
    "answer": 3,
    "exp": "G. Satheesh Reddy was Scientific Adviser to the Defence Minister from 2015 (correct as on the exam date); S. Christopher was then DRDO chief and R. Chidambaram was Principal Scientific Adviser to the Government.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 3
   },
   {
    "no": 14,
@@ -182,7 +195,8 @@
    ],
    "answer": null,
    "exp": "Deleted by APPSC in its final decision of 28 March 2017 (reported by Sakshi Education); no option was accepted as correct.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": "deleted"
   },
   {
    "no": 15,
@@ -195,7 +209,8 @@
    ],
    "answer": 1,
    "exp": "Air Chief Marshal B.S. Dhanoa took over as Chief of the Air Staff on 31 December 2016, succeeding Arup Raha.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 1
   },
   {
    "no": 16,
@@ -208,7 +223,8 @@
    ],
    "answer": 2,
    "exp": "The 77th session of the Indian History Congress was held at the University of Kerala, Thiruvananthapuram, in December 2016.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 17,
@@ -221,7 +237,8 @@
    ],
    "answer": 0,
    "exp": "At the 20th National Conference on e-Governance (Visakhapatnam, January 2017) the gold in the citizen-centric service delivery category went to the Aadhaar-enabled Public Distribution System of AP's Consumer Affairs, Food and Civil Supplies Department. The Loan Charge Creation Module won gold in a different category (process re-engineering).",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 0
   },
   {
    "no": 18,
@@ -234,7 +251,8 @@
    ],
    "answer": 3,
    "exp": "Amaravati is the Andhra Pradesh town among the 12 heritage cities covered by HRIDAY (Heritage City Development and Augmentation Yojana), launched in January 2015.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 3
   },
   {
    "no": 19,
@@ -247,7 +265,8 @@
    ],
    "answer": 2,
    "exp": "The Justice R.M. Lodha Committee (report of January 2016) recommended legalising betting in cricket, with safeguards, while making match-fixing a criminal offence.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 20,
@@ -260,7 +279,8 @@
    ],
    "answer": 0,
    "exp": "P.V. Sindhu, the Rio 2016 Olympic silver medallist, received the BWF Most Improved Player of the Year award for 2016.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 0
   },
   {
    "no": 21,
@@ -273,7 +293,8 @@
    ],
    "answer": 1,
    "exp": "Former Union Home Secretary Anil Baijal was sworn in as Lieutenant Governor of Delhi on 31 December 2016 after Najeeb Jung resigned.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 1
   },
   {
    "no": 22,
@@ -286,7 +307,8 @@
    ],
    "answer": 1,
    "exp": "Dinanath Bhargava, a student of Nandalal Bose at Santiniketan, sketched the Lion Capital national emblem in the original manuscript of the Constitution. He died in December 2016, which put him in the news.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 1
   },
   {
    "no": 23,
@@ -299,7 +321,8 @@
    ],
    "answer": 0,
    "exp": "Papineni Sivasankar won the Sahitya Akademi Award 2016 in Telugu for his poetry collection 'Rajanigandha'.",
-   "topic": "C3"
+   "topic": "C3",
+   "official": 0
   },
   {
    "no": 24,
@@ -312,7 +335,8 @@
    ],
    "answer": 2,
    "exp": "Glyptotermes chiraharitae is a termite species discovered in 2016 in the evergreen forests of the Western Ghats in Kerala; 'chiraharitae' refers to the evergreen forest.",
-   "topic": "ST3"
+   "topic": "ST3",
+   "official": 2
   },
   {
    "no": 25,
@@ -325,7 +349,8 @@
    ],
    "answer": 0,
    "exp": "India beat Iran 38-29 in the final at Ahmedabad in October 2016 to win the Kabaddi World Cup.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 0
   },
   {
    "no": 26,
@@ -338,7 +363,8 @@
    ],
    "answer": 2,
    "exp": "The first national-level award (Rs 1 lakh) under ICAR's Pandit Deen Dayal Upadhyay Antyodaya Krishi Puruskar, given on 25 September 2016, went to Krishna Yadav, a woman farmer-entrepreneur from Najafgarh, Delhi.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 2
   },
   {
    "no": 27,
@@ -351,7 +377,8 @@
    ],
    "answer": 1,
    "exp": "Subhash Palekar (Padma Shri 2016) developed Zero Budget Natural Farming, which Andhra Pradesh has adopted on a large scale.",
-   "topic": "EC3"
+   "topic": "EC3",
+   "official": 1
   },
   {
    "no": 28,
@@ -364,7 +391,8 @@
    ],
    "answer": 3,
    "exp": "The Preamble, as amended by the 42nd Amendment (1976), reads 'Sovereign Socialist Secular Democratic Republic' in that order.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 3
   },
   {
    "no": 29,
@@ -377,7 +405,8 @@
    ],
    "answer": 2,
    "exp": "Article 51A lists 11 Fundamental Duties: 10 added by the 42nd Amendment (1976) and the 11th by the 86th Amendment (2002).",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 2
   },
   {
    "no": 30,
@@ -390,7 +419,8 @@
    ],
    "answer": 2,
    "exp": "Since the 44th Amendment (1978) the right to property is only a constitutional/legal right under Article 300A, not a Fundamental Right, so Article 32 (which is only for Fundamental Rights) cannot be invoked; the High Court can still be moved under Article 226.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 2
   },
   {
    "no": 31,
@@ -403,7 +433,8 @@
    ],
    "answer": 0,
    "exp": "Article 248 gives Parliament exclusive power to make laws on any matter not enumerated in the State List or the Concurrent List.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 0
   },
   {
    "no": 32,
@@ -416,7 +447,8 @@
    ],
    "answer": 1,
    "exp": "Article 57 makes a person who holds or has held office as President eligible for re-election, with no limit on the number of terms.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 1
   },
   {
    "no": 33,
@@ -429,7 +461,8 @@
    ],
    "answer": 3,
    "exp": "In S.R. Bommai v. Union of India (1994) the Supreme Court held that a proclamation under Article 356 is subject to judicial review and laid down limits on imposing President's Rule.",
-   "topic": "IC4"
+   "topic": "IC4",
+   "official": 3
   },
   {
    "no": 34,
@@ -442,7 +475,8 @@
    ],
    "answer": 1,
    "exp": "Under Article 3 the President must refer the Bill to the legislature of the affected State for expressing its views within a specified period; the views are not binding on Parliament.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 1
   },
   {
    "no": 35,
@@ -455,7 +489,8 @@
    ],
    "answer": 2,
    "exp": "Habeas corpus can be issued against both public authorities and private individuals who detain a person unlawfully; the other writs listed lie only against public offices or bodies.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 2
   },
   {
    "no": 36,
@@ -468,7 +503,8 @@
    ],
    "answer": 3,
    "exp": "The Constitution was adopted by the Constituent Assembly on 26 November 1949; since 2015 the day is observed as Constitution Day (Samvidhan Divas).",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 3
   },
   {
    "no": 37,
@@ -481,7 +517,8 @@
    ],
    "answer": 0,
    "exp": "The standard federal features are a written and supreme Constitution, division of powers between two levels of government, and an independent judiciary. Allocation of financial resources is not counted among them, and in India it is tilted towards the Centre.",
-   "topic": "IC4"
+   "topic": "IC4",
+   "official": 0
   },
   {
    "no": 38,
@@ -494,7 +531,8 @@
    ],
    "answer": 1,
    "exp": "K.C. Wheare described the Indian Constitution as 'quasi-federal': a unitary state with subsidiary federal features rather than a federal state with subsidiary unitary features.",
-   "topic": "IC4"
+   "topic": "IC4",
+   "official": 1
   },
   {
    "no": 39,
@@ -507,7 +545,8 @@
    ],
    "answer": 3,
    "exp": "Article 21A was inserted by the 86th Amendment Act, 2002, but it was brought into force, together with the Right to Education Act, 2009, on 1 April 2010.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 3
   },
   {
    "no": 40,
@@ -520,7 +559,8 @@
    ],
    "answer": 1,
    "exp": "Since 1967 it has been a convention, not a written rule, that the Speaker appoints a member of the Opposition as Chairman of the Public Accounts Committee.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 1
   },
   {
    "no": 41,
@@ -533,7 +573,8 @@
    ],
    "answer": 2,
    "exp": "The Committee on the Welfare of Scheduled Castes and Scheduled Tribes has 30 members: 20 from the Lok Sabha and 10 from the Rajya Sabha.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 2
   },
   {
    "no": 42,
@@ -546,7 +587,8 @@
    ],
    "answer": 2,
    "exp": "The Model Code of Conduct has no statutory backing; it evolved by consensus among political parties and is issued by the Election Commission for voluntary compliance.",
-   "topic": "IC4"
+   "topic": "IC4",
+   "official": 2
   },
   {
    "no": 43,
@@ -559,7 +601,8 @@
    ],
    "answer": 0,
    "exp": "Article 356 provides for President's Rule on failure of constitutional machinery in a State; Article 352 is National Emergency and Article 360 is Financial Emergency.",
-   "topic": "IC4"
+   "topic": "IC4",
+   "official": 0
   },
   {
    "no": 44,
@@ -570,9 +613,10 @@
     "Can be amended with two-thirds majority",
     "Can be amended with ratification by the States"
    ],
-   "answer": 2,
-   "exp": "Article 32 is in Part III and is not among the provisions listed in the proviso to Article 368(2), so it is amendable by the special (two-thirds) majority of Parliament without State ratification, subject to the basic structure doctrine.",
-   "topic": "IC1"
+   "answer": 1,
+   "exp": "",
+   "topic": "IC1",
+   "official": 1
   },
   {
    "no": 45,
@@ -585,7 +629,8 @@
    ],
    "answer": 0,
    "exp": "Articles 15, 16, 19, 29 and 30 are available only to citizens; Articles 14, 21 and 25 are available to all persons.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 0
   },
   {
    "no": 46,
@@ -598,7 +643,8 @@
    ],
    "answer": 0,
    "exp": "Fundamental Duties (Part IVA, Article 51A) were added by the 42nd Amendment, 1976 on the recommendation of the Sardar Swaran Singh Committee.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 0
   },
   {
    "no": 47,
@@ -611,7 +657,8 @@
    ],
    "answer": 0,
    "exp": "Under the Inter-State Council Order, 1990, all questions before the Council are decided by consensus, and the Chairman's decision on the consensus is final.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 0
   },
   {
    "no": 48,
@@ -624,7 +671,8 @@
    ],
    "answer": 1,
    "exp": "The Fundamental Duties were inspired by the Constitution of the former USSR.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 1
   },
   {
    "no": 49,
@@ -637,7 +685,8 @@
    ],
    "answer": 2,
    "exp": "In the 2015 NJAC judgment (4:1), Justice J. Chelameswar was the lone dissenter who upheld the 99th Constitutional Amendment; Justices Khehar, Lokur, Kurian Joseph and A.K. Goel struck it down.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 2
   },
   {
    "no": 50,
@@ -650,7 +699,8 @@
    ],
    "answer": 3,
    "exp": "The Punchhi Commission (report 2010) recommended a fixed five-year tenure for Governors, with removal only through a resolution of the State Legislature (impeachment-like process).",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 3
   },
   {
    "no": 51,
@@ -663,7 +713,8 @@
    ],
    "answer": 0,
    "exp": "Cow slaughter (Article 48), equal pay for equal work (Article 39(d)) and separation of judiciary from executive (Article 50) are Directive Principles; increasing international trade is not (Article 51 speaks of international peace and security).",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 0
   },
   {
    "no": 52,
@@ -676,7 +727,8 @@
    ],
    "answer": 2,
    "exp": "Article 40 directs the State to organise village panchayats and endow them with powers to function as units of self-government.",
-   "topic": "IC5"
+   "topic": "IC5",
+   "official": 2
   },
   {
    "no": 53,
@@ -689,7 +741,8 @@
    ],
    "answer": 3,
    "exp": "The 21st Law Commission of India, chaired by Justice B.S. Chauhan, issued a public questionnaire on the Uniform Civil Code on 7 October 2016.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 3
   },
   {
    "no": 54,
@@ -702,7 +755,8 @@
    ],
    "answer": 2,
    "exp": "Article 75(2) says Ministers shall hold office during the pleasure of the President.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 2
   },
   {
    "no": 55,
@@ -715,7 +769,8 @@
    ],
    "answer": 3,
    "exp": "Article 75(3) makes the Council of Ministers collectively responsible to the House of the People (Lok Sabha).",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 3
   },
   {
    "no": 56,
@@ -726,9 +781,10 @@
     "Science",
     "Social Service"
    ],
-   "answer": null,
-   "exp": "No answer set. Article 80(3) names literature, science, art and social service, but sport is not one of them; when the 2012 nomination was challenged, the Centre told the Delhi High Court that the provision is not confined to those four fields and covers sport too, so no single option can be verified as the stated category.",
-   "topic": "IC2"
+   "answer": 1,
+   "exp": "",
+   "topic": "IC2",
+   "official": 1
   },
   {
    "no": 57,
@@ -741,7 +797,8 @@
    ],
    "answer": 1,
    "exp": "Under Article 110(3) the decision of the Speaker of the Lok Sabha on whether a Bill is a Money Bill is final.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 1
   },
   {
    "no": 58,
@@ -754,7 +811,8 @@
    ],
    "answer": 2,
    "exp": "The collegium system is not in the text of the Constitution; it was evolved by the Supreme Court in the Second (1993) and Third (1998) Judges Cases.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 2
   },
   {
    "no": 59,
@@ -767,7 +825,8 @@
    ],
    "answer": 3,
    "exp": "There is no joint sitting in State legislatures, and Article 197 protects only Bills passed by the Assembly; a Bill that originated in the Council and is rejected by the Assembly comes to an end.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 3
   },
   {
    "no": 60,
@@ -780,7 +839,8 @@
    ],
    "answer": 0,
    "exp": "Article 164(1A), added by the 91st Amendment (2003), caps the Council of Ministers at 15 per cent of the Assembly's strength but says the number, including the Chief Minister, shall not be less than 12.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 0
   },
   {
    "no": 61,
@@ -793,7 +853,8 @@
    ],
    "answer": 1,
    "exp": "Article 165(3): the Advocate General holds office during the pleasure of the Governor and receives such remuneration as the Governor may determine.",
-   "topic": "IC2"
+   "topic": "IC2",
+   "official": 1
   },
   {
    "no": 62,
@@ -806,7 +867,8 @@
    ],
    "answer": 1,
    "exp": "Article 243(b) defines Gram Sabha as a body of persons registered in the electoral rolls relating to a village comprised within the area of the Panchayat at the village level.",
-   "topic": "IC5"
+   "topic": "IC5",
+   "official": 1
   },
   {
    "no": 63,
@@ -819,7 +881,8 @@
    ],
    "answer": 2,
    "exp": "The 14th Finance Commission (2015-20) fixed the grant to gram panchayats as 90 per cent basic grant and 10 per cent performance grant (for municipalities it was 80:20).",
-   "topic": "IC5"
+   "topic": "IC5",
+   "official": 2
   },
   {
    "no": 64,
@@ -832,7 +895,8 @@
    ],
    "answer": 0,
    "exp": "Under Article 280 the Finance Commission recommends the distribution of the net proceeds of taxes between the Union and the States.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 0
   },
   {
    "no": 65,
@@ -845,7 +909,8 @@
    ],
    "answer": 1,
    "exp": "Article 276(2), as amended by the 60th Amendment (1988), limits the tax on professions, trades, callings and employments to Rs 2,500 per person per annum.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 1
   },
   {
    "no": 66,
@@ -858,7 +923,8 @@
    ],
    "answer": 2,
    "exp": "Article 371A relates to Nagaland, 371B to Assam, 371C to Manipur, 371F to Sikkim and 371G to Mizoram.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 2
   },
   {
    "no": 67,
@@ -871,7 +937,8 @@
    ],
    "answer": 1,
    "exp": "Paragraph 4 of the Fifth Schedule provides for a Tribes Advisory Council of not more than 20 members, of whom as nearly as may be three-fourths are Scheduled Tribe MLAs of the State.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 1
   },
   {
    "no": 68,
@@ -884,7 +951,8 @@
    ],
    "answer": 3,
    "exp": "Paragraph 5(2) of the Fifth Schedule empowers the Governor to make regulations for the peace and good government of a Scheduled Area; they take effect after the President's assent.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 3
   },
   {
    "no": 69,
@@ -897,7 +965,8 @@
    ],
    "answer": 0,
    "exp": "Under paragraph 6 of the Fifth Schedule the President declares Scheduled Areas and may by order increase, decrease or alter their boundaries after consulting the Governor.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 0
   },
   {
    "no": 70,
@@ -910,7 +979,8 @@
    ],
    "answer": 1,
    "exp": "Under paragraph 1(2) of the Sixth Schedule, where an autonomous district has different Scheduled Tribes, the Governor may divide the area inhabited by them into autonomous regions within that district.",
-   "topic": "IC3"
+   "topic": "IC3",
+   "official": 1
   },
   {
    "no": 71,
@@ -923,7 +993,8 @@
    ],
    "answer": 0,
    "exp": "After the 44th Amendment (1978), Article 359 does not permit suspension of the enforcement of Articles 20 and 21 even during an Emergency.",
-   "topic": "IC1"
+   "topic": "IC1",
+   "official": 0
   }
  ],
  "skipped": []

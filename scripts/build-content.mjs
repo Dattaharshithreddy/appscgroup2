@@ -105,8 +105,11 @@ if (fs.existsSync(pyqDir)) for (const [year, [label, short]] of Object.entries(P
     if (!ok) { skipped.set(q.no, 'could not be transcribed cleanly'); continue; }
     const topic = ids.has(q.topic) ? q.topic : null;
     if (!topic) { warnings.push(`PYQ ${year} Q${q.no}: unknown topic ${q.topic}`); }
-    if (Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 && topic) { keyed++; questions.push({ id: `PYQ-${year}-${String(q.no).padStart(3, '0')}`, topic, kind: 'pyq', concept: `${short} paper, Q${q.no}`, src: `APPSC Group 2 ${short} Screening Test, Q${q.no}`, year: Number(year), paper: year, q: q.q.trim(), options: q.options.map((o) => o.trim()), answer: q.answer, exp: (q.exp || 'No explanation recorded.').trim(), why: null, stale: /^C[123]$/.test(topic) }); }
-    else { unkeyed++; pyq.unkeyed.push({ paper: year, no: q.no, q: q.q.trim(), options: q.options.map((o) => o.trim()), why: (q.exp || '').trim() }); }
+    const off = q.official; const L = (i) => `option ${i + 1}`;
+    if (off === 'deleted') { unkeyed++; pyq.unkeyed.push({ paper: year, no: q.no, q: q.q.trim(), options: q.options.map((o) => o.trim()), why: 'APPSC deleted this question in its final key.' }); }
+    else if (Array.isArray(off)) { unkeyed++; pyq.unkeyed.push({ paper: year, no: q.no, q: q.q.trim(), options: q.options.map((o) => o.trim()), why: `APPSC accepted more than one answer in its final key: ${off.map(L).join(' and ')}.` }); }
+    else if (Number.isInteger(off) && off >= 0 && off < 4 && topic) { keyed++; const note = (q.exp || '').trim(); questions.push({ id: `PYQ-${year}-${String(q.no).padStart(3, '0')}`, topic, kind: 'pyq', concept: `${short} paper, Q${q.no}`, src: `APPSC Group 2 ${short} Screening Test, Q${q.no}`, year: Number(year), paper: year, official: true, q: q.q.trim(), options: q.options.map((o) => o.trim()), answer: off, exp: `Official APPSC final key: ${L(off)}.${note ? ' Explanation written for this app: ' + note : ''}`, why: null, stale: /^C[123]$/.test(topic) }); }
+    else { unkeyed++; pyq.unkeyed.push({ paper: year, no: q.no, q: q.q.trim(), options: q.options.map((o) => o.trim()), why: 'No official key could be matched to this question.' }); }
   }
   pyq.papers.push({ id: year, label, short, total: 150, keyed, unkeyed, skipped: 150 - keyed - unkeyed });
 }
@@ -142,7 +145,7 @@ const lines = ['# Content validation report', '', `Bundle version \`${version}\`
   `- Topics still pending: **${topics.length - complete.length}**`,
   `- Hand-written practice questions with validated keys and per-option explanations: **${questions.filter((q) => q.kind === 'practice').length}**`,
   `- Current-affairs questions: **${questions.filter((q) => q.kind === 'current').length}**`,
-  `- Previous-year questions (text from real booklets, answers worked out, no official key): **${questions.filter((q) => q.kind === 'pyq').length}** usable${pyq.papers.map((p) => `; ${p.short}: ${p.keyed} usable, ${p.unkeyed} without a confident answer, ${p.skipped} not transcribed`).join('')}`,
+  `- Previous-year questions (text transcribed from real booklets; answers from the APPSC final keys supplied on 2026-12-11): **${questions.filter((q) => q.kind === 'pyq').length}** usable${pyq.papers.map((p) => `; ${p.short}: ${p.keyed} usable, ${p.unkeyed} deleted or multi-answer in the official key, ${p.skipped} not transcribed`).join('')}`,
   `- Current-affairs entries: **${caItems}**, without a source URL: **${caNoUrl}**`,
   `- Exam facts: ${exam.verificationNote}`, '',
   '| Topic | Subject | Lesson | Words | Bank | Status |', '| --- | --- | --- | --- | --- | --- |',

@@ -13,7 +13,8 @@
    ],
    "answer": 2,
    "exp": "The anda (hemispherical dome), harmika (railed balcony on top) and chhatri (umbrella) are the main parts of a stupa.",
-   "topic": "H2"
+   "topic": "H2",
+   "official": 2
   },
   {
    "no": 2,
@@ -26,7 +27,8 @@
    ],
    "answer": 1,
    "exp": "The Rummindei (Lumbini) pillar inscription records that Ashoka exempted Lumbini from bali and fixed its share of produce at one-eighth.",
-   "topic": "H2"
+   "topic": "H2",
+   "official": 1
   },
   {
    "no": 3,
@@ -39,7 +41,8 @@
    ],
    "answer": 3,
    "exp": "Statements a and b are correct; European painting reached the Mughal court through the Portuguese (Jesuit missions, from Akbar's time), not through Danish merchants, so only c is incorrect.",
-   "topic": "H4"
+   "topic": "H4",
+   "official": 3
   },
   {
    "no": 4,
@@ -52,7 +55,8 @@
    ],
    "answer": 2,
    "exp": "In the Arthashastra the Pautavadhyaksha was the superintendent of weights and measures; Sulkadhyaksha looked after tolls, Samsthadhyaksha markets and Panyadhyaksha commerce.",
-   "topic": "H2"
+   "topic": "H2",
+   "official": 2
   },
   {
    "no": 5,
@@ -65,7 +69,8 @@
    ],
    "answer": 2,
    "exp": "The Romaka Siddhanta is one of the five astronomical systems summarised in Varahamihira's Panchasiddhantika.",
-   "topic": "H2"
+   "topic": "H2",
+   "official": 2
   },
   {
    "no": 6,
@@ -78,7 +83,8 @@
    ],
    "answer": 3,
    "exp": "Harsha wrote the plays Priyadarshika, Ratnavali and Nagananda; Kadambari was written by his court poet Banabhatta.",
-   "topic": "H2"
+   "topic": "H2",
+   "official": 3
   },
   {
    "no": 7,
@@ -91,7 +97,8 @@
    ],
    "answer": 0,
    "exp": "The Permanent Settlement was introduced by Cornwallis in 1793, not 1795; the other statements are correct.",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 0
   },
   {
    "no": 8,
@@ -104,7 +111,8 @@
    ],
    "answer": 1,
    "exp": "Muhammad bin Tughlaq - token currency; Alauddin Khalji - branding of horses (dagh); Iltutmish - silver tanka; Firuz Shah Tughlaq - irrigation canals.",
-   "topic": "H3"
+   "topic": "H3",
+   "official": 1
   },
   {
    "no": 9,
@@ -117,7 +125,8 @@
    ],
    "answer": 1,
    "exp": "The Sar-i-Naubat (Senapati) was the commander-in-chief of Shivaji's army.",
-   "topic": "H4"
+   "topic": "H4",
+   "official": 1
   },
   {
    "no": 10,
@@ -130,7 +139,8 @@
    ],
    "answer": 2,
    "exp": "In the 1857 revolt Kunwar Singh led at Arrah (Bihar), Begum Hazrat Mahal at Lucknow, Nana Saheb at Kanpur and Bakht Khan at Delhi.",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 2
   },
   {
    "no": 11,
@@ -143,7 +153,8 @@
    ],
    "answer": 1,
    "exp": "Lala Lajpat Rai was the first president of AITUC and presided over its first session in Bombay in 1920.",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 1
   },
   {
    "no": 12,
@@ -156,7 +167,8 @@
    ],
    "answer": 0,
    "exp": "The Indian Councils Act, 1909 (Morley-Minto Reforms) introduced separate electorates for Muslims.",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 0
   },
   {
    "no": 13,
@@ -169,7 +181,8 @@
    ],
    "answer": 2,
    "exp": "The First Carnatic War ended with the Treaty of Aix-la-Chapelle (1748) and the Third with the Treaty of Paris (1763); the Second ended with the Treaty of Pondicherry, while Yandabo ended the First Anglo-Burmese War.",
-   "topic": "H4"
+   "topic": "H4",
+   "official": 2
   },
   {
    "no": 14,
@@ -182,7 +195,8 @@
    ],
    "answer": 1,
    "exp": "The Vaikom Satyagraha (1924-25) demanded the right of the depressed classes to use the roads around the Vaikom temple and is treated as part of the temple entry movement.",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 1
   },
   {
    "no": 15,
@@ -195,7 +209,8 @@
    ],
    "answer": 1,
    "exp": "Goa, Daman and Diu were liberated in December 1961 through Operation Vijay.",
-   "topic": "H7"
+   "topic": "H7",
+   "official": 1
   },
   {
    "no": 16,
@@ -208,7 +223,8 @@
    ],
    "answer": 0,
    "exp": "Treaty of Salbai (1782) - Warren Hastings; Treaty of Bassein (1802) - Wellesley; Treaty of Amritsar (1809) - Minto I; Treaty of Lahore (1846) - Hardinge I.",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 0
   },
   {
    "no": 17,
@@ -221,7 +237,8 @@
    ],
    "answer": 2,
    "exp": "Sohgaura (Uttar Pradesh) is known for a Mauryan-period copper plate inscription; the other three are Harappan sites.",
-   "topic": "H1"
+   "topic": "H1",
+   "official": 2
   },
   {
    "no": 18,
@@ -234,7 +251,8 @@
    ],
    "answer": 2,
    "exp": "The Boghazkoi inscription (c. 1400 BCE, Asia Minor), a Hittite-Mitanni treaty, names Indra, Varuna, Mitra and the Nasatyas.",
-   "topic": "H1"
+   "topic": "H1",
+   "official": 2
   },
   {
    "no": 19,
@@ -247,7 +265,8 @@
    ],
    "answer": 3,
    "exp": "The Battle of Chausa (1539) was fought between Humayun and Sher Shah, not by Jahangir.",
-   "topic": "H4"
+   "topic": "H4",
+   "official": 3
   },
   {
    "no": 20,
@@ -260,7 +279,8 @@
    ],
    "answer": 1,
    "exp": "Chauri Chaura (1922), Gandhi-Irwin Pact (1931), Poona Pact (1932), Cripps Mission (1942).",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 1
   },
   {
    "no": 21,
@@ -273,7 +293,8 @@
    ],
    "answer": 1,
    "exp": "The Charter Act of 1833 made the Governor-General of Bengal the Governor-General of India; Lord William Bentinck was the first.",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 1
   },
   {
    "no": 22,
@@ -286,7 +307,8 @@
    ],
    "answer": 1,
    "exp": "The Downward Filtration Theory held that education given to a small upper section would filter down to the masses.",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 1
   },
   {
    "no": 23,
@@ -299,7 +321,8 @@
    ],
    "answer": 0,
    "exp": "The remark is from Macaulay's Minute on Indian Education (1835).",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 0
   },
   {
    "no": 24,
@@ -312,7 +335,8 @@
    ],
    "answer": 1,
    "exp": "The Deva Samaj was founded by Shiv Narayan Agnihotri in 1887; Radhakant Deb was associated with the Dharma Sabha.",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 1
   },
   {
    "no": 25,
@@ -325,7 +349,8 @@
    ],
    "answer": 2,
    "exp": "Francisco de Almeida, the first Portuguese Viceroy in India, followed the Blue Water Policy of naval supremacy.",
-   "topic": "H4"
+   "topic": "H4",
+   "official": 2
   },
   {
    "no": 26,
@@ -338,7 +363,64 @@
    ],
    "answer": 2,
    "exp": "The Lottery Committee of 1817 raised funds through public lotteries for the town planning and improvement of Calcutta.",
-   "topic": "H5"
+   "topic": "H5",
+   "official": 2
+  },
+  {
+   "no": 27,
+   "q": "Who founded the 'Indian Society of Oriental Art' to revive ancient art traditions of India ?",
+   "options": [
+    "Rabindranath Tagore",
+    "Abanindranath Tagore",
+    "Dwarkanath Tagore",
+    "Debendranath Tagore"
+   ],
+   "answer": 1,
+   "exp": "",
+   "topic": "H6",
+   "official": 1
+  },
+  {
+   "no": 28,
+   "q": "Who among the following had resigned from the Viceroy's Executive Council protesting Jallianwala Bagh Massacre ?",
+   "options": [
+    "Sankaran Nair",
+    "Saifuddin Kitchlew",
+    "Satyapal",
+    "S.N. Banerjee"
+   ],
+   "answer": 0,
+   "exp": "",
+   "topic": "H6",
+   "official": 0
+  },
+  {
+   "no": 29,
+   "q": "Which of the following pairs is not correctly matched ?",
+   "options": [
+    "Aligarh Movement - Sir Syed Ahmed Khan",
+    "Faraizi Movement - Haji Shariatullah",
+    "Tayuni Movement - Rashid Ahmed Gangohi",
+    "Ahmadiyya Movement - Mirza Ghulam Ahmad"
+   ],
+   "answer": 2,
+   "exp": "",
+   "topic": "H6",
+   "official": 2
+  },
+  {
+   "no": 30,
+   "q": "Which of the following statements is correct regarding the Lex Loci Act of 1850 ?",
+   "options": [
+    "It prohibited child marriage below the age of 14.",
+    "It extended the prohibition of Sati all across British India.",
+    "It provided the right to inherit ancestral property to Hindu converts to Christianity.",
+    "It granted the legal recognition to widow marriages."
+   ],
+   "answer": 2,
+   "exp": "",
+   "topic": "H6",
+   "official": 2
   },
   {
    "no": 31,
@@ -351,7 +433,8 @@
    ],
    "answer": null,
    "exp": "Answer not marked: the dates in the statements do not match the commonly cited figure (Pangaea began to split about 200 million years ago) and textbooks differ, so the intended key cannot be fixed with confidence.",
-   "topic": "G1"
+   "topic": "G1",
+   "official": "deleted"
   },
   {
    "no": 32,
@@ -364,7 +447,8 @@
    ],
    "answer": 3,
    "exp": "The epicentre lies on the surface directly above the focus, not below it.",
-   "topic": "G1"
+   "topic": "G1",
+   "official": 3
   },
   {
    "no": 33,
@@ -377,7 +461,8 @@
    ],
    "answer": 1,
    "exp": "Granite forms from magma cooling slowly deep inside the crust, so it is an intrusive (plutonic) igneous rock.",
-   "topic": "G1"
+   "topic": "G1",
+   "official": 1
   },
   {
    "no": 34,
@@ -390,7 +475,8 @@
    ],
    "answer": 3,
    "exp": "Deltas are built by running water, cirques by glaciers, cliffs by waves and currents, and sand dunes by winds.",
-   "topic": "G1"
+   "topic": "G1",
+   "official": 3
   },
   {
    "no": 35,
@@ -403,7 +489,8 @@
    ],
    "answer": 0,
    "exp": "Most meteors burn up in the mesosphere because of friction with the air.",
-   "topic": "G2"
+   "topic": "G2",
+   "official": 0
   },
   {
    "no": 36,
@@ -416,7 +503,8 @@
    ],
    "answer": 0,
    "exp": "Advection is horizontal transfer of heat, convection is vertical transfer, insolation is direct heating by the sun, and conduction heats the lower layers in contact with the ground.",
-   "topic": "G2"
+   "topic": "G2",
+   "official": 0
   },
   {
    "no": 37,
@@ -427,9 +515,10 @@
     "Both of them",
     "None of them"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: Kavaratti, the capital, is the largest town of Lakshadweep; Minicoy is separated from the Maldives by the Eight Degree Channel, while the Nine Degree Channel separates Minicoy from the rest of Lakshadweep.",
-   "topic": "G3"
+   "answer": 3,
+   "exp": "",
+   "topic": "G3",
+   "official": 3
   },
   {
    "no": 38,
@@ -442,7 +531,8 @@
    ],
    "answer": 2,
    "exp": "Continental shelf - massive sedimentary deposits; continental slope - canyons and trenches; deep sea plain - fine-grained sediments; oceanic deeps - active volcanoes and strong earthquakes.",
-   "topic": "G2"
+   "topic": "G2",
+   "official": 2
   },
   {
    "no": 39,
@@ -455,7 +545,8 @@
    ],
    "answer": 0,
    "exp": "As given in NCERT, salinity is about 330 parts per thousand in Lake Van, 238 in the Dead Sea and 220 in the Great Salt Lake.",
-   "topic": "G2"
+   "topic": "G2",
+   "official": 0
   },
   {
    "no": 40,
@@ -468,7 +559,8 @@
    ],
    "answer": 2,
    "exp": "The Alps are young fold mountains; the Appalachians, Aravalis and Urals are old fold mountains.",
-   "topic": "G1"
+   "topic": "G1",
+   "official": 2
   },
   {
    "no": 41,
@@ -479,9 +571,13 @@
     "The United States and Canada",
     "Canada and Alaska"
    ],
-   "answer": 2,
+   "answer": null,
    "exp": "The Prairies are the temperate grasslands of North America spread over the United States and Canada.",
-   "topic": "G2"
+   "topic": "G2",
+   "official": [
+    0,
+    2
+   ]
   },
   {
    "no": 42,
@@ -494,7 +590,8 @@
    ],
    "answer": 3,
    "exp": "The Himalayas between the Satluj and Kali rivers are known as the Kumaon Himalayas.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 3
   },
   {
    "no": 43,
@@ -507,7 +604,8 @@
    ],
    "answer": 3,
    "exp": "The Eastern Ghats stretch from the Mahanadi valley to the Nilgiris in the south.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 3
   },
   {
    "no": 44,
@@ -520,7 +618,8 @@
    ],
    "answer": 1,
    "exp": "The Dhuandhar falls are formed by the Narmada near Jabalpur.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 1
   },
   {
    "no": 45,
@@ -533,7 +632,8 @@
    ],
    "answer": 0,
    "exp": "Mango showers are pre-monsoon showers common in Kerala and the coastal areas of Karnataka.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 0
   },
   {
    "no": 46,
@@ -546,7 +646,8 @@
    ],
    "answer": 0,
    "exp": "Black soils are very deep in the north-western part of the Deccan Plateau (the Deccan lava region of Maharashtra and adjoining areas).",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 0
   },
   {
    "no": 47,
@@ -559,7 +660,8 @@
    ],
    "answer": 2,
    "exp": "Tropical deciduous (monsoon) forests are the most widespread forests of India.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 2
   },
   {
    "no": 48,
@@ -572,7 +674,8 @@
    ],
    "answer": 3,
    "exp": "Vamsadhara - Jayapur hills; Machkund - Mudugal (Madugula) hills; Gundlakamma - Nallamala hills; Pennar - Nandidurga hills.",
-   "topic": "G3"
+   "topic": "G3",
+   "official": 3
   },
   {
    "no": 49,
@@ -585,7 +688,8 @@
    ],
    "answer": 1,
    "exp": "Laterite soils form in areas of high temperature and heavy rainfall through intense leaching, not in semi-arid, low rainfall regions.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": 1
   },
   {
    "no": 50,
@@ -598,7 +702,8 @@
    ],
    "answer": 2,
    "exp": "Gaddis - Himachal Pradesh; Jarawas - Andaman and Nicobar Islands; Santhals - Jharkhand; Bhutias - Sikkim.",
-   "topic": "G6"
+   "topic": "G6",
+   "official": 2
   },
   {
    "no": 51,
@@ -609,9 +714,10 @@
     "II and III",
     "I, II and III"
    ],
-   "answer": 2,
+   "answer": null,
    "exp": "Monsoons are seasonal (secondary) winds, not primary planetary winds, so I is wrong; II and III follow the NCERT description of the monsoon.",
-   "topic": "G4"
+   "topic": "G4",
+   "official": "deleted"
   },
   {
    "no": 52,
@@ -624,7 +730,8 @@
    ],
    "answer": 1,
    "exp": "Ankleshwar is a mining (oil) town, Jamshedpur an industrial town, Gandhinagar an administrative town and Udhampur a garrison cantonment town.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 1
   },
   {
    "no": 53,
@@ -637,7 +744,8 @@
    ],
    "answer": 1,
    "exp": "Rapeseed and mustard are grown only in the rabi season; groundnut, sunflower and sesame are grown in kharif as well.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 1
   },
   {
    "no": 54,
@@ -648,9 +756,13 @@
     "The Nilgiris",
     "Cardamom hills"
    ],
-   "answer": 0,
+   "answer": null,
    "exp": "Tea plantation in India began in the 1830s-40s in the Brahmaputra valley of Assam.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": [
+    0,
+    1
+   ]
   },
   {
    "no": 55,
@@ -661,9 +773,10 @@
     "a-IV, b-III, c-II, d-I",
     "a-III, b-IV, c-I, d-II"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: Makavarapalem has the aluminium cluster and Machilipatnam the (imitation) jewellery cluster, which fits only the first code: Gandrajupalle - silk and garments, Kopparthi - engineering.",
-   "topic": "EC5"
+   "answer": 0,
+   "exp": "",
+   "topic": "EC5",
+   "official": 0
   },
   {
    "no": 56,
@@ -676,7 +789,8 @@
    ],
    "answer": 1,
    "exp": "The first cement plant in India was set up at Chennai (Madras) in 1904.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 1
   },
   {
    "no": 57,
@@ -689,7 +803,8 @@
    ],
    "answer": 3,
    "exp": "The HVJ pipeline runs from Hazira (Gujarat) through Vijaipur (Madhya Pradesh) to Jagdishpur (Uttar Pradesh); it does not pass through Maharashtra.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 3
   },
   {
    "no": 58,
@@ -702,7 +817,8 @@
    ],
    "answer": 3,
    "exp": "Bilaspur (Chhattisgarh) is the headquarters of the South East Central Railway.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 3
   },
   {
    "no": 59,
@@ -715,7 +831,8 @@
    ],
    "answer": 1,
    "exp": "Manganese - Garividi (Vizianagaram); bauxite - forest areas of Visakhapatnam and East Godavari; mica - Nellore; limestone - Jammalamadugu and Mydukuru (Kadapa).",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 1
   },
   {
    "no": 60,
@@ -728,7 +845,8 @@
    ],
    "answer": 2,
    "exp": "Suryalanka beach is near Bapatla, Manginapudi near Machilipatnam, Kothapatnam near Ongole and Perupalem near Narasapuram.",
-   "topic": "G5"
+   "topic": "G5",
+   "official": 2
   },
   {
    "no": 61,
@@ -741,7 +859,8 @@
    ],
    "answer": 2,
    "exp": "The ALIVA programme, which keeps registers tracking adolescent girls to prevent child marriage, was started by the Nayagarh district administration in Odisha.",
-   "topic": "S2"
+   "topic": "S2",
+   "official": 2
   },
   {
    "no": 62,
@@ -754,7 +873,8 @@
    ],
    "answer": 0,
    "exp": "The Dakhma, or Tower of Silence, is the circular structure where Parsis expose their dead.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 0
   },
   {
    "no": 63,
@@ -767,7 +887,8 @@
    ],
    "answer": 3,
    "exp": "Diku Andi is the form of marriage by negotiation among the Ho tribe.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 3
   },
   {
    "no": 64,
@@ -780,7 +901,8 @@
    ],
    "answer": 3,
    "exp": "PENCIL (Platform for Effective Enforcement for No Child Labour) is the Ministry of Labour's portal for enforcing the child labour law.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 3
   },
   {
    "no": 65,
@@ -793,7 +915,8 @@
    ],
    "answer": 2,
    "exp": "The 1869 law was the Indian Divorce Act (for Christians), not the Parsi Marriage and Divorce Act, so II is wrong; I is W.P. Scott's definition and desertion is called the poor man's divorce.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 2
   },
   {
    "no": 66,
@@ -806,7 +929,8 @@
    ],
    "answer": 2,
    "exp": "Consanguineous kinship is kinship by blood; Krishna and his sister's daughter Jyothi are blood relatives, while the other pairs are related through marriage.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 2
   },
   {
    "no": 67,
@@ -819,7 +943,8 @@
    ],
    "answer": 0,
    "exp": "The Sachar Committee treated the Ajlafs as equivalent to Hindu OBCs needing additional attention, and the Arzals as equivalent to Hindu Scheduled Castes.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 0
   },
   {
    "no": 68,
@@ -832,7 +957,8 @@
    ],
    "answer": 2,
    "exp": "Bandicoot, developed by the Kerala start-up Genrobotics, is a robot that cleans manholes.",
-   "topic": "S2"
+   "topic": "S2",
+   "official": 2
   },
   {
    "no": 69,
@@ -845,7 +971,8 @@
    ],
    "answer": 3,
    "exp": "In Subhash Kashinath Mahajan vs State of Maharashtra (2018) the Supreme Court laid down safeguards against automatic arrest under the Act, which was seen as diluting it.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 3
   },
   {
    "no": 70,
@@ -858,7 +985,8 @@
    ],
    "answer": 3,
    "exp": "The Shuddhi (purification) movement for reconversion to Hinduism was started by the Arya Samaj.",
-   "topic": "H6"
+   "topic": "H6",
+   "official": 3
   },
   {
    "no": 71,
@@ -871,7 +999,8 @@
    ],
    "answer": 1,
    "exp": "The Atal Bihari Vajpayee Training Centre for Disability Sports was inaugurated at Gwalior, Madhya Pradesh on 2 October 2023.",
-   "topic": "C2"
+   "topic": "C2",
+   "official": 1
   },
   {
    "no": 72,
@@ -884,7 +1013,8 @@
    ],
    "answer": 3,
    "exp": "The 2013 High Level Committee on the status of tribal communities was chaired by Prof. Virginius Xaxa.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 3
   },
   {
    "no": 73,
@@ -897,7 +1027,8 @@
    ],
    "answer": 3,
    "exp": "This is a well-known statement of Dr. B.R. Ambedkar.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 3
   },
   {
    "no": 74,
@@ -910,7 +1041,8 @@
    ],
    "answer": 0,
    "exp": "After the 2017 judgment on talaq-e-biddat, petitions were filed in the Supreme Court challenging Talaq-e-Hasan, in which talaq is pronounced once a month over three months.",
-   "topic": "S2"
+   "topic": "S2",
+   "official": 0
   },
   {
    "no": 75,
@@ -923,7 +1055,8 @@
    ],
    "answer": 2,
    "exp": "Cri-MAC, launched in 2020, lets police share information on significant crimes including human trafficking in real time and supports inter-state coordination.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 2
   },
   {
    "no": 76,
@@ -934,9 +1067,10 @@
     "Majumdar and Madan",
     "Robert Melson and Howard Wolpe"
    ],
-   "answer": null,
-   "exp": "Answer withheld: the transcriber was not fully confident. Their note: This definition comes from Robert Melson and Howard Wolpe's work on modernization and the politics of communalism.",
-   "topic": "S2"
+   "answer": 3,
+   "exp": "",
+   "topic": "S2",
+   "official": 3
   },
   {
    "no": 77,
@@ -949,7 +1083,8 @@
    ],
    "answer": 3,
    "exp": "The Dowry Prohibition Act was enacted on 20 May 1961 and came into force on 1 July 1961.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 3
   },
   {
    "no": 78,
@@ -962,7 +1097,8 @@
    ],
    "answer": 2,
    "exp": "Women crossed 10% of the Lok Sabha for the first time in the 15th Lok Sabha (2009), the 17th had the highest share up to then (about 14%), and the Women's Reservation Bill got assent on 28 September 2023; in the 2019 AP Assembly only 14 of 175 members (8%) were women.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 2
   },
   {
    "no": 79,
@@ -975,7 +1111,8 @@
    ],
    "answer": 3,
    "exp": "The Linguistic Provinces Commission was appointed in June 1948 under Justice S.K. Dhar.",
-   "topic": "AH4"
+   "topic": "AH4",
+   "official": 3
   },
   {
    "no": 80,
@@ -988,7 +1125,8 @@
    ],
    "answer": 3,
    "exp": "The Assam Movement began in 1979, aimed at detecting and deporting illegal migrants (with safeguards for the Assamese people, not the migrants), and ended with the Assam Accord of 15 August 1985, so all three statements are wrong.",
-   "topic": "S2"
+   "topic": "S2",
+   "official": 3
   },
   {
    "no": 81,
@@ -1001,7 +1139,8 @@
    ],
    "answer": 0,
    "exp": "The scheme was launched on 29 May 2021, and it gives a monthly stipend from age 18 and the ₹10 lakh lump sum at age 23, so I and II are incorrect; III is correct.",
-   "topic": "S3"
+   "topic": "S3",
+   "official": 0
   },
   {
    "no": 82,
@@ -1014,25 +1153,9 @@
    ],
    "answer": 2,
    "exp": "The statement is from Bronislaw Malinowski's 'Magic, Science and Religion'.",
-   "topic": "S1"
+   "topic": "S1",
+   "official": 2
   }
  ],
- "skipped": [
-  {
-   "no": 27,
-   "reason": "The booklet page carrying this question (printed page 11, questions 27 to 30) is not present in the scanned PDF within pages 2-29: PDF page 12 is booklet page 10 and PDF page 13 is booklet page 12."
-  },
-  {
-   "no": 28,
-   "reason": "The booklet page carrying this question (printed page 11, questions 27 to 30) is not present in the scanned PDF within pages 2-29: PDF page 12 is booklet page 10 and PDF page 13 is booklet page 12."
-  },
-  {
-   "no": 29,
-   "reason": "The booklet page carrying this question (printed page 11, questions 27 to 30) is not present in the scanned PDF within pages 2-29: PDF page 12 is booklet page 10 and PDF page 13 is booklet page 12."
-  },
-  {
-   "no": 30,
-   "reason": "The booklet page carrying this question (printed page 11, questions 27 to 30) is not present in the scanned PDF within pages 2-29: PDF page 12 is booklet page 10 and PDF page 13 is booklet page 12."
-  }
- ]
+ "skipped": []
 }
