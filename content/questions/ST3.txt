@@ -117,3 +117,123 @@ Andhra Pradesh's biosphere reserve is:
 - Papikonda ~ It is a national park.
 - Kolleru ~ It is a Ramsar wetland and sanctuary.
 = The Seshachalam hills were declared a biosphere reserve in 2010.
+
+@ Founders of ecology
+Who coined the word "ecology"?
+* Ernst Haeckel
+- A. G. Tansley ~ He coined "ecosystem".
+- Raymond Lindeman ~ He gave the 10% law of energy transfer.
+- Norman Myers ~ He proposed the concept of biodiversity hotspots.
+= Haeckel introduced the term in 1866.
+
+@ Ecotone
+An ecotone is:
+* A transition zone between two ecosystems
+- The functional role of a species ~ That is its niche.
+- The place where a species lives ~ That is its habitat.
+- The final stable community of a succession ~ That is the climax.
+= Ecotones such as estuaries often hold more species than either neighbour, which is called the edge effect.
+
+@ Succession
+In primary succession on bare rock, the pioneer community is usually formed by:
+* Lichens
+- Grasses ~ They come later, after some soil has formed.
+- Shrubs ~ They appear at a later stage.
+- Large trees ~ They form the climax, not the pioneer stage.
+= Lichens secrete acids that weather the rock and start soil formation.
+
+@ Keystone species
+A keystone species is one that:
+* Has an effect on its community far greater than its numbers suggest
+- Is found only in one region ~ That is an endemic species.
+- Has been brought in from outside and spreads ~ That is an invasive alien species.
+- Is the most numerous in the community ~ Abundance alone does not make a species keystone.
+= Removing a keystone species, such as a top predator, changes the whole community.
+
+@ Nitrogen cycle
+The conversion of nitrates in the soil back into nitrogen gas is called:
+* Denitrification
+- Nitrification ~ That is the conversion of ammonia into nitrites and nitrates.
+- Nitrogen fixation ~ That converts atmospheric nitrogen into usable compounds.
+- Ammonification ~ That is the release of ammonia from dead organic matter.
+= Denitrifying bacteria return nitrogen to the atmosphere.
+
+@ Forest resources
+The India State of Forest Report is published every two years by the:
+* Forest Survey of India, Dehradun
+- National Biodiversity Authority, Chennai ~ It regulates access to biological resources.
+- Zoological Survey of India, Kolkata ~ It surveys animal diversity.
+- National Tiger Conservation Authority ~ It oversees tiger reserves.
+= The Forest Survey of India brings out the biennial assessment of forest and tree cover.
+
+@ Hotspot criteria
+To qualify as a biodiversity hotspot, a region must have at least 1,500 endemic vascular plant species and must have lost at least:
+* 70% of its original vegetation
+- 30% of its original vegetation ~ The threshold is much higher.
+- 50% of its original vegetation ~ The threshold is higher.
+- 90% of its original vegetation ~ The threshold is lower.
+= Norman Myers's two criteria are high endemism and a high degree of threat.
+
+@ Hotspots of India
+The Nicobar Islands fall in which biodiversity hotspot?
+* Sundaland
+- Indo-Burma ~ It covers north-eastern India and the Andaman Islands.
+- Western Ghats and Sri Lanka ~ It lies along the west coast of the peninsula and in Sri Lanka.
+- Himalaya ~ It covers the Himalayan mountain belt.
+= Sundaland covers the Nicobar group along with parts of Indonesia and Malaysia.
+
+@ Threats to biodiversity
+Among the following, the one that belongs to the "evil quartet" of causes of biodiversity loss is:
+* Co-extinction
+- Acid rain ~ It is a pollution effect and not one of the four.
+- Ozone depletion ~ It is not one of the four.
+- Soil salinity ~ It is not one of the four.
+= The four are habitat loss and fragmentation, over-exploitation, alien species invasion and co-extinction.
+
+@ Wildlife law
+The 2022 amendment to the Wildlife (Protection) Act, 1972:
+* Gave effect to CITES and reduced the number of schedules to four
+- Set up the National Biodiversity Authority ~ That was done under the Biological Diversity Act, 2002.
+- Created the National Green Tribunal ~ That was done by a separate Act of 2010.
+- Launched Project Tiger ~ That project began in 1973.
+= The amendment rationalised the schedules from six to four and added provisions to implement CITES.
+
+@ Global biodiversity framework
+The Kunming-Montreal Global Biodiversity Framework (2022) includes a target to protect by 2030:
+* 30% of land and sea areas
+- 17% of land and 10% of sea areas ~ That was the earlier Aichi target for 2020.
+- 50% of land and sea areas ~ No such target was adopted.
+- 10% of land and sea areas ~ The adopted target is three times this.
+= The "30 by 30" target is the best known of the framework's targets.
+
+@ Largest biosphere reserve
+By area, the largest biosphere reserve in India is:
+* Great Rann of Kutch
+- Nilgiri ~ It is the first, not the largest.
+- Sundarbans ~ It is known for the largest mangrove forest.
+- Seshachalam ~ It is Andhra Pradesh's reserve and is much smaller.
+= The Great Rann of Kutch in Gujarat is the largest of India's 18 biosphere reserves.
+
+@ Zones of a biosphere reserve
+Human settlements and farming are permitted in which zone of a biosphere reserve?
+* Transition zone
+- Core zone ~ It is strictly protected.
+- Buffer zone ~ It allows only limited activity such as research and education.
+- Critical tiger habitat ~ That is a term for the inviolate area of a tiger reserve.
+= The outermost transition zone is where people live and work in harmony with conservation.
+
+@ Vulture conservation
+The veterinary use of which drug was banned in India in 2006 to save vultures?
+* Diclofenac
+- DDT ~ It is a pesticide known for biomagnification.
+- Endosulfan ~ It is a pesticide banned for its effects on human health.
+- Oxytocin ~ It is a hormone and is not linked to vulture deaths.
+= Vultures died of kidney failure after feeding on carcasses of cattle treated with diclofenac.
+
+@ Protected areas of Andhra Pradesh
+Rollapadu Wildlife Sanctuary in Andhra Pradesh was set up mainly to protect the:
+* Great Indian Bustard
+- Jerdon's courser ~ It is protected at Sri Lankamalleswara Sanctuary.
+- Spot-billed pelican ~ It is the well-known bird of Nelapattu and Kolleru.
+- Olive ridley turtle ~ It nests on the coast, not in the Rollapadu grasslands.
+= Rollapadu is a grassland sanctuary for the critically endangered Great Indian Bustard.

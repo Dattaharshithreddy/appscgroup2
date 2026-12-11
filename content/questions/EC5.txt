@@ -117,3 +117,123 @@ Under the NTR Bharosa scheme of Andhra Pradesh, beneficiaries receive:
 - Free bus travel ~ That is Stree Shakti.
 - Fee reimbursement ~ That is a separate education scheme.
 = NTR Bharosa pays monthly pensions to the aged, widows, the disabled and others.
+
+@ Cooperative credit
+In the three-tier short-term cooperative credit structure of Andhra Pradesh, the apex body is:
+* The Andhra Pradesh State Cooperative Bank
+- Primary Agricultural Credit Societies ~ They are the village-level tier.
+- District Cooperative Central Banks ~ They are the middle tier.
+- NABARD ~ It refinances the structure but is not one of its three tiers.
+= PACS, DCCBs and APCOB form the three tiers, with APCOB at the top.
+
+@ Rythu Bazars
+Identify the correct statement about Rythu Bazars.
+* They were started in 1999 so that farmers could sell directly to consumers
+- They are regulated wholesale yards set up under the Markets Act of 1966 ~ Those are the market yards of the Agricultural Market Committees.
+- They are an online platform linking mandis across India ~ That describes e-NAM.
+- They are village centres that supply inputs and procure produce ~ Those are the Rythu Seva Kendras.
+= Rythu Bazars, begun in 1999, remove middlemen between farmers and consumers.
+
+@ Agricultural marketing
+Regulated market yards in Andhra Pradesh are run by Agricultural Market Committees under the Markets Act of:
+* 1966
+- 1964 ~ The state's Cooperative Societies Act belongs to that year.
+- 1999 ~ Rythu Bazars began that year.
+- 2002 ~ The Industrial Single Window Clearance Act belongs to that year.
+= The Andhra Pradesh (Agricultural Produce and Livestock) Markets Act dates from 1966.
+
+@ Regional Rural Banks
+After the merger of 2025, the single Regional Rural Bank of the state is called:
+* Andhra Pradesh Grameena Bank
+- Andhra Pragathi Grameena Bank ~ It was one of the banks that were merged.
+- Saptagiri Grameena Bank ~ It was one of the banks that were merged.
+- Chaitanya Godavari Grameena Bank ~ It was one of the banks that were merged.
+= The Regional Rural Banks working in the state were merged in 2025 into the Andhra Pradesh Grameena Bank.
+
+@ Natural farming
+Community-managed natural farming in Andhra Pradesh is the programme of:
+* Rythu Sadhikara Samstha
+- Markfed ~ It procures produce at support prices.
+- APIIC ~ It provides industrial land.
+- Civil Supplies Corporation ~ It procures paddy at support prices.
+= The Rythu Sadhikara Samstha runs the state's community-managed natural farming programme.
+
+@ Agro-climatic zones
+Into how many agro-climatic zones is Andhra Pradesh divided?
+* Six
+- Three ~ The state has more zones than this.
+- Nine ~ The state has fewer zones than this.
+- Fifteen ~ That is the number of agro-climatic regions into which the Planning Commission divided India.
+= The six zones are North Coastal, Godavari, Krishna, Southern, Scarce Rainfall and High Altitude and Tribal.
+
+@ Aquaculture exports
+The chief export product of Andhra Pradesh's brackish-water aquaculture is:
+* Vannamei shrimp
+- Rohu ~ It is a freshwater carp sold mainly within India.
+- Hilsa ~ It is a river and estuarine fish of Bengal, not a farmed export of the state.
+- Pearl oyster ~ Pearl culture is not the state's main aquaculture export.
+= Vannamei shrimp from the coastal districts makes up most of the state's seafood exports.
+
+@ Craft and handloom centres
+Choose the correctly matched pair of place and product.
+* Dharmavaram: GI-tagged silk sarees
+- Uppada: wooden toys ~ Uppada is known for jamdani sarees.
+- Kondapalli: kalamkari ~ Kondapalli is known for wooden toys.
+- Venkatagiri: lacquer toys ~ Venkatagiri is known for handlooms; lacquer toys come from Etikoppaka.
+= Dharmavaram in the silk belt of the old Anantapur district has a GI tag for its silk sarees.
+
+@ Red sanders
+Red sanders, a valuable timber tree of Andhra Pradesh, is endemic to:
+* The Seshachalam and adjoining hills of the southern Eastern Ghats
+- The Coringa mangroves ~ They hold mangrove species, not red sanders.
+- The Araku valley ~ It is known for coffee, not red sanders.
+- The Kolleru wetland ~ It is a freshwater lake region.
+= Red sanders grows naturally only in the Seshachalam, Veligonda, Palakonda and Lankamala ranges.
+
+@ Joint forest management
+Forests are managed jointly by local people and the forest department in Andhra Pradesh through:
+* Vana Samrakshana Samithis
+- Agricultural Market Committees ~ They run regulated market yards.
+- Primary Agricultural Credit Societies ~ They give farm credit in villages.
+- Rythu Seva Kendras ~ They supply farm inputs and procure produce.
+= Vana Samrakshana Samithis are the village bodies for joint forest management.
+
+@ Single window law
+The Andhra Pradesh Industrial Single Window Clearance Act was passed in:
+* 2002
+- 1966 ~ The Markets Act belongs to that year.
+- 2014 ~ The Reorganisation Act belongs to that year.
+- 2015 ~ The online Single Desk Portal began that year.
+= The Act of 2002 came first; the Single Desk Portal of 2015 put the system online.
+
+@ Corridor nodes
+Pick the correctly matched pair of industrial corridor and node.
+* Hyderabad-Bengaluru: Orvakal
+- Chennai-Bengaluru: Kadapa ~ Kadapa is a node of the Visakhapatnam-Chennai corridor.
+- Visakhapatnam-Chennai: Krishnapatnam ~ Krishnapatnam is the node of the Chennai-Bengaluru corridor.
+- Hyderabad-Bengaluru: Machilipatnam ~ Machilipatnam is a node of the Visakhapatnam-Chennai corridor.
+= Orvakal in Kurnool district is the Andhra Pradesh node of the Hyderabad-Bengaluru corridor.
+
+@ Ports
+A greenfield port project taken up in Srikakulam district in the 2020s is:
+* Mulapeta
+- Gangavaram ~ It is an established operating port near Visakhapatnam.
+- Krishnapatnam ~ It is an established operating port in Nellore district.
+- Kakinada ~ It is an established operating port in Kakinada district.
+= Mulapeta, Ramayapatnam and Machilipatnam are the new ports; Mulapeta is in Srikakulam district.
+
+@ Scheme benefits
+Select the correctly matched pair of scheme and benefit.
+* Deepam 2: three free LPG cylinders a year
+- Talliki Vandanam: free bus travel for women ~ It gives mothers 15,000 rupees a year per school-going child.
+- Stree Shakti: income support to farmers ~ It gives free bus travel to women.
+- Anna Canteens: monthly pensions ~ They serve meals at 5 rupees.
+= Deepam 2 gives three free cylinders; farmers' income support is Annadata Sukhibhava and pensions are NTR Bharosa.
+
+@ Start-ups and IT
+The Ratan Tata Innovation Hub, which supports start-ups, has been set up at:
+* Amaravati
+- Visakhapatnam ~ It is the main IT centre, but the hub is not located there.
+- Sri City ~ It is a manufacturing zone in Tirupati district.
+- Penukonda ~ It is the site of the Kia Motors plant.
+= The Ratan Tata Innovation Hub and the Quantum Valley are both at Amaravati.

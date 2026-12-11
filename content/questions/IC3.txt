@@ -117,3 +117,123 @@ The Lokpal and Lokayuktas Act was passed in:
 - 1993 ~ The Protection of Human Rights Act was passed that year.
 - 2019 ~ The first Lokpal was appointed that year.
 = The Act was passed in 2013 and came into force in January 2014.
+
+@ Concurrent List conflict
+If a state law on a Concurrent List subject conflicts with a law of Parliament, the state law prevails in that state when:
+* It was reserved for the President and has received his assent
+- The Governor has given assent to it ~ The Governor's assent is not enough; Article 254 requires the President's assent.
+- The state Assembly passed it by a two-thirds majority ~ The size of the majority does not matter under Article 254.
+- It was passed later than the central law ~ Being later in time does not save a state law without the President's assent.
+= Article 254 makes the central law prevail unless the state law has received the President's assent.
+
+@ Parliament and the State List
+Under Article 252, Parliament can make a law on a State List subject when:
+* The legislatures of two or more states pass resolutions asking for it
+- The Rajya Sabha passes a resolution by a two-thirds majority ~ That is Article 249.
+- A proclamation of national emergency is in force ~ That is Article 250.
+- An international treaty has to be implemented ~ That is Article 253.
+= A law made under Article 252 applies only to the states that asked for it or later adopt it.
+
+@ Inter-State Council
+Regarding the Inter-State Council, which statement is correct?
+* It is provided for in Article 263 and was set up in 1990
+- It is provided for in Article 262 and was set up in 1956 ~ Article 262 is about river water disputes.
+- It is provided for in Article 280 and is set up every five years ~ Article 280 is the Finance Commission.
+- It is provided for in Article 279A and was set up in 2016 ~ Article 279A is the GST Council.
+= The council was set up in 1990 following the Sarkaria Commission's recommendation.
+
+@ Grants-in-aid
+Statutory grants-in-aid to states that are in need of assistance are given under:
+* Article 275
+- Article 282 ~ It covers discretionary grants for any public purpose.
+- Article 293 ~ It deals with borrowing by states.
+- Article 268 ~ It deals with duties levied by the Union but collected by the states.
+= Article 275 grants are statutory and follow the Finance Commission's advice; Article 282 grants are discretionary.
+
+@ GST Council
+The GST Council under Article 279A is chaired by the:
+* Union Finance Minister
+- Prime Minister ~ He is not a member of the Council.
+- Chairman of the Finance Commission ~ The Finance Commission is a separate body under Article 280.
+- Finance Minister of a state chosen by rotation ~ State ministers are members, not the chairperson.
+= The 101st Amendment created the Council with the Union Finance Minister as chairperson.
+
+@ GST voting
+The vote of the Central Government in the GST Council carries a weight of:
+* One-third of the total votes cast
+- One-half of the total votes cast ~ The Centre's weight is lower than half.
+- Two-thirds of the total votes cast ~ That is the combined weight of all the states.
+- Three-fourths of the total votes cast ~ That is the majority needed for a decision.
+= The Centre has one-third and the states together two-thirds, so neither side can decide alone.
+
+@ Finance Commission chairman
+The Sixteenth Finance Commission is chaired by:
+* Arvind Panagariya
+- N. K. Singh ~ He chaired the Fifteenth Finance Commission.
+- Y. V. Reddy ~ He chaired the Fourteenth Finance Commission.
+- Vijay Kelkar ~ He chaired the Thirteenth Finance Commission.
+= Arvind Panagariya heads the Sixteenth Commission; N. K. Singh headed the Fifteenth.
+
+@ Public Service Commissions
+A member of a State Public Service Commission holds office for six years or until the age of:
+* 62
+- 60 ~ The age limit is higher than this.
+- 65 ~ That is the limit for members of the Union Public Service Commission.
+- 70 ~ That is the limit for the chairperson of the National Human Rights Commission.
+= The limit is 65 for the UPSC and 62 for a State Public Service Commission.
+
+@ Backward Classes Commission
+Constitutional status was given to the National Commission for Backward Classes by the:
+* 102nd Amendment, which inserted Article 338B
+- 89th Amendment, which inserted Article 338A ~ That created the separate Commission for Scheduled Tribes.
+- 101st Amendment, which inserted Article 279A ~ That introduced GST and the GST Council.
+- 103rd Amendment, which inserted Article 338B ~ The 103rd Amendment provided reservation for economically weaker sections.
+= The 102nd Amendment of 2018 added Article 338B.
+
+@ State-level bodies
+Consider the following pairs: (1) State Election Commission : Article 243K, (2) State Finance Commission : Article 243I, (3) Advocate General : Article 76. Which of the pairs are correctly matched?
+* 1 and 2 only
+- 2 and 3 only ~ Pair 3 is wrong and pair 1 is right.
+- 1 and 3 only ~ Pair 3 is wrong and pair 2 is right.
+- 1, 2 and 3 ~ Pair 3 is wrong because the Advocate General is under Article 165.
+= Article 76 is the Attorney General of India; the Advocate General is under Article 165.
+
+@ NHRC chairperson
+After the 2019 amendment to the Protection of Human Rights Act, the chairperson of the National Human Rights Commission:
+* May be a retired Chief Justice of India or a retired Supreme Court judge, with a term of three years or until 70
+- Must be a retired Chief Justice of India, with a term of five years or until 70 ~ That was the position before the 2019 amendment.
+- May be any retired High Court judge, with a term of three years or until 65 ~ The chairperson must come from the Supreme Court and the age limit is 70.
+- Must be a sitting Supreme Court judge, with a term of six years ~ A sitting judge is not appointed and the term is three years.
+= The 2019 amendment widened eligibility to retired Supreme Court judges and cut the term from five to three years.
+
+@ RTI penalty
+The penalty that an Information Commission can impose on a Public Information Officer under the Right to Information Act, 2005 is:
+* 250 rupees a day, up to a maximum of 25,000 rupees
+- 100 rupees a day, up to a maximum of 10,000 rupees ~ Both figures are lower than those in the Act.
+- 500 rupees a day, up to a maximum of 50,000 rupees ~ Both figures are higher than those in the Act.
+- A fixed sum of 25,000 rupees for every refusal ~ The penalty accrues per day and 25,000 rupees is only the ceiling.
+= Section 20 of the Act fixes 250 rupees a day subject to a ceiling of 25,000 rupees.
+
+@ Lokpal composition
+The Lokpal consists of a chairperson and:
+* Up to eight members, half of whom must be judicial members
+- Up to four members, all of whom must be judicial members ~ The limit is eight and only half need be judicial.
+- Up to ten members, one-third of whom must be judicial members ~ The limit is eight and the judicial share is one-half.
+- Two members, like the Election Commission ~ The Lokpal is a larger body of up to eight members.
+= The 2013 Act provides for a chairperson and not more than eight members, 50% of them judicial.
+
+@ Lokayukta
+The first state in India to set up the institution of Lokayukta was:
+* Maharashtra
+- Odisha ~ It passed a Lokpal law in 1970 but the institution began working later than Maharashtra's.
+- Andhra Pradesh ~ Its Lokayukta came in the 1980s.
+- Karnataka ~ Its Lokayukta, though well known, was set up in the 1980s.
+= Maharashtra set up its Lokayukta in 1971; the idea came from the first Administrative Reforms Commission of 1966.
+
+@ Legislative lists
+Identify the subject that is placed in the Concurrent List:
+* Forests
+- Public health ~ It is in the State List.
+- Banking ~ It is in the Union List.
+- Agriculture ~ It is in the State List.
+= Forests were moved from the State List to the Concurrent List by the 42nd Amendment.

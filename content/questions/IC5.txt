@@ -117,3 +117,123 @@ The Panchayats (Extension to Scheduled Areas) Act, 1996 applies to areas under t
 - Seventh Schedule ~ It contains the legislative lists.
 - Eleventh Schedule ~ It lists Panchayat subjects.
 = PESA extended Part IX to Fifth Schedule areas with special powers for the Gram Sabha.
+
+@ Forms of decentralisation
+The transfer of power to elected local governments is called:
+* Devolution
+- Deconcentration ~ It only gives more discretion to officials posted in the field.
+- Delegation ~ It hands specific tasks to agencies without creating elected local governments.
+- Centralisation ~ It is the opposite process, concentrating decisions at the top.
+= Devolution means that elected local bodies get real power; deconcentration and delegation are weaker forms.
+
+@ Directive Principle
+The directive to the State to organise village panchayats is contained in:
+* Article 40
+- Article 243 ~ It begins Part IX and gives definitions.
+- Article 44 ~ It is the directive on a uniform civil code.
+- Article 48 ~ It is the directive on agriculture and animal husbandry.
+= Article 40, a Directive Principle, asks the State to organise village panchayats as units of self-government.
+
+@ Early programmes
+In the Community Development Programme and the National Extension Service, the unit of administration was the:
+* Block, under a Block Development Officer
+- District, under a District Development Commissioner ~ That post was proposed much later by the G. V. K. Rao Committee.
+- Village, under a Sarpanch ~ The programme was run by officials at the block level.
+- Mandal, under a Mandal Development Officer ~ Mandals came in Andhra Pradesh only in 1985-86.
+= The National Extension Service of 1953 and the CDP of 1952 both worked through development blocks.
+
+@ Balwantrai Mehta scheme
+In the scheme of the Balwantrai Mehta Committee, the executive body was the:
+* Panchayat Samiti at the block level
+- Zilla Parishad at the district level ~ It was meant to be an advisory and supervisory body.
+- Gram Sabha at the village level ~ The committee did not make it the executive body.
+- Mandal Panchayat ~ That was proposed by the Ashok Mehta Committee.
+= The Panchayat Samiti was the executive body and the Zilla Parishad was advisory, with the Collector as chairman.
+
+@ Ashok Mehta recommendations
+The Ashok Mehta Committee recommended:
+* Open participation of political parties in Panchayat elections
+- A three-tier system with the block as the key unit ~ That was the Balwantrai Mehta scheme.
+- The Collector as chairman of the Zilla Parishad ~ That was part of the Balwantrai Mehta scheme.
+- Extension of Panchayats to Fifth Schedule areas ~ That came with the Bhuria Committee and PESA.
+= The Ashok Mehta Committee wanted parties to take part openly and Panchayats to have powers of taxation.
+
+@ G. V. K. Rao Committee
+Which committee described Panchayati Raj under bureaucratic control as "grass without roots"?
+* G. V. K. Rao Committee
+- L. M. Singhvi Committee ~ It is known for recommending constitutional status and Nyaya Panchayats.
+- P. K. Thungon Committee ~ It recommended constitutional recognition in 1988.
+- Ashok Mehta Committee ~ It is known for the two-tier model.
+= The G. V. K. Rao Committee (1985) used the phrase and made the district the unit of planning.
+
+@ 64th Amendment Bill
+The 64th Amendment Bill of 1989 on Panchayati Raj did not become law because it:
+* Was defeated in the Rajya Sabha after being passed by the Lok Sabha
+- Was defeated in the Lok Sabha ~ The Lok Sabha passed the Bill.
+- Was struck down by the Supreme Court ~ It never became law, so no court ruled on it.
+- Was not ratified by half of the states ~ It did not get past the Rajya Sabha to reach that stage.
+= The Bill passed the Lok Sabha in 1989 but failed in the Rajya Sabha.
+
+@ Intermediate tier
+Under the 73rd Amendment, a state need not constitute Panchayats at the intermediate level if its population does not exceed:
+* 20 lakh
+- 10 lakh ~ The limit in Article 243B is higher.
+- 3 lakh ~ That figure relates to Ward Committees in municipalities.
+- 50 lakh ~ The limit in Article 243B is lower.
+= States with a population of not more than 20 lakh may skip the intermediate tier.
+
+@ Voluntary provisions
+Identify the provision of the 73rd Amendment that is voluntary and not compulsory:
+* Reservation of seats for backward classes
+- Reservation of not less than one-third of seats for women ~ This is compulsory.
+- Constitution of a State Finance Commission every five years ~ This is compulsory.
+- Direct election of all members of Panchayats ~ This is compulsory.
+= Reservation for backward classes and powers of taxation are left to the state legislature.
+
+@ 74th Amendment basics
+With reference to the 74th Amendment, which statement is correct?
+* It added Part IXA and the Twelfth Schedule with 18 subjects and came into force on 1 June 1993
+- It added Part IX and the Eleventh Schedule with 29 subjects and came into force on 24 April 1993 ~ Those details belong to the 73rd Amendment.
+- It added Part IXA and the Twelfth Schedule with 29 subjects and came into force on 24 April 1993 ~ The Twelfth Schedule has 18 subjects and the date is 1 June 1993.
+- It added Part IXB and the Twelfth Schedule with 18 subjects and came into force on 1 June 1993 ~ Part IXB deals with cooperative societies and was added later.
+= The 74th Amendment covers Articles 243P to 243ZG and urban local bodies.
+
+@ Ward Committees
+Ward Committees must be constituted in a municipality with a population of:
+* Three lakh or more
+- One lakh or more ~ The threshold is higher.
+- Ten lakh or more ~ Ten lakh is the population linked to a metropolitan area, not to Ward Committees.
+- Twenty lakh or more ~ Twenty lakh is the limit for skipping the intermediate Panchayat tier.
+= The 74th Amendment requires Ward Committees in municipalities having three lakh or more people.
+
+@ Planning committees
+The minimum share of elected members in the District Planning Committee and the Metropolitan Planning Committee respectively is:
+* Four-fifths and two-thirds
+- Two-thirds and four-fifths ~ The two fractions are reversed.
+- One-third and one-half ~ Both fractions are too low.
+- Three-fourths and two-thirds ~ The District Planning Committee needs four-fifths, not three-fourths.
+= Article 243ZD requires four-fifths elected members and Article 243ZE requires two-thirds.
+
+@ Exempt states
+Which group of states is exempt from Part IX of the Constitution?
+* Nagaland, Meghalaya and Mizoram
+- Assam, Tripura and Sikkim ~ Part IX applies in these states, apart from certain autonomous council areas.
+- Goa, Sikkim and Manipur ~ Part IX applies in these states, apart from the hill areas of Manipur.
+- Kerala, Punjab and Haryana ~ Part IX applies fully in these states.
+= Article 243M keeps Nagaland, Meghalaya and Mizoram outside Part IX.
+
+@ PESA background
+The report of which committee formed the basis of the Panchayats (Extension to Scheduled Areas) Act, 1996?
+* Dileep Singh Bhuria Committee
+- L. M. Singhvi Committee ~ It recommended constitutional status for Panchayats in 1986.
+- Ashok Mehta Committee ~ It recommended the two-tier system in 1978.
+- P. K. Thungon Committee ~ It recommended constitutional recognition in 1988.
+= PESA followed the Bhuria Committee and gave the Gram Sabha power over minor forest produce and land alienation.
+
+@ Andhra Pradesh
+Under the Andhra Pradesh Panchayat Raj Act, 1994, the middle tier of Panchayati Raj is the:
+* Mandal Praja Parishad
+- Panchayat Samiti ~ That block-level body was replaced when mandals were introduced in 1985-86.
+- Taluk Board ~ Taluks were replaced by mandals.
+- Nagar Panchayat ~ It is an urban body for an area in transition.
+= The 1994 Act provides Gram Panchayats, Mandal Praja Parishads and Zilla Praja Parishads.

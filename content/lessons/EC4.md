@@ -10,7 +10,7 @@ Andhra Pradesh's economy is measured by its Gross State Domestic Product. Compar
 
 **Expenditure.** Revenue expenditure meets salaries, pensions, interest, subsidies and welfare transfers; capital expenditure creates assets such as irrigation projects and roads. Committed expenditure (salaries, pensions and interest) takes a large part of revenue receipts. Welfare transfers are heavy; the largest single item is the social security pension scheme.
 
-**Deficits and debt.** The state has had a revenue deficit in most years since 2014. The 15th Finance Commission allows a fiscal deficit of about 3% of GSDP, with extra room for power sector reforms. Outstanding debt is about one-third of GSDP, and interest payments absorb a rising share of revenue. The state's FRBM Act dates from 2005. Off-budget borrowing by state corporations, backed by guarantees, adds to the burden.
+**Deficits and debt.** The state has had a revenue deficit in most years since 2014. The Finance Commission norm is a fiscal deficit of about 3% of GSDP; the 15th Finance Commission (2021-26) gave extra room for power sector reforms. Outstanding debt is about one-third of GSDP, and interest payments absorb a rising share of revenue. The state's FRBM Act dates from 2005. Off-budget borrowing by state corporations, backed by guarantees, adds to the burden.
 
 **Central assistance.** Channels: tax devolution, in which Andhra Pradesh's share in the states' pool under the 15th Finance Commission is about 4.05%; Finance Commission grants (revenue deficit grants, local body grants, disaster funds); centrally sponsored schemes; and special assistance. Under the Andhra Pradesh Reorganisation Act, 2014, Polavaram is a national project (Section 90), the Centre is to support the new capital and backward districts, and a special package was announced in 2016 in place of special category status. The Centre has also given 50-year interest-free loans for capital expenditure.
 
@@ -85,3 +85,15 @@ Which lenders are funding Amaravati's development? :: The World Bank and the Asi
 - Revenue deficit :: రెవెన్యూ లోటు
 - Debt :: రుణం
 - Central assistance :: కేంద్ర సహాయం
+
+## Telugu summary
+ఆంధ్రప్రదేశ్ ఆర్థిక వ్యవస్థ పరిమాణాన్ని స్థూల రాష్ట్ర దేశీయోత్పత్తి (Gross State Domestic Product, GSDP) ద్వారా కొలుస్తారు. దేశం మొత్తంతో పోలిస్తే రాష్ట్రంలో వ్యవసాయం, అనుబంధ రంగాల వాటా చాలా ఎక్కువ; ముఖ్యంగా మత్స్య పరిశ్రమ, పశుసంపద, ఉద్యాన పంటలు పెద్ద పాత్ర పోషిస్తాయి. రాష్ట్ర తలసరి ఆదాయం (per capita income) జాతీయ సగటు కంటే ఎక్కువగా ఉంది. రాష్ట్ర ప్రభుత్వానికి సొంత పన్నులు, పన్నేతర రాబడి (non-tax revenue), కేంద్రం నుంచి వచ్చే నిధులు అనే మూడు మార్గాల్లో ఆదాయం వస్తుంది. 2014 విభజన తరువాత హైదరాబాద్ ఆదాయం కోల్పోవడంతో రాష్ట్రం తరచూ రెవెన్యూ లోటు (revenue deficit) ఎదుర్కొంటోంది. అప్పుల భారం కూడా ఎక్కువగానే ఉంది. అందువల్ల పోలవరం ప్రాజెక్టు, రాజధాని అమరావతి వంటి పనులకు రాష్ట్రం కేంద్ర సహాయం (central assistance) మీద ఆధారపడుతోంది. కేంద్ర పన్నుల్లో వాటా, గ్రాంట్లు, విదేశీ సంస్థల రుణాలు కూడా కేంద్రం ద్వారానే రాష్ట్రానికి అందుతాయి.
+
+## Telugu quick sheet
+- GSDP ఆధార సంవత్సరం 2011-12; వ్యవసాయం, అనుబంధ రంగాల వాటా సుమారు మూడో వంతు; సేవల రంగం సుమారు ఐదింట రెండు వంతులు.
+- రాష్ట్ర తలసరి ఆదాయం దేశ తలసరి ఆదాయం కంటే ఎక్కువ.
+- రాబడులు: సొంత పన్నులు (రాష్ట్ర జీఎస్టీ అతిపెద్దది), పన్నేతర రాబడి (గనుల రాయల్టీ), కేంద్ర పన్నుల్లో వాటా (4.05%), గ్రాంట్లు.
+- వ్యయం: జీతాలు, పింఛన్లు, వడ్డీ చెల్లింపులు, సంక్షేమ పథకాలు; మూలధన వ్యయం వాటా తక్కువ.
+- లోటు: రెవెన్యూ లోటు ఏటా కొనసాగుతోంది; అప్పు GSDPలో సుమారు మూడో వంతు.
+- కేంద్ర సహాయం: పోలవరం, రాజధాని, వెనుకబడిన జిల్లాలు; విదేశీ రుణాలు కేంద్రం ద్వారానే అందుతాయి.
+- 2026-27 బడ్జెట్: సుమారు 3.32 లక్షల కోట్ల రూపాయలు (బడ్జెట్ పత్రాలతో సరిచూసుకోవాలి).

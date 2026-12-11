@@ -4,7 +4,7 @@ import type { Question } from './lib/types';
 import { useStore, toggleMark } from './lib/store';
 export function Page({ title, back = true, children, right }: { title: string; back?: boolean; children: React.ReactNode; right?: React.ReactNode }) {
   const nav = useNavigate();
-  return (<><header className="top">{back && <button className="icon ghost" aria-label="Back" onClick={() => nav(-1)}>←</button>}<h1>{title}</h1>{right}</header><main>{children}</main></>);
+  return (<><header className="top">{back ? <button className="icon ghost" aria-label="Back" onClick={() => nav(-1)}>←</button> : <img src="./logo.png" alt="" width={32} height={32} style={{ borderRadius: 8 }} />}<h1>{title}</h1>{right}<button className="icon ghost" aria-label="Forward" onClick={() => nav(1)}>→</button></header><main>{children}</main></>);
 }
 export const Bar = ({ v }: { v: number }) => <div className="bar" role="progressbar" aria-valuenow={Math.round(v * 100)} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${Math.max(0, Math.min(1, v)) * 100}%` }} /></div>;
 function inline(s: string, k: number): React.ReactNode { const parts = s.split(/(\*\*[^*]+\*\*)/g); return <React.Fragment key={k}>{parts.map((p, i) => (p.startsWith('**') ? <strong key={i}>{p.slice(2, -2)}</strong> : p))}</React.Fragment>; }

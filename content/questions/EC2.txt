@@ -117,3 +117,123 @@ In the balance of payments, "invisibles" are part of the:
 - Foreign exchange reserves ~ They are the balancing item.
 - Fiscal account ~ There is no such account in the balance of payments.
 = Services, income and transfers are the invisibles of the current account.
+
+@ Money supply
+M1, or narrow money, is made up of currency with the public plus:
+* Demand deposits with banks and other deposits with the RBI
+- Time deposits with banks ~ Adding these to M1 gives M3, broad money.
+- Post office savings deposits ~ Adding these to M1 gives M2.
+- All post office deposits ~ These are added to M3 to get M4.
+= M1 = currency with the public + demand deposits + other deposits with the RBI.
+
+@ Currency
+Whose signature appears on the one-rupee note?
+* The Finance Secretary
+- The Governor of the Reserve Bank of India ~ The Governor signs notes of the other denominations.
+- The Union Finance Minister ~ The minister does not sign currency notes.
+- The President of India ~ The President does not sign currency notes.
+= The one-rupee note is issued by the Government of India, so it carries the Finance Secretary's signature.
+
+@ Reserve Bank of India
+On whose recommendation was the Reserve Bank of India set up in 1935?
+* Hilton Young Commission
+- Narasimham Committee ~ It dealt with banking reforms in the 1990s.
+- Urjit Patel Committee ~ It recommended flexible inflation targeting.
+- Sivaraman Committee ~ Its report led to the creation of NABARD.
+= The RBI was established on 1 April 1935 under the RBI Act, 1934 on the Hilton Young Commission's advice.
+
+@ Policy corridor
+Since 2022 the floor of the RBI's liquidity corridor has been the rate on the:
+* Standing Deposit Facility
+- Marginal Standing Facility ~ Its rate forms the ceiling of the corridor.
+- Bank Rate ~ It stands at the upper end with the Marginal Standing Facility rate.
+- Cash Reserve Ratio ~ It is a reserve requirement, not an interest rate.
+= The Standing Deposit Facility replaced the fixed reverse repo rate as the floor of the corridor in 2022.
+
+@ Credit control tools
+Which one of these is a qualitative (selective) instrument of credit control?
+* Margin requirements
+- Cash Reserve Ratio ~ It is a quantitative tool affecting the total volume of credit.
+- Open market operations ~ They are a quantitative tool.
+- Repo rate ~ It is a quantitative tool.
+= Margin requirements, credit rationing and moral suasion are the qualitative tools.
+
+@ Monetary Policy Committee
+Which statement about the Monetary Policy Committee is correct?
+* It has six members and the RBI Governor, who chairs it, has a casting vote in a tie
+- It has seven members and is chaired by the Union Finance Minister ~ It has six members and the Governor is the chairperson.
+- It was set up in 1991 on the Narasimham Committee's report ~ It began in 2016, following the Urjit Patel Committee's framework.
+- It targets Wholesale Price Index inflation of 4% ~ The target is for Consumer Price Index inflation.
+= The six-member committee has set the repo rate since 2016 under flexible inflation targeting.
+
+@ Banking history
+The State Bank of India was created in 1955 by taking over the:
+* Imperial Bank of India
+- Reserve Bank of India ~ The RBI is the central bank and was nationalised in 1949.
+- Bank of Bengal ~ It was a presidency bank merged into the Imperial Bank back in 1921.
+- Regional Rural Banks ~ They did not exist until 1975.
+= The Imperial Bank of India was nationalised and renamed the State Bank of India in 1955.
+
+@ Banking institutions
+Regional Rural Banks and NABARD were set up respectively in:
+* 1975 and 1982
+- 1982 and 1975 ~ This reverses the two years.
+- 1969 and 1980 ~ These are the two years of bank nationalisation.
+- 1955 and 1969 ~ These are the years of the State Bank of India and the first nationalisation.
+= Regional Rural Banks began in 1975 and NABARD was established in 1982.
+
+@ Non-performing assets
+A bank loan is classified as a non-performing asset when interest or principal remains overdue for more than:
+* 90 days
+- 30 days ~ An account overdue this long is only a stressed account, not an NPA.
+- 180 days ~ That was the norm before India moved to the 90-day standard.
+- 365 days ~ No such period is used to identify an NPA.
+= The 90-day overdue norm defines a non-performing asset.
+
+@ Price indices
+For inflation targeting the RBI uses which index, compiled by which agency?
+* Consumer Price Index, compiled by the National Statistical Office
+- Wholesale Price Index, compiled by the Office of the Economic Adviser ~ The agency is right for the WPI, but the WPI is not the targeting index.
+- Consumer Price Index for Industrial Workers, compiled by the Labour Bureau ~ That index is used for dearness allowance, not for the target.
+- GDP deflator, compiled by the Reserve Bank of India ~ The deflator comes from the national accounts and is not the target measure.
+= The 4% target is defined in terms of the all-India CPI published by the NSO.
+
+@ Deficits
+Total expenditure minus the sum of revenue receipts and non-debt capital receipts gives the:
+* Fiscal deficit
+- Revenue deficit ~ That is revenue expenditure minus revenue receipts.
+- Primary deficit ~ That is the fiscal deficit minus interest payments.
+- Current account deficit ~ That belongs to the balance of payments, not the budget.
+= The fiscal deficit equals the government's total borrowing requirement for the year.
+
+@ FRBM review
+The N. K. Singh Committee (2017) on fiscal rules proposed as the main anchor a:
+* Combined government debt of 60% of GDP
+- Fiscal deficit of 6% of GDP ~ The FRBM target for the fiscal deficit is 3%, not 6%.
+- Revenue surplus of 3% of GDP ~ No such surplus target was proposed.
+- Ban on all government borrowing ~ The committee proposed limits, not a ban.
+= The committee shifted the focus to debt, proposing a ceiling of 60% of GDP for the Centre and States together.
+
+@ GST Council
+The GST Council has been constituted under:
+* Article 279A, inserted by the 101st Constitutional Amendment
+- Article 280 ~ It provides for the Finance Commission.
+- Article 112 ~ It deals with the Annual Financial Statement.
+- Article 243I ~ It provides for State Finance Commissions for panchayats.
+= The 101st Amendment introduced GST and added Article 279A creating the GST Council.
+
+@ Convertibility
+Full convertibility of the rupee on the current account dates from:
+* 1994
+- 1991 ~ The rupee was devalued that year; convertibility came in stages later.
+- 1999 ~ FEMA was enacted that year to replace FERA.
+- 2017 ~ GST came into force that year.
+= The rupee has been fully convertible on the current account since 1994 and only partly on the capital account.
+
+@ Foreign direct investment
+Foreign direct investment is prohibited in which of these activities?
+* Chit funds
+- Telecommunications ~ FDI is permitted in telecom.
+- Insurance ~ FDI is permitted in insurance.
+- Civil aviation ~ FDI is permitted in airlines within set limits.
+= FDI is barred in lotteries, gambling, chit funds and atomic energy.

@@ -11,7 +11,7 @@ How many stages does the Polar Satellite Launch Vehicle have?
 * Four
 - Two ~ PSLV has more stages.
 - Three ~ GSLV and LVM3 have three stages.
-- Five ~ No Indian launcher has five stages.
+- Five ~ PSLV has one stage fewer than this.
 = PSLV has four stages using solid and liquid propulsion alternately.
 
 @ Launch vehicles
@@ -49,7 +49,7 @@ NavIC is India's:
 @ Space history
 India's first satellite, Aryabhata, was launched in 1975 from:
 * The Soviet Union
-- Sriharikota ~ The first launch from there was in 1979-80 with SLV-3.
+- Sriharikota ~ The first satellite launches from there came in 1979-80 with SLV-3.
 - French Guiana ~ Later communication satellites were launched from there.
 - The United States ~ Not the launch site.
 = Aryabhata was launched by a Soviet rocket from Kapustin Yar.
@@ -117,3 +117,123 @@ Which radioisotope is used for dating ancient organic remains?
 - Iodine-131 ~ It is used for the thyroid.
 - Uranium-238 ~ It is used for dating rocks, not organic remains.
 = Radiocarbon dating uses carbon-14.
+
+@ Research funding
+The Anusandhan National Research Foundation was set up under an Act of:
+* 2023
+- 2013 ~ The Science, Technology and Innovation Policy came that year.
+- 2015 ~ The National Supercomputing Mission began that year.
+- 2020 ~ The draft fifth science policy came that year.
+= The Anusandhan National Research Foundation Act, 2023 created the body to fund research.
+
+@ Deep Ocean Mission
+Matsya 6000, developed under the Samudrayaan project, is a:
+* Crewed deep-sea submersible
+- Supercomputer ~ Supercomputers of the national mission belong to the PARAM series.
+- Lunar rover ~ The Chandrayaan-3 rover is Pragyan.
+- Small satellite launcher ~ That is the SSLV.
+= Matsya 6000 is the submersible of the Deep Ocean Mission, meant to carry people to the deep sea.
+
+@ ISRO centres
+Choose the correctly matched pair of ISRO centre and location.
+* Space Applications Centre: Ahmedabad
+- Vikram Sarabhai Space Centre: Sriharikota ~ It is at Thiruvananthapuram; Sriharikota has the Satish Dhawan Space Centre.
+- U. R. Rao Satellite Centre: Hyderabad ~ It is at Bengaluru.
+- National Remote Sensing Centre: Thiruvananthapuram ~ It is at Hyderabad.
+= The Space Applications Centre is at Ahmedabad.
+
+@ Space sector bodies
+Private players are authorised to take up space activities in India by:
+* IN-SPACe
+- NewSpace India Limited ~ It is the commercial arm that markets launches and satellites.
+- Antrix Corporation ~ It is an older commercial company of the Department of Space, not the authorising body.
+- Space Applications Centre ~ It builds payloads at Ahmedabad.
+= IN-SPACe authorises and promotes private participation; NewSpace India Limited is the commercial arm.
+
+@ Chandrayaan-1
+Identify the correct statement about Chandrayaan-1.
+* It was launched in 2008 and found water molecules on the Moon
+- It soft-landed a rover near the lunar south pole ~ That was Chandrayaan-3 in 2023.
+- It was launched by the LVM3 ~ LVM3 launched Chandrayaan-2 and Chandrayaan-3; Chandrayaan-1 went on a PSLV.
+- Its orbiter works but its lander was lost ~ That describes Chandrayaan-2.
+= Chandrayaan-1, India's first lunar mission, detected water molecules on the Moon.
+
+@ GSLV
+A distinguishing feature of the GSLV Mk II is its:
+* Indigenous cryogenic upper stage
+- Four stages using solid and liquid fuel alternately ~ That describes the PSLV.
+- Capacity of about 4 tonnes to geosynchronous transfer orbit ~ That is the LVM3; GSLV Mk II carries about 2 tonnes.
+- Role as a launch-on-demand vehicle for small satellites ~ That describes the SSLV.
+= GSLV Mk II is a three-stage vehicle with an Indian cryogenic third stage.
+
+@ Recent missions
+The SpaDeX mission of ISRO, which succeeded in January 2025, demonstrated:
+* Docking of two spacecraft in orbit
+- X-ray polarimetry ~ That is the aim of XPoSat, launched in 2024.
+- Radar imaging of the Earth with NASA ~ That is NISAR, launched in 2025.
+- Observation of the Sun from the L1 point ~ That is Aditya-L1.
+= SpaDeX, the Space Docking Experiment, achieved docking in January 2025.
+
+@ Missile programme
+The Integrated Guided Missile Development Programme, begun in 1983, was led by:
+* A. P. J. Abdul Kalam
+- Vikram Sarabhai ~ He founded the space programme and died in 1971.
+- Homi Bhabha ~ He founded the nuclear programme.
+- Satish Dhawan ~ He was Chairman of ISRO.
+= Kalam led the programme that produced Prithvi, Agni, Trishul, Akash and Nag.
+
+@ Missiles and weapon systems
+Pick the correctly matched pair of weapon system and type.
+* Nag: anti-tank missile
+- Trishul: air-to-air missile ~ Trishul is a short-range surface-to-air missile.
+- Astra: anti-tank missile ~ Astra is an air-to-air missile.
+- Pinaka: cruise missile ~ Pinaka is a multi-barrel rocket launcher.
+= Nag is the anti-tank missile of the Integrated Guided Missile Development Programme.
+
+@ Digital India pillars
+On how many pillars does the Digital India programme rest?
+* Nine
+- Three ~ Three is the number of its vision areas.
+- Four ~ Four is the number of e-governance models usually listed, G2C, G2B, G2G and G2E.
+- Seven ~ Seven is the number of satellites in the NavIC constellation.
+= Digital India has three vision areas and nine pillars.
+
+@ Cyber security bodies
+Protection of critical information infrastructure such as power grids and banking networks is the task of:
+* NCIIPC
+- CERT-In ~ It is the national agency for responding to incidents.
+- I4C ~ It coordinates action against cyber crime.
+- UIDAI ~ It issues Aadhaar numbers.
+= The National Critical Information Infrastructure Protection Centre guards critical infrastructure.
+
+@ Data protection law
+India's Digital Personal Data Protection Act was passed in:
+* 2023
+- 2000 ~ The Information Technology Act belongs to that year.
+- 2008 ~ The Information Technology Act was amended that year.
+- 2013 ~ The National Cyber Security Policy came that year.
+= The Digital Personal Data Protection Act dates from 2023.
+
+@ Fast breeder reactor
+The Prototype Fast Breeder Reactor, which belongs to the second stage of the nuclear programme, is at:
+* Kalpakkam
+- Tarapur ~ It has India's first nuclear power station.
+- Kudankulam ~ It has Russian VVER reactors.
+- Kovvada ~ It is a planned plant site in Srikakulam district.
+= The Prototype Fast Breeder Reactor at Kalpakkam in Tamil Nadu uses plutonium fuel.
+
+@ National days
+National Technology Day, observed on 11 May, commemorates:
+* The Pokhran-II nuclear tests of 1998
+- The discovery of the Raman effect ~ That is marked by National Science Day on 28 February.
+- The Chandrayaan-3 landing ~ That is marked by National Space Day on 23 August.
+- The Pokhran-I test ~ That took place on 18 May 1974.
+= Pokhran-II (Operation Shakti) began on 11 May 1998.
+
+@ Medical isotopes
+Technetium-99m is used mainly for:
+* Diagnostic imaging
+- Dating rocks ~ Uranium-238 is used for that.
+- Plant nutrient studies ~ Phosphorus-32 is used for that.
+- Food irradiation ~ Cobalt-60 is used for that.
+= Technetium-99m is the most widely used isotope in nuclear medicine scans.

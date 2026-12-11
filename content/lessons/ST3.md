@@ -10,7 +10,7 @@ An ecosystem is a community of living things interacting with one another and wi
 
 **Biodiversity.** Types: genetic, species and ecosystem diversity. Whittaker's measures: alpha (within a habitat), beta (between habitats), gamma (across a region). Values: food, medicine and raw materials; ecosystem services such as pollination and water purification; ethical and aesthetic value. India has about 2.4% of the world's land but 7 to 8% of its recorded species and is one of 17 megadiverse countries. A biodiversity hotspot (Norman Myers) must have at least 1,500 endemic vascular plants and must have lost 70% of its original vegetation; there are 36 worldwide and four touch India: the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland (Nicobar Islands).
 
-**Threats.** Habitat loss and fragmentation (the greatest), over-exploitation, invasive alien species (Lantana, water hyacinth, Parthenium), pollution and climate change. The "evil quartet": habitat loss, over-exploitation, alien species and co-extinction. The IUCN Red List (IUCN is at Gland, Switzerland) grades species: Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern. Critically endangered in India: Great Indian Bustard, gharial, Jerdon's courser (Andhra Pradesh), pygmy hog, several vultures.
+**Threats.** Habitat loss and fragmentation (the greatest), over-exploitation, invasive alien species (Lantana, water hyacinth, Parthenium), pollution and climate change. The "evil quartet": habitat loss, over-exploitation, alien species and co-extinction. The IUCN Red List (IUCN is at Gland, Switzerland) grades species: Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern. Critically endangered in India: Great Indian Bustard, gharial, Jerdon's courser (Andhra Pradesh), several vultures.
 
 **Conservation.** In-situ (in the natural home): national parks, wildlife sanctuaries, biosphere reserves, tiger reserves, sacred groves, conservation and community reserves. Ex-situ (outside it): zoos, botanical gardens, seed banks, gene banks, cryopreservation, tissue culture. Laws: Wildlife (Protection) Act, 1972 (schedules of protected species; amended in 2022 to give effect to CITES and cut the schedules to four); Forest (Conservation) Act, 1980; Environment (Protection) Act, 1986; Biological Diversity Act, 2002 (National Biodiversity Authority at Chennai, State Boards, local Biodiversity Management Committees). International: Convention on Biological Diversity (Rio, 1992) with the Cartagena Protocol (biosafety), Nagoya Protocol (access and benefit sharing) and the Kunming-Montreal Framework (2022; protect 30% of land and sea by 2030); Ramsar Convention on wetlands (1971); CITES (Washington, 1973; in force 1975; three appendices; secretariat at Geneva); Convention on Migratory Species (Bonn). TRAFFIC monitors wildlife trade.
 
@@ -85,3 +85,15 @@ Which bird is protected at Sri Lankamalleswara Sanctuary? :: Jerdon's courser
 - Food chain :: ఆహార గొలుసు
 - Conservation :: సంరక్షణ
 - Endangered species :: అంతరించిపోతున్న జాతులు
+
+## Telugu summary
+ఆవరణ వ్యవస్థ (Ecosystem) అంటే జీవులు ఒకదానితో ఒకటి, తమ చుట్టూ ఉన్న నిర్జీవ పరిసరాలతో పరస్పరం ప్రభావితమవుతూ జీవించే సముదాయం. ఇందులో శక్తి మొక్కల నుంచి జంతువులకు ఒకే దిశలో ప్రవహిస్తుంది; పోషకాలు మాత్రం చక్రీయంగా తిరుగుతాయి. జీవవైవిధ్యం (Biodiversity) అంటే జీవరాశిలో కనిపించే వైవిధ్యం; ఇది జన్యు, జాతి, ఆవరణ వ్యవస్థ అనే మూడు స్థాయుల్లో ఉంటుంది. భారతదేశం ప్రపంచంలోని మహా జీవవైవిధ్య (Megadiverse) దేశాల్లో ఒకటి. జాతీయ ఉద్యానవనాలు (National parks), వన్యప్రాణి అభయారణ్యాలు (Sanctuaries), పులుల సంరక్షణ కేంద్రాలు (Tiger reserves), జీవావరణ రిజర్వుల (Biosphere reserves) ద్వారా దేశం తన వన్యప్రాణులను కాపాడుకుంటోంది. వీటికి వన్యప్రాణి (సంరక్షణ) చట్టం, 1972 చట్టబద్ధమైన ఆధారం. అంతరించిపోతున్న జాతుల అంతర్జాతీయ వాణిజ్యాన్ని నియంత్రించే CITES వంటి అంతర్జాతీయ ఒప్పందాలు కూడా ఈ సంరక్షణకు తోడ్పడుతున్నాయి.
+
+## Telugu quick sheet
+- ఉత్పత్తిదారులు, వినియోగదారులు, విచ్ఛిన్నకారులు; 10% నియమం; పిరమిడ్లు; జైవిక వృద్ధీకరణ (Biomagnification).
+- వైవిధ్యం: జన్యు, జాతి, ఆవరణ వ్యవస్థ; ఆల్ఫా, బీటా, గామా.
+- హాట్‌స్పాట్‌లు ప్రపంచంలో 36, భారత్‌లో 4; మహా జీవవైవిధ్య దేశాలు 17.
+- ముప్పులు: ఆవాస నష్టం మొదటిది; ఆక్రమణ జాతులు.
+- స్వస్థాన (In-situ), పరస్థాన (Ex-situ) సంరక్షణ. చట్టాలు: 1972, 1980, 1986, 2002.
+- CBD 1992 (కార్టజీనా, నగోయా, కున్మింగ్-మాంట్రియల్); రామ్‌సర్ 1971; CITES 1973.
+- 18 జీవావరణ రిజర్వులు; ప్రాజెక్ట్ టైగర్ 1973; ప్రాజెక్ట్ ఎలిఫెంట్ 1992; ప్రాజెక్ట్ చీతా 2022.

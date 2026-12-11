@@ -117,3 +117,123 @@ The state's fiscal responsibility legislation was enacted in:
 - 2014 ~ The Reorganisation Act was passed that year.
 - 2017 ~ GST began that year.
 = The Andhra Pradesh FRBM Act dates from 2005.
+
+@ GSDP base year
+In the series with which Andhra Pradesh's GSDP figures up to 2025-26 were compiled, the base year is:
+* 2011-12
+- 2004-05 ~ That was the base year of the previous series.
+- 1999-2000 ~ That was the base year of a still older series.
+- 2017-18 ~ It was never adopted as the base year for these estimates.
+= The Directorate of Economics and Statistics compiles GSDP with 2011-12 as the base year.
+
+@ Sectoral composition
+Identify the correct statement about the sectoral composition of Andhra Pradesh's economy.
+* The share of services in the state is lower than the share of services in India
+- Industry contributes more than half of the state's gross value added ~ Industry contributes under one-quarter.
+- Agriculture and allied activities contribute less in the state than in India ~ Their share in the state is about twice the national share.
+- Crops alone outweigh livestock and fisheries taken together ~ Livestock and fishing together outweigh crops in the state.
+= Services are a little over two-fifths of state GVA against over half for India, while agriculture and allied activities are about one-third.
+
+@ District incomes
+Among the districts of Andhra Pradesh, per capita income is highest in:
+* Visakhapatnam
+- Srikakulam ~ The north coastal districts lag in per capita income.
+- Kurnool ~ The Rayalaseema districts lag in per capita income.
+- Parvathipuram Manyam ~ This tribal district is among the lowest.
+= Visakhapatnam, with its port, industry and services, leads; Rayalaseema and north coastal districts trail.
+
+@ Capital receipts
+In a state budget, which one of these items is a capital receipt?
+* Market borrowings
+- Stamp duty and registration fees ~ They are own tax revenue, a revenue receipt.
+- Dividends from state enterprises ~ They are non-tax revenue, a revenue receipt.
+- Share of central taxes ~ Devolution is a revenue receipt.
+= Capital receipts create a liability or reduce an asset; they are mainly borrowings and recovery of loans.
+
+@ Own tax revenue
+Which item does NOT belong to the state's own tax revenue?
+* Seigniorage fees on minor minerals
+- Stamp duty and registration fees ~ They are a major own tax of the state.
+- Tax on motor vehicles ~ It is an own tax of the state.
+- Professional tax ~ It is an own tax of the state, though a small one.
+= Mining royalties and seigniorage fees are classified as non-tax revenue.
+
+@ Types of expenditure
+Spending on which of the following is capital expenditure?
+* Construction of an irrigation project
+- Pensions of retired employees ~ Pensions are revenue expenditure.
+- Interest on past loans ~ Interest payments are revenue expenditure.
+- Power subsidies ~ Subsidies are revenue expenditure.
+= Capital expenditure creates assets such as irrigation projects and roads.
+
+@ Fiscal deficit
+The fiscal deficit of a state government measures:
+* Its total borrowing requirement for the year
+- The excess of revenue expenditure over revenue receipts ~ That is the revenue deficit.
+- The borrowing requirement after leaving out interest payments ~ That is the primary deficit.
+- The total debt outstanding at the end of the year ~ Debt is a stock built up over many years, not the year's deficit.
+= Fiscal deficit is total expenditure minus receipts other than borrowings, so it equals the year's borrowing.
+
+@ Fiscal deficit norm
+The normal ceiling on a state's fiscal deficit under the Finance Commission's fiscal path is about:
+* 3% of GSDP
+- 1% of GSDP ~ The permitted limit is higher than this.
+- 6% of GSDP ~ The permitted limit is about half of this.
+- 10% of GSDP ~ No fiscal path allows a deficit this large.
+= The norm is about 3% of GSDP; the 15th Finance Commission allowed extra room linked to power sector reforms.
+
+@ Off-budget borrowing
+"Off-budget borrowings" of a state are loans:
+* Raised by state corporations on government guarantee and not shown in the budget's borrowing
+- Taken from the Reserve Bank as ways and means advances ~ Those are short-term advances to the government itself.
+- Received from the World Bank through the Centre ~ Externally aided loans are shown in the budget.
+- Given by the Centre as 50-year interest-free loans ~ Those are central loans shown in the budget.
+= Corporations borrow outside the budget on state guarantees, which adds to the real debt burden.
+
+@ Special package
+The special package announced by the Centre for Andhra Pradesh in 2016 was offered in place of:
+* Special category status
+- Tax devolution by the Finance Commission ~ Devolution continued as before.
+- The national project status of Polavaram ~ Polavaram remained a national project under the 2014 Act.
+- Goods and Services Tax compensation ~ GST began only in 2017.
+= Instead of special category status, the Centre announced a special assistance package in 2016.
+
+@ Externally aided projects
+Loans of about 800 million US dollars each for Amaravati capital city development were approved in 2024-25 by:
+* The World Bank and the Asian Development Bank
+- JICA and KfW ~ These Japanese and German agencies were not the two Amaravati lenders.
+- The International Monetary Fund and the New Development Bank ~ The IMF does not finance projects.
+- The Asian Infrastructure Investment Bank alone ~ In the lesson its loans are for rural roads and urban water projects.
+= The World Bank and the ADB each approved about 800 million dollars for Amaravati.
+
+@ Central transfers
+Of the following transfers to a state, the one NOT made on a Finance Commission award is:
+* Funds under centrally sponsored schemes
+- Share in the divisible pool of central taxes ~ Devolution follows the Finance Commission's formula.
+- Revenue deficit grants ~ They are recommended by the Finance Commission.
+- Grants to local bodies ~ They are recommended by the Finance Commission.
+= Centrally sponsored schemes are funded by Union ministries outside the Finance Commission's award.
+
+@ Agriculture budget
+About the agriculture budget of Andhra Pradesh, the correct statement is that it is:
+* A separate statement whose spending still comes from the same Consolidated Fund of the State
+- Financed from a separate Consolidated Fund for agriculture ~ There is no separate Consolidated Fund for it.
+- Presented in Parliament along with the Union Budget ~ It is presented in the state legislature.
+- A replacement for the general budget of the state ~ It is presented in addition to the general budget.
+= The state presents a separate agriculture budget, but it is only a separate statement.
+
+@ Effect of bifurcation
+Persistent revenue deficits of Andhra Pradesh after 2014 are linked mainly to:
+* The loss of Hyderabad's revenue on bifurcation
+- The abolition of State GST ~ State GST is the largest own tax of the state.
+- A ban on market borrowing by the state ~ The state borrows every year.
+- The ending of tax devolution to the state ~ Devolution continues, at about 4.05% under the 15th Finance Commission.
+= Bifurcation left the state without Hyderabad's revenue, so revenue receipts fell short of committed spending.
+
+@ Special assistance
+The 50-year interest-free loans that the Centre has given to states are meant for:
+* Capital expenditure
+- Paying salaries and pensions ~ These are revenue expenditure and are not the purpose of the loans.
+- Paying welfare pensions ~ Welfare transfers are revenue expenditure.
+- Repaying loans from external lenders ~ The loans are for creating assets, not for repaying debt.
+= The Centre's special assistance takes the form of 50-year interest-free loans for capital expenditure.

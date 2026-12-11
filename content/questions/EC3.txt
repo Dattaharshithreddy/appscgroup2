@@ -79,12 +79,12 @@ Which of these was a feature of the New Industrial Policy of 1991?
 = The policy ended licensing except for a short list.
 
 @ New Industrial Policy 1991
-Which of the following is still reserved exclusively for the public sector?
+In the industrial policy list as pruned after the 1991 reforms, which of these stayed reserved for the public sector?
 * Atomic energy
 - Steel ~ It was opened to private firms.
 - Telecommunications ~ It was opened to private firms.
 - Coal mining ~ Commercial mining has been opened to private firms.
-= Atomic energy and railway operations remain reserved.
+= Atomic energy and railway operations are the two entries left on the reserved list.
 
 @ Disinvestment
 The department responsible for disinvestment of public sector enterprises is:
@@ -117,3 +117,123 @@ The industry association of India's IT and business process management companies
 - ASSOCHAM ~ It is a general chamber of commerce.
 - CII ~ It is a general industry confederation.
 = NASSCOM, founded in 1988, represents the IT and IT-enabled services industry.
+
+@ Agricultural production
+India ranks first in the world in the production of:
+* Milk
+- Wheat ~ India is the second largest producer, after China.
+- Sugarcane ~ India is the second largest producer, after Brazil.
+- Fruits and vegetables ~ India is the second largest producer, after China.
+= India is the world's largest producer of milk and also of pulses.
+
+@ Green Revolution
+Which statement about the Green Revolution is correct?
+* It began in the mid-1960s and raised wheat and rice yields mainly in Punjab, Haryana and western Uttar Pradesh
+- It raised the output of pulses and oilseeds more than that of cereals ~ Its gains were concentrated in wheat and rice.
+- It narrowed the gap between regions ~ It widened regional disparities.
+- It relied on rain-fed farming with traditional seeds ~ It depended on high-yielding seeds, fertiliser and assured irrigation.
+= High-yielding varieties, fertiliser and irrigation from 1966-67 lifted wheat and rice yields in the north-west.
+
+@ Priority sector lending
+Within the 40% priority sector target for bank credit, the sub-target for agriculture is:
+* 18%
+- 40% ~ That is the overall priority sector target, not the agriculture share.
+- 5% ~ No such agriculture sub-target exists.
+- 50% ~ This exceeds the overall priority sector target itself.
+= Banks must direct 40% of credit to priority sectors, including 18% to agriculture.
+
+@ Farmer income support
+PM-KISAN, launched in 2019, gives eligible farmer families:
+* 6,000 rupees a year in three equal instalments
+- 6,000 rupees a month ~ The amount is yearly, not monthly.
+- 2,000 rupees a year in one instalment ~ 2,000 rupees is the size of each instalment, paid three times.
+- A premium subsidy on crop insurance ~ That describes PM Fasal Bima Yojana.
+= PM-KISAN transfers 6,000 rupees a year directly to farmers in three instalments.
+
+@ Agricultural pricing
+The Commission for Agricultural Costs and Prices was first set up in 1965 under the name:
+* Agricultural Prices Commission
+- Food Corporation of India ~ It is a separate body set up in 1965 to procure and store grain.
+- National Commission on Farmers ~ That was the later commission chaired by M. S. Swaminathan.
+- Cabinet Committee on Economic Affairs ~ It approves the support prices and is not the commission.
+= The Agricultural Prices Commission of 1965 was renamed the CACP in 1985.
+
+@ MSP cost basis
+Since 2018-19 the Minimum Support Price is fixed at no less than 1.5 times the:
+* A2+FL cost
+- C2 cost ~ The Swaminathan Commission proposed C2 plus 50%, but this is not the basis in use.
+- A2 cost alone ~ The basis also adds the imputed value of family labour.
+- Central Issue Price ~ That is the price of grain released for the PDS.
+= The floor is 1.5 times paid-out costs plus the imputed value of family labour (A2+FL).
+
+@ Food security
+Under the National Food Security Act, an Antyodaya Anna Yojana household is entitled each month to:
+* 35 kg of food grains per household
+- 5 kg of food grains per person ~ That is the entitlement of priority households.
+- 25 kg of food grains per household ~ The Act fixes 35 kg.
+- 10 kg of food grains per person ~ No such entitlement exists in the Act.
+= The poorest (Antyodaya) households get 35 kg per household; others get 5 kg per person.
+
+@ Public distribution
+The Targeted Public Distribution System, which directed subsidised grain to the poor, was introduced in:
+* 1997
+- 1965 ~ The Food Corporation of India was set up that year.
+- 2013 ~ The National Food Security Act was passed that year.
+- 2023 ~ Free grain under PM Garib Kalyan Anna Yojana began for NFSA beneficiaries that year.
+= The Targeted PDS replaced the earlier universal approach in 1997.
+
+@ Industrial policy chronology
+Arrange in order of time: (1) MRTP Act (2) Industries (Development and Regulation) Act (3) Foreign Exchange Regulation Act (4) Industrial Policy Resolution giving the public sector the commanding heights.
+* 2, 4, 1, 3
+- 4, 2, 1, 3 ~ The licensing Act of 1951 came before the 1956 resolution.
+- 2, 1, 4, 3 ~ The MRTP Act of 1969 came after the 1956 resolution.
+- 2, 4, 3, 1 ~ FERA of 1973 came after the MRTP Act of 1969.
+= The years are 1951, 1956, 1969 and 1973.
+
+@ Disinvestment
+Who chaired the Disinvestment Commission set up in 1996?
+* G. V. Ramakrishna
+- C. Rangarajan ~ He headed the 1993 committee on disinvestment.
+- M. Narasimham ~ He headed the banking reform committees.
+- B. Sivaraman ~ His committee led to the creation of NABARD.
+= The Disinvestment Commission of 1996 was headed by G. V. Ramakrishna.
+
+@ Disinvestment
+Strategic disinvestment differs from ordinary disinvestment because it:
+* Transfers management control of the enterprise to the buyer
+- Sells only a small minority stake on the stock market ~ That is ordinary disinvestment, with the State keeping control.
+- Applies only to loss-making banks ~ It is not limited to banks or to loss-making units.
+- Converts a company into a government department ~ It moves an enterprise out of State control, not further into it.
+= In a strategic sale, as with Air India going to the Tata group in 2022, control passes to the buyer.
+
+@ Ease of doing business
+Make in India, Startup India and the Production Linked Incentive schemes were launched respectively in:
+* 2014, 2016 and 2020
+- 2016, 2014 and 2020 ~ This swaps the first two years.
+- 2014, 2018 and 2020 ~ Startup India was launched in 2016.
+- 2014, 2016 and 2022 ~ The PLI schemes began in 2020.
+= Make in India began in 2014, Startup India in 2016 and the PLI schemes in 2020.
+
+@ Ease of doing business
+India's position in the last Doing Business report of the World Bank, before the report was discontinued, was:
+* 63rd
+- 142nd ~ That was India's position in the 2015 report.
+- 100th ~ That was India's position in the 2018 report.
+- 77th ~ That was India's position in the 2019 report.
+= India stood 63rd in Doing Business 2020; the World Bank ended the report in 2021.
+
+@ Industrial sickness
+The Board for Industrial and Financial Reconstruction worked under the:
+* Sick Industrial Companies Act, 1985
+- Insolvency and Bankruptcy Code, 2016 ~ Cases under the Code go to the National Company Law Tribunal.
+- Competition Act, 2002 ~ It set up the Competition Commission of India.
+- Industries (Development and Regulation) Act, 1951 ~ It set up the licensing system.
+= The BIFR was created under the 1985 Act; both have given way to the IBC and the NCLT.
+
+@ Services trade
+Which statement about India's external trade is correct?
+* India runs a surplus in services trade and a deficit in goods trade
+- India runs a surplus in both goods and services ~ Goods trade is in deficit.
+- India runs a deficit in both goods and services ~ Services trade, led by IT exports, is in surplus.
+- India runs a surplus in goods trade and a deficit in services trade ~ This is the reverse of the actual position.
+= IT and IT-enabled services exports give a services surplus that offsets part of the goods deficit.

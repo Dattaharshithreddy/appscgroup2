@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { Page, Bar, Star, Md } from '../ui';
-import { B, topic, today, daysBetween, addDays } from '../lib/content';
+import { B, topic, today, daysBetween, addDays, getFeed, syncFeed } from '../lib/content';
 import { useStore, setState } from '../lib/store';
 import { livePlan, PHASES, Session } from '../lib/planner';
 import { builders, start } from '../lib/tests';
@@ -20,9 +20,28 @@ function CaCard({ it, open }: { it: CaItem; open?: boolean }) {
     <div className="row small"><span className={'pill ' + (it.status === 'VERIFIED' ? 'ok' : it.status === 'UNCERTAIN' ? 'bad' : '')}>{it.status === 'VERIFIED' ? 'Verified: two sources' : it.status === 'UNCERTAIN' ? 'Uncertain: check before relying on it' : 'Single source'}</span>
       {it.url ? <a className="right" href={it.url} target="_blank" rel="noreferrer">{it.source || 'Source'}</a> : <span className="right mute">{it.source || 'No link recorded'}</span>}</div></div>);
 }
+
+function Headlines() {
+  const [feed, setFeed] = useState(getFeed()); const [scope, setScope] = useState(''); const [exam, setExam] = useState(true); const [busy, setBusy] = useState(false); const [msg, setMsg] = useState('');
+  const refresh = async () => { setBusy(true); const r = await syncFeed(); setMsg(r.message); setFeed(getFeed()); setBusy(false); };
+  React.useEffect(() => { const age = feed.fetchedAt ? Date.now() - new Date(feed.fetchedAt).getTime() : Infinity; if (age > 6 * 3600 * 1000) refresh(); // eslint-disable-next-line
+  }, []);
+  const items = feed.items.filter((x) => (!scope || x.scope === scope) && (!exam || x.exam)); const hours = feed.fetchedAt ? Math.round((Date.now() - new Date(feed.fetchedAt).getTime()) / 3600000) : -1;
+  const groups = useMemo(() => { const g = new Map<string, typeof items>(); for (const it of items.slice(0, 250)) { const d = new Date(it.date).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }); g.set(d, [...(g.get(d) || []), it]); } return [...g.entries()]; }, [items]);
+  return (<>
+    <div className={'banner ' + (hours < 0 || hours > 48 ? 'warn' : 'ok')}><b>{hours < 0 ? 'No headlines downloaded yet.' : hours > 48 ? `Stale: headlines were last fetched ${Math.round(hours / 24)} days ago.` : `Headlines fetched ${hours < 1 ? 'within the last hour' : hours + ' hours ago'}.`}</b> This list is filled automatically every six hours from news feeds. Nobody checks, summarises or selects it, so use it to spot topics and read the linked article for facts.</div>
+    <div className="row wrap" style={{ marginBottom: 10 }}><button className="pri" disabled={busy} onClick={refresh}>{busy ? 'Updating...' : 'Update now'}</button><button className={exam ? 'on' : ''} aria-pressed={exam} onClick={() => setExam(!exam)}>Exam keywords only</button></div>
+    {msg && <p className="small mute" role="status">{msg}</p>}
+    <div className="tabs" aria-label="Scope">{[['', 'All'], ['N', 'National'], ['A', 'Andhra Pradesh'], ['I', 'International']].map(([v, l]) => <button key={v} className={scope === v ? 'on' : ''} onClick={() => setScope(v)}>{l}</button>)}</div>
+    {feed.items.length > 0 && <p className="small mute">{items.length} headlines{items.length > 250 ? ' (latest 250 shown)' : ''}.</p>}
+    {feed.items.length > 0 && items.length === 0 && <p className="mute">No headline matches these filters.</p>}
+    {groups.map(([d, list]) => <div key={d}><h2 className="sec">{d}</h2><div className="list">{list.map((it) => <a key={it.id} className="item" href={it.url} target="_blank" rel="noreferrer"><span className="grow">{it.title}<br /><span className="small mute">{it.source}</span></span><span aria-hidden>↗</span></a>)}</div></div>)}
+  </>);
+}
 export function CA() {
   const [sp, setSp] = useSearchParams(); const nav = useNavigate(); const months = B.ca.months;
   const month = sp.get('m') || months[months.length - 1].month; const scope = sp.get('scope') || ''; const focus = sp.get('id');
+  const [mode, setMode] = useState<'digest' | 'feed'>('digest');
   const [view, setView] = useState<'day' | 'week' | 'month'>('month'); const [cat, setCat] = useState(0); const [high, setHigh] = useState(false);
   const m = months.find((x) => x.month === month) ?? months[months.length - 1];
   const set = (k: string, v: string) => { const n = new URLSearchParams(sp); if (v) n.set(k, v); else n.delete(k); n.delete('id'); setSp(n, { replace: true }); };
@@ -32,7 +51,8 @@ export function CA() {
   const age = caAge(); const sync = useStore((s) => s.sync);
   React.useEffect(() => { if (focus) document.getElementById(focus)?.scrollIntoView({ block: 'center' }); }, [focus]);
   return (<Page title={scope === 'A' ? 'Andhra Pradesh current affairs' : t('Current affairs')} back={false}>
-    <div className={'banner ' + (age > 7 ? 'warn' : 'ok')}><b>{age > 7 ? `Stale: last compiled ${age} days ago.` : `Compiled ${age <= 0 ? 'today' : age + (age === 1 ? ' day' : ' days') + ' ago'}.`}</b> Coverage: {B.ca.meta.coverage}. {sync.lastOk ? `Last update check: ${new Date(sync.lastOk).toLocaleString()}.` : 'No update check has succeeded on this device yet.'} <Link to="/offline">Check for updates</Link></div>
+    <div className="tabs" role="tablist"><button role="tab" aria-selected={mode === 'digest'} className={mode === 'digest' ? 'on' : ''} onClick={() => setMode('digest')}>Exam digest</button><button role="tab" aria-selected={mode === 'feed'} className={mode === 'feed' ? 'on' : ''} onClick={() => setMode('feed')}>Latest headlines (auto)</button></div>
+    {mode === 'feed' ? <Headlines /> : <><div className={'banner ' + (age > 7 ? 'warn' : 'ok')}><b>{age > 7 ? `Stale: last compiled ${age} days ago.` : `Compiled ${age <= 0 ? 'today' : age + (age === 1 ? ' day' : ' days') + ' ago'}.`}</b> Coverage: {B.ca.meta.coverage}. {sync.lastOk ? `Last update check: ${new Date(sync.lastOk).toLocaleString()}.` : 'No update check has succeeded on this device yet.'} <Link to="/offline">Check for updates</Link></div>
     <div className="tabs" aria-label="Scope">{[['', 'All'], ['N', 'National'], ['A', 'Andhra Pradesh'], ['I', 'International']].map(([v, l]) => <button key={v} className={scope === v ? 'on' : ''} onClick={() => set('scope', v)}>{l}</button>)}</div>
     <div className="row"><select aria-label="Month" value={m.month} onChange={(e) => set('m', e.target.value)}>{months.map((x) => <option key={x.month}>{x.month}</option>)}</select>
       <select aria-label="Category" value={cat} onChange={(e) => setCat(Number(e.target.value))}><option value={0}>All categories</option>{B.ca.meta.categories.map((c, i) => <option key={c} value={i + 1}>{c}</option>)}</select></div>
@@ -42,6 +62,7 @@ export function CA() {
     {groups.map(([g, list]) => <div key={g}>{g && <h2 className="sec">{g}</h2>}{list.map((it) => <CaCard key={it.id} it={it} open={it.id === focus} />)}</div>)}
     {view === 'month' && !scope && !cat && !high && <div className="card"><h2>{m.month}: 15 facts to revise</h2><ol>{m.revise.map((r, i) => <li key={i}>{r}</li>)}</ol><button className="pri" onClick={() => { if (start(builders.ca(m.month))) nav('/test'); }}>Take the {m.month} test</button></div>}
     <p className="small mute">{B.ca.meta.note} <Link to="/sources">Sources and freshness</Link></p>
+  </>}
   </Page>);
 }
 

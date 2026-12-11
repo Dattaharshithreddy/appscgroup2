@@ -2,7 +2,7 @@
 Agriculture gives work to the largest number of Indians but produces under a fifth of national output. The government supports farmers through minimum support prices, procurement, subsidised credit and crop insurance, and feeds the poor through the public distribution system. Industry was tightly controlled until the New Industrial Policy of 1991 freed it from licensing; since then the State has sold shares in public enterprises and tried to make doing business easier. Services, led by information technology, are now the largest and fastest-growing part of the economy.
 
 ## Detailed
-**Cropping pattern and production.** Seasons: kharif, rabi and zaid. Food grains occupy most of the cropped area; rice and wheat dominate. India is the largest producer of milk and pulses and the second largest of rice, wheat, sugarcane, fruits and vegetables. The Green Revolution (from 1966-67; high-yielding seeds, fertiliser, irrigation) raised yields of wheat and rice, mainly in Punjab, Haryana and western Uttar Pradesh; it widened regional gaps and strained soil and water. Productivity is still below world levels because holdings are small (average about 1.1 hectares; about 86% of farmers are small and marginal) and about half the cropped area depends on rain.
+**Cropping pattern and production.** Seasons: kharif, rabi and zaid. Food grains occupy most of the cropped area; rice and wheat dominate. India is the largest producer of milk and pulses and the second largest of wheat, sugarcane, fruits and vegetables; in rice it was long second to China, but the government announced in January 2026 that India had become the largest producer (about 150 million tonnes). The Green Revolution (from 1966-67; high-yielding seeds, fertiliser, irrigation) raised yields of wheat and rice, mainly in Punjab, Haryana and western Uttar Pradesh; it widened regional gaps and strained soil and water. Productivity is still below world levels because holdings are small (average about 1.1 hectares; about 86% of farmers are small and marginal) and about half the cropped area depends on rain.
 
 **Agricultural finance.** Sources: institutional (commercial banks, Regional Rural Banks, cooperatives) and non-institutional (moneylenders). NABARD (1982, Sivaraman Committee) is the apex refinance body. Kisan Credit Card (1998). Priority sector lending: 40% of bank credit, of which 18% to agriculture. Schemes: PM-KISAN (2019; 6,000 rupees a year in three instalments), PM Fasal Bima Yojana (2016; premium of 2% for kharif, 1.5% for rabi and 5% for commercial and horticultural crops), interest subvention on short-term crop loans.
 
@@ -12,7 +12,7 @@ Agriculture gives work to the largest number of Indians but produces under a fif
 
 **Industrial development.** Industrial Policy Resolution 1948 (mixed economy); Industries (Development and Regulation) Act 1951 (licensing); Industrial Policy Resolution 1956 (three schedules; the public sector to hold the "commanding heights"; called the economic constitution); MRTP Act 1969; FERA 1973. Problems: slow growth of manufacturing (its share of GDP has stayed at about 15 to 17%), poor infrastructure, regional concentration, low spending on research, and sickness among small units.
 
-**New Industrial Policy, 1991.** Licensing was abolished for all but a few industries (now mainly defence items, tobacco, hazardous chemicals and explosives); industries reserved for the public sector were cut from 17 to 8 and now stand at two (atomic energy and railway operations); MRTP asset limits were removed (the Competition Act, 2002 later replaced the MRTP Act); automatic approval of foreign investment was introduced.
+**New Industrial Policy, 1991.** Licensing was abolished for all but a few industries (now mainly defence items, tobacco, hazardous chemicals and explosives); industries reserved for the public sector were cut from 17 to 8 and now stand at two in the industrial policy list (atomic energy and railway operations; the SHANTI Act, 2025 has since allowed licensed private firms into nuclear power); MRTP asset limits were removed (the Competition Act, 2002 later replaced the MRTP Act); automatic approval of foreign investment was introduced.
 
 **Disinvestment.** Sale of government equity in public sector enterprises began in 1991-92. The Rangarajan Committee (1993) and the Disinvestment Commission (1996, G. V. Ramakrishna) guided it. The department is now DIPAM. Strategic disinvestment transfers management control (Air India to the Tata group, 2022). The 2021 policy keeps a minimal public presence in four strategic sectors. Maharatna, Navratna and Miniratna are grades of autonomy for public enterprises.
 
@@ -77,7 +77,7 @@ What does the National Food Security Act give each person a month? :: 5 kg of fo
 When was NABARD established? :: 1982
 What is the farmer's premium for kharif crops under PMFBY? :: 2% of the sum insured
 Which resolution is called the economic constitution of India? :: Industrial Policy Resolution, 1956
-Which industries are reserved for the public sector today? :: Atomic energy and railway operations
+Which two industries stayed reserved for the public sector in the industrial policy list? :: Atomic energy and railway operations
 Which law replaced the MRTP Act? :: Competition Act, 2002
 Which department handles disinvestment? :: DIPAM
 
@@ -87,3 +87,15 @@ Which department handles disinvestment? :: DIPAM
 - Disinvestment :: పెట్టుబడుల ఉపసంహరణ
 - Industrial policy :: పారిశ్రామిక విధానం
 - Services sector :: సేవల రంగం
+
+## Telugu summary
+భారతీయుల్లో అత్యధిక మందికి ఉపాధి ఇచ్చేది వ్యవసాయమే, కానీ జాతీయ ఉత్పత్తిలో దాని వాటా ఐదో వంతు కంటే తక్కువ. ప్రభుత్వం కనీస మద్దతు ధరలు (MSP), ధాన్యం సేకరణ (procurement), రాయితీ రుణాలు, పంటల బీమా ద్వారా రైతులకు అండగా నిలుస్తుంది; ప్రజా పంపిణీ వ్యవస్థ (PDS) ద్వారా పేదలకు ఆహార ధాన్యాలు అందిస్తుంది. పరిశ్రమలపై ఒకప్పుడు కఠిన నియంత్రణ ఉండేది; 1991 నూతన పారిశ్రామిక విధానం (New Industrial Policy) వాటిని లైసెన్సుల బంధనం నుంచి విడిపించింది. అప్పటి నుంచి ప్రభుత్వం ప్రభుత్వ రంగ సంస్థల్లో తన వాటాలను విక్రయిస్తోంది, అంటే పెట్టుబడుల ఉపసంహరణ (disinvestment) చేస్తోంది; వ్యాపారం చేయడాన్ని సులభతరం చేసేందుకూ ప్రయత్నిస్తోంది. సమాచార సాంకేతిక (IT) రంగం నాయకత్వంలోని సేవల రంగం నేడు ఆర్థిక వ్యవస్థలో అతిపెద్దది, అత్యంత వేగంగా వృద్ధి చెందుతున్నది.
+
+## Telugu quick sheet
+- చిన్న కమతాలు (సగటు 1.1 హెక్టార్లు), సాగు భూమిలో సగం వర్షాధారం, తక్కువ దిగుబడులు.
+- రుణం: NABARD, కిసాన్ క్రెడిట్ కార్డు (KCC), ప్రాధాన్య రంగ రుణాల్లో వ్యవసాయానికి 18%.
+- MSP: 22 పంటలు + చెరకుకు FRP; A2+FL వ్యయానికి 1.5 రెట్లు; సేకరణ FCI ద్వారా; NFSA కింద ఒక్కొక్కరికి నెలకు 5 కిలోలు.
+- పరిశ్రమలు: 1948 తీర్మానం, 1951 లైసెన్సింగ్ చట్టం, 1956 తీర్మానం, 1969 MRTP చట్టం, 1991 నూతన పారిశ్రామిక విధానం.
+- పెట్టుబడుల ఉపసంహరణ 1991 నుంచి; DIPAM శాఖ; వ్యూహాత్మక విక్రయంలో యాజమాన్య నియంత్రణ బదిలీ.
+- IBC 2016; PLI పథకాలు 2020; MSME వర్గీకరణ పెట్టుబడి, టర్నోవర్ ఆధారంగా.
+- GVAలో సేవల వాటా సుమారు 55%; IT ఎగుమతులు; NASSCOM.

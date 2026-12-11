@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { HashRouter, Routes, Route, NavLink, Navigate, useLocation } from 'react-router-dom';
 import { useStore, setState, getState } from './lib/store';
-import { syncContent } from './lib/content';
+import { syncContent, syncFeed } from './lib/content';
+import { Capacitor } from '@capacitor/core';
 import { t } from './lib/i18n';
 import { Onboarding, Home, ExamInfo, Syllabus, Lesson, Audit } from './screens/core';
 import { TestRunner, Result, Results, Tests, Bank, Pyq, Mistakes, Weak } from './screens/testing';
@@ -11,6 +12,9 @@ function Shell() {
   const p = useStore((s) => s.profile); const loc = useLocation(); const bare = loc.pathname === '/onboarding' || loc.pathname === '/test';
   useEffect(() => { document.documentElement.classList.toggle('dark', p.dark); document.documentElement.style.setProperty('--fs', p.font + 'px'); document.documentElement.lang = p.lang === 'te' ? 'te' : 'en'; }, [p.dark, p.font, p.lang]);
   useEffect(() => { window.scrollTo(0, 0); }, [loc.pathname]);
+  useEffect(() => { if (!Capacitor.isNativePlatform()) return; let handle: { remove: () => void } | undefined; let dead = false;
+    import('@capacitor/app').then(({ App: Native }) => Native.addListener('backButton', () => { const h = window.location.hash.replace(/^#/, ''); if (h === '/' || h === '' || h === '/onboarding') Native.exitApp(); else window.history.back(); })).then((x) => { if (dead) x.remove(); else handle = x; });
+    return () => { dead = true; handle?.remove(); }; }, []);
   if (!p.onboarded && loc.pathname !== '/onboarding') return <Navigate to="/onboarding" replace />;
   return (<>
     <Routes>
@@ -25,7 +29,8 @@ function Shell() {
 }
 export default function App() {
   const [ver, setVer] = useState(0);
-  useEffect(() => { const s = getState().sync; if (Date.now() - s.lastTry < 20 * 3600 * 1000) return; // one quiet check a day
+  useEffect(() => { const s = getState().sync; if (Date.now() - s.lastTry < 6 * 3600 * 1000) return; // quiet check, at most every six hours
+    syncFeed().then(() => setVer((v) => v));
     syncContent().then((r) => { setState((x) => { x.sync = { lastTry: Date.now(), lastOk: r.ok ? Date.now() : x.sync.lastOk, error: r.ok ? '' : r.message }; }); if (r.updated) setVer((v) => v + 1); }); }, []);
   return <HashRouter key={ver}><Shell /></HashRouter>;
 }

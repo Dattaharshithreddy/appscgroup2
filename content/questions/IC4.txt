@@ -117,3 +117,123 @@ Under the Tenth Schedule as amended in 2003, members are protected from disquali
 - A simple majority of the party leaves ~ That does not meet the two-thirds test.
 - The party president permits it in writing ~ Permission applies only to a single vote against the whip.
 = Only a merger backed by two-thirds of the members is protected.
+
+@ Nature of federalism
+The term "cooperative federalism" for the Indian system is associated with:
+* Granville Austin
+- K. C. Wheare ~ He called the Indian Constitution quasi-federal.
+- Rajni Kothari ~ He is known for the phrase "Congress system".
+- Morris-Jones ~ He described Indian politics as one-party dominance.
+= Granville Austin described Indian federalism as cooperative federalism.
+
+@ Rajamannar Committee
+Identify the statement that was NOT a recommendation of the Rajamannar Committee:
+* All-India Services should be retained and strengthened
+- Articles 356, 357 and 365 should be repealed ~ The committee did recommend this.
+- Residuary powers should be transferred to the states ~ The committee did recommend this.
+- An Inter-State Council should be set up immediately ~ The committee did recommend this.
+= Rajamannar wanted the All-India Services abolished; it was the Sarkaria Commission that favoured keeping them.
+
+@ Punchhi Commission
+The idea of a "localised emergency" limited to a district or part of a state was put forward by the:
+* Punchhi Commission
+- Sarkaria Commission ~ It advised using Article 356 only as a last resort but did not propose localised emergency.
+- Rajamannar Committee ~ It wanted Article 356 repealed altogether.
+- First Administrative Reforms Commission ~ It is remembered for suggesting an Inter-State Council.
+= The Punchhi Commission (report 2010) suggested localised emergency under Articles 355 and 356.
+
+@ Autonomy demands
+The Anandpur Sahib Resolution of 1973, which demanded greater state autonomy, was adopted by the:
+* Akali Dal
+- Dravida Munnetra Kazhagam ~ Its government in Tamil Nadu appointed the Rajamannar Committee.
+- Left Front Government of West Bengal ~ It issued a memorandum on Centre-State relations in 1977.
+- National Conference ~ It is not connected with this resolution.
+= The Akali Dal adopted the resolution at Anandpur Sahib in Punjab in 1973.
+
+@ Registration of parties
+Registration of political parties with the Election Commission is done under:
+* Section 29A of the Representation of the People Act, 1951
+- The Election Symbols (Reservation and Allotment) Order, 1968 ~ That order governs recognition and symbols, not registration.
+- Article 326 of the Constitution ~ It provides for adult suffrage.
+- The Representation of the People Act, 1950 ~ That Act deals with electoral rolls and allocation of seats.
+= Registration is under Section 29A of the 1951 Act; recognition is under the Symbols Order, 1968.
+
+@ National party tests
+One of the alternative tests for recognition as a national party is winning at least:
+* 2% of the Lok Sabha seats from at least three states
+- 2% of the Lok Sabha seats from a single state ~ The seats must come from at least three states.
+- 6% of the Lok Sabha seats from at least four states ~ The 6% figure refers to votes polled, not seats.
+- 3% of the Lok Sabha seats from at least two states ~ The 3% figure belongs to a state party test about Assembly seats.
+= Two per cent of the Lok Sabha means 11 seats, and they must be won from at least three states.
+
+@ National parties
+Identify the party that is NOT a recognised national party at present:
+* Communist Party of India
+- Bahujan Samaj Party ~ It is one of the six national parties.
+- National People's Party ~ It is one of the six national parties.
+- Aam Aadmi Party ~ It is one of the six national parties.
+= The six national parties are the BJP, Congress, BSP, CPI(M), AAP and the National People's Party.
+
+@ Election disputes
+An election petition challenging the election of a member of the Lok Sabha or a state Assembly is heard first by the:
+* High Court
+- Election Commission of India ~ It conducts elections but does not try election petitions.
+- Supreme Court ~ It hears appeals, and directly tries only disputes about the President's and Vice-President's elections.
+- District Court ~ It has no jurisdiction over election petitions.
+= Article 329 bars courts except through an election petition, which is filed in the High Court.
+
+@ Election laws
+Electoral rolls and the allocation of seats are dealt with mainly in the:
+* Representation of the People Act, 1950
+- Representation of the People Act, 1951 ~ It covers the conduct of elections, qualifications and offences.
+- Election Symbols (Reservation and Allotment) Order, 1968 ~ It covers recognition of parties and symbols.
+- Tenth Schedule of the Constitution ~ It contains the anti-defection law.
+= The 1950 Act covers rolls and seats; the 1951 Act covers the actual conduct of elections.
+
+@ Reform committees
+Consider the following pairs: (1) Vohra Committee : criminalisation of politics, (2) Dinesh Goswami Committee : electoral reforms, (3) Tarkunde Committee : state funding of elections. Which of the pairs are correctly matched?
+* 1 and 2 only
+- 1 and 3 only ~ Pair 3 is wrong and pair 2 is right.
+- 2 and 3 only ~ Pair 3 is wrong and pair 1 is right.
+- 1, 2 and 3 ~ Pair 3 is wrong because state funding was studied by the Indrajit Gupta Committee.
+= Vohra (1993) studied the crime-politics nexus, Goswami (1990) electoral reforms, and Indrajit Gupta (1998) state funding.
+
+@ Voting machines
+Electronic Voting Machines were first tried in India in:
+* 1982, in Kerala
+- 1993, in Delhi ~ Voter identity cards, not EVMs, date from 1993.
+- 1998, in Rajasthan ~ The first trial was much earlier, in Kerala.
+- 2004, in all states ~ That year marks nationwide use, not the first trial.
+= EVMs were first tried in the Paravur constituency of Kerala in 1982 and were used across the country by 2004.
+
+@ Convicted legislators
+The Supreme Court held that a convicted legislator is disqualified immediately on conviction in:
+* Lily Thomas v. Union of India (2013)
+- PUCL v. Union of India (2013) ~ That judgment led to the NOTA option.
+- Kihoto Hollohan v. Zachillhu (1992) ~ That case was about the anti-defection law.
+- S. R. Bommai v. Union of India (1994) ~ That case was about Article 356.
+= Lily Thomas struck down the provision that let convicted sitting members continue while their appeal was pending.
+
+@ Electoral bonds
+The Electoral Bond scheme introduced in 2018 was:
+* Struck down by the Supreme Court in February 2024
+- Withdrawn by Parliament in 2019 ~ Parliament did not withdraw the scheme.
+- Upheld by the Supreme Court in 2023 ~ The court struck it down in 2024.
+- Replaced by state funding of elections in 2021 ~ State funding has not been introduced.
+= The Supreme Court struck down the scheme in February 2024.
+
+@ Judicial review of defection
+That the presiding officer's decision under the Tenth Schedule is open to judicial review was laid down in:
+* Kihoto Hollohan v. Zachillhu (1992)
+- S. R. Bommai v. Union of India (1994) ~ That case concerned President's Rule.
+- Lily Thomas v. Union of India (2013) ~ That case concerned convicted legislators.
+- PUCL v. Union of India (2013) ~ That case concerned NOTA.
+= Kihoto Hollohan upheld the Tenth Schedule but made the presiding officer's decision reviewable by courts.
+
+@ Defection grounds
+Under the Tenth Schedule, a nominated member of a House is disqualified if he:
+* Joins a political party after six months from the date he takes his seat
+- Joins a political party within six months of taking his seat ~ The Schedule allows a nominated member to join a party within the first six months.
+- Votes in the election of the Vice-President ~ Nominated members are entitled to vote in that election.
+- Attends the House without the permission of the President ~ There is no such ground in the Tenth Schedule.
+= A nominated member may join a party within six months; an independent member is disqualified for joining any party after election.

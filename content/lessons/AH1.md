@@ -1,8 +1,8 @@
 ## Simple
-The story of Andhra begins with Stone Age people in the Kurnool caves and megalith builders across the Deccan. The first great Andhra dynasty was the Satavahanas, who ruled the Deccan for about four centuries and under whom Buddhism and sea trade flourished at Amaravati. The Ikshvakus followed at Nagarjunakonda, then the Vishnukundins, and from 624 the Eastern Chalukyas of Vengi, who ruled for more than four hundred years. Under them Telugu became a language of inscriptions and literature: Nannaya began the Telugu Mahabharata at the court of Rajaraja Narendra.
+The story of Andhra begins with Stone Age people in the Kurnool caves and megalith builders across the Deccan. The first great Andhra dynasty was the Satavahanas, who ruled the Deccan for more than three centuries and under whom Buddhism and sea trade flourished at Amaravati. The Ikshvakus followed at Nagarjunakonda, then the Vishnukundins, and from 624 the Eastern Chalukyas of Vengi, who ruled for more than four hundred years. Under them Telugu became a language of inscriptions and literature: Nannaya began the Telugu Mahabharata at the court of Rajaraja Narendra.
 
 ## Detailed
-**Pre-history.** Palaeolithic tools occur in the Kurnool and Kadapa basins; the Billasurgam and other Kurnool caves yielded Upper Palaeolithic bone tools. Jwalapuram (Kurnool district) preserves tools below and above the Toba volcanic ash. Neolithic ash mounds occur in the south-west (for example Palavoy in Anantapur district). The Iron Age megalithic culture left burials such as cairn circles and dolmens.
+**Pre-history.** Palaeolithic tools occur in the Kurnool and Kadapa basins; the Billasurgam and other Kurnool caves yielded Upper Palaeolithic bone tools. Jwalapuram (Kurnool region, now in Nandyal district) preserves tools below and above the Toba volcanic ash. Neolithic ash mounds occur in the south-west (for example Palavoy in Anantapur district). The Iron Age megalithic culture left burials such as cairn circles and dolmens.
 
 **Satavahanas (about 1st century BCE to early 3rd century CE).** The Puranas call them Andhras. Simuka founded the line; the capitals were Pratishthana (Paithan) and later Dhanyakataka (Amaravati). The Naneghat inscription of queen Naganika describes Satakarni I. Hala, the 17th king, compiled the Gathasaptasati in Prakrit. Gautamiputra Satakarni, the greatest ruler, defeated the Saka ruler Nahapana; the Nasik prashasti of his mother Gautami Balasri praises him. Vasishthiputra Pulumavi and Yajna Sri Satakarni (whose coins show a ship) came later. Features: kings used their mothers' names (matronymics); official language Prakrit in Brahmi script; coins of lead, potin and copper; the earliest recorded royal land grants to Brahmins and Buddhist monks; trade with Rome through ports such as Ghantasala. Gunadhya wrote the Brihatkatha in Paisachi. Art: the Amaravati stupa and its white limestone reliefs (Amaravati school), chaityas and viharas in the western Deccan. Acharya Nagarjuna, founder of the Madhyamika school, is linked with the later Satavahanas.
 
@@ -92,3 +92,15 @@ Who wrote the Brihatkatha? :: Gunadhya
 - Stupa :: స్తూపం
 - First poet :: ఆదికవి
 - Capital :: రాజధాని
+
+## Telugu summary
+ఆంధ్రుల చరిత్ర కర్నూలు గుహల్లో నివసించిన రాతియుగ (Stone Age) మానవులతోనూ, దక్కన్ అంతటా రాక్షసగుళ్లు (megaliths) నిర్మించిన ప్రజలతోనూ మొదలవుతుంది. ఆంధ్రదేశాన్ని ఏలిన మొదటి గొప్ప రాజవంశం (dynasty) శాతవాహనులు. వీరు మూడు శతాబ్దాలకు పైగా దక్కన్‌ను పాలించారు. వీరి కాలంలో అమరావతి కేంద్రంగా బౌద్ధమతం, సముద్ర వాణిజ్యం (sea trade) బాగా వృద్ధి చెందాయి. శాతవాహనుల తర్వాత ఇక్ష్వాకులు నాగార్జునకొండ నుంచి పాలించారు. ఆ తర్వాత విష్ణుకుండినులు అధికారంలోకి వచ్చారు. క్రీ.శ. 624 నుంచి వేంగి తూర్పు చాళుక్యులు నాలుగు వందల సంవత్సరాలకు పైగా పాలించారు. వీరి కాలంలోనే తెలుగు శాసనాల (inscriptions) భాషగా, సాహిత్య భాషగా ఎదిగింది. రాజరాజ నరేంద్రుని ఆస్థానంలో ఆదికవి నన్నయ తెలుగు మహాభారత రచనను ప్రారంభించాడు. ఈ విధంగా ప్రాచీన ఆంధ్ర చరిత్ర రాతియుగం నుంచి తెలుగు సాహిత్య ఆరంభం వరకు సాగింది.
+
+## Telugu quick sheet
+- చరిత్ర పూర్వయుగం: కర్నూలు గుహలు, జ్వాలాపురం, రాక్షసగుళ్లు (megaliths).
+- శాతవాహనులు: సిముకుడు (స్థాపకుడు); హాలుడు; గౌతమీపుత్ర శాతకర్ణి; పులోమావి; యజ్ఞశ్రీ శాతకర్ణి (ఓడ బొమ్మ నాణేలు).
+- శాతవాహనుల ప్రత్యేకతలు: ప్రాకృత భాష, తల్లి పేరుతో రాజుల పేర్లు (matronymics), సీసపు నాణేలు.
+- ఇక్ష్వాకులు: ఛాంతమూలుడు (స్థాపకుడు); రాజధాని విజయపురి; రాణివాస స్త్రీలు బౌద్ధమతాన్ని పోషించారు.
+- విష్ణుకుండినులు: రెండవ మాధవవర్మ గొప్ప రాజు; ఉండవల్లి గుహలు.
+- తూర్పు చాళుక్యులు: 624లో కుబ్జ విష్ణువర్ధనుడు స్థాపించాడు; గుణగ విజయాదిత్యుడు; రాజరాజ నరేంద్రుడు - నన్నయ.
+- తెలుగు శాసనాలు: కలమళ్ల (సుమారు 575), అద్దంకి (848), బెజవాడ.

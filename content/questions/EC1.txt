@@ -117,3 +117,123 @@ The Governing Council of NITI Aayog consists of the Prime Minister and:
 - Governors of all States ~ Governors are not members.
 - Finance Ministers of all States ~ They sit on the GST Council.
 = The Governing Council brings together all Chief Ministers and Lieutenant Governors.
+
+@ National income concepts
+Net Domestic Product is obtained from Gross Domestic Product by deducting:
+* Depreciation
+- Net factor income from abroad ~ Adding it to GDP gives GNP; it has no role in moving from gross to net.
+- Indirect taxes ~ Deducting them (and adding subsidies) moves a value from market price to factor cost.
+- Subsidies ~ They are added, not deducted, in the factor cost adjustment.
+= NDP = GDP - depreciation, just as NNP = GNP - depreciation.
+
+@ Factor cost and market price
+To convert a value at market prices into the same value at factor cost, one must:
+* Subtract indirect taxes and add subsidies
+- Add indirect taxes and subtract subsidies ~ That converts factor cost into market price, the reverse step.
+- Subtract depreciation ~ That converts a gross measure into a net measure.
+- Add net factor income from abroad ~ That converts a domestic measure into a national measure.
+= Market price = factor cost + indirect taxes - subsidies, so factor cost = market price - indirect taxes + subsidies.
+
+@ Real and nominal GDP
+The ratio of nominal GDP (current prices) to real GDP (constant prices) is called the:
+* GDP deflator
+- Consumer Price Index ~ It is a separate index built from a basket of consumer goods.
+- Gini coefficient ~ It measures inequality of income, not price change.
+- Per capita income ~ It is national income divided by population.
+= The GDP deflator is an economy-wide price measure derived from the national accounts.
+
+@ National income measurement
+The National Statistical Office, which compiles India's national income estimates, was formed by merging the:
+* Central Statistics Office and the National Sample Survey Office
+- Planning Commission and the National Development Council ~ These were planning bodies and were replaced by NITI Aayog.
+- Labour Bureau and the Office of the Economic Adviser ~ These compile labour and wholesale price statistics in other ministries.
+- Reserve Bank of India and the Finance Commission ~ Neither compiles the national accounts.
+= The CSO and NSSO were merged into the NSO under the Ministry of Statistics and Programme Implementation.
+
+@ GDP base year
+With the new national accounts series released in February 2026, the base year of India's GDP moved from 2011-12 to:
+* 2022-23
+- 2017-18 ~ It was considered earlier but never adopted.
+- 2004-05 ~ That was the base year before 2011-12.
+- 2024-25 ~ That year was not chosen as the base for the GDP series.
+= The new series uses 2022-23 as the base year in place of 2011-12.
+
+@ Growth and development
+The Human Development Index is published by the:
+* United Nations Development Programme
+- World Bank ~ It publishes the World Development Report, not the HDI.
+- International Monetary Fund ~ It publishes the World Economic Outlook.
+- NITI Aayog ~ It publishes the SDG India Index.
+= The UNDP brings out the HDI in its Human Development Report.
+
+@ Planning history
+Which one of these pairs of plan and author is NOT correctly matched?
+* Sarvodaya Plan : M. N. Roy
+- Gandhian Plan : S. N. Agarwal ~ This pair is correct.
+- Planned Economy for India (1934) : M. Visvesvaraya ~ This pair is correct.
+- National Planning Committee (1938) : Jawaharlal Nehru ~ This pair is correct; Nehru chaired it.
+= The Sarvodaya Plan (1950) was Jayaprakash Narayan's; M. N. Roy drafted the People's Plan.
+
+@ Planning Commission
+Which statement about the Planning Commission is correct?
+* It was set up by a Cabinet resolution on 15 March 1950 with the Prime Minister as chairman
+- It was created under Article 280 of the Constitution ~ Article 280 provides for the Finance Commission.
+- It was established by an Act of Parliament in 1952 ~ It was never statutory; 1952 is the year the National Development Council was formed.
+- It was chaired by the Union Finance Minister ~ The Prime Minister was its chairman.
+= The Planning Commission was a non-constitutional, non-statutory body created by executive resolution.
+
+@ Five Year Plans
+Steel plants at Bhilai, Rourkela and Durgapur were set up during the:
+* Second Five Year Plan
+- First Five Year Plan ~ It gave priority to agriculture and irrigation.
+- Third Five Year Plan ~ It ran from 1961 to 1966 and was upset by wars and drought.
+- Fourth Five Year Plan ~ It ran from 1969 to 1974, long after these plants were started.
+= The Second Plan (1956-61) stressed heavy industry and started the three public sector steel plants.
+
+@ Five Year Plans
+The Gadgil formula for distributing central plan assistance among the States came into use with the:
+* Fourth Five Year Plan
+- Second Five Year Plan ~ That Plan is linked with the Mahalanobis model.
+- Sixth Five Year Plan ~ It began in 1980, well after the formula was adopted.
+- Eighth Five Year Plan ~ It is linked with indicative planning after the 1991 reforms.
+= The Gadgil formula dates from the Fourth Plan (1969-74).
+
+@ Five Year Plans
+Early termination of which Plan in 1978 was followed by the Rolling Plan?
+* Fifth Plan
+- Third Plan ~ It was followed by the Plan Holiday of 1966-69.
+- Seventh Plan ~ It was followed by the Annual Plans of 1990-92.
+- Sixth Plan ~ It began in 1980, after the Rolling Plan.
+= The Janata government ended the Fifth Plan a year early and tried a Rolling Plan (1978-80).
+
+@ Five Year Plans
+"Faster, more inclusive and sustainable growth" was the stated theme of the:
+* Twelfth Plan (2012-17)
+- Eleventh Plan (2007-12) ~ Its theme was faster and more inclusive growth, without the word sustainable.
+- Eighth Plan (1992-97) ~ It is linked with reforms and indicative planning.
+- Fifth Plan (1974-79) ~ It is linked with poverty removal and "Garibi Hatao".
+= The Twelfth Plan added sustainability to the Eleventh Plan's theme.
+
+@ Economic reforms
+In the reform period after 1991, the committee on tax reforms was headed by:
+* Raja Chelliah
+- M. Narasimham ~ He headed the committees on the banking and financial sector.
+- C. Rangarajan ~ He headed committees on the balance of payments and on disinvestment.
+- Y. V. Reddy ~ He chaired the 14th Finance Commission much later.
+= The Raja Chelliah Committee recommended the tax reforms of the early 1990s.
+
+@ Fiscal decentralisation
+State Finance Commissions, which recommend how state revenues are shared with panchayats and municipalities, are provided for in:
+* Articles 243I and 243Y
+- Article 280 ~ It provides for the Finance Commission of the Union.
+- Article 279A ~ It provides for the GST Council.
+- Article 112 ~ It deals with the Annual Financial Statement.
+= Article 243I covers panchayats and Article 243Y covers municipalities.
+
+@ NITI Aayog
+Which of the following is NOT done by NITI Aayog?
+* Allocating plan funds to the States
+- Publishing the SDG India Index ~ NITI Aayog does publish this index.
+- Running the Aspirational Districts Programme ~ This is a NITI Aayog programme.
+- Running the Atal Innovation Mission ~ This mission is housed in NITI Aayog.
+= Unlike the Planning Commission, NITI Aayog is a think tank with no power to allocate funds.

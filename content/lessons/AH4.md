@@ -12,7 +12,7 @@ Telugu speakers in the Madras Presidency felt neglected in jobs, education and p
 
 **Andhra State.** It was inaugurated at Kurnool on 1 October 1953 with 11 districts. Tanguturi Prakasam was the first Chief Minister, Neelam Sanjiva Reddy the Deputy Chief Minister and C. M. Trivedi the Governor. The High Court was set up at Guntur in 1954. Bezawada Gopala Reddy became Chief Minister in 1955.
 
-**Press.** Krishna Patrika (1902, Mutnuri Krishna Rao), Andhra Patrika (1908, Kasinadhuni Nageswara Rao; a weekly from Bombay, a daily from Madras from 1914), Prakasam's English daily Swarajya (1921), Maddhuri Annapurnayya's Congress, and Zamin Ryot of Nellore kept the demand alive.
+**Press.** Krishna Patrika (1902, founded at Machilipatnam by Konda Venkatappayya and Dasu Narayana Rao; edited by Mutnuri Krishna Rao from 1907), Andhra Patrika (1908, Kasinadhuni Nageswara Rao; a weekly from Bombay, a daily from Madras from 1914), Prakasam's English daily Swarajya (1921), Maddhuri Annapurnayya's Congress, and Zamin Ryot of Nellore kept the demand alive.
 
 **Library movement.** Ayyanki Venkataramanaiah, "Granthalaya Pitamaha", organised the first Andhra library conference at Vijayawada in 1914 and the Andhra Desa Granthalaya Sangham, which published the journal Granthalaya Sarvaswam. Gadicherla Harisarvottama Rao led the movement for years; Paturi Nagabhushanam ran boat libraries on the canals. Libraries doubled as centres for adult education and nationalism. The Madras Public Libraries Act came in 1948.
 
@@ -98,3 +98,14 @@ Who is called Harikatha Pitamaha? :: Adibhatla Narayana Dasu
 - Library movement :: గ్రంథాలయోద్యమం
 - Pact :: ఒడంబడిక
 - Folk arts :: జానపద కళలు
+
+## Telugu summary
+మద్రాసు ప్రెసిడెన్సీలో ఉద్యోగాలు, విద్య, ప్రభుత్వ వ్యయం విషయంలో తమకు అన్యాయం జరుగుతోందని తెలుగువారు భావించారు. అందుకే 1911 నుంచి ప్రత్యేక రాష్ట్రం (separate province) కావాలని కోరడం మొదలుపెట్టారు. 1913లో బాపట్లలో తొలిసారి జరిగిన ఆంధ్ర మహాసభ ఈ కోరికను నలభై ఏళ్ల పాటు ముందుకు తీసుకెళ్లింది. కోస్తా జిల్లాల ఆధిపత్యంపై రాయలసీమ నాయకులకు ఉన్న భయాలను 1937 నాటి శ్రీబాగ్ ఒడంబడిక (Sri Bagh Pact) తీర్చింది. స్వాతంత్ర్యం తరువాత ధార్ కమిషన్, జేవీపీ కమిటీ అనే రెండు సంఘాల వల్ల ఈ డిమాండు ఆలస్యమైంది. చివరికి ఆమరణ నిరాహార దీక్ష (fast unto death) చేసిన పొట్టి శ్రీరాములు 1952 డిసెంబరులో మరణించడంతో కేంద్రం అంగీకరించక తప్పలేదు. 1953 అక్టోబరు 1న ఆంధ్ర రాష్ట్రం ఏర్పడింది. పత్రికలు, గ్రంథాలయోద్యమం (library movement), జానపద కళలు (folk arts) ఈ ఆలోచనను సామాన్య ప్రజల్లోకి తీసుకెళ్లాయి.
+
+## Telugu quick sheet
+- 1913 బాపట్ల ఆంధ్ర మహాసభ (అధ్యక్షుడు బి. ఎన్. శర్మ); 1914 విజయవాడ సభ (అధ్యక్షుడు న్యాపతి సుబ్బారావు).
+- 1918 ఆంధ్ర ప్రాంతీయ కాంగ్రెస్ కమిటీ; 1920 నాగపూర్ కాంగ్రెస్ సమావేశం; 1926 ఆంధ్ర విశ్వవిద్యాలయం.
+- 1937 శ్రీబాగ్ ఒడంబడిక: సాగునీటిలో రాయలసీమకు ప్రాధాన్యం; రాజధాని లేదా హైకోర్టులో ఒకదాన్ని ఎంచుకునే అవకాశం రాయలసీమకు.
+- 1948 ధార్ కమిషన్; 1949 జేవీపీ కమిటీ; 1952 పొట్టి శ్రీరాములు దీక్ష; 1953 అక్టోబరు 1న కర్నూలు రాజధానిగా ఆంధ్ర రాష్ట్రం.
+- ముఖ్యమంత్రి టంగుటూరి ప్రకాశం; ఉప ముఖ్యమంత్రి నీలం సంజీవరెడ్డి; గవర్నర్ సి. ఎం. త్రివేది; 11 జిల్లాలు.
+- పత్రికలు: కృష్ణా పత్రిక, ఆంధ్ర పత్రిక. గ్రంథాలయోద్యమం: అయ్యంకి వెంకటరమణయ్య. జానపద కళలు: బుర్రకథ, హరికథ.

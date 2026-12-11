@@ -8,7 +8,7 @@ A word processor is a program for typing and formatting documents such as letter
 
 **Paragraph alignment.** Ctrl+L left, Ctrl+E centre, Ctrl+R right, Ctrl+J justify.
 
-**Line spacing and indents.** Word: Home > Line and Paragraph Spacing, or Ctrl+1 single, Ctrl+5 for 1.5 lines, Ctrl+2 double. Writer: Format > Line Spacing, or Format > Paragraph. A first-line indent moves only the first line in. A hanging indent leaves the first line and moves the other lines in. Set both in the Paragraph dialog or by dragging the markers on the ruler.
+**Line spacing and indents.** Word: Home > Line and Paragraph Spacing, or Ctrl+1 single, Ctrl+5 for 1.5 lines, Ctrl+2 double. Writer: Format > Spacing, or Format > Paragraph. A first-line indent moves only the first line in. A hanging indent leaves the first line and moves the other lines in. Set both in the Paragraph dialog or by dragging the markers on the ruler.
 
 **Bullets and numbering.** Select the lines. Word: Home > Bullets or Home > Numbering. Writer: Format > Bullets and Numbering, or the list buttons on the toolbar.
 
@@ -78,3 +78,15 @@ What are the two inputs of a mail merge? :: A main document and a data source
 - Table :: పట్టిక
 - Header and footer :: హెడర్ మరియు ఫుటర్
 - Mail merge :: మెయిల్ మెర్జ్
+
+## Telugu summary
+వర్డ్ ప్రాసెసర్ (word processor) అనేది లేఖలు, ప్రకటనలు, నివేదికలు వంటి పత్రాలను టైప్ చేసి, వాటికి చక్కని రూపం ఇచ్చే ప్రోగ్రామ్. Microsoft Word, LibreOffice Writer దీనికి ఉదాహరణలు. పరీక్షలో ఇచ్చిన పేరాను టైప్ చేసి, తరువాత దాన్ని ఫార్మాట్ చేయాలి: ఫాంట్ పేరు, పరిమాణం మార్చడం, పేరా అమరిక (alignment), పంక్తుల మధ్య దూరం (line spacing), పేజీ అంచులు అంటే మార్జిన్లు (margins), పట్టిక (table), చిత్రం చేర్చడం, కొన్నిసార్లు మెయిల్ మెర్జ్ (mail merge). టైప్ చేసేటప్పుడు ప్రతి పంక్తి చివర Enter నొక్కకూడదు; కొత్త పేరా మొదలుపెట్టడానికి మాత్రమే నొక్కాలి. Ctrl+S తో తరచూ సేవ్ చేయాలి. అమరికకు Ctrl+L, Ctrl+E, Ctrl+R, Ctrl+J; పదాన్ని మార్చడానికి Ctrl+H; అక్షరదోషాల తనిఖీకి F7; కొత్త పేజీకి Ctrl+Enter వాడాలి. మెయిల్ మెర్జ్ అంటే ఒకే లేఖను, పేర్ల జాబితాను కలిపి ప్రతి వ్యక్తికి వేరు వేరు లేఖలు తయారుచేయడం.
+
+## Telugu quick sheet
+- అమరిక: Ctrl+L ఎడమ, Ctrl+E మధ్య, Ctrl+R కుడి, Ctrl+J జస్టిఫై.
+- Word లో పంక్తుల మధ్య దూరం: Ctrl+1 సింగిల్, Ctrl+5 ఒకటిన్నర, Ctrl+2 డబుల్.
+- Ctrl+H: పదాన్ని మార్చడం (Replace).
+- F7: అక్షరదోషాల తనిఖీ (spell check).
+- Ctrl+Enter: పేజీ బ్రేక్.
+- పట్టిక చివరి సెల్‌లో Tab నొక్కితే కొత్త అడ్డు వరుస వస్తుంది.
+- మెయిల్ మెర్జ్ = ప్రధాన పత్రం + డేటా సోర్స్ + మెర్జ్ ఫీల్డులు.

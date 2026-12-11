@@ -34,6 +34,18 @@ export async function syncContent(fetcher: typeof fetch = fetch): Promise<{ ok: 
     return { ok: true, updated: true, message: `Content updated to version ${nb.version}.` };
   } catch (e) { return { ok: false, updated: false, message: 'Could not reach the update server. You are offline or the server is unavailable; your saved content still works.' }; }
 }
+export interface FeedItem { id: string; date: string; title: string; url: string; source: string; scope: 'N' | 'A' | 'I'; exam: boolean }
+export interface Feed { fetchedAt: string; note: string; sources: { name: string; ok: boolean; count: number }[]; items: FeedItem[] }
+const FEED_KEY = 'ag2.feed';
+export function getFeed(): Feed { try { const f = JSON.parse(localStorage.getItem(FEED_KEY) || 'null'); if (f && Array.isArray(f.items)) return f; } catch { /* none yet */ } return { fetchedAt: '', note: '', sources: [], items: [] }; }
+/** Downloads the automatic headline feed. Independent of the content bundle; never throws. */
+export async function syncFeed(fetcher: typeof fetch = fetch): Promise<{ ok: boolean; message: string }> {
+  try { const f = await (await fetcher(REMOTE + 'feed.json?t=' + Date.now(), { cache: 'no-store' })).json();
+    if (!f || !Array.isArray(f.items)) return { ok: false, message: 'The headline feed had an unexpected format.' };
+    if (!f.items.length) return { ok: true, message: 'The headline feed is empty at the moment.' };
+    localStorage.setItem(FEED_KEY, JSON.stringify(f)); return { ok: true, message: `Headlines updated: ${f.items.length} items, fetched ${String(f.fetchedAt).slice(0, 16).replace('T', ' ')} UTC.` };
+  } catch { return { ok: false, message: 'Could not download headlines. Check your connection.' }; }
+}
 export const daysBetween = (a: string | number, b: string | number) => Math.floor((new Date(b).getTime() - new Date(a).getTime()) / 86400000);
 export const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 export const addDays = (iso: string, n: number) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };

@@ -117,3 +117,123 @@ Public interest litigation in India is associated mainly with:
 - Justices Fazl Ali and Mukherjea ~ They belonged to the first decade of the court.
 - Justices Sikri and Hegde ~ They are linked with the Kesavananda Bharati judgment.
 = Bhagwati and Krishna Iyer relaxed locus standi in the late 1970s and 1980s.
+
+@ Lok Sabha
+After the 104th Amendment ended the nomination of Anglo-Indian members, the maximum strength of the Lok Sabha is:
+* 550
+- 552 ~ That was the maximum when two Anglo-Indian members could be nominated.
+- 543 ~ That is the present strength, not the constitutional maximum.
+- 545 ~ That was the working strength when two Anglo-Indian members were nominated.
+= The maximum is 530 members from the states and 20 from the Union Territories, which makes 550.
+
+@ Rajya Sabha
+The elected members of the Rajya Sabha are chosen by the:
+* Elected members of state Legislative Assemblies through proportional representation by single transferable vote
+- Voters of each state through direct election ~ Direct election is used for the Lok Sabha, not the Rajya Sabha.
+- Members of the Lok Sabha by simple majority ~ The Lok Sabha has no role in electing Rajya Sabha members.
+- Members of both Houses of the state legislature by the first-past-the-post method ~ Legislative Councils take no part and the method is the single transferable vote.
+= Of the maximum 250 members, 238 are elected by the state assemblies by proportional representation and 12 are nominated.
+
+@ Parliamentary procedure
+The quorum needed to hold a sitting of either House of Parliament is:
+* One-tenth of the total membership of the House
+- One-third of the total membership of the House ~ One-third is the share of Rajya Sabha members retiring every two years.
+- One-half of the members present ~ Quorum is counted on total membership, not on those present.
+- Two-thirds of the members present and voting ~ That is a special majority for certain resolutions, not the quorum.
+= Article 100 fixes the quorum at one-tenth of the total number of members of the House.
+
+@ Sessions
+The maximum gap allowed between two sessions of Parliament is:
+* Six months
+- Three months ~ The Constitution allows a longer gap.
+- Fourteen days ~ That is the time the Rajya Sabha has to return a Money Bill.
+- One year ~ The Constitution allows only six months.
+= Six months must not pass between the last sitting of one session and the first sitting of the next.
+
+@ All-India Services
+A new All-India Service can be created by Parliament only after:
+* The Rajya Sabha passes a resolution by a two-thirds majority under Article 312
+- The Lok Sabha passes a resolution by a two-thirds majority under Article 312 ~ Article 312 gives this power to the Rajya Sabha, not the Lok Sabha.
+- The President issues an ordinance under Article 123 ~ An ordinance cannot replace the Rajya Sabha resolution that Article 312 requires.
+- Half of the state legislatures ratify the proposal ~ Ratification by states belongs to certain constitutional amendments, not to Article 312.
+= Article 312 is one of the two special powers of the Rajya Sabha, the other being Article 249.
+
+@ Legislative Council size
+The strength of a Legislative Council must be:
+* Not more than one-third of the Assembly and not less than 40
+- Not more than one-half of the Assembly and not less than 40 ~ The upper limit is one-third, not one-half.
+- Not more than one-third of the Assembly and not less than 60 ~ The lower limit is 40; 60 is the usual minimum for an Assembly.
+- Not more than one-fourth of the Assembly and not less than 30 ~ Neither figure matches the Constitution.
+= A Council may have at most one-third of the Assembly's strength and at least 40 members.
+
+@ Electoral college
+For the election of the President, the elected members of the Assemblies of which Union Territories are counted along with the states?
+* Delhi and Puducherry
+- Delhi and Chandigarh ~ Chandigarh has no Legislative Assembly.
+- Puducherry and Lakshadweep ~ Lakshadweep has no Legislative Assembly.
+- Delhi and the Andaman and Nicobar Islands ~ The Andaman and Nicobar Islands have no Legislative Assembly.
+= Article 54 treats the National Capital Territory of Delhi and Puducherry as states for the electoral college.
+
+@ Articles on the executive
+Which one of the following pairs is correctly matched?
+* Ordinance-making power of the Governor : Article 213
+- Pardoning power of the President : Article 123 ~ Article 123 is the President's ordinance power; pardon is Article 72.
+- Attorney General of India : Article 165 ~ Article 165 is the Advocate General of a state; the Attorney General is Article 76.
+- Impeachment of the President : Article 74 ~ Article 74 is about ministerial advice; impeachment is Article 61.
+= The President issues ordinances under Article 123 and the Governor under Article 213.
+
+@ Vice-President
+With reference to the Vice-President of India, which statement is correct?
+* Nominated members of both Houses of Parliament vote in the Vice-President's election
+- Elected members of state Legislative Assemblies vote in the Vice-President's election ~ Assemblies take part only in the President's election.
+- The Vice-President is a member of the Rajya Sabha and votes on every bill ~ He chairs the House as ex-officio Chairman but is not its member.
+- The Vice-President presides over a joint sitting of the two Houses ~ The Speaker of the Lok Sabha presides over a joint sitting.
+= The Vice-President is elected by all members of both Houses, elected and nominated.
+
+@ Law officers
+The first law officer of a state government is the:
+* Advocate General, appointed under Article 165
+- Attorney General, appointed under Article 76 ~ The Attorney General is the first law officer of the Union.
+- Chief Justice of the High Court ~ He heads the state judiciary and is not the government's law officer.
+- State Law Minister ~ A minister is a political executive, not the law officer named by the Constitution.
+= Article 165 provides for an Advocate General in each state, appointed by the Governor.
+
+@ Parliamentary system
+A feature that belongs to the presidential system and NOT to the parliamentary system is:
+* A single executive head elected for a fixed term
+- Collective responsibility of ministers to the lower House ~ This is the core of the parliamentary system.
+- A nominal head of state alongside a real head of government ~ The dual executive is a parliamentary feature.
+- Dissolution of the lower House before its term ends ~ This is possible in the parliamentary system.
+= The presidential system, as in the USA, has one fixed-term executive head and a separation of powers.
+
+@ Supreme Court strength
+The sanctioned strength of the Supreme Court, including the Chief Justice of India, is:
+* 34
+- 31 ~ That was the strength before it was raised in 2019.
+- 33 ~ That is the number of judges other than the Chief Justice.
+- 26 ~ That was the strength before 2009.
+= The court has the Chief Justice and up to 33 other judges.
+
+@ Removal of judges
+A judge of the Supreme Court can be removed on the ground of:
+* Proved misbehaviour or incapacity
+- Violation of the Constitution ~ That is the ground for impeaching the President under Article 61.
+- Loss of confidence of the Lok Sabha ~ That applies to the Council of Ministers.
+- Insolvency or paid employment outside office ~ These are grounds for removing members of Public Service Commissions, not judges.
+= Removal needs an address by each House passed by a special majority for proved misbehaviour or incapacity.
+
+@ Supreme Court jurisdiction
+Consider the following pairs: (1) Court of record : Article 129, (2) Original jurisdiction : Article 131, (3) Writs by High Courts : Article 32. Which of the pairs are correctly matched?
+* 1 and 2 only
+- 1 and 3 only ~ Pair 3 is wrong and pair 2 is right.
+- 2 and 3 only ~ Pair 3 is wrong and pair 1 is right.
+- 1, 2 and 3 ~ Pair 3 is wrong because High Courts issue writs under Article 226.
+= Article 32 is the writ jurisdiction of the Supreme Court; High Courts act under Article 226.
+
+@ Appointment of judges
+The National Judicial Appointments Commission, struck down by the Supreme Court in 2015, had been created by the:
+* 99th Amendment
+- 91st Amendment ~ It capped the size of the Council of Ministers.
+- 101st Amendment ~ It introduced the Goods and Services Tax.
+- 104th Amendment ~ It ended Anglo-Indian nomination to the legislatures.
+= The court struck down the 99th Amendment and restored the collegium system.

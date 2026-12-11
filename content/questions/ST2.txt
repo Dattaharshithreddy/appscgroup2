@@ -114,6 +114,126 @@ The National Green Hydrogen Mission aims at an annual production capacity by 203
 A 1,000 MW ultra mega solar park in Andhra Pradesh is located in the district of:
 * Kurnool
 - Srikakulam ~ A nuclear plant is planned at Kovvada there.
-- Krishna ~ It has a thermal station near Vijayawada.
-- Visakhapatnam ~ It has the Simhadri thermal station.
-= The Kurnool Ultra Mega Solar Park is at Panyam.
+- Krishna ~ The park is in Rayalaseema, not in the Krishna delta.
+- Visakhapatnam ~ The Simhadri thermal station is near it, not the solar park.
+= The Kurnool Ultra Mega Solar Park lies around Gani and Sakunala villages.
+
+@ Commercial and non-commercial energy
+An example of a non-commercial source of energy is:
+* Firewood gathered by households
+- Coal ~ It is mined and traded, so it is commercial energy.
+- Electricity ~ It is sold to consumers, so it is commercial energy.
+- Petroleum ~ It is traded in the market, so it is commercial energy.
+= Non-commercial energy such as firewood and dung is gathered and not traded.
+
+@ Capacity and generation
+Coal and lignite form a little under half of India's installed power capacity but give about 70% of the electricity generated, mainly because:
+* Renewable plants run for fewer hours in a year than coal plants
+- Renewable power is left out of generation statistics ~ It is fully counted in generation data.
+- Coal plants are counted at half their rated capacity ~ Installed capacity is recorded at the full rating.
+- Most of the coal-based power is imported ~ India generates its coal-based power at home.
+= Solar and wind plants produce only when the sun shines or the wind blows, so each GW gives fewer units than a GW of coal.
+
+@ Electricity law
+The Electricity Act, 2003 is best known for:
+* Delicensing generation and providing for open access
+- Creating the Bureau of Energy Efficiency ~ That was done under the Energy Conservation Act, 2001.
+- Fixing Bharat Stage emission norms ~ Those are vehicle emission standards notified separately.
+- Setting ethanol blending targets ~ Those come from the National Policy on Biofuels.
+= The 2003 Act freed generation from licensing, allowed open access and provided for regulatory commissions.
+
+@ Energy policy
+The Integrated Energy Policy of 2006 was based on the report of an expert committee headed by:
+* Kirit Parikh
+- Vijay Kelkar ~ He headed committees on taxation and on the oil and gas sector, not this one.
+- C. Rangarajan ~ He headed a committee on natural gas pricing, not this one.
+- M. S. Swaminathan ~ He headed the National Commission on Farmers.
+= The Kirit Parikh Committee of the Planning Commission prepared the Integrated Energy Policy.
+
+@ Panchamrit
+Under the Panchamrit pledges announced at Glasgow, India promised to cut its total projected carbon emissions up to 2030 by:
+* One billion tonnes
+- Five million tonnes ~ That figure is the yearly green hydrogen production target.
+- 500 million tonnes ~ The number 500 belongs to the non-fossil capacity pledge in GW.
+- 45 billion tonnes ~ The number 45 is the percentage cut in emissions intensity.
+= One of the five pledges was a reduction of one billion tonnes in projected emissions up to 2030.
+
+@ Energy Conservation Act amendment
+The Energy Conservation (Amendment) Act, 2022 is significant because it:
+* Enables a carbon credit trading scheme
+- Created the Bureau of Energy Efficiency ~ The Bureau was set up in 2002 under the original Act.
+- Declared large hydro projects renewable ~ That was a Government decision of 2019.
+- Advanced the E20 target to 2025-26 ~ That was done by amending the biofuels policy.
+= The 2022 amendment empowers the Central Government to specify a carbon credit trading scheme.
+
+@ Biofuel categories
+Under the National Policy on Biofuels, 2018, which of the following is classed as a basic biofuel?
+* First-generation ethanol made from molasses
+- Second-generation ethanol from crop residue ~ The policy places it among advanced biofuels.
+- Bio-CNG ~ The policy places it among advanced biofuels.
+- Algae-based third-generation fuel ~ The policy places it among advanced biofuels.
+= Basic biofuels are first-generation ethanol and biodiesel; the rest are advanced biofuels.
+
+@ Biofuel schemes
+Pradhan Mantri JI-VAN Yojana gives financial support for:
+* Second-generation ethanol plants
+- Solar pumps for farmers ~ That is PM-KUSUM.
+- Rooftop solar for households ~ That is PM Surya Ghar Muft Bijli Yojana.
+- Distribution of LED bulbs ~ That is UJALA.
+= JI-VAN supports integrated bio-ethanol projects that use crop residue and other lignocellulosic biomass.
+
+@ Compressed biogas
+The SATAT initiative promotes:
+* Compressed biogas as a transport fuel
+- Offshore wind farms ~ Those come under the National Offshore Wind Energy Policy, 2015.
+- Small modular nuclear reactors ~ Those are part of the Nuclear Energy Mission.
+- Purchase of electric vehicles ~ That is promoted by FAME and PM E-DRIVE.
+= SATAT (Sustainable Alternative Towards Affordable Transportation) encourages compressed biogas plants.
+
+@ Global Biofuels Alliance
+The Global Biofuels Alliance was launched in 2023 at the:
+* G20 summit in New Delhi
+- COP26 in Glasgow ~ India's Panchamrit pledges were made there in 2021.
+- COP21 in Paris ~ The International Solar Alliance was announced there in 2015.
+- COP28 in Dubai ~ The alliance had already been launched before that meeting.
+= The alliance was launched in September 2023 during India's G20 presidency.
+
+@ BS-VI stage 2
+The second stage of BS-VI norms, which began in April 2023, added:
+* Real driving emission checks
+- A cut in fuel sulphur from 50 to 10 parts per million ~ That came with BS-VI itself in April 2020.
+- Mandatory 20% ethanol blending ~ Blending targets come from the biofuels policy.
+- Star labelling of vehicles ~ Bharat Stage norms deal with emissions and not with star labels.
+= From April 2023 vehicles must meet emission limits in real driving conditions and not only in the laboratory.
+
+@ Hydro power
+Hydro power projects above 25 MW were recognised as a renewable energy source in:
+* 2019
+- 2003 ~ The Electricity Act was passed that year.
+- 2010 ~ The National Solar Mission was launched that year.
+- 2015 ~ The International Solar Alliance and UJALA date from that year.
+= Until 2019 only small hydro projects up to 25 MW were counted as renewable.
+
+@ Nuclear energy
+The Nuclear Energy Mission announced in 2025 aims at a nuclear power capacity by 2047 of:
+* 100 GW
+- 500 GW ~ That is the non-fossil capacity target for 2030.
+- 5 GW ~ The mission's target is far higher.
+- 240 GW ~ That figure is the peak demand level India has already crossed.
+= The mission targets 100 GW by 2047 and promotes small modular reactors.
+
+@ Solar parks
+The Pavagada solar park is located in:
+* Karnataka
+- Rajasthan ~ The Bhadla solar park is there.
+- Andhra Pradesh ~ The Kurnool Ultra Mega Solar Park is there.
+- Gujarat ~ It is a leading solar and wind state, but Pavagada is not there.
+= Pavagada is in Tumakuru district of Karnataka.
+
+@ Clean energy projects of Andhra Pradesh
+The Pinnapuram project in Andhra Pradesh is known as:
+* An integrated renewable energy storage project combining solar, wind and pumped storage
+- A coal-based thermal power station of NTPC ~ That describes Simhadri near Visakhapatnam.
+- A green hydrogen hub on the coast ~ That is planned at Pudimadaka near Visakhapatnam.
+- A nuclear power park ~ A nuclear plant is proposed at Kovvada in Srikakulam district.
+= Pinnapuram combines solar, wind and pumped storage so that renewable power can be supplied round the clock.

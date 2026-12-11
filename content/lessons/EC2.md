@@ -10,7 +10,7 @@ Money is whatever people accept in payment. The Reserve Bank of India issues cur
 
 **Banking.** State Bank of India was formed in 1955 from the Imperial Bank. Fourteen banks were nationalised on 19 July 1969 and six more in 1980. Regional Rural Banks began in 1975; NABARD in 1982. Narasimham Committees (1991, 1998) led to lower CRR and SLR, prudential norms and new private banks. Later steps: SARFAESI Act 2002, Insolvency and Bankruptcy Code 2016, Basel III norms, payments banks and small finance banks (2015), Jan Dhan Yojana (2014), UPI (2016), merger of public sector banks leaving 12 (2020). A non-performing asset is a loan overdue for more than 90 days.
 
-**Inflation.** Demand-pull (too much money chasing too few goods) and cost-push (higher input costs). Measures: Consumer Price Index (base 2012; compiled by the NSO; used for targeting) and Wholesale Price Index (base 2011-12; Office of the Economic Adviser, DPIIT). Related terms: deflation, disinflation (a fall in the rate of inflation), stagflation (inflation with stagnation), core inflation (excluding food and fuel). Remedies: tight monetary policy, lower deficits, better supply, buffer stock releases and imports.
+**Inflation.** Demand-pull (too much money chasing too few goods) and cost-push (higher input costs). Measures: Consumer Price Index (base 2024 in the new series of February 2026, earlier 2012; compiled by the NSO; used for targeting) and Wholesale Price Index (base 2022-23 in the new series of June 2026, earlier 2011-12; Office of the Economic Adviser, DPIIT). Related terms: deflation, disinflation (a fall in the rate of inflation), stagflation (inflation with stagnation), core inflation (excluding food and fuel). Remedies: tight monetary policy, lower deficits, better supply, buffer stock releases and imports.
 
 **Fiscal policy.** Revenue deficit = revenue expenditure - revenue receipts. Fiscal deficit = total expenditure - (revenue receipts + non-debt capital receipts) = total borrowing. Primary deficit = fiscal deficit - interest payments. Deficit financing means covering the gap by borrowing or printing money. The FRBM Act, 2003 set a fiscal deficit target of 3% of GDP; the N. K. Singh Committee (2017) proposed a debt anchor of 60% of GDP. The Budget is the Annual Financial Statement under Article 112; since 2017 it is presented on 1 February and includes the railway budget.
 
@@ -63,7 +63,7 @@ From the feed: the Union Budget 2026-27 set the fiscal deficit at 4.3% of GDP; t
 - Money: M0, M1 (narrow), M3 (broad).
 - RBI 1935; tools: repo, SDF, MSF, CRR, SLR, OMO; MPC 2016; 4% +/- 2%.
 - Banks: SBI 1955; 1969 and 1980 nationalisation; RRBs 1975; NABARD 1982; Narasimham.
-- Inflation: CPI (NSO, 2012), WPI (DPIIT, 2011-12).
+- Inflation: CPI (NSO, base 2024, earlier 2012), WPI (DPIIT, base 2022-23, earlier 2011-12).
 - Deficits: revenue, fiscal, primary; FRBM 2003.
 - GST 2017; BoP: current and capital accounts; FEMA 1999.
 
@@ -85,3 +85,14 @@ Which Act replaced FERA? :: FEMA, 1999
 - Fiscal deficit :: ద్రవ్యలోటు
 - Monetary policy :: ద్రవ్య విధానం
 - Balance of payments :: చెల్లింపుల శేషం
+
+## Telugu summary
+చెల్లింపుల కోసం ప్రజలందరూ అంగీకరించేదే ద్రవ్యం (Money). భారతీయ రిజర్వ్ బ్యాంక్ (RBI) కరెన్సీని జారీ చేస్తుంది, ప్రభుత్వానికీ బ్యాంకులకూ బ్యాంకరుగా పనిచేస్తుంది, రెపో రేటు (repo rate) వంటి సాధనాలతో పరపతిని నియంత్రిస్తుంది. ధరలు నిరంతరంగా పెరుగుతూ పోవడమే ద్రవ్యోల్బణం (Inflation); RBI లక్ష్యం 4%, అనుమతించిన పరిధి 2 నుంచి 6%. ధరలు అదుపు తప్పినప్పుడు RBI రెపో రేటును పెంచి రుణాలను ఖరీదు చేస్తుంది. పన్నులు, వ్యయం, రుణాలకు సంబంధించిన ప్రభుత్వ నిర్ణయాలే కోశ విధానం (Fiscal Policy); ప్రభుత్వం ఒక సంవత్సరంలో ఎంత అప్పు చేస్తుందో ద్రవ్యలోటు (Fiscal Deficit) చూపిస్తుంది. 2017 జూలై 1 నుంచి అమలులోకి వచ్చిన వస్తు సేవల పన్ను (GST) చాలా పరోక్ష పన్నులను ఒకటిగా కలిపింది. మిగతా ప్రపంచంతో దేశం జరిపే అన్ని ఆర్థిక లావాదేవీలను చెల్లింపుల శేషం (Balance of Payments) నమోదు చేస్తుంది.
+
+## Telugu quick sheet
+- ద్రవ్య సరఫరా కొలమానాలు: M0 (రిజర్వ్ ద్రవ్యం), M1 (సంకుచిత ద్రవ్యం), M3 (విస్తృత ద్రవ్యం).
+- RBI స్థాపన 1935; సాధనాలు: రెపో, SDF, MSF, CRR, SLR, బహిరంగ మార్కెట్ చర్యలు (OMO); ద్రవ్య విధాన కమిటీ (MPC) 2016; లక్ష్యం 4% +/- 2%.
+- బ్యాంకులు: SBI 1955; 1969లో 14, 1980లో 6 బ్యాంకుల జాతీయీకరణ; ప్రాంతీయ గ్రామీణ బ్యాంకులు 1975; NABARD 1982; నరసింహం కమిటీలు.
+- ద్రవ్యోల్బణం: CPI (NSO; ఆధారం 2024, అంతకు ముందు 2012), WPI (DPIIT; ఆధారం 2022-23, అంతకు ముందు 2011-12).
+- లోట్లు: రెవెన్యూ లోటు, ద్రవ్యలోటు, ప్రాథమిక లోటు; FRBM చట్టం 2003.
+- GST 1 జూలై 2017; చెల్లింపుల శేషంలో కరెంట్ ఖాతా, మూలధన ఖాతా; FEMA 1999.

@@ -14,7 +14,7 @@ A presentation is a set of slides shown one after another on a screen. Each slid
 
 **Transitions.** A transition is the effect seen when one slide changes to the next, such as Fade, Push or Wipe. It belongs to the whole slide. PowerPoint: Transitions tab; choose an effect, then Apply To All if every slide should use it. Impress: Slide > Slide Transition, which opens in the sidebar.
 
-**Animations.** An animation is the effect on one object inside a slide, such as a title, a bullet point or a picture. PowerPoint: select the object, then the Animations tab. Impress: select the object, then Format > Animation, which opens in the sidebar. There are four kinds: Entrance (the object comes in), Emphasis (it draws attention while on the slide), Exit (it leaves) and Motion Paths (it moves along a line). The start option is On Click, With Previous or After Previous.
+**Animations.** An animation is the effect on one object inside a slide, such as a title, a bullet point or a picture. PowerPoint: select the object, then the Animations tab. Impress: select the object, then View > Animation, which opens in the sidebar. There are four kinds: Entrance (the object comes in), Emphasis (it draws attention while on the slide), Exit (it leaves) and Motion Paths (it moves along a line). The start option is On Click, With Previous or After Previous.
 
 **Views.** Normal view is for editing one slide. Slide Sorter view shows small thumbnails of all slides so that you can drag them into a new order (View > Slide Sorter in both programs). Speaker notes are typed below the slide in the notes pane; the audience does not see them. PowerPoint: View > Notes Page. Impress: View > Notes.
 
@@ -74,3 +74,15 @@ File extension of an Impress presentation? :: .odp
 - Transition :: ట్రాన్సిషన్
 - Animation :: యానిమేషన్
 - Speaker notes :: స్పీకర్ నోట్స్
+
+## Telugu summary
+ప్రజెంటేషన్ (presentation) అంటే తెరపై ఒకదాని తరువాత ఒకటిగా చూపించే స్లయిడ్‌ల (slides) సమూహం. ప్రతి స్లయిడ్‌లో ఒక శీర్షిక, కొన్ని ముఖ్యాంశాలు, కొన్నిసార్లు చిత్రం, చార్ట్, శబ్దం లేదా వీడియో ఉంటాయి. Microsoft PowerPoint ఫైళ్లను .pptx గా, LibreOffice Impress ఫైళ్లను .odp గా సేవ్ చేస్తాయి. కొత్త స్లయిడ్ చేర్చడానికి Ctrl+M నొక్కాలి. లేఅవుట్ (layout) అంటే స్లయిడ్‌లోని ఖాళీ పెట్టెల అమరిక; మొదటి స్లయిడ్‌కు Title Slide లేఅవుట్ వాడతారు. ఒక స్లయిడ్ నుంచి మరో స్లయిడ్‌కు మారేటప్పుడు కనిపించే ప్రభావం ట్రాన్సిషన్ (transition); స్లయిడ్ లోపలి ఒక వస్తువుకు ఇచ్చే ప్రభావం యానిమేషన్ (animation). స్లయిడ్ మాస్టర్ (slide master) లో చేసిన మార్పు అన్ని స్లయిడ్‌లకు ఒకేసారి వర్తిస్తుంది. స్లయిడ్ షోను మొదటి స్లయిడ్ నుంచి మొదలుపెట్టడానికి F5, ప్రస్తుత స్లయిడ్ నుంచి మొదలుపెట్టడానికి Shift+F5 నొక్కాలి; Esc తో షో ముగుస్తుంది.
+
+## Telugu quick sheet
+- లేఅవుట్లు: Title Slide, Title and Content, Two Content, Title Only, Blank.
+- యానిమేషన్ ప్రారంభ ఎంపికలు: On Click, With Previous, After Previous.
+- F5: మొదటి స్లయిడ్ నుంచి షో; Shift+F5: ప్రస్తుత స్లయిడ్ నుంచి షో.
+- షోలో బాణం కీలతో ముందుకు, వెనక్కు వెళ్లవచ్చు; Esc తో షో ముగుస్తుంది.
+- B నొక్కితే నల్ల తెర, W నొక్కితే తెల్ల తెర.
+- ట్రాన్సిషన్ రెండు స్లయిడ్‌ల మధ్య; యానిమేషన్ స్లయిడ్‌లోని ఒక వస్తువుపై.
+- స్లయిడ్ మాస్టర్: అన్ని స్లయిడ్‌ల రూపాన్ని ఒకే చోట నుంచి మార్చవచ్చు.

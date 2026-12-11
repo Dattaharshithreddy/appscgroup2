@@ -1,10 +1,10 @@
 ## Simple
-National income is the money value of all final goods and services a country produces in a year. India measures it as GDP, with 2011-12 as the base year for the series in use. Services produce more than half of the income, yet agriculture still employs the largest share of workers. From 1951 to 2017 India planned its development through twelve Five Year Plans drawn up by the Planning Commission. A payments crisis in 1991 led to the reforms known as liberalisation, privatisation and globalisation. In 2015 NITI Aayog replaced the Planning Commission.
+National income is the money value of all final goods and services a country produces in a year. India measures it as GDP, with 2022-23 as the base year of the new series released in February 2026 (2011-12 before that). Services produce more than half of the income, yet agriculture still employs the largest share of workers. From 1951 to 2017 India planned its development through twelve Five Year Plans drawn up by the Planning Commission. A payments crisis in 1991 led to the reforms known as liberalisation, privatisation and globalisation. In 2015 NITI Aayog replaced the Planning Commission.
 
 ## Detailed
 **Concepts.** GDP: value of final goods and services produced within the country's borders. GNP = GDP + net factor income from abroad. NDP = GDP - depreciation; NNP = GNP - depreciation. NNP at factor cost is the national income. Market price = factor cost + indirect taxes - subsidies. GVA at basic prices + taxes on products - subsidies on products = GDP at market prices. Nominal GDP is at current prices, real GDP at constant prices; their ratio is the GDP deflator. Per capita income = national income divided by population.
 
-**Measurement.** Three methods: product (value added), income and expenditure. The National Statistical Office (formed by merging the CSO and NSSO) under the Ministry of Statistics and Programme Implementation compiles the estimates. Base year 2011-12 has been in use since 2015; a revision to 2022-23 has been announced. Dadabhai Naoroji made the first estimate of national income (1867-68); V. K. R. V. Rao made the first scientific estimate (1931-32); the National Income Committee (1949) was chaired by P. C. Mahalanobis.
+**Measurement.** Three methods: product (value added), income and expenditure. The National Statistical Office (formed by merging the CSO and NSSO) under the Ministry of Statistics and Programme Implementation compiles the estimates. Base year 2011-12 was in use from 2015 (it replaced 2004-05); the new series with base year 2022-23 was released on 27 February 2026. Dadabhai Naoroji made the first estimate of national income (1867-68); V. K. R. V. Rao made the first scientific estimate (1931-32); the National Income Committee (1949) was chaired by P. C. Mahalanobis.
 
 **Sectors and occupation.** Primary (agriculture, forestry, fishing, mining), secondary (manufacturing, construction, utilities), tertiary (services). In gross value added, services contribute about 55%, industry about 27% and agriculture and allied about 18%. In employment the order is reversed: agriculture employs about 45% of workers. This gap means low productivity in farming and disguised unemployment.
 
@@ -20,7 +20,7 @@ National income is the money value of all final goods and services a country pro
 
 ## Key facts
 - National income = NNP at factor cost.
-- Base year in use: 2011-12.
+- Base year in use: 2022-23 (since February 2026); earlier 2011-12.
 - First plan: Harrod-Domar. Second: Mahalanobis.
 - Planning Commission: 15 March 1950. NITI Aayog: 1 January 2015.
 - 1991: LPG reforms; New Industrial Policy on 24 July.
@@ -62,7 +62,7 @@ The feed carries the yearly growth estimates: the First Advance Estimates put re
 
 ## Quick sheet
 - GDP, GNP (+NFIA), NDP, NNP (- depreciation); NNP at FC = national income.
-- NSO; base 2011-12; three methods.
+- NSO; base 2022-23 (earlier 2011-12); three methods.
 - Services about 55% of GVA; agriculture about 45% of workers.
 - Plans: I Harrod-Domar; II Mahalanobis; III failed; 1966-69 holiday; V Garibi Hatao; VIII after reforms; XII last.
 - 1991: BoP crisis; Rao and Manmohan Singh; NIP 24 July.
@@ -71,7 +71,7 @@ The feed carries the yearly growth estimates: the First Advance Estimates put re
 ## Flashcards
 What is national income in the accounts? :: Net National Product at factor cost
 Which body compiles national income estimates? :: National Statistical Office
-What is the base year of the GDP series in use? :: 2011-12
+What is the base year of the GDP series in use? :: 2022-23 (it replaced 2011-12 in February 2026)
 Who made the first scientific estimate of India's national income? :: V. K. R. V. Rao
 Which model did the Second Five Year Plan follow? :: Mahalanobis model
 When was the Planning Commission set up? :: 15 March 1950
@@ -86,3 +86,14 @@ Who chairs NITI Aayog? :: The Prime Minister
 - Five Year Plan :: పంచవర్ష ప్రణాళిక
 - Economic reforms :: ఆర్థిక సంస్కరణలు
 - Economic growth :: ఆర్థిక వృద్ధి
+
+## Telugu summary
+ఒక దేశం ఒక సంవత్సరంలో ఉత్పత్తి చేసిన అంతిమ వస్తువులు, సేవల మొత్తం డబ్బు విలువే జాతీయాదాయం (National Income). భారతదేశం దీనిని స్థూల దేశీయోత్పత్తి (GDP) రూపంలో లెక్కిస్తుంది; ఫిబ్రవరి 2026లో విడుదలైన కొత్త శ్రేణికి ఆధార సంవత్సరం (base year) 2022-23, అంతకు ముందు 2011-12. ఆదాయంలో సగానికి పైగా సేవల రంగం నుంచి వస్తుంది, కానీ ఎక్కువ మంది శ్రామికులకు ఉపాధి ఇచ్చేది ఇప్పటికీ వ్యవసాయమే. 1951 నుంచి 2017 వరకు ప్రణాళికా సంఘం (Planning Commission) రూపొందించిన పన్నెండు పంచవర్ష ప్రణాళికల (Five Year Plans) ద్వారా దేశం తన అభివృద్ధిని ప్రణాళికాబద్ధంగా సాగించింది. 1991లో తలెత్తిన చెల్లింపుల సంక్షోభం సరళీకరణ (liberalisation), ప్రైవేటీకరణ (privatisation), ప్రపంచీకరణ (globalisation) అనే ఆర్థిక సంస్కరణలకు దారి తీసింది. 2015లో ప్రణాళికా సంఘం స్థానంలో నీతి ఆయోగ్ (NITI Aayog) ఏర్పడింది.
+
+## Telugu quick sheet
+- GDPకి విదేశాల నుంచి వచ్చే నికర కారక ఆదాయం (NFIA) కలిపితే GNP; తరుగుదల తీసివేస్తే NDP, NNP; కారక వ్యయం వద్ద NNP = జాతీయాదాయం.
+- లెక్కించే సంస్థ NSO; ఆధార సంవత్సరం 2022-23 (అంతకు ముందు 2011-12); మూడు పద్ధతులు: ఉత్పత్తి, ఆదాయం, వ్యయం.
+- GVAలో సేవల వాటా సుమారు 55%; శ్రామికుల్లో సుమారు 45% మంది వ్యవసాయంలో ఉన్నారు.
+- ప్రణాళికలు: మొదటిది హారడ్-డోమర్ నమూనా; రెండవది మహలనోబిస్ నమూనా; మూడవది విఫలం; 1966-69 ప్రణాళికా విరామం; ఐదవది "గరీబీ హటావో"; ఎనిమిదవది సంస్కరణల తరువాత; పన్నెండవది చివరిది.
+- 1991: చెల్లింపుల శేషం సంక్షోభం; పి. వి. నరసింహారావు, మన్మోహన్ సింగ్; నూతన పారిశ్రామిక విధానం 24 జూలై 1991.
+- నీతి ఆయోగ్ 1 జనవరి 2015: ప్రధానమంత్రి అధ్యక్షుడు; పాలక మండలి (Governing Council); నిధులు కేటాయించే అధికారం లేదు.

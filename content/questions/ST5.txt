@@ -117,3 +117,123 @@ The annual health cover given to each eligible family under Ayushman Bharat PM-J
 - Rs 2 lakh ~ That is the life cover under PM Jeevan Jyoti Bima Yojana.
 - Rs 1 lakh ~ The cover is five times this amount.
 = The cover is for secondary and tertiary hospital care.
+
+@ IPCC
+The Intergovernmental Panel on Climate Change was set up in 1988 by:
+* The World Meteorological Organization and the UN Environment Programme
+- The World Bank and the International Monetary Fund ~ They are financial institutions and did not set it up.
+- The UNFCCC secretariat ~ The UNFCCC came later, in 1992.
+- UNESCO and the Food and Agriculture Organization ~ They did not set up the panel.
+= WMO and UNEP created the panel to assess the science of climate change.
+
+@ Kigali Amendment
+India ratified the Kigali Amendment to the Montreal Protocol in:
+* 2021
+- 2016 ~ The amendment was adopted that year.
+- 1987 ~ The Montreal Protocol itself dates from that year.
+- 2023 ~ India had already ratified it by then.
+= India ratified the amendment in 2021 and will phase down HFCs in steps.
+
+@ Environmental conferences
+The United Nations Environment Programme, headquartered at Nairobi, was an outcome of the:
+* Stockholm Conference, 1972
+- Rio Earth Summit, 1992 ~ It gave the UNFCCC, the CBD and Agenda 21.
+- Kyoto conference, 1997 ~ It adopted the Kyoto Protocol.
+- Paris conference, 2015 ~ It adopted the Paris Agreement.
+= The UN Conference on the Human Environment at Stockholm led to the creation of UNEP.
+
+@ Rio Earth Summit
+Which of these was NOT an outcome of the Rio Earth Summit of 1992?
+* Kyoto Protocol
+- UN Framework Convention on Climate Change ~ It was opened for signature at Rio.
+- Convention on Biological Diversity ~ It was opened for signature at Rio.
+- Agenda 21 ~ It was the action plan adopted at Rio.
+= The Kyoto Protocol was adopted later, in 1997.
+
+@ Kyoto Protocol
+Applying the principle of common but differentiated responsibilities, the Kyoto Protocol set binding emission cuts for:
+* Developed countries only
+- All countries equally ~ The Protocol did not bind developing countries to cuts.
+- Developing countries only ~ They had no binding cuts under it.
+- The five largest emitters only ~ The Protocol did not select countries by rank.
+= Developed countries had to cut emissions, while developing countries had no binding targets.
+
+@ Global Stocktake
+The first Global Stocktake under the Paris Agreement was concluded at:
+* COP28, Dubai
+- COP27, Sharm el-Sheikh ~ It agreed on the Loss and Damage Fund.
+- COP29, Baku ~ It set the new climate finance goal.
+- COP26, Glasgow ~ India announced its Panchamrit pledges there.
+= The stocktake of collective progress was completed at Dubai in 2023.
+
+@ Climate finance
+The climate finance goal agreed at COP29 in Baku asks developed countries to take the lead in providing, by 2035, at least:
+* 300 billion dollars a year
+- 100 billion dollars a year ~ That was the earlier goal set for 2020.
+- 30 billion dollars a year ~ The agreed figure is ten times this.
+- 1.3 trillion dollars a year ~ That is the wider aspiration from all sources, not the core goal.
+= The new collective quantified goal is 300 billion dollars a year by 2035.
+
+@ National Action Plan on Climate Change
+The National Action Plan on Climate Change of 2008 consists of how many national missions?
+* Eight
+- Five ~ That is the number of Panchamrit pledges.
+- Seventeen ~ That is the number of Sustainable Development Goals.
+- Three ~ That is the number of pillars of sustainable development.
+= The plan has eight missions, including the National Solar Mission.
+
+@ Coalition for Disaster Resilient Infrastructure
+The Coalition for Disaster Resilient Infrastructure, launched by India in 2019, has its secretariat at:
+* New Delhi
+- Gurugram ~ The International Solar Alliance is based there.
+- Nairobi ~ The UN Environment Programme is based there.
+- Geneva ~ The World Health Organization is based there.
+= The coalition was launched in 2019 and its secretariat is in New Delhi.
+
+@ 2030 Agenda
+The 2030 Agenda adopted in 2015 contains:
+* 17 goals and 169 targets
+- 8 goals and 169 targets ~ Eight was the number of Millennium Development Goals.
+- 17 goals and 100 targets ~ The targets number 169.
+- 15 goals and 169 targets ~ The goals number 17.
+= The Sustainable Development Goals are 17 in number with 169 targets, to be met by 2030.
+
+@ Health policy
+The National Health Policy, 2017 aims to raise public spending on health to:
+* 2.5% of GDP
+- 1% of GDP ~ That is close to the older level of spending, not the target.
+- 6% of GDP ~ That is the long-standing target for education spending.
+- 10% of GDP ~ The policy sets no such target.
+= The policy targets Government health expenditure of 2.5% of GDP.
+
+@ Health outcomes
+According to NFHS-5 (2019-21), India's total fertility rate was:
+* 2.0
+- 2.2 ~ That was the NFHS-4 figure.
+- 2.7 ~ That was the NFHS-3 figure.
+- 3.4 ~ That was the NFHS-1 figure.
+= NFHS-5 found the rate at 2.0, below the replacement level of 2.1.
+
+@ Disease elimination
+India was certified polio-free by the World Health Organization in:
+* 2014
+- 2011 ~ The last wild polio case in India was reported that year.
+- 1980 ~ Smallpox was declared eradicated worldwide that year.
+- 2020 ~ COVID-19 was declared a pandemic that year.
+= Certification came in 2014, three years after the last case.
+
+@ Ayushman Bharat
+In 2024, cover under Ayushman Bharat PM-JAY was extended to:
+* All citizens aged 70 and above, whatever their income
+- All children below five years ~ No such extension was made.
+- All Central Government employees ~ They are covered by a separate health scheme.
+- All farmers ~ No such extension was made.
+= Senior citizens of 70 and above now get the cover irrespective of income.
+
+@ Mental health
+Tele-MANAS, launched in 2022, provides:
+* Mental health counselling over the telephone
+- Digital health IDs and records ~ That is the Ayushman Bharat Digital Mission.
+- Booking of vaccination slots ~ That was done through CoWIN.
+- Free ambulance transport ~ That is the 108 service.
+= Tele-MANAS is the national tele-mental health programme.

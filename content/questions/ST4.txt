@@ -117,3 +117,123 @@ Oilzapper, used in India to clean oil spills and oily sludge, is:
 - A floating barrier that contains spilled oil ~ That describes a boom.
 - A plant grown to absorb heavy metals ~ That is phytoremediation.
 = The bacteria feed on hydrocarbons and convert them into harmless products.
+
+@ Biomedical waste
+Used needles and other sharps from hospitals are collected in:
+* White translucent puncture-proof containers
+- Yellow bags ~ Those are for anatomical and soiled waste.
+- Red bags ~ Those are for contaminated recyclable plastic.
+- Blue boxes ~ Those are for glassware and metallic implants.
+= Sharps go into white translucent, puncture-proof containers.
+
+@ Waste hierarchy
+In the waste management hierarchy, the least preferred option is:
+* Disposal in landfills
+- Reduction at source ~ It is the most preferred option.
+- Reuse ~ It comes second in order of preference.
+- Recycling ~ It ranks above recovery and disposal.
+= The order is reduce, reuse, recycle, recover and, last, dispose.
+
+@ Composting
+Vermicomposting converts organic waste into manure with the help of:
+* Earthworms
+- Anaerobic bacteria in a digester ~ That is biomethanation, which gives biogas.
+- Burning at high temperature ~ That is incineration.
+- Fungi that break down pollutants ~ That is mycoremediation.
+= Earthworms eat organic waste and their castings form a rich manure.
+
+@ Water quality
+A high Biochemical Oxygen Demand in a river indicates:
+* Heavy pollution by organic matter such as sewage
+- Very clean water ~ Clean water has a low BOD.
+- A high level of dissolved salts ~ Salts are measured as total dissolved solids, not as BOD.
+- Radioactive contamination ~ BOD does not measure radioactivity.
+= BOD is the oxygen that microbes need to break down the organic matter in water.
+
+@ Eutrophication
+Eutrophication of a lake is caused mainly by:
+* Excess nutrients such as nitrates and phosphates
+- Oil spills ~ They cause oil pollution, not nutrient enrichment.
+- Discharge of hot water ~ That is thermal pollution.
+- Sulphur dioxide emissions ~ They lead to acid rain.
+= Nutrients cause algal blooms, and their decay uses up the dissolved oxygen.
+
+@ Metal poisoning
+Itai-itai disease is linked to long exposure to:
+* Cadmium
+- Mercury ~ It causes Minamata disease.
+- Arsenic ~ It causes skin lesions and blackfoot disease.
+- Lead ~ It damages the nervous system, especially in children.
+= Cadmium weakens the bones and kidneys; the disease was first reported in Japan.
+
+@ Smog
+Photochemical smog is called oxidising smog because it contains:
+* Ozone and PAN formed from nitrogen oxides and hydrocarbons in sunlight
+- Smoke and sulphur dioxide in cool humid air ~ That is classical London smog, which is reducing.
+- Methane from paddy fields ~ Methane is a greenhouse gas and not a smog component.
+- Chlorofluorocarbons ~ They deplete stratospheric ozone and do not form smog.
+= Los Angeles type smog forms in warm, sunny weather and is rich in oxidants.
+
+@ Air quality law
+The Commission for Air Quality Management Act, 2021 applies to:
+* The National Capital Region and adjoining areas
+- Every city covered by the National Clean Air Programme ~ That programme has no such statutory commission.
+- The Ganga basin ~ River cleaning there comes under Namami Gange.
+- Coastal industrial zones ~ The Act is not about coastal zones.
+= The commission coordinates action on air pollution in Delhi-NCR and the neighbouring states.
+
+@ Bt brinjal
+The status of Bt brinjal in India is that it has been:
+* Under a moratorium on commercial release since 2010
+- Grown commercially since 2002 ~ That describes Bt cotton.
+- Recommended for environmental release in 2022 ~ That describes GM mustard DMH-11.
+- Certified as an organic crop ~ A transgenic crop cannot be certified organic.
+= The Government placed a moratorium on Bt brinjal in 2010 and it continues.
+
+@ Risks of transgenic crops
+The pink bollworm is often cited in debates on GM crops in India because it:
+* Has developed resistance to Bt cotton
+- Is the organism from which the Bt gene is taken ~ The gene comes from the bacterium Bacillus thuringiensis.
+- Pollinates GM mustard ~ Mustard is pollinated mainly by bees.
+- Is used as a biofertiliser ~ It is a pest of cotton.
+= Pest resistance is one of the main risks of relying on a single transgenic trait.
+
+@ Biosafety regulation
+The Review Committee on Genetic Manipulation, which oversees GM research, functions under the:
+* Department of Biotechnology
+- Ministry of Environment, Forest and Climate Change ~ GEAC works there.
+- Food Safety and Standards Authority of India ~ It regulates GM food.
+- Indian Council of Agricultural Research ~ It conducts farm research but does not host this committee.
+= RCGM monitors research and confined trials, while GEAC approves environmental release.
+
+@ Natural farming in Andhra Pradesh
+Andhra Pradesh Community Managed Natural Farming is implemented by:
+* Rythu Sadhikara Samstha
+- The Energy and Resources Institute ~ It developed Oilzapper.
+- Genetic Engineering Appraisal Committee ~ It appraises GM crops.
+- Andhra Pradesh Pollution Control Board ~ It enforces pollution laws.
+= Rythu Sadhikara Samstha is the State's farmer empowerment body that runs the programme.
+
+@ Bioremediation types
+Adding nutrients to a polluted site to stimulate the microbes already present there is called:
+* Biostimulation
+- Bioaugmentation ~ That adds new microbes to the site.
+- Phytoremediation ~ That uses plants.
+- Landfarming ~ That is an ex-situ method of spreading and tilling excavated soil.
+= Biostimulation feeds the native microbes so that they break down pollutants faster.
+
+@ Ex-situ bioremediation
+An example of an ex-situ bioremediation technique is:
+* Biopiles
+- Bioventing ~ It supplies air to the soil at the site, so it is in-situ.
+- Biosparging ~ It injects air below the water table at the site, so it is in-situ.
+- Biostimulation at the site ~ It is an in-situ method.
+= In ex-situ methods such as biopiles the polluted material is dug out and treated elsewhere.
+
+@ Organic farming
+The first Indian state to become fully organic is:
+* Sikkim
+- Andhra Pradesh ~ It is known for its natural farming programme but is not fully organic.
+- Kerala ~ It promotes organic farming but was not the first fully organic state.
+- Uttarakhand ~ It promotes organic farming but was not the first fully organic state.
+= Sikkim was declared fully organic in 2016.

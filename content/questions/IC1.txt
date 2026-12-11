@@ -117,3 +117,123 @@ How many Schedules did the Constitution have when it came into force?
 - 12 ~ That is the present number.
 - 9 ~ The Ninth Schedule was added in 1951.
 = The original Constitution had 395 Articles, 22 Parts and 8 Schedules.
+
+@ Constitutional development
+Which Act transferred the government of India from the East India Company to the Crown?
+* Government of India Act, 1858
+- Regulating Act, 1773 ~ It was the first step of Parliament to regulate the Company's rule.
+- Pitt's India Act, 1784 ~ It tightened control over the Company but kept the Company's rule.
+- Charter Act, 1853 ~ It was the last Charter Act and left the Company in place.
+= Crown rule began with the Government of India Act, 1858.
+
+@ Act of 1935
+Provincial autonomy, three lists of subjects and a Federal Court were features of the:
+* Government of India Act, 1935
+- Government of India Act, 1919 ~ It gave dyarchy in the provinces and a bicameral central legislature.
+- Indian Councils Act, 1909 ~ It is known for separate electorates.
+- Indian Independence Act, 1947 ~ It ended British rule and did not create these institutions.
+= The 1935 Act, with these features, is the largest single source of the Constitution.
+
+@ Cabinet Mission
+The Constituent Assembly of India was set up under the:
+* Cabinet Mission Plan of 1946
+- Government of India Act, 1935 ~ It gave provincial autonomy and a federal scheme, not a constituent assembly.
+- Indian Councils Act, 1909 ~ It dealt with legislative councils and separate electorates.
+- Government of India Act, 1919 ~ It introduced dyarchy in the provinces.
+= The Assembly was formed under the Cabinet Mission Plan and first met on 9 December 1946.
+
+@ Time taken
+The framing of the Constitution took:
+* 2 years, 11 months and 18 days
+- 2 years, 11 months and 26 days ~ The count ends on 26 November 1949, giving 18 days.
+- 3 years, 1 month and 18 days ~ The work was finished in under three years.
+- 1 year, 11 months and 18 days ~ The work ran from December 1946 to November 1949.
+= From the first meeting on 9 December 1946 to adoption on 26 November 1949 is 2 years, 11 months and 18 days.
+
+@ Dates of the Assembly
+Which date is correctly matched with its event?
+* 29 August 1947 : Drafting Committee set up
+- 9 December 1946 : Objectives Resolution moved ~ The Assembly first met that day; the resolution came on 13 December.
+- 11 December 1946 : Constitution adopted ~ Rajendra Prasad was elected president that day.
+- 26 November 1949 : Constitution commenced ~ It was adopted that day and commenced on 26 January 1950.
+= The Drafting Committee under B. R. Ambedkar was set up on 29 August 1947.
+
+@ Borrowed features
+Which pair of feature and source is correctly matched?
+* Procedure established by law : Japan
+- Fundamental Duties : Ireland ~ The duties were modelled on the USSR; Ireland gave the Directive Principles.
+- Residuary powers with the Centre : Australia ~ That feature came from Canada.
+- Suspension of rights in an emergency : USA ~ That feature came from Weimar Germany.
+= The phrase "procedure established by law" in Article 21 follows the Japanese constitution.
+
+@ South Africa
+From the constitution of South Africa, India took the:
+* Procedure of amendment and the election of Rajya Sabha members
+- Nomination of members to the Rajya Sabha ~ That came from Ireland.
+- Joint sitting of the two Houses ~ That came from Australia.
+- Office of the Vice-President ~ That came from the USA.
+= South Africa is the source for the amendment procedure and the election of Rajya Sabha members.
+
+@ Preamble statements
+Which statement about the Preamble is correct?
+* It has been amended only once, by the 42nd Amendment
+- It can be enforced in a court of law ~ The Preamble is not enforceable.
+- It is not a part of the Constitution ~ The Supreme Court held in 1973 that it is a part.
+- It promises justice that is social, economic and religious ~ The three forms are social, economic and political.
+= The 42nd Amendment of 1976 is the only amendment of the Preamble.
+
+@ Right to education
+Article 21A, on education for children of 6 to 14 years, was inserted by the:
+* 86th Amendment
+- 42nd Amendment ~ It added the Fundamental Duties and changed the Preamble.
+- 44th Amendment ~ It removed the right to property from Part III.
+- 106th Amendment ~ It concerns reservation of seats for women in legislatures.
+= The 86th Amendment of 2002 added Article 21A and the eleventh Fundamental Duty.
+
+@ Groups of rights
+Articles 23 and 24 of the Constitution deal with the:
+* Right against exploitation
+- Right to freedom ~ That covers Articles 19 to 22.
+- Right to freedom of religion ~ That covers Articles 25 to 28.
+- Cultural and educational rights ~ They are in Articles 29 and 30.
+= The right against exploitation is contained in Articles 23 and 24.
+
+@ Writs
+A higher court stops a lower court from exceeding its jurisdiction by the writ of:
+* Prohibition
+- Certiorari ~ It quashes an order already made.
+- Mandamus ~ It commands the performance of a public duty.
+- Quo warranto ~ It tests a person's authority to hold a public office.
+= Prohibition forbids a lower court or tribunal from going beyond its power.
+
+@ Directive Principles list
+Free legal aid is the subject of:
+* Article 39A
+- Article 44 ~ It concerns a uniform civil code.
+- Article 45 ~ It concerns early childhood care.
+- Article 51 ~ It concerns international peace.
+= Article 39A directs the State to provide free legal aid.
+
+@ Rights and Directives
+In the Champakam Dorairajan case (1951) the Supreme Court held that:
+* Fundamental Rights prevail over the Directive Principles
+- Parliament cannot amend the Fundamental Rights ~ That was held in Golaknath in 1967.
+- Parliament cannot destroy the basic structure ~ That was held in Kesavananda Bharati in 1973.
+- The Constitution rests on a balance between Parts III and IV ~ That was said in Minerva Mills in 1980.
+= The 1951 ruling placed the enforceable rights above the non-enforceable directives.
+
+@ Eleventh duty
+The eleventh Fundamental Duty requires:
+* A parent or guardian to provide opportunities for education to a child of 6 to 14 years
+- Every citizen to vote in elections ~ Voting is not among the Fundamental Duties.
+- Every citizen to pay taxes ~ Paying taxes is not among the Fundamental Duties.
+- Every citizen to undergo military training ~ No such duty is listed in Article 51A.
+= The 86th Amendment added this duty to the ten introduced by the 42nd Amendment.
+
+@ Ratification by states
+Which of the following needs ratification by half of the state legislatures in addition to a special majority in Parliament?
+* A change in the manner of election of the President
+- Formation of a new state ~ That is done by a simple majority under Article 3.
+- An amendment of a Fundamental Right ~ That needs only the special majority of Parliament.
+- An amendment of a Directive Principle ~ That needs only the special majority of Parliament.
+= Federal provisions such as the election of the President, the Lists and the higher judiciary need ratification by the states.

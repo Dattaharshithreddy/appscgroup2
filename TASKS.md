@@ -5,7 +5,11 @@ Status on 2026-12-10. This file is the persistent list of what is done and what 
 ## Done and tested
 - [x] Syllabus: all 47 topics carry the official wording, checked against the APPSC syllabus PDF supplied on 2026-12-10
 - [x] Lessons with all sections, flashcards and Telugu glossary for all 47 topics (current affairs is taught through the dated feed)
-- [x] 615 written practice questions with a reason for every wrong option (15 per topic), plus question generators for M2, M3, M4
+- [x] 914 written practice questions with a reason for every wrong option (15 per Screening and CPT topic, 30 per Mains topic), plus question generators for M2, M3, M4
+- [x] Second-pass fact check of every lesson and question file by independent AI agents (2026-12-11); about 30 corrections applied
+- [x] Telugu summary and quick sheet in every lesson (AI-written, not reviewed)
+- [x] Automatic headline feed: `.github/workflows/feed.yml` refreshes `content-dist/feed.json` every six hours from news RSS feeds; the app downloads it on launch and shows it under Current affairs > Latest headlines
+- [x] App logo, launcher icons and splash screen; back and forward buttons, Android back key, previous/next topic buttons
 - [x] Previous-year papers transcribed from scans of the real booklets and keyed from the APPSC final keys supplied on 2026-12-11: 2024 (139 usable), 2019 (139), 2017 (147). 20 questions that APPSC deleted or gave two answers for are shown without a key; 5 figure questions were not transcribed. The 2017 key is APPSC's published key plus its final decision of 28 March 2017 as reported by Sakshi Education. The 2019 key is for Set A and was mapped to the Series C booklet by matching question text
 - [x] Current affairs Jan to 8 Dec 2026: 490 entries with status and source link, 120 questions, monthly revision lists
 - [x] Full-length mocks for the Screening Test and both Mains papers
@@ -17,7 +21,7 @@ Status on 2026-12-10. This file is the persistent list of what is done and what 
 - [ ] Install the APK on a real phone and check it there (the app was tested only in desktop Chrome at phone size); reminders, file export and sharing are untested on a device
 - [ ] Review by a subject expert. Every lesson and practice-question key was written by an AI model; previous-paper explanations too (their answers are official). Lessons for ST4, ST5, CP2, CP3, CP4 and all previous-paper transcriptions were produced by parallel agents and only format-checked, not read line by line
 - [ ] Confirm notification number, exam date, vacancies, negative marking and CPT rules against the official notification
-- [ ] Mains pools are exactly 75 questions per section plus previous-paper questions, so Mains mocks repeat; more questions are needed for variety
-- [ ] Telugu translation of lessons and questions (today: labels, topic names, glossaries only)
-- [ ] Current affairs after 8 Dec 2026, and time-sensitive figures inside lessons (budgets, capacities, rankings) need refreshing before the exam
-- [ ] App icon and release signing (the build is a debug APK with the default icon)
+- [ ] Telugu for the full lesson text and for questions (today: labels, topic names, glossary, summary and quick sheet)
+- [ ] The curated current-affairs digest (with questions and revision lists) stops at 8 Dec 2026. After that the app only has the automatic headline feed, which nobody checks or summarises. Time-sensitive figures inside lessons (budgets, capacities, rankings) are also frozen
+- [ ] Three feed sources (PIB, Indian Express x2) refuse automated requests; the feed runs on The Hindu and Times of India only. GitHub pauses scheduled workflows after 60 days without repository activity
+- [ ] Release signing for the Play Store (the build is a debug APK; a signing key must be created and kept secret by the owner)

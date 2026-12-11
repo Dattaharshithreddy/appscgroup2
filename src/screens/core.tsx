@@ -15,7 +15,8 @@ export function Onboarding() {
   const scr = B.topics.filter((x) => ['H', 'G', 'S', 'M'].includes(x.subject));
   const done = () => { setState((s) => { s.profile = { ...p, onboarded: true }; }); nav('/', { replace: true }); };
   return (<main>
-    <h1 style={{ marginTop: 24 }}>APPSC Group 2 · 60-day preparation</h1>
+    <img src="./logo.png" alt="" width={72} height={72} style={{ borderRadius: 16, marginTop: 24 }} />
+    <h1 style={{ marginTop: 8 }}>APPSC Group 2 · 60-day preparation</h1>
     <p className="mute">Four short questions set up your plan. You can change every answer later in Settings.</p>
     <Bar v={(step + 1) / 4} />
     <div className="card" style={{ marginTop: 14 }}>
@@ -29,7 +30,7 @@ export function Onboarding() {
         <button className={'opt' + (p.focus === 'ALL' ? ' sel' : '')} onClick={() => setP({ ...p, focus: 'ALL' })}>Screening and Mains together</button></>}
       {step === 2 && <><h2>Language</h2>
         {([['en', 'English'], ['te', 'తెలుగు labels'], ['both', 'English + తెలుగు']] as const).map(([v, l]) => <button key={v} className={'opt' + (p.lang === v ? ' sel' : '')} onClick={() => setP({ ...p, lang: v })}>{l}</button>)}
-        <p className="small mute">Lessons and questions are written in English. Telugu covers menu labels, topic names and a glossary inside each lesson.</p></>}
+        <p className="small mute">Lessons and questions are written in English. Telugu covers menu labels, topic names, and a summary, quick sheet and glossary inside each lesson.</p></>}
       {step === 3 && <><h2>Which topics have you already covered?</h2><p className="small mute">Covered topics skip the learning sessions and go straight to revision.</p>
         {scr.map((x) => <label key={x.id} className="row" style={{ color: 'var(--ink)', fontSize: '1rem' }}><input type="checkbox" style={{ width: 22, minHeight: 22 }} checked={p.covered.includes(x.id)} onChange={() => setP({ ...p, covered: p.covered.includes(x.id) ? p.covered.filter((c) => c !== x.id) : [...p.covered, x.id] })} /><span>{x.id} {x.title}</span></label>)}</>}
     </div>
@@ -97,7 +98,8 @@ const DEPTH: Record<string, string[]> = { Quick: ['Quick sheet'], Standard: ['Si
 const HEAD: Record<string, string> = { Simple: 'In simple words', Detailed: 'In detail', 'Key facts': 'Key facts', Chronology: 'Chronology', Compare: 'Comparison tables', Mnemonics: 'Memory tricks', Confusions: 'Commonly confused', Traps: 'How examiners set traps', 'Current link': 'Link to current affairs', 'Quick sheet': 'Quick revision sheet' };
 export function Lesson() {
   const { id = '' } = useParams(); const nav = useNavigate(); const x = topic(id); const [depth, setDepth] = useState('Standard');
-  const done = useStore((s) => !!s.lessons[id]?.done); const note = useStore((s) => s.notes['l:' + id] || '');
+  const done = useStore((s) => !!s.lessons[id]?.done); const note = useStore((s) => s.notes['l:' + id] || ''); const lang = useStore((s) => s.profile.lang);
+  const ix = B.topics.findIndex((y) => y.id === id); const prevT = B.topics[ix - 1]; const nextT = B.topics[ix + 1];
   if (!x) return <Page title="Topic not found"><p>No topic has the code {id}.</p></Page>;
   const st = topicStatus(x); const n = bankFor(id).length;
   const practise = (mode: 'practice' | 'exam') => { if (start(builders.topic(id, 15, mode))) nav('/test'); };
@@ -107,6 +109,7 @@ export function Lesson() {
     {x.feed && <div className="card"><p>This topic is taught through the current-affairs feed, which carries dated entries with source links, monthly revision lists and monthly tests.</p><Link className="btn pri" to={x.id === 'C3' ? '/ca?scope=A' : '/ca'}>Open current affairs</Link></div>}
     {!x.lesson && !x.feed && <div className="banner warn"><b>Lesson pending.</b> This topic is mapped from the syllabus but its lesson has not been written yet. It is listed in the content audit and is not counted as complete.</div>}
     {x.lesson && <>
+      {lang !== 'en' && x.lesson.sections['Telugu summary'] && <div className="card" lang="te"><h2>తెలుగులో సారాంశం</h2><Md text={x.lesson.sections['Telugu summary']} />{x.lesson.sections['Telugu quick sheet'] && <><h2 style={{ marginTop: 10 }}>త్వరిత పునశ్చరణ</h2><Md text={x.lesson.sections['Telugu quick sheet']} /></>}<p className="small mute" lang="en">Telugu text was written by an AI model and has not been reviewed.</p></div>}
       <div className="tabs" role="tablist" aria-label="Explanation depth">{Object.keys(DEPTH).map((d) => <button key={d} role="tab" aria-selected={d === depth} className={d === depth ? 'on' : ''} onClick={() => setDepth(d)}>{d}</button>)}</div>
       {DEPTH[depth].filter((k) => x.lesson!.sections[k]).map((k) => <div className="card" key={k}><h2>{HEAD[k]}</h2><Md text={x.lesson!.sections[k]} /></div>)}
       {depth !== 'Quick' && x.lesson.telugu.length > 0 && <div className="card"><h2>తెలుగు పదకోశం · Telugu glossary</h2><div className="scroll"><table><tbody>{x.lesson.telugu.map((p, i) => <tr key={i}><td>{p[0]}</td><td>{p[1]}</td></tr>)}</tbody></table></div></div>}
@@ -115,8 +118,9 @@ export function Lesson() {
     <div className="card"><h2>Practice</h2>
       {x.generated ? <p className="small mute">Questions for this topic are generated fresh each time, with worked solutions.{n ? ` ${n} written questions are also in the bank.` : ''}</p> : <p className="small mute">{n} questions in the bank{n < 15 && !x.feed ? ' (15 are needed before this topic counts as complete)' : ''}.</p>}
       <div className="row wrap"><button className="pri" disabled={!n && !hasGenerator(id)} onClick={() => practise('practice')}>Practise with instant feedback</button><button disabled={!n && !hasGenerator(id)} onClick={() => practise('exam')}>Timed topic test</button></div></div>
-    <div className="card"><label htmlFor="note" style={{ marginTop: 0 }}>My notes on this topic</label><textarea id="note" rows={3} defaultValue={note} onBlur={(e) => setNote('l:' + id, e.target.value)} /></div>
+    <div className="card"><label htmlFor="note" style={{ marginTop: 0 }}>My notes on this topic</label><textarea id="note" key={id} rows={3} defaultValue={note} onBlur={(e) => setNote('l:' + id, e.target.value)} /></div>
     {(x.lesson || x.feed) && <button className={done ? '' : 'pri'} style={{ width: '100%' }} onClick={() => setState((s) => { s.lessons = { ...s.lessons, [id]: { done: !done, ts: Date.now() } }; })}>{done ? 'Marked as read · tap to undo' : 'Mark lesson as read'}</button>}
+    <div className="row" style={{ marginTop: 12 }}>{prevT && <Link className="btn" to={`/lesson/${prevT.id}`} replace>← {prevT.id}</Link>}{nextT && <Link className="btn right" to={`/lesson/${nextT.id}`} replace>{nextT.id} →</Link>}</div>
     {!st.complete && <p className="small mute" style={{ marginTop: 10 }}>Status: pending ({!st.hasLesson ? 'lesson missing' : ''}{!st.hasLesson && !st.hasQ ? ', ' : ''}{!st.hasQ ? `questions ${st.n}/15` : ''}).</p>}
   </Page>);
 }
