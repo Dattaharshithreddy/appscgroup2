@@ -94,8 +94,8 @@ export function Syllabus() {
   </Page>);
 }
 
-const DEPTH: Record<string, string[]> = { Quick: ['Quick sheet'], Standard: ['Simple', 'Key facts', 'Chronology', 'Compare', 'Mnemonics', 'Confusions', 'Traps'], Detailed: ['Simple', 'Detailed', 'Key facts', 'Chronology', 'Compare', 'Mnemonics', 'Confusions', 'Traps', 'Current link', 'Quick sheet'] };
-const HEAD: Record<string, string> = { Simple: 'In simple words', Detailed: 'In detail', 'Key facts': 'Key facts', Chronology: 'Chronology', Compare: 'Comparison tables', Mnemonics: 'Memory tricks', Confusions: 'Commonly confused', Traps: 'How examiners set traps', 'Current link': 'Link to current affairs', 'Quick sheet': 'Quick revision sheet' };
+const DEPTH: Record<string, string[]> = { Quick: ['Quick sheet'], Standard: ['Simple', 'Key facts', 'Chronology', 'Compare', 'Mnemonics', 'Confusions', 'Traps'], Detailed: ['Simple', 'Detailed', 'Key facts', 'Chronology', 'Compare', 'Mnemonics', 'Confusions', 'Traps', 'Current link', 'Quick sheet'], 'Fact bank': ['Fact bank'] };
+const HEAD: Record<string, string> = { Simple: 'In simple words', Detailed: 'In detail', 'Key facts': 'Key facts', Chronology: 'Chronology', Compare: 'Comparison tables', Mnemonics: 'Memory tricks', Confusions: 'Commonly confused', Traps: 'How examiners set traps', 'Current link': 'Link to current affairs', 'Quick sheet': 'Quick revision sheet', 'Fact bank': 'Fact bank: finer details the exam picks' };
 export function Lesson() {
   const { id = '' } = useParams(); const nav = useNavigate(); const x = topic(id); const [depth, setDepth] = useState('Standard');
   const done = useStore((s) => !!s.lessons[id]?.done); const note = useStore((s) => s.notes['l:' + id] || ''); const lang = useStore((s) => s.profile.lang);
@@ -110,7 +110,7 @@ export function Lesson() {
     {!x.lesson && !x.feed && <div className="banner warn"><b>Lesson pending.</b> This topic is mapped from the syllabus but its lesson has not been written yet. It is listed in the content audit and is not counted as complete.</div>}
     {x.lesson && <>
       {lang !== 'en' && x.lesson.sections['Telugu summary'] && <div className="card" lang="te"><h2>తెలుగులో సారాంశం</h2><Md text={x.lesson.sections['Telugu summary']} />{x.lesson.sections['Telugu quick sheet'] && <><h2 style={{ marginTop: 10 }}>త్వరిత పునశ్చరణ</h2><Md text={x.lesson.sections['Telugu quick sheet']} /></>}<p className="small mute" lang="en">Telugu text was written by an AI model and has not been reviewed.</p></div>}
-      <div className="tabs" role="tablist" aria-label="Explanation depth">{Object.keys(DEPTH).map((d) => <button key={d} role="tab" aria-selected={d === depth} className={d === depth ? 'on' : ''} onClick={() => setDepth(d)}>{d}</button>)}</div>
+      <div className="tabs" role="tablist" aria-label="Explanation depth">{Object.keys(DEPTH).filter((d) => d !== 'Fact bank' || !!x.lesson!.sections['Fact bank']).map((d) => <button key={d} role="tab" aria-selected={d === depth} className={d === depth ? 'on' : ''} onClick={() => setDepth(d)}>{d}</button>)}</div>
       {DEPTH[depth].filter((k) => x.lesson!.sections[k]).map((k) => <div className="card" key={k}><h2>{HEAD[k]}</h2><Md text={x.lesson!.sections[k]} /></div>)}
       {depth !== 'Quick' && x.lesson.telugu.length > 0 && <div className="card"><h2>తెలుగు పదకోశం · Telugu glossary</h2><div className="scroll"><table><tbody>{x.lesson.telugu.map((p, i) => <tr key={i}><td>{p[0]}</td><td>{p[1]}</td></tr>)}</tbody></table></div></div>}
       <div className="card"><h2>Flashcards</h2><p className="small mute">{x.lesson.flashcards.length} cards for this topic.</p><Link className="btn" to={`/cards?topic=${id}`}>Study these cards</Link></div>

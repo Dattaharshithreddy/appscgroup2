@@ -357,3 +357,163 @@ The first phase of the World Bank-supported National Cyclone Risk Mitigation Pro
 - Kerala and Karnataka ~ They were not in the first phase.
 - West Bengal and Assam ~ Assam has no coastline.
 = Phase I built cyclone shelters, warning systems and evacuation roads in Andhra Pradesh and Odisha.
+
+@ Temperature records
+India's highest recorded temperature, 51.0 degrees Celsius in May 2016, was recorded at:
+* Phalodi, Rajasthan
+- Jaisalmer, Rajasthan ~ It is very hot and dry but does not hold the national record.
+- Sri Ganganagar, Rajasthan ~ It records extreme heat but not the 2016 record.
+- Rentachintala, Andhra Pradesh ~ It is one of the hottest places of Andhra Pradesh, not the national record holder.
+= Phalodi in Rajasthan recorded 51.0 degrees Celsius on 19 May 2016.
+
+@ Monsoon dates
+Consider the following statements: 1. In 2020 the IMD revised the normal date for the monsoon to cover the whole country from 15 July to 8 July. 2. The revised normal date for the start of monsoon withdrawal from north-west India is 17 September. 3. In 2025 the monsoon reached Kerala on 24 May. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 and 3 only ~ Statement 2 is also correct.
+= The 2020 revision moved the all-India coverage date to 8 July and the withdrawal date from 1 September to 17 September; the 2025 onset on 24 May was the earliest since 2009.
+
+@ Monsoon rainfall categories
+By the IMD's all-India categories, south-west monsoon rainfall of more than 110 per cent of the long period average is called:
+* Excess
+- Above normal ~ This covers 105 to 110 per cent of LPA.
+- Normal ~ This covers 96 to 104 per cent of LPA.
+- Deficient ~ This means below 90 per cent of LPA.
+= IMD classes: deficient below 90, below normal 90-95, normal 96-104, above normal 105-110, excess above 110 per cent.
+
+@ Drought
+If the rainfall of a year is deficient by 26 to 50 per cent of normal, the IMD terms it:
+* Moderate drought
+- Severe drought ~ That is a deficiency of more than 50 per cent.
+- Extreme drought ~ This is not one of the two IMD rainfall-deficiency classes.
+- Normal year ~ A deficiency above 25 per cent is treated as drought.
+= Deficiency of 26-50 per cent is moderate drought and more than 50 per cent is severe drought.
+
+@ Monsoon mechanism
+Consider the following statements: 1. The Somali jet is a low-level cross-equatorial wind off East Africa. 2. The Mascarene High is a high-pressure cell near Mauritius. 3. The Madden-Julian Oscillation is a band of clouds and rain that moves westward. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 and 3 only ~ Statement 3 is wrong: the MJO moves eastward.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= The Somali (Findlater) jet and the Mascarene High drive the monsoon flow; the eastward-moving MJO causes active and weak spells.
+
+@ Cyclone naming
+Consider the following statements: 1. Naming of north Indian Ocean cyclones began in 2004 with Onil, a name from Bangladesh. 2. A cyclone name may be reused after ten years. 3. The name Hudhud was proposed by Oman. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: a name is used only once.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= Names on the list are used only once; Hudhud (hoopoe) came from Oman.
+
+@ Cyclone names
+Match the cyclone with the country that proposed its name: A. Hudhud B. Titli C. Michaung D. Montha with 1. Myanmar 2. Oman 3. Thailand 4. Pakistan. Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ Hudhud came from Oman and Titli from Pakistan.
+- A-2, B-4, C-3, D-1 ~ Michaung came from Myanmar and Montha from Thailand.
+- A-1, B-3, C-2, D-4 ~ None of these pairs is right.
+= Hudhud (Oman), Titli (Pakistan), Michaung (Myanmar), Montha (Thailand).
+
+@ Cyclone landfalls
+Which one of the following pairs of cyclone and landfall area is NOT correctly matched?
+* Phailin (2013): near Visakhapatnam
+- Laila (2010): near Bapatla ~ This pair is correct.
+- Gulab (2021): near Kalingapatnam ~ This pair is correct.
+- Helen (2013): near Machilipatnam ~ This pair is correct.
+= Phailin crossed near Gopalpur in Odisha in October 2013.
+
+@ Arabian Sea cyclones
+Cyclone Biparjoy (June 2023) crossed the coast near:
+* Jakhau port in Kachchh, Gujarat
+- Alibag, Maharashtra ~ Cyclone Nisarga crossed here in 2020.
+- Diu ~ Cyclone Tauktae crossed near here in 2021.
+- Puducherry ~ Cyclone Fengal crossed near here in 2024.
+= Biparjoy made landfall near Jakhau port in Kachchh district.
+
+@ Soil terms
+Consider the following statements: 1. Red soils are the smallest soil group of India. 2. The term laterite was coined by Francis Buchanan-Hamilton in 1807 at Angadipuram in Malabar. 3. The name regur comes from the Telugu word regada. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ Statement 1 is wrong: red soils are the second largest group after alluvial soils.
+- 1 and 3 only ~ Statement 1 is wrong and statement 2 is correct.
+- 1, 2 and 3 ~ Statement 1 is wrong.
+= Red soils rank second in area; laterite was named by Buchanan-Hamilton and regur comes from the Telugu regada.
+
+@ Soil research institutes
+Match the following: A. Central Arid Zone Research Institute B. National Bureau of Soil Survey and Land Use Planning C. Central Soil Salinity Research Institute D. ICRISAT with 1. Nagpur 2. Patancheru 3. Jodhpur 4. Karnal. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ CAZRI is at Jodhpur and NBSS&LUP at Nagpur.
+- A-3, B-1, C-2, D-4 ~ CSSRI is at Karnal and ICRISAT at Patancheru.
+- A-4, B-2, C-3, D-1 ~ None of these pairs is right.
+= CAZRI (Jodhpur, 1959), NBSS&LUP (Nagpur), CSSRI (Karnal), ICRISAT (Patancheru near Hyderabad).
+
+@ Shifting cultivation
+Which one of the following pairs of the local name of shifting cultivation and region is NOT correctly matched?
+* Kumari: Rajasthan
+- Jhum: North-east India ~ This pair is correct.
+- Podu: Andhra Pradesh ~ This pair is correct.
+- Bewar: Madhya Pradesh ~ This pair is correct.
+= Kumari is the local name of shifting cultivation in the Western Ghats region.
+
+@ Soils of Andhra Pradesh
+In Telugu, saline and alkaline soils are called:
+* Chowdu soils
+- Chalka soils ~ These are red sandy loams.
+- Regada soils ~ These are black cotton soils.
+- Kankar ~ This means lime nodules found in old alluvium and arid soils.
+= Chowdu soils occur in patches in the deltas, along the coast and in over-irrigated areas.
+
+@ Forest laws
+Consider the following statements: 1. Joint Forest Management was started by the National Forest Policy of 1952. 2. The 42nd Amendment (1976) moved forests from the State List to the Concurrent List. 3. The Indian Forest Act was passed in 1947. Which of the statements given above is/are correct?
+* 2 only
+- 1 and 2 only ~ Statement 1 is wrong: Joint Forest Management began with a 1990 circular.
+- 2 and 3 only ~ Statement 3 is wrong: the Indian Forest Act dates from 1927.
+- 1, 2 and 3 ~ Statements 1 and 3 are wrong.
+= JFM began in 1990; the Indian Forest Act is of 1927; the 42nd Amendment put forests in the Concurrent List.
+
+@ Forest movements
+The Appiko movement of 1983 in the Western Ghats of Karnataka was led by:
+* Panduranga Hegde
+- Sunderlal Bahuguna ~ He was a leader of the Chipko movement.
+- Chandi Prasad Bhatt ~ He was a founder of the Chipko movement.
+- Medha Patkar ~ She led the Narmada Bachao Andolan.
+= Appiko, meaning "to hug" in Kannada, was the southern counterpart of Chipko.
+
+@ Wildlife sanctuaries of Andhra Pradesh
+Match the following: A. Koundinya B. Rollapadu C. Sri Lankamalleswara D. Coringa with 1. Great Indian Bustard 2. Mangroves of the Godavari delta 3. Elephants 4. Jerdon's courser. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ Koundinya is for elephants and Rollapadu for the Great Indian Bustard.
+- A-3, B-1, C-2, D-4 ~ Sri Lankamalleswara is known for the Jerdon's courser and Coringa for mangroves.
+- A-4, B-2, C-1, D-3 ~ None of these pairs is right.
+= Koundinya (Chittoor, elephants), Rollapadu (Nandyal, Great Indian Bustard), Sri Lankamalleswara (Kadapa, Jerdon's courser rediscovered 1986), Coringa (mangroves near Kakinada).
+
+@ Protected areas of Andhra Pradesh
+Consider the following statements: 1. Andhra Pradesh has three national parks. 2. The Rajiv Gandhi (Rameswaram) National Park is in Visakhapatnam district. 3. Seshachalam was declared a biosphere reserve in 2010. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: the park is in Kadapa district.
+- 2 and 3 only ~ Statement 2 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= The three national parks are Sri Venkateswara, Rajiv Gandhi (Kadapa) and Papikonda; Seshachalam is the State's first biosphere reserve.
+
+@ Disaster Management Act
+Under the Disaster Management Act, 2005, the National Disaster Response Force is constituted under Section:
+* 44
+- 3 ~ Section 3 sets up the NDMA.
+- 42 ~ Section 42 deals with the National Institute of Disaster Management.
+- 25 ~ Section 25 sets up the District Disaster Management Authority.
+= Section 44 provides for the NDRF; Section 46 for the National Disaster Response Fund.
+
+@ Earthquakes and tsunamis
+Consider the following statements: 1. The International Tsunami Information Centre is at Honolulu. 2. The Koyna earthquake of 1967 is the best-known Indian case of reservoir-induced seismicity. 3. The Richter scale measures the intensity of an earthquake from observed damage. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 and 3 only ~ Statement 3 is wrong: the Richter scale measures magnitude; the Mercalli scale measures intensity from effects.
+- 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= The UNESCO tsunami information centre is at Honolulu, Hawaii; Koyna is in Maharashtra; Richter devised his magnitude scale in 1935.
+
+@ Godavari flood warnings
+The third flood warning at Bhadrachalam is issued when the Godavari reaches:
+* 53 ft
+- 43 ft ~ It is the first warning level at Bhadrachalam.
+- 48 ft ~ It is the second warning level at Bhadrachalam.
+- 11.75 ft ~ It is the first warning level at the Dowleswaram barrage.
+= Bhadrachalam warnings are at 43, 48 and 53 ft.

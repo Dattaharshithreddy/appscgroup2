@@ -357,3 +357,163 @@ Pulicat Lake on the Andhra Pradesh-Tamil Nadu border is best described as:
 - A crater lake formed by a volcano ~ Pulicat is a coastal lagoon.
 - An ox-bow lake of the Penna river ~ It is a coastal lagoon, not a river cut-off.
 = Pulicat is a brackish lagoon; the barrier island of Sriharikota separates it from the Bay of Bengal.
+
+@ Interior of the Earth
+Consider the following statements: 1. The solid inner core was discovered by the Danish seismologist Inge Lehmann. 2. The crust-mantle boundary was identified by Andrija Mohorovicic in 1909. 3. The Repetti discontinuity separates the crust from the mantle. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ The Repetti discontinuity lies between the upper and lower mantle, not between crust and mantle.
+- 1 and 3 only ~ Statement 3 is wrong and statement 2 is correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= Lehmann found the inner core in 1936 and Mohorovicic the Moho in 1909; the Repetti discontinuity (about 700 km) separates the upper and lower mantle.
+
+@ Planets and moons
+Consider the following statements: 1. Io, a moon of Jupiter, is the most volcanically active body in the solar system. 2. Titan, a moon of Saturn, is the second largest moon of the solar system. 3. Triton, which moves in a retrograde orbit, is a moon of Uranus. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct; Titan is second only to Ganymede.
+- 2 and 3 only ~ Triton is a moon of Neptune, not Uranus.
+- 1, 2 and 3 ~ Statement 3 is wrong; Triton belongs to Neptune.
+= Io is the most volcanic body, Titan is the second largest moon, and Triton is Neptune's largest moon with a retrograde orbit.
+
+@ Earthquakes
+Consider the following statements about the Richter scale: 1. It was devised by Charles F. Richter in 1935. 2. An increase of one whole number means about 10 times the wave amplitude. 3. It is a linear scale, so magnitude 6 releases twice the energy of magnitude 3. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ The scale is logarithmic, not linear.
+- 1, 2 and 3 ~ Statement 3 is wrong; each whole number means about 32 times the energy.
+= The Richter scale (1935) is logarithmic: each step is 10 times the amplitude and about 32 times the energy.
+
+@ Andhra Pradesh minerals
+Consider the following statements: 1. Mangampeta in the Kadapa region has the world's largest single deposit of barytes. 2. Chimakurthy in Prakasam district is known for black galaxy granite. 3. Vajrakarur in Anantapur district has kimberlite pipes. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Vajrakarur has diamond-bearing kimberlite.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 and 3 only ~ Statement 2 is also correct.
+= Mangampeta (barytes), Chimakurthy (galaxy granite) and Vajrakarur (kimberlite) are all correct.
+
+@ Continental drift
+Consider the following statements based on NCERT: 1. No rock of the ocean floor is older than about 200 million years. 2. Plates move fastest along the Arctic Ridge. 3. The Dutch map-maker Abraham Ortelius suggested as early as 1596 that the continents had once been joined. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ The Arctic Ridge has the slowest rate; the East Pacific Rise is the fastest.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 3 only ~ Statement 1 is also correct.
+= Ocean-floor rocks are young (under about 200 million years); the Arctic Ridge is slowest (under 2.5 cm a year) and the East Pacific Rise fastest; Ortelius made the suggestion in 1596.
+
+@ The Moon
+Consider the following statements: 1. The Moon is moving away from the Earth by about 3.8 cm every year. 2. The maria of the Moon are its highest mountain regions. 3. Eclipses do not happen every month because the Moon's orbit is tilted about 5 degrees to the Earth's orbit. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Maria are dark lowland plains of basalt, not mountains.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= The Moon recedes about 3.8 cm a year; maria ("seas") are dark basalt plains; the 5 degree tilt of its orbit prevents monthly eclipses.
+
+@ Andhra Pradesh landforms
+Consider the following statements: 1. The Belum Caves lie in Kolimigundla mandal of Nandyal district. 2. Talakona, the highest waterfall of Andhra Pradesh, is in Sri Venkateswara National Park. 3. Kolleru Lake was declared a Ramsar wetland in 2002. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 only ~ Statements 2 and 3 are also correct.
+= All three are correct.
+
+@ Latitude
+Consider the following states: 1. Jharkhand 2. Odisha 3. Tripura. Through which of the above does the Tropic of Cancer pass?
+* 1 and 3 only
+- 1, 2 and 3 ~ The Tropic of Cancer does not pass through Odisha.
+- 2 and 3 only ~ Odisha is not on the Tropic of Cancer.
+- 1 and 2 only ~ Odisha is wrong and Tripura is missed.
+= The Tropic of Cancer passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.
+
+@ Solar system discoveries
+Match the following: A. Uranus B. Neptune C. Ceres D. Pluto with 1. Clyde Tombaugh 2. Giuseppe Piazzi 3. Johann Galle 4. William Herschel. Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ Herschel found Uranus (1781) and Galle found Neptune (1846).
+- A-4, B-3, C-1, D-2 ~ Piazzi found Ceres (1801) and Tombaugh found Pluto (1930).
+- A-4, B-2, C-3, D-1 ~ Galle found Neptune, Piazzi found Ceres.
+= Uranus: Herschel (1781); Neptune: Galle (1846); Ceres: Piazzi (1801); Pluto: Tombaugh (1930).
+
+@ Rocks and places
+Which of the following pairs of place and rock or mineral is not correctly matched?
+* Chimakurthy : Barytes
+- Makrana : Marble ~ Correct; Makrana marble was used for the Taj Mahal.
+- Vajrakarur : Kimberlite ~ Correct; Vajrakarur in Anantapur has kimberlite pipes.
+- Markapuram : Slate ~ Correct; Markapuram is famous for slate.
+= Chimakurthy is known for galaxy granite; the big barytes deposit is at Mangampeta.
+
+@ Volcanoes
+Match the following: A. Vesuvius B. Krakatoa C. Etna D. Mauna Loa with 1. Sicily 2. Hawaii 3. Buried Pompeii in 79 CE 4. Violent eruption in Indonesia, 1883. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Vesuvius buried Pompeii; Krakatoa is in Indonesia.
+- A-3, B-4, C-2, D-1 ~ Etna is in Sicily and Mauna Loa in Hawaii.
+- A-1, B-4, C-3, D-2 ~ Vesuvius is near Naples, not in Sicily.
+= Vesuvius: Pompeii (79 CE); Krakatoa: Indonesia (1883); Etna: Sicily; Mauna Loa: Hawaii.
+
+@ Glacial landforms
+Match the following: A. Nunatak B. Crevasse C. Snout D. Roche moutonnee with 1. Lower end of a glacier 2. Deep crack in a glacier 3. Peak sticking out above an ice sheet 4. Rock knob smooth on one side and rough on the other. Which is the correct match?
+* A-3, B-2, C-1, D-4
+- A-2, B-3, C-1, D-4 ~ A nunatak is a peak; a crevasse is a crack.
+- A-3, B-1, C-2, D-4 ~ A crevasse is a crack; the snout is the lower end.
+- A-4, B-2, C-1, D-3 ~ A nunatak is a peak above the ice; the roche moutonnee is the rock knob.
+= Nunatak: peak above the ice; crevasse: crack; snout: lower end (Gaumukh of Gangotri); roche moutonnee: smooth up-glacier, rough down-glacier.
+
+@ Origin of the universe
+Who coined the term "Big Bang", originally in mockery?
+* Fred Hoyle
+- Georges Lemaitre ~ He first proposed the idea (1927-31) but did not coin the name.
+- Edwin Hubble ~ He gave evidence that galaxies are moving apart.
+- Pierre-Simon Laplace ~ He revised the nebular hypothesis.
+= Fred Hoyle, who favoured the steady state idea, used the name "Big Bang" in a 1949 radio talk.
+
+@ Earthquakes
+The first known seismoscope was made by:
+* Zhang Heng of China
+- Charles Richter of the USA ~ He devised the magnitude scale in 1935.
+- Giuseppe Mercalli of Italy ~ He gave the intensity scale.
+- Beno Gutenberg of Germany ~ He located the core-mantle boundary.
+= Zhang Heng made the first known seismoscope in 132 CE.
+
+@ Plate tectonics
+According to NCERT, the eastern margin of the Indian plate follows the:
+* Rakinyoma (Arakan Yoma) Mountains of Myanmar
+- Kirthar Mountains of Pakistan ~ These mark the western margin.
+- Mid-Atlantic Ridge ~ This lies in the Atlantic Ocean.
+- Western Ghats ~ These lie inside the plate.
+= The Indian plate's western margin follows the Kirthar Mountains and its eastern margin the Rakinyoma Mountains of Myanmar.
+
+@ Earthquakes
+The strongest earthquake ever recorded (magnitude 9.5) struck:
+* Valdivia, Chile, in 1960
+- Bhuj, Gujarat, in 2001 ~ A destructive earthquake, but much smaller.
+- Latur, Maharashtra, in 1993 ~ A deadly but moderate earthquake on the Deccan plateau.
+- Koyna, Maharashtra, in 1967 ~ A reservoir-induced earthquake.
+= The 1960 Valdivia earthquake of Chile is the strongest recorded.
+
+@ Plate tectonics
+The outpouring of the Deccan Traps is linked to which hot spot?
+* Reunion
+- Hawaii ~ This hot spot built the Hawaiian islands in the Pacific.
+- Iceland ~ Iceland lies on the Mid-Atlantic Ridge.
+- Yellowstone ~ This hot spot lies in the USA.
+= As the Indian plate passed over the Reunion hot spot, the Deccan Trap lava poured out.
+
+@ Mountains
+Which is the highest peak outside Asia?
+* Aconcagua
+- Kilimanjaro ~ The highest peak of Africa, but lower than Aconcagua.
+- Mont Blanc ~ The highest peak of the Alps, far lower.
+- Mauna Kea ~ Tallest measured from the sea floor, but not highest above sea level.
+= Aconcagua in the Andes of Argentina is the highest peak outside Asia.
+
+@ Earthquakes
+Isoseismal lines on a map join places of equal earthquake:
+* Intensity
+- Magnitude ~ Magnitude is a single value for an earthquake, not mapped by place.
+- Arrival time of the shock ~ Those lines are homoseismal (coseismal) lines.
+- Depth of focus ~ Not what isoseismal lines show.
+= Isoseismal lines join places of equal intensity; homoseismal lines join places where the shock arrives at the same time.
+
+@ Andhra Pradesh landforms
+Which place in Andhra Pradesh is called the "Grand Canyon of India"?
+* Gandikota
+- Papikondalu ~ A gorge of the Godavari, but not given this name.
+- Borra Caves ~ Limestone caves in the Ananthagiri hills.
+- Belum Caves ~ Limestone caves in Nandyal district.
+= The gorge cut by the Penna at Gandikota is called the Grand Canyon of India.

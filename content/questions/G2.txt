@@ -357,3 +357,163 @@ Which of the following can cause a tsunami?
 - A spring tide ~ Tides are caused by the Moon and the Sun, not by sea-floor movement.
 - A warm ocean current ~ Currents do not cause tsunamis.
 = Tsunamis are caused by sudden movement of the sea floor in earthquakes, as well as undersea eruptions or landslides.
+
+@ Ozone layer
+Consider the following statements: 1. The Antarctic ozone hole was reported in 1985 by scientists of the British Antarctic Survey. 2. An "ozone hole" means ozone below 220 Dobson units. 3. The Kigali Amendment of 2016 phases down chlorofluorocarbons for the first time. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ The Kigali Amendment deals with hydrofluorocarbons (HFCs), not CFCs.
+- 1 only ~ Statement 2 is also correct.
+- 1, 2 and 3 ~ Statement 3 is wrong.
+= The ozone hole was reported in 1985 (Farman, Gardiner, Shanklin); 220 Dobson units is the threshold; Kigali (2016) phases down HFCs.
+
+@ Ocean temperature
+Consider the following statements based on NCERT: 1. The average surface temperature of the oceans is about 27 degrees C. 2. The highest surface temperatures are found exactly on the Equator. 3. Oceans of the northern hemisphere are warmer than those of the southern hemisphere. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ The highest temperatures lie slightly north of the Equator.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= NCERT: about 27 degrees C on average, highest slightly north of the Equator, and the northern hemisphere oceans are warmer because of more land.
+
+@ Ocean relief
+Consider the following statements based on NCERT: 1. The continental shelf is almost absent along the coast of Chile. 2. The depth of the continental shelf varies from about 30 m to about 600 m. 3. The continental rise lies between the continental slope and the deep sea plain. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 and 3 only ~ Statement 1 is also correct; the shelf is almost absent off Chile and west Sumatra.
+- 1 and 3 only ~ Statement 2 is also correct.
+= All three are correct.
+
+@ Salinity
+Consider the following statements: 1. The North Sea is more saline than the Baltic Sea because of water brought by the North Atlantic Drift. 2. Magnesium chloride is the most abundant salt in sea water. 3. Sambhar Lake is the largest inland salt lake of India. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Sodium chloride (about 77.7%) is the most abundant salt.
+- 2 and 3 only ~ Statement 2 is wrong.
+- 1, 2 and 3 ~ Statement 2 is wrong.
+= Sodium chloride forms about 77.7% of sea salts and magnesium chloride about 10.9%; statements 1 and 3 are correct.
+
+@ Climate change
+Consider the following statements: 1. The IPCC was set up at the Rio Earth Summit in 1992. 2. At COP26 in Glasgow, India announced net zero emissions by 2070. 3. COP30 was held at Belem in Brazil. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ The IPCC was set up in 1988 by the WMO and UNEP.
+- 1 and 3 only ~ Statement 1 is wrong.
+- 1, 2 and 3 ~ Statement 1 is wrong.
+= The IPCC dates from 1988 (WMO and UNEP); India's net zero year of 2070 was announced at COP26; COP30 (2025) was at Belem.
+
+@ Tides
+Consider the following statements: 1. The Sun's tide-raising force is greater than the Moon's. 2. The Gulf of Khambhat has the highest tidal range in India. 3. The Qiantang river of China has the largest tidal bore in the world. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1 and 2 only ~ The Sun's tidal force is a little less than half the Moon's.
+- 1 and 3 only ~ Statement 1 is wrong.
+- 3 only ~ Statement 2 is also correct.
+= The Moon's tidal pull is about twice the Sun's; the Gulf of Khambhat and the Qiantang river facts are correct.
+
+@ Structure of the atmosphere
+Consider the following statements: 1. Noctilucent clouds, the highest clouds, form in the mesosphere. 2. The International Space Station orbits in the thermosphere. 3. The Karman line, the usual boundary of space, lies at about 50 km. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 2 and 3 only ~ The Karman line lies at 100 km.
+- 1 and 3 only ~ Statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong; 50 km is the stratopause.
+= Noctilucent clouds form in the mesosphere, the ISS orbits at about 400 km in the thermosphere, and the Karman line is at 100 km.
+
+@ Local winds
+Match the following: A. Simoom B. Brickfielder C. Purga D. Berg wind with 1. Siberia 2. South Africa 3. Arabian and Saharan deserts 4. South-east Australia. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Simoom is a desert wind of Arabia and the Sahara; the Brickfielder is Australian.
+- A-3, B-4, C-2, D-1 ~ The Purga blows in Siberia; the Berg wind in South Africa.
+- A-3, B-1, C-4, D-2 ~ The Brickfielder is Australian and the Purga Siberian.
+= Simoom: Arabia and Sahara; Brickfielder: south-east Australia; Purga: Siberia; Berg wind: South Africa.
+
+@ Weather instruments
+Which of the following pairs of instrument and what it measures is not correctly matched?
+* Aneroid barometer : Humidity
+- Pyranometer : Insolation ~ Correct.
+- Anemometer : Wind speed ~ Correct.
+- Campbell-Stokes recorder : Hours of sunshine ~ Correct.
+= An aneroid barometer measures air pressure without liquid; humidity is measured with a hygrometer.
+
+@ Cyclones and Andhra Pradesh
+Which of the following pairs of cyclone and its landfall area is not correctly matched?
+* Odisha super cyclone (1999) : Near Visakhapatnam
+- Cyclone Laila (2010) : Near Bapatla ~ Correct.
+- Cyclone Gulab (2021) : Near Kalingapatnam ~ Correct.
+- Cyclone Michaung (2023) : Near Bapatla ~ Correct.
+= The 1999 super cyclone struck near Paradip in Odisha.
+
+@ Scientists
+Match the following: A. Luke Howard B. Evangelista Torricelli C. Francis Beaufort D. Svante Arrhenius with 1. Scale of wind force 2. Classification of clouds 3. Warming from carbon dioxide 4. Mercury barometer. Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ Howard classified clouds; Torricelli made the barometer.
+- A-2, B-4, C-3, D-1 ~ Beaufort gave the wind scale; Arrhenius worked on carbon dioxide.
+- A-1, B-4, C-2, D-3 ~ Howard classified clouds; Beaufort gave the wind scale.
+= Howard: clouds (1802-03); Torricelli: mercury barometer (1643); Beaufort: wind force scale; Arrhenius: carbon dioxide warming (1896).
+
+@ Ocean relief
+A fathom, the old unit for measuring sea depth, is equal to:
+* 6 feet
+- 3 feet ~ That is one yard.
+- 10 feet ~ Not the value of a fathom.
+- 100 feet ~ Far too large.
+= One fathom is 6 feet, about 1.8 m.
+
+@ Clouds
+A "mackerel sky" is formed by which clouds?
+* Cirrocumulus
+- Cumulonimbus ~ Thunder clouds with anvil tops.
+- Nimbostratus ~ Dark rain clouds without the rippled pattern.
+- Cirrostratus ~ These make a halo round the Sun or Moon.
+= Cirrocumulus clouds form small rippled patches that look like fish scales.
+
+@ Winds
+According to Buys Ballot's law, a person in the northern hemisphere standing with his back to the wind has low pressure:
+* On the left
+- On the right ~ That is the case in the southern hemisphere.
+- Directly ahead ~ Not what the law says.
+- Directly behind ~ The wind blows from behind, not from the low.
+= In the northern hemisphere, with your back to the wind, low pressure is on your left.
+
+@ Cyclones
+In the IMD classification, a system with winds of 222 km per hour or more is called a:
+* Super cyclonic storm
+- Very severe cyclonic storm ~ That covers 118 to 166 km per hour.
+- Extremely severe cyclonic storm ~ That covers 167 to 221 km per hour.
+- Deep depression ~ That covers 50 to 61 km per hour.
+= IMD calls systems of 222 km per hour or more super cyclonic storms.
+
+@ Ocean currents
+The name Kuroshio, a warm current of the North Pacific, means:
+* Black current
+- Parent current ~ That is the meaning of Oyashio.
+- Peaceful current ~ "Peaceful" is the meaning of Pacific.
+- Christ child ~ That is the meaning of El Nino.
+= Kuroshio is Japanese for "black current"; Oyashio means "parent current".
+
+@ Ocean relief
+The deepest point of the Atlantic Ocean lies in the:
+* Puerto Rico Trench
+- Mariana Trench ~ The deepest trench of all, in the Pacific.
+- Java (Sunda) Trench ~ The deepest part of the Indian Ocean.
+- Mid-Atlantic Ridge ~ A ridge, not a deep.
+= The Puerto Rico Trench holds the deepest point of the Atlantic.
+
+@ Ozone layer
+International Ozone Day is observed on 16 September because on that date:
+* The Montreal Protocol was signed in 1987
+- The Vienna Convention was signed in 1985 ~ The Vienna Convention is a different treaty and date.
+- The ozone hole was first reported ~ It was reported in 1985 by the British Antarctic Survey.
+- The Kigali Amendment came into force ~ Not linked to 16 September in this way.
+= The Montreal Protocol was signed on 16 September 1987, which is why the day is observed then.
+
+@ Temperature records
+The highest air temperature accepted by the WMO (56.7 degrees C) was recorded at:
+* Death Valley, California
+- Al-Aziziyah, Libya ~ Its 58 degrees C record was rejected by the WMO in 2012.
+- Vostok station, Antarctica ~ This holds the lowest temperature record.
+- Verkhoyansk, Siberia ~ Known for extreme cold.
+= Death Valley recorded 56.7 degrees C in 1913.
+
+@ Coral reefs
+Charles Darwin's subsidence theory explains the formation of:
+* Atolls
+- Fjords ~ These are drowned glacial valleys.
+- Tsunamis ~ These are caused by undersea earthquakes.
+- Ocean trenches ~ These form at subduction zones.
+= Darwin held that a fringing reef round a sinking island grows into a barrier reef and finally an atoll.

@@ -357,3 +357,163 @@ Walking at three-fourths of his usual speed, a man reaches his office 20 minutes
 - 15 minutes ~ This takes three-fourths of 20 minutes.
 - 40 minutes ~ This simply doubles the 20-minute delay.
 = At 3/4 of the speed the time is 4/3 of the usual. The extra 1/3 of the usual time is 20 minutes, so the usual time is 60 minutes.
+
+@ Divisibility by 7
+Which of the following numbers is divisible by 7?
+* 4459
+- 4469 ~ 446 - 18 = 428 and 42 - 16 = 26, not a multiple of 7 (remainder 3).
+- 5293 ~ 529 - 6 = 523 and 52 - 6 = 46, not a multiple of 7 (remainder 1).
+- 4453 ~ 445 - 6 = 439 and 43 - 18 = 25, not a multiple of 7 (remainder 1).
+= Test for 7: double the last digit and subtract it from the rest. 4459: 445 - 18 = 427; 42 - 14 = 28 = 4 x 7. So 4459 = 7 x 637.
+
+@ Digit-pattern numbers: statements
+Consider the following statements: 1. 385385 is divisible by 7, 11 and 13. 2. 4747 is divisible by 101. 3. The sum of a two-digit number and the number formed by reversing its digits is always a multiple of 9. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: 4747 = 47 x 101.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: the sum is 11(a + b), a multiple of 11; it is the difference that is a multiple of 9.
+= abcabc = abc x 1001 = abc x 7 x 11 x 13; abab = ab x 101; (10a + b) + (10b + a) = 11(a + b), for example 12 + 21 = 33.
+
+@ Product of even numbers
+The product 2 x 4 x 6 x ... x 20 is equal to:
+* 2^10 x 10!
+- 2^20 x 10! ~ Only ten factors of 2 come out, one from each even number.
+- 2^9 x 10! ~ There are ten even numbers from 2 to 20, so the power of 2 is 10.
+- 2^10 x 20! ~ After taking out the 2s, the remaining factors are 1 to 10, not 1 to 20.
+= 2 x 4 x ... x 2n = 2^n x n!. With n = 10 the product is 2^10 x 10! = 3,71,58,91,200.
+
+@ Counting a digit
+How many times is the digit 9 written when all the numbers from 1 to 100 are written?
+* 20
+- 19 ~ 19 is the count of numbers that contain a 9; 99 contains the digit twice.
+- 10 ~ This counts only the units-place 9s (9, 19, ..., 99).
+- 11 ~ This counts 90 to 99 and adds only the number 9.
+= Units place: 9, 19, ..., 99 gives 10. Tens place: 90 to 99 gives 10. Total 20 (99 is counted twice, once for each place).
+
+@ Factors and factorials: statements
+Consider the following statements: 1. The sum of all the factors of 72 is 195. 2. 720 has exactly 6 odd factors. 3. The highest power of 2 that divides 20! is 2^16. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: 720 = 2^4 x 3^2 x 5, so odd factors = (2 + 1)(1 + 1) = 6.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: the power of 2 in 20! is 10 + 5 + 2 + 1 = 18.
+= 72 = 2^3 x 3^2: sum of factors = 15 x 13 = 195. Odd factors ignore the power of 2. The power of 2 in 20! is 18.
+
+@ Mixed recurring decimal
+What is 0.3555... (5 recurring) as a fraction?
+* 16/45
+- 35/99 ~ 35/99 = 0.3535..., where both digits repeat.
+- 32/99 ~ The denominator for one repeating digit after one non-repeating digit is 90, not 99.
+- 7/20 ~ 7/20 = 0.35 exactly, a terminating decimal.
+= Mixed recurring rule: (35 - 3)/90 = 32/90 = 16/45.
+
+@ Number of digits
+How many digits does 2^50 have? (Use log10 2 = 0.3010.)
+* 16
+- 15 ~ 15 is the whole part of 50 x 0.3010 = 15.05; one must be added.
+- 17 ~ This adds 2 to the whole part instead of 1.
+- 50 ~ The number of digits is not the exponent.
+= Digits = (whole part of log10 N) + 1 = 15 + 1 = 16. Indeed 2^50 = 1,125,899,906,842,624.
+
+@ Units and conversions: statements
+Consider the following statements: 1. 1 acre = 100 cents = 43,560 square feet. 2. 1 hectare = 10,000 square metres. 3. 1 nautical mile = 1.609 km. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: a hectare is 100 m x 100 m.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: 1.609 km is a land (statute) mile; a nautical mile is 1.852 km.
+= 1 acre = 43,560 sq ft and 1 cent = 435.6 sq ft; 1 hectare = 10,000 sq m (about 2.47 acres); 1 nautical mile = 1.852 km.
+
+@ Temperature conversion
+A thermometer reads 113 degrees Fahrenheit. What is the temperature in Celsius?
+* 45 degrees
+- 81 degrees ~ 81 is only F - 32; it must still be multiplied by 5/9.
+- 62.8 degrees ~ This multiplies 113 by 5/9 without first subtracting 32.
+- 50 degrees ~ 50 degrees C is 122 degrees F.
+= C = 5(F - 32)/9 = 5 x 81/9 = 45 degrees C.
+
+@ SI prefixes
+Match List I (prefix) with List II (power of ten): A. Giga B. Tera C. Micro D. Nano. List II: 1. 10^-9 2. 10^12 3. 10^9 4. 10^-6. Choose the correct code.
+* A-3, B-2, C-4, D-1
+- A-2, B-3, C-4, D-1 ~ Giga is 10^9 and tera is 10^12.
+- A-3, B-2, C-1, D-4 ~ Micro is 10^-6 and nano is 10^-9.
+- A-3, B-4, C-2, D-1 ~ Tera is 10^12, not 10^-6.
+= Kilo 10^3, mega 10^6, giga 10^9, tera 10^12; milli 10^-3, micro 10^-6, nano 10^-9, pico 10^-12.
+
+@ Heads and legs
+A farm has cows and hens. There are 60 heads and 170 legs in all. How many hens are there?
+* 35
+- 25 ~ 25 is the number of cows.
+- 30 ~ 30 is half the heads; it ignores the leg count.
+- 40 ~ With 40 hens and 20 cows the legs would be 160.
+= Cows = (legs - 2 x heads)/2 = (170 - 120)/2 = 25. Hens = 60 - 25 = 35. Check: 25 x 4 + 35 x 2 = 170.
+
+@ Time and distance: statements
+Consider the following statements: 1. Two travellers start towards each other; after meeting, one needs 16 hours and the other 9 hours to finish. Their speeds are in the ratio 3:4. 2. On a 600 m circular track, runners at 5 m/s and 3 m/s running in the same direction meet every 300 seconds. 3. If rowing upstream takes three times as long as rowing downstream over the same distance, boat speed : stream speed = 3:1. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: 600/(5 - 3) = 300 seconds.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: (b + s)/(b - s) = 3 gives b = 2s, a ratio of 2:1.
+= After meeting, speeds are in the ratio root b : root a = root 9 : root 16 = 3:4 (the one needing 16 hours is slower). Same-direction meeting time = L/(a - b). Thrice the time upstream gives 2:1.
+
+@ Kinds of ratio
+Match List I with List II: A. Duplicate ratio of 3:4 B. Sub-duplicate ratio of 9:16 C. Triplicate ratio of 2:3 D. Ratio inverse to 2:3:4. List II: 1. 3:4 2. 9:16 3. 8:27 4. 6:4:3. Choose the correct code.
+* A-2, B-1, C-3, D-4
+- A-1, B-2, C-3, D-4 ~ The duplicate ratio squares the terms (9:16); the sub-duplicate takes square roots (3:4).
+- A-2, B-1, C-4, D-3 ~ The triplicate ratio cubes the terms: 8:27.
+- A-2, B-3, C-1, D-4 ~ The sub-duplicate of 9:16 is 3:4, not 8:27.
+= Duplicate: a^2:b^2. Sub-duplicate: root a : root b. Triplicate: a^3:b^3. Inverse of 2:3:4 = 1/2 : 1/3 : 1/4 = 6:4:3.
+
+@ Area and expenditure: statements
+Consider the following statements: 1. If both the length and the breadth of a rectangle increase by 20%, its area increases by 44%. 2. If the length increases by 10% and the breadth decreases by 10%, the area is unchanged. 3. If the price of an item rises by 25% and consumption falls by 20%, the expenditure is unchanged. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 only ~ Statement 3 is also correct: 1.25 x 0.80 = 1.
+- 1, 2 and 3 ~ Statement 2 is wrong: the area falls by 10^2/100 = 1%.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+= Both sides up x%: area up 2x + x^2/100 = 44%. Up x% and down x%: area down x^2/100 = 1%. Expenditure = price x consumption = 1.25 x 0.8 = 1.
+
+@ False weight
+A shopkeeper sells at cost price but uses a weight of 800 g in place of 1 kg. What is his gain percent?
+* 25%
+- 20% ~ 20% takes the error over the true weight (200/1000); the base must be the false weight.
+- 12.5% ~ This halves the correct gain.
+- 80% ~ 80% is the false weight as a share of 1 kg, not the gain.
+= Gain% = error/(true weight - error) x 100 = 200/800 x 100 = 25%.
+
+@ Discount and profit facts
+Which of the following pairs is NOT correctly matched?
+* Buy 3, get 2 free : discount of 66.67%
+- Buy 4, get 1 free : discount of 20% ~ Correctly matched: 1/(4 + 1) = 20%.
+- Successive discounts of 10%, 20% and 30% : single discount of 49.6% ~ Correctly matched: 0.9 x 0.8 x 0.7 = 0.504.
+- Profit of 25% on selling price : profit of 33.33% on cost price ~ Correctly matched: 25/75 = 33.33%.
+= "Buy n, get m free" gives a discount of m/(n + m): 2/5 = 40%, not 66.67%.
+
+@ Interest facts: statements
+Consider the following statements: 1. A rate of 10% per annum compounded half-yearly is the same as an effective annual rate of 10.25%. 2. By the rule of 72, money at 12% compound interest doubles in about 6 years. 3. The amounts at simple interest after 1, 2, 3 years form a geometric progression. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: 72/12 = 6 years.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: SI amounts grow by a fixed sum each year, an arithmetic progression.
+= 1.05 x 1.05 = 1.1025, so the effective rate is 10.25%. Rule of 72: 72/R years. SI amounts form an AP; CI amounts form a GP.
+
+@ Rate from CI and SI
+On a certain sum, the simple interest for 2 years is Rs 2,400 and the compound interest (compounded yearly) for 2 years at the same rate is Rs 2,496. What is the rate of interest?
+* 8%
+- 4% ~ 4% comes from 96/2400 x 100, which leaves out the factor 2.
+- 10% ~ At 10% the principal would be 12,000 and the 2-year CI would be 2,520, not 2,496.
+- 6% ~ At 6% the principal would be 20,000 and the 2-year CI would be 2,472, not 2,496.
+= R = 200 x (CI - SI)/SI = 200 x 96/2400 = 8%. Check: SI 2,400 at 8% for 2 years means P = 15,000, and 15,000 x (1.08^2 - 1) = 2,496.
+
+@ Leak in a tank
+A pipe can fill a tank in 10 hours. Because of a leak at the bottom, it takes 12 hours to fill the tank. In how many hours can the leak alone empty the full tank?
+* 60
+- 2 ~ 2 hours is only the delay caused by the leak.
+- 22 ~ This adds the two times instead of using ab/(b - a).
+- 120 ~ 120 is the product 10 x 12; it must still be divided by the difference 12 - 10 = 2.
+= Leak's rate = 1/10 - 1/12 = 1/60, so the leak empties the tank in ab/(b - a) = 120/2 = 60 hours.
+
+@ Speed conversions
+Match List I (km/h) with List II (m/s): A. 54 km/h B. 90 km/h C. 108 km/h D. 72 km/h. List II: 1. 30 m/s 2. 15 m/s 3. 20 m/s 4. 25 m/s. Choose the correct code.
+* A-2, B-4, C-1, D-3
+- A-2, B-1, C-4, D-3 ~ 90 km/h is 25 m/s and 108 km/h is 30 m/s.
+- A-3, B-4, C-1, D-2 ~ 54 km/h is 15 m/s and 72 km/h is 20 m/s.
+- A-2, B-4, C-3, D-1 ~ 108 km/h is 30 m/s, not 20 m/s.
+= Multiply km/h by 5/18: 54 gives 15, 90 gives 25, 108 gives 30, 72 gives 20 m/s.

@@ -357,3 +357,163 @@ A is taller than B but shorter than C. D is taller than C. E is shorter than B. 
 - C ~ C is second: only D is taller than C.
 - D ~ D is the tallest.
 = The order from tallest is D, C, A, B, E. The third (middle) person is A.
+
+@ Distribution of terms
+Consider the following statements about distribution of terms: 1. In "All A are B", only the subject is distributed. 2. In "No A is B", both the subject and the predicate are distributed. 3. In "Some A are not B", the subject is distributed. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: an E statement distributes both terms.
+- 2 and 3 only ~ Statement 3 is wrong: an O statement distributes only its predicate.
+- 1, 2 and 3 ~ Statement 3 is wrong: "Some A" covers only part of A, so the subject is not distributed.
+= ASEBINOP: A distributes the Subject, E Both, I Nothing, O the Predicate. So 1 and 2 are correct and 3 is wrong.
+
+@ Fallacy: illicit major
+"All teachers are graduates. No doctor is a teacher. Therefore, no doctor is a graduate." Which fallacy does this argument commit?
+* Illicit major
+- Undistributed middle ~ The middle term "teacher" is distributed in "All teachers are graduates".
+- Illicit minor ~ The minor term "doctor" is distributed both in its premise and in the conclusion, so there is no illicit minor.
+- Fallacy of four terms ~ Only three terms (teacher, graduate, doctor) are used.
+= The major term "graduate" is distributed in the conclusion (predicate of an E statement) but not in its premise (predicate of an A statement). A term undistributed in a premise cannot be distributed in the conclusion, so this is an illicit major.
+
+@ Special words in statements
+Consider the following statements: 1. "Only A are B" means "All B are A". 2. "Not all A are B" means "Some A are not B". 3. "Most A are B" gives "All A are B" as a definite conclusion. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: denying "all" leaves at least one A that is not B.
+- 2 and 3 only ~ Statement 3 is wrong: "most" means more than half, not all.
+- 1, 2 and 3 ~ Statement 3 is wrong: "most" gives only "Some A are B" as a definite conclusion.
+= "Only A are B" makes every B an A; "Not all A are B" is the O statement; "Most A are B" yields only the I statement.
+
+@ Square of opposition
+Consider the following statements about the square of opposition: 1. "All A are B" and "Some A are not B" are contradictories, so exactly one of them is true. 2. "All A are B" and "No A is B" can both be false. 3. "Some A are B" and "Some A are not B" can both be false. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: A and E are contraries, which can both be false.
+- 1 and 3 only ~ Statement 3 is wrong: I and O are sub-contraries, which cannot both be false.
+- 1, 2 and 3 ~ Statement 3 is wrong: if "Some A are B" is false, then no A is B, so "Some A are not B" is true.
+= A-O and E-I are contradictories (exactly one true); A-E are contraries (both can be false, not both true); I-O are sub-contraries (both can be true, not both false).
+
+@ Immediate inference
+If the statement "Some students are athletes" is false, which of the following must be true?
+* No student is an athlete
+- All students are athletes ~ If even "some" is false, "all" is false too.
+- Some athletes are students ~ This is the converse of the false statement and is equally false.
+- At least one student is an athlete ~ This only restates the false statement.
+= E (No S is P) and I (Some S are P) are contradictories, so when the I statement is false, the E statement must be true.
+
+@ Obversion
+What is the obverse of the statement "All A are B"?
+* No A is non-B
+- All non-B are non-A ~ This is the contrapositive, not the obverse.
+- Some B are A ~ This is the converse (conversion by limitation).
+- No B is non-A ~ This is neither the obverse nor equivalent to the statement.
+= Obversion changes the quality (affirmative to negative) and replaces the predicate by its complement: "All A are B" becomes "No A is non-B".
+
+@ Contraposition
+Which of the following is logically equivalent to "All metals are conductors"?
+* All non-conductors are non-metals
+- All conductors are metals ~ The simple converse of an A statement is not valid.
+- All non-metals are non-conductors ~ This is the inverse; non-metals such as graphite can conduct.
+- Some conductors are not metals ~ This is not implied; the statement says nothing about other conductors.
+= Contraposition is valid for A statements: "All A are B" is equivalent to "All non-B are non-A".
+
+@ "Only a few"
+Statement: Only a few singers are dancers. Conclusions: I. Some singers are dancers. II. All singers are dancers. Which conclusion follows?
+* Only I follows
+- Only II follows ~ "Only a few" rules out "all"; II is definitely false.
+- Both I and II follow ~ II contradicts the statement.
+- Either I or II follows ~ I follows by itself, so an either-or answer cannot apply.
+= "Only a few A are B" means "Some A are B" and "Some A are not B". So I follows and "All A are B" is definitely false.
+
+@ Necessary condition
+Statement: "Passing the screening test is necessary for writing the Mains." Which of the following follows?
+* Every candidate who writes the Mains has passed the screening test
+- Every candidate who passes the screening test writes the Mains ~ That would make passing a sufficient condition, which is not stated.
+- A candidate who failed the screening test may still write the Mains ~ This contradicts "necessary".
+- A candidate who did not write the Mains must have failed the screening test ~ A candidate may pass and still not write the Mains.
+= "P is necessary for Q" means "If Q then P": writing the Mains implies having passed the screening test.
+
+@ De Morgan's law
+Statement: "It is not true that Sita is both a singer and a dancer." Which of the following must be true?
+* Sita is not a singer, or she is not a dancer, or both
+- Sita is neither a singer nor a dancer ~ Too strong; she may be one of the two.
+- Sita is a singer but not a dancer ~ This is only one of the possible cases.
+- Sita is a dancer ~ Nothing in the statement says so.
+= By De Morgan's law, "not (P and Q)" equals "not P or not Q". At least one of the two is false.
+
+@ Valid and invalid conditional forms
+Consider the following argument forms: 1. If P then Q; Q is false; therefore P is false. 2. If P then Q; Q is true; therefore P is true. 3. If P then Q, and if Q then R; therefore if P then R. Which of the forms given above is/are valid?
+* 1 and 3 only
+- 1 only ~ Form 3, the chain rule (hypothetical syllogism), is also valid.
+- 2 and 3 only ~ Form 2 is affirming the consequent, an invalid form.
+- 1, 2 and 3 ~ Form 2 is invalid: Q may be true for some other reason.
+= Form 1 is modus tollens (valid), form 2 is the fallacy of affirming the consequent, and form 3 is the hypothetical syllogism (valid).
+
+@ Coded inequalities
+Statement: A > B >= C = D. Conclusions: I. A > D. II. B > D. Which conclusion follows?
+* Only I follows
+- Only II follows ~ B >= C = D gives only B >= D, so B > D is not certain.
+- Both I and II follow ~ II is not certain, since B may equal D.
+- Either I or II follows ~ I follows by itself, and the two conclusions are about different pairs.
+= A > B >= C = D has one strict sign, so A > D. Between B and D the chain gives only B >= D.
+
+@ Seating and truth puzzles
+Consider the following statements: 1. In a knights-and-knaves puzzle, nobody can say "I am a liar". 2. When persons sit in a circle facing outward, a person's right-hand neighbour is the next seat clockwise. 3. In a circle of 7 persons, every person has someone sitting exactly opposite. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: facing outward reverses the facing-centre rule.
+- 2 and 3 only ~ Statement 3 is wrong: exact opposite seats exist only when the number of seats is even.
+- 1, 2 and 3 ~ Statement 3 is wrong: 7 is odd, so nobody sits exactly opposite.
+= A truth-teller saying "I am a liar" would be lying and a liar would be telling the truth, so no one can say it. Facing outward, the right-hand neighbour is clockwise. With an odd number of seats there is no exact opposite.
+
+@ Fallacies in arguments
+Match List I (argument) with List II (fallacy): A. "Everyone is buying this phone, so it must be the best." B. "Ravi's plan is wrong because Ravi failed in school." C. "After the new officer joined, the rains increased; so the officer brought the rains." D. "If we allow one late submission, soon nobody will submit on time." List II: 1. Post hoc 2. Bandwagon 3. Slippery slope 4. Ad hominem. Choose the correct code.
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ A appeals to popularity (bandwagon) and B attacks the person (ad hominem).
+- A-2, B-4, C-3, D-1 ~ C assumes cause from mere sequence (post hoc) and D predicts an extreme chain (slippery slope).
+- A-3, B-4, C-1, D-2 ~ A is the bandwagon appeal, not a slippery slope.
+= Popularity is the bandwagon fallacy; attacking the person is ad hominem; "after this, therefore because of this" is post hoc; one small step leading to an extreme result is the slippery slope.
+
+@ Nyaya syllogism
+Match the members of the Nyaya five-membered syllogism (List I) with their meanings (List II): A. Pratijna B. Hetu C. Udaharana D. Nigamana. List II: 1. Reason 2. Conclusion 3. Proposition 4. Example. Choose the correct code.
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ Pratijna is the proposition and hetu is the reason.
+- A-3, B-1, C-2, D-4 ~ Udaharana is the example and nigamana is the conclusion.
+- A-3, B-4, C-1, D-2 ~ Hetu is the reason, not the example.
+= The five members are pratijna (proposition), hetu (reason), udaharana (example), upanaya (application) and nigamana (conclusion).
+
+@ Thinkers in logic
+Which of the following pairs of thinker and work is NOT correctly matched?
+* Charles Sanders Peirce : Nyaya Sutras
+- Aristotle : Prior Analytics ~ Correctly matched; Aristotle set out the syllogism in the Prior Analytics.
+- Francis Bacon : Novum Organum ~ Correctly matched; Bacon championed induction in the Novum Organum (1620).
+- John Stuart Mill : A System of Logic ~ Correctly matched; Mill's methods of causal inference appear in this 1843 work.
+= The Nyaya Sutras are attributed to Gautama (Akshapada). Peirce is known for introducing the term abduction.
+
+@ Counting arrangements
+Match List I with List II: A. Ways to seat 5 persons in a row B. Ways to seat 5 persons round a table C. Ways to arrange 5 distinct beads in a necklace D. Ways to choose 5 players from 8. List II: 1. 56 2. 12 3. 24 4. 120. Choose the correct code.
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ A row gives 5! = 120 and a round table (5 - 1)! = 24.
+- A-4, B-2, C-3, D-1 ~ A round table gives 24; the necklace, which can be flipped, gives 24/2 = 12.
+- A-4, B-3, C-1, D-2 ~ C(8, 5) = 56, and the necklace gives 12.
+= Row: n! = 120. Circle: (n - 1)! = 24. Necklace: (n - 1)!/2 = 12. Selection: C(8, 5) = 56.
+
+@ Three-set Venn diagram
+In a group, 30 people read Telugu, 25 read Hindi and 20 read English. 10 read Telugu and Hindi, 8 read Hindi and English, 7 read Telugu and English, and 4 read all three. How many read Hindi only?
+* 11
+- 7 ~ This forgets to add back the triple overlap: 25 - 10 - 8 = 7.
+- 15 ~ This subtracts only the Telugu-Hindi overlap: 25 - 10 = 15.
+- 13 ~ 13 is the number who read exactly two languages.
+= Hindi only = n(H) - n(T and H) - n(H and E) + n(all three) = 25 - 10 - 8 + 4 = 11.
+
+@ Three-set Venn: statements
+In a group, 30 people read Telugu, 25 read Hindi and 20 read English; 10 read Telugu and Hindi, 8 read Hindi and English, 7 read Telugu and English, and 4 read all three. Consider the following statements: 1. 54 people read at least one of the three languages. 2. 13 people read exactly two languages. 3. 21 people read Telugu only. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: (10 + 8 + 7) - 3 x 4 = 13.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: Telugu only = 30 - 10 - 7 + 4 = 17.
+= At least one = 75 - 25 + 4 = 54. Exactly two = 25 - 12 = 13. Telugu only = 17, not 21.
+
+@ Selection: two never together
+In how many ways can a team of 5 be chosen from 8 players if two particular players must never be in the team together?
+* 36
+- 56 ~ 56 = C(8, 5) counts all teams without the restriction.
+- 20 ~ 20 = C(6, 3) is the number of teams that contain both players; these must be removed.
+- 35 ~ 35 = C(7, 4) is the number of teams with one particular player compulsory.
+= Teams with both players = C(6, 3) = 20. Allowed teams = C(8, 5) - C(6, 3) = 56 - 20 = 36.

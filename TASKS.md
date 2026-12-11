@@ -5,11 +5,12 @@ Status on 2026-12-10. This file is the persistent list of what is done and what 
 ## Done and tested
 - [x] Syllabus: all 47 topics carry the official wording, checked against the APPSC syllabus PDF supplied on 2026-12-10
 - [x] Lessons with all sections, flashcards and Telugu glossary for all 47 topics (current affairs is taught through the dated feed)
-- [x] 1,560 written practice questions with a reason for every wrong option: 45 per Screening topic (including multi-statement and match-the-following questions in the style of the 2024 paper), 30 per Mains topic, 15 per CPT topic; plus question generators for M2, M3, M4. Mental Ability answers were computed by script
+- [x] 1,960 written practice questions (65 per Screening topic since the fact-bank pass) with a reason for every wrong option: originally 45 per Screening topic (including multi-statement and match-the-following questions in the style of the 2024 paper), 30 per Mains topic, 15 per CPT topic; plus question generators for M2, M3, M4. Mental Ability answers were computed by script
 - [x] Final independent fact-check of all Screening lessons and 900 Screening questions (2026-12-11): no wrong answer keys found; about 35 small corrections to statements, reasons and lesson text
 - [x] Scheduled task "APPSC Group 2 weekly current affairs" (Sundays 18:52 IST until 21 Feb 2027) researches the week, adds checked entries, revision points and 10 questions, and pushes them to the repo; installed apps pick them up on the next update check
 - [x] Screening lessons expanded (2026-12-11) to roughly 2,000-3,500 words of detailed text each, with sub-headings, 20-25 key facts, chronology, comparison tables and 25 flashcards; Mental Ability lessons have 13-28 worked examples each
 - [x] Second-pass fact check of every lesson and question file by independent AI agents (2026-12-11); about 30 corrections applied
+- [x] Fact bank in all 20 Screening lessons (2026-12-11): 90-170 extra fine-detail lines per topic, including points past papers asked that lessons lacked, plus 20 more questions per topic (400 in all). Every new line and question was checked by a separate agent: about 30 corrections, 5 doubtful lines deleted, 2 wrong keys fixed. Shown in the lesson reader under the Fact bank tab
 - [x] Telugu summary and quick sheet in every lesson (AI-written, not reviewed)
 - [x] Automatic headline feed: `.github/workflows/feed.yml` refreshes `content-dist/feed.json` every six hours from news RSS feeds; the app downloads it on launch and shows it under Current affairs > Latest headlines
 - [x] App logo, launcher icons and splash screen; back and forward buttons, Android back key, previous/next topic buttons

@@ -357,3 +357,163 @@ Consider the following pairs of Upaveda and Veda: 1. Ayurveda - Rig Veda 2. Gand
 - 2 and 3 only ~ Pair 3 is wrong and pair 1 is correct.
 - 1 only ~ Pair 2 is also correct; Gandharvaveda (music) goes with the Sama Veda.
 = Ayurveda goes with the Rig, Gandharvaveda with the Sama and Dhanurveda with the Yajur Veda.
+
+@ Lothal in detail
+Consider the following statements about Lothal: 1. It was discovered in 1954 and excavated by S. R. Rao. 2. The Bhogava, on which it stands, is a tributary of the Sabarmati. 3. Its name means "black bangles". Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct; the Bhogava joins the Sabarmati.
+- 2 and 3 only ~ Statement 3 is wrong; "black bangles" is the meaning of Kalibangan.
+- 1, 2 and 3 ~ Statement 3 is wrong; Lothal, like Mohenjo-daro, means "mound of the dead".
+= S. R. Rao discovered Lothal in 1954 and dug it in 1955-60. It stands on the Bhogava, a tributary of the Sabarmati, and its name means "mound of the dead" in Gujarati.
+
+@ Harappan sites: local names
+Which Harappan site is locally known as Kotada?
+* Dholavira
+- Surkotada ~ A different Kutch site, known for horse bones and pot burials; the similar name is a trap.
+- Lothal ~ Its name itself means "mound of the dead"; it is not called Kotada.
+- Rakhigarhi ~ A Haryana site in Hisar district.
+= Dholavira, on Khadir island in Bhachau taluka of Kutch, is locally called Kotada. It lies between the seasonal streams Mansar and Manhar.
+
+@ Discovery of Kalibangan
+Kalibangan was first noticed, long before its excavation, by:
+* L. P. Tessitori
+- A. Ghosh ~ He identified the site as Harappan in 1953, after Tessitori had noticed it.
+- Daya Ram Sahni ~ He excavated Harappa in 1921.
+- John Marshall ~ He announced the civilisation in 1924; he did not find Kalibangan.
+= The Italian Indologist L. P. Tessitori first noticed the Kalibangan mounds. A. Ghosh identified the site as Harappan in 1953, and B. B. Lal and B. K. Thapar excavated it.
+
+@ Excavators of sites
+Match the following sites with their excavators: A. Shortughai B. Mehrgarh C. Alamgirpur D. Amri with 1. Y. D. Sharma 2. Henri-Paul Francfort 3. N. G. Majumdar 4. Jean-Francois Jarrige. Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ Shortughai was dug by Francfort and Mehrgarh by Jarrige, not the other way round.
+- A-2, B-4, C-3, D-1 ~ Y. D. Sharma dug Alamgirpur and N. G. Majumdar dug Amri.
+- A-3, B-4, C-1, D-2 ~ N. G. Majumdar worked at Amri (and Chanhudaro), not Shortughai.
+= Shortughai (Afghanistan): Henri-Paul Francfort. Mehrgarh (Baluchistan): Jean-Francois Jarrige from 1974. Alamgirpur (Meerut): Y. D. Sharma in 1958. Amri (Sindh): N. G. Majumdar in 1929.
+
+@ Mehrgarh
+Consider the following statements about Mehrgarh: 1. It lies near the Bolan Pass in Baluchistan. 2. It gives the earliest evidence of wheat and barley farming in South Asia. 3. It has yielded drilled human teeth, evidence of early dentistry. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; drilled teeth have been found at Mehrgarh.
+- 2 only ~ Statements 1 and 3 are also correct.
+- 1 and 3 only ~ Statement 2 is also correct; Mehrgarh has the earliest wheat and barley in South Asia.
+= Mehrgarh, on the Kachi plain near the Bolan Pass, is a farming village from about 7000 BCE. It shows the earliest wheat and barley in South Asia and drilled teeth.
+
+@ Largest Harappan cities
+Which of the following is NOT counted among the five largest Harappan cities?
+* Lothal
+- Ganweriwala ~ It is one of the five largest, in Cholistan, Pakistan.
+- Rakhigarhi ~ It is one of the five largest and the largest in India.
+- Dholavira ~ It is one of the five largest.
+= The five largest cities are Mohenjo-daro, Harappa, Ganweriwala, Rakhigarhi and Dholavira. Lothal was a small port town.
+
+@ Recent discoveries
+At which site were copper-age chariots found in a burial context in 2018?
+* Sanauli
+- Bhirrana ~ Known for a potsherd with a dancing-girl-like figure.
+- Bhagwanpura ~ Known for overlapping Late Harappan and Painted Grey Ware levels.
+- Alamgirpur ~ The easternmost Harappan site, dug in 1958.
+= Sanauli in Baghpat district, Uttar Pradesh, is a burial site where chariots of the copper age were found in 2018.
+
+@ Site finds
+Which of the following pairs of site and find is NOT correctly matched?
+* Harappa : Great Bath
+- Kalibangan : floor paved with decorated bricks ~ Correctly matched; Kalibangan has a tiled floor.
+- Chanhudaro : lipstick ~ Correctly matched; cosmetics were found at Chanhudaro.
+- Lothal : painted jar with a bird and a fox ~ Correctly matched; the jar is compared to a Panchatantra tale.
+= The Great Bath is in the citadel of Mohenjo-daro, not Harappa. The other three pairs are correct.
+
+@ Kalibangan
+Consider the following statements about Kalibangan: 1. Its ploughed field has furrows crossing at right angles. 2. A child's skull found there shows trephination. 3. Its ploughed field belongs to the Late Harappan phase. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct; the skull shows early skull surgery.
+- 2 and 3 only ~ Statement 3 is wrong; the field is from the pre-Harappan level.
+- 1, 2 and 3 ~ Statement 3 is wrong; the ploughed field is pre-Harappan, not late.
+= The Kalibangan field has crossing furrows, suited to two crops grown together, and belongs to the pre-Harappan level. A child's skull with holes shows trephination.
+
+@ Harappan script studies
+Who published "The Indus Script: Texts, Concordance and Tables" in 1977?
+* Iravatham Mahadevan
+- Asko Parpola ~ The Finnish scholar is known for arguing that the language was Dravidian.
+- John Marshall ~ He announced the civilisation in 1924.
+- Mortimer Wheeler ~ He excavated at Harappa and Mohenjo-daro and proposed the Aryan invasion theory.
+= Iravatham Mahadevan compiled the standard concordance of the Harappan script in 1977. The script remains undeciphered.
+
+@ Later Vedic society
+Consider the following statements: 1. The Aitareya Brahmana links the title samrat with the east. 2. In the later Vedic age the Vaishyas alone paid tribute. 3. Anuloma marriage meant a lower-varna man marrying a higher-varna woman. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct; Brahmanas and Kshatriyas were exempt.
+- 2 and 3 only ~ Statement 3 is wrong; that describes pratiloma marriage.
+- 1, 2 and 3 ~ Statement 3 is wrong; anuloma was a higher-varna man with a lower-varna woman.
+= The Aitareya Brahmana links samrat with the east, bhoja with the south, svarat with the west and virat with the north. The Vaishyas were the only tribute-payers. A lower-varna man marrying a higher-varna woman was pratiloma.
+
+@ Meluhha in Mesopotamian texts
+Consider the following statements about Mesopotamian texts on Meluhha: 1. They list carnelian, lapis lazuli, copper and gold among its products. 2. They speak of its "haja-bird", thought to be the peacock. 3. They describe Meluhha as a land of seafarers. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 only ~ Statements 2 and 3 are also correct.
+- 1 and 3 only ~ Statement 2 is also correct; NCERT cites the haja-bird.
+- 2 and 3 only ~ Statement 1 is also correct; NCERT lists these products of Meluhha.
+= NCERT: Mesopotamian texts list carnelian, lapis lazuli, copper, gold and wood from Meluhha, call it a land of seafarers, and mention its haja-bird (probably the peacock).
+
+@ Decline debate
+Who rejected Wheeler's "massacre" theory in "The Mythical Massacre at Mohenjo-daro" (1964)?
+* George F. Dales
+- Mortimer Wheeler ~ He proposed the massacre and Aryan invasion idea.
+- H. T. Lambrick ~ He linked the decline with a change in the course of the Indus.
+- John Marshall ~ He linked the decline with floods.
+= George F. Dales showed that the skeletons in Mohenjo-daro's upper levels did not prove a massacre. The Aryan invasion theory is no longer accepted.
+
+@ Late and peripheral cultures
+Match the following: A. Jhukar culture B. Cemetery H culture C. Lustrous Red Ware D. Ganeshwar-Jodhpura culture with 1. Copper region of Khetri, Rajasthan 2. Late Harappan Gujarat (Rangpur) 3. Late Harappan Sindh 4. Late Harappan Punjab. Which is the correct match?
+* A-3, B-4, C-2, D-1
+- A-4, B-3, C-2, D-1 ~ Jhukar is the Sindh culture; Cemetery H is the Punjab one.
+- A-3, B-4, C-1, D-2 ~ Lustrous Red Ware is from Gujarat; Ganeshwar-Jodhpura is the Khetri copper region.
+- A-2, B-4, C-3, D-1 ~ Jhukar is from Sindh, not Gujarat.
+= Jhukar: Late Harappan Sindh (seen at Chanhudaro). Cemetery H: Late Harappan Punjab. Lustrous Red Ware: Rangpur, Gujarat. Ganeshwar-Jodhpura culture: the Khetri copper area that supplied the Harappans.
+
+@ Original home of the Aryans
+Bal Gangadhar Tilak argued for an Arctic home of the Aryans in which book?
+* The Arctic Home in the Vedas
+- The Orion ~ Tilak's earlier book (1893), which dated the Vedas by astronomy.
+- Satyartha Prakash ~ Written by Dayananda Saraswati.
+- Gita Rahasya ~ Tilak's commentary on the Bhagavad Gita.
+= Tilak set out the Arctic theory in "The Arctic Home in the Vedas" (1903). His "The Orion" (1893) used astronomy to date the Vedas.
+
+@ Vedic Samhitas
+Consider the following statements: 1. The 1,028 hymns of the Rig Veda include 11 Valakhilya hymns. 2. All but about 75 verses of the Sama Veda are taken from the Rig Veda. 3. The Atharva Veda is arranged in 10 books. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong; the Atharva Veda has 20 kandas.
+- 1, 2 and 3 ~ Statement 3 is wrong; 10 mandalas belong to the Rig Veda, the Atharva Veda has 20 kandas.
+= The Rig Veda has 1,017 hymns plus 11 Valakhilya hymns. The Sama Veda borrows nearly all its verses from the Rig Veda. The Atharva Veda is in 20 kandas.
+
+@ Vedic assemblies
+Which text calls the sabha and the samiti the "two daughters of Prajapati"?
+* Atharva Veda
+- Rig Veda ~ It names the assemblies but does not use this phrase.
+- Shatapatha Brahmana ~ Known for the stories of Manu's flood and Videha Madhava.
+- Chandogya Upanishad ~ Known for "Tat tvam asi" and Satyakama Jabala.
+= The Atharva Veda calls the sabha and the samiti the two daughters of Prajapati.
+
+@ Upanishads and their Vedas
+Match the Upanishads with their Vedas: A. Mundaka B. Kena C. Katha D. Aitareya with 1. Rig Veda 2. Krishna Yajur Veda 3. Sama Veda 4. Atharva Veda. Which is the correct match?
+* A-4, B-3, C-2, D-1
+- A-3, B-4, C-2, D-1 ~ The Mundaka belongs to the Atharva Veda and the Kena to the Sama Veda.
+- A-4, B-3, C-1, D-2 ~ The Katha belongs to the Krishna Yajur Veda and the Aitareya to the Rig Veda.
+- A-2, B-3, C-4, D-1 ~ The Mundaka is not a Yajur Veda Upanishad.
+= Mundaka: Atharva. Kena: Sama. Katha: Krishna Yajur. Aitareya: Rig.
+
+@ Upanishadic sayings
+The prayer "Asato ma sadgamaya" is taken from the:
+* Brihadaranyaka Upanishad
+- Mundaka Upanishad ~ It is the source of "Satyameva Jayate".
+- Chandogya Upanishad ~ It is the source of "Tat tvam asi".
+- Katha Upanishad ~ It tells the dialogue of Nachiketa and Yama.
+= "Asato ma sadgamaya" comes from the Brihadaranyaka Upanishad, the largest of the principal Upanishads.
+
+@ Darshanas
+Which of the following pairs of philosophical school and founder is NOT correctly matched?
+* Nyaya : Badarayana
+- Sankhya : Kapila ~ Correctly matched.
+- Vaisheshika : Kanada ~ Correctly matched; Kanada gave an atomic theory.
+- Purva Mimamsa : Jaimini ~ Correctly matched.
+= Nyaya was founded by Gautama. Badarayana is linked with Vedanta (Uttara Mimamsa).

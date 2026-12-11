@@ -357,3 +357,163 @@ In a row of students facing North, Ravi is 12th from the left end and 18th from 
 - 28 ~ Only 1 is subtracted, not 2.
 - 31 ~ Adding 1 is wrong; the common person must be removed once.
 = Total = left position + right position - 1 = 12 + 18 - 1 = 29.
+
+@ Letter position from the right
+Which letter is 15th from the right end of the English alphabet?
+* L
+- O ~ O is 15th from the left end, not from the right.
+- K ~ K is 16th from the right (position 11).
+- M ~ M is 14th from the right (position 13).
+= nth from the right = (27 - n)th from the left = 12th = L. The backward anchors VQLGB are 5th, 10th, 15th, 20th and 25th from Z.
+
+@ Letter positions: statements
+Consider the following statements about the English alphabet: 1. K and W both stand at prime-number positions. 2. P stands at a perfect-square position. 3. The positions of the five vowels add up to 55. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: P is 16th, and 16 = 4 squared.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: 1 + 5 + 9 + 15 + 21 = 51.
+= K is 11th and W is 23rd, both primes; P is 16th; the vowel positions A 1, E 5, I 9, O 15, U 21 add up to 51.
+
+@ Squares and cubes: statements
+Consider the following statements: 1. 729 is both a perfect square and a perfect cube. 2. A perfect square can end in the digit 8. 3. The digital root (repeated digit sum) of 169 is 7. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 only ~ Statement 3 is also correct: 1 + 6 + 9 = 16 and 1 + 6 = 7.
+- 2 and 3 only ~ Statement 2 is wrong: perfect squares never end in 2, 3, 7 or 8.
+- 1, 2 and 3 ~ Statement 2 is wrong; squares end only in 0, 1, 4, 5, 6 or 9.
+= 729 = 27 squared = 9 cubed (a sixth power, 3^6). No square ends in 8. The digital root of a square is 1, 4, 7 or 9; for 169 it is 7.
+
+@ Tribonacci series
+Find the next term: 1, 1, 2, 4, 7, 13, 24, ?
+* 44
+- 37 ~ 37 = 24 + 13 adds only the previous two terms.
+- 48 ~ 48 doubles the last term; the ratio is not constant.
+- 41 ~ 41 assumes the differences (0, 1, 2, 3, 6, 11) grow by a fixed amount; they do not.
+= Each term is the sum of the previous three: 7 + 13 + 24 = 44.
+
+@ Growing multiplier series
+Find the next term: 1, 2, 6, 21, 88, ?
+* 445
+- 440 ~ 440 = 88 x 5 leaves out the "+ 5".
+- 528 ~ 528 = 88 x 6 uses the wrong multiplier.
+- 449 ~ 449 adds 9 instead of 5.
+= The rule is x1 + 1, x2 + 2, x3 + 3, x4 + 4, so the next step is x5 + 5: 88 x 5 + 5 = 445.
+
+@ Substitution coding
+If "water" is called "food", "food" is called "tree", "tree" is called "sky" and "sky" is called "wall", then what do birds fly in?
+* wall
+- sky ~ Birds fly in the sky, but in this code the sky is called "wall".
+- tree ~ "tree" is the code name for food.
+- food ~ "food" is the code name for water.
+= In substitution coding, find the real answer first (the sky) and then give its code name, which is "wall".
+
+@ Only son of grandfather
+Pointing to a girl, Ravi says, "She is the daughter of the only son of my father's father." How is the girl related to Ravi?
+* Sister
+- Cousin ~ A cousin is the child of an uncle or aunt, but here the only son of Ravi's grandfather is Ravi's father.
+- Niece ~ A niece is the daughter of a brother or sister.
+- Aunt ~ An aunt belongs to the father's generation.
+= The only son of Ravi's father's father is Ravi's father. The daughter of Ravi's father is Ravi's sister.
+
+@ Relation vocabulary
+Match List I with List II: A. Nephew B. Niece C. Son-in-law D. Sister-in-law. List II: 1. Daughter's husband 2. Brother's son 3. Brother's wife 4. Sister's daughter. Choose the correct code.
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ A nephew is a son (brother's son) and a niece a daughter (sister's daughter).
+- A-2, B-4, C-3, D-1 ~ The son-in-law is the daughter's husband and the sister-in-law includes the brother's wife.
+- A-2, B-3, C-1, D-4 ~ A niece is a sibling's daughter, not the brother's wife.
+= Nephew: son of a brother or sister. Niece: daughter of a brother or sister. Son-in-law: daughter's husband. Sister-in-law: brother's wife or spouse's sister.
+
+@ Directions: statements
+Consider the following statements: 1. In the evening, if a man's shadow falls to his left, he is facing South. 2. If the rising sun is directly behind a person, the person is facing West. 3. A person facing North who turns 135 degrees clockwise faces South-West. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: the rising sun is in the East, so the person faces West.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: 135 degrees clockwise from North is South-East.
+= Evening shadows fall to the East; facing South, East is on the left. The rising sun behind means facing West. N + 135 degrees clockwise = SE.
+
+@ Rotated directions
+If directions are rotated so that North-East is called South-East, North-West is called North-East, and so on, what will West be called?
+* North
+- South ~ South would mean a rotation of 90 degrees anticlockwise.
+- East ~ East would mean a rotation of 180 degrees.
+- South-West ~ This rotates by only 45 degrees backwards.
+= NE (45 degrees) becomes SE (135 degrees): a 90 degree clockwise rotation. West (270 degrees) + 90 = 360 degrees = North.
+
+@ Hands coinciding
+At what time between 3 and 4 o'clock do the hands of a clock coincide?
+* 16 4/11 minutes past 3
+- 15 minutes past 3 ~ At 3:15 the hour hand has moved 7.5 degrees past the 3, so the hands are apart.
+- 32 8/11 minutes past 3 ~ At this time the hands are at right angles.
+- 49 1/11 minutes past 3 ~ At this time the hands point in opposite directions.
+= Between H and H + 1 the hands coincide at 60H/11 minutes past H: 180/11 = 16 4/11 minutes past 3.
+
+@ Clock hand counts: statements
+Consider the following statements about a clock in one full day (24 hours): 1. The hands coincide 22 times. 2. The hands are at right angles 22 times. 3. The hands point in exactly opposite directions 22 times. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 only ~ Statement 3 is also correct: the hands are opposite 11 times in 12 hours.
+- 1, 2 and 3 ~ Statement 2 is wrong: the hands are at right angles 44 times a day.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+= In 12 hours the hands coincide 11 times, are opposite 11 times and are at right angles 22 times; double each for a day: 22, 22 and 44.
+
+@ Fast clock
+The hands of a faulty clock coincide every 64 minutes of correct time. How much does the clock gain in a day?
+* 32 8/11 minutes
+- 34 10/11 minutes ~ This multiplies 16/11 minutes by 24 hours instead of by 1440/64 coincidences.
+- 16 4/11 minutes ~ This is half the correct gain.
+- 32 minutes ~ This drops the fraction 8/11.
+= Correctly the hands meet every 720/11 = 65 5/11 minutes, so in 64 minutes the clock shows 16/11 minutes extra. Gain per day = (1440/64) x 16/11 = 360/11 = 32 8/11 minutes.
+
+@ Last day of a century
+The last day of a century cannot be which of the following days?
+* Tuesday
+- Monday ~ 31 December 1900 was a Monday.
+- Wednesday ~ 31 December 1800 was a Wednesday.
+- Friday ~ 31 December 1700 was a Friday.
+= 100, 200, 300 and 400 years have 5, 3, 1 and 0 odd days, so a century can end only on Friday, Wednesday, Monday or Sunday. It never ends on a Tuesday, Thursday or Saturday.
+
+@ Calendar facts: statements
+Consider the following statements: 1. In a non-leap year, 1 January and 31 December fall on the same weekday. 2. In any year, 4 April and 6 June fall on the same weekday. 3. A period of 400 years has 1 odd day. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct: 4/4, 6/6, 8/8, 10/10 and 12/12 share a weekday every year.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: 400 years have 0 odd days.
+= A non-leap year has 365 days = 52 weeks + 1 day, so 31 December is the same weekday as 1 January. 4 April to 6 June is 63 days = 9 weeks. 400 years give 0 odd days.
+
+@ Repeating calendar
+In which year will the calendar of 2026 be repeated for the first time?
+* 2037
+- 2032 ~ 1 January 2032 is a Thursday, but 2032 is a leap year, so the calendar differs from March onwards.
+- 2031 ~ 1 January 2031 is a Wednesday.
+- 2034 ~ 1 January 2034 is a Sunday.
+= 2026 is the second year after a leap year, so its calendar repeats after 11 years: 2037 (a non-leap year starting on Thursday).
+
+@ Months beginning on the same day: statements
+Consider the following statements: 1. In a non-leap year, January and October begin on the same weekday. 2. In a leap year, January, April and July begin on the same weekday. 3. In a non-leap year, February and August begin on the same weekday. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct for leap years.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1, 2 and 3 ~ Statement 3 is wrong: February and August match only in a leap year; in a non-leap year February matches March and November.
+= Non-leap year: January-October; February-March-November; April-July; September-December. Leap year: January-April-July; February-August; March-November; September-December.
+
+@ Counting in figures
+Match List I with List II: A. Diagonals of an octagon B. Squares on an 8 by 8 chessboard C. Handshakes among 10 persons D. Triangles in a five-pointed star drawn with five lines. List II: 1. 45 2. 204 3. 20 4. 10. Choose the correct code.
+* A-3, B-2, C-1, D-4
+- A-1, B-2, C-3, D-4 ~ An octagon has 8 x 5/2 = 20 diagonals and 10 persons make 45 handshakes.
+- A-3, B-1, C-2, D-4 ~ The chessboard has 204 squares (sum of squares 1 to 8).
+- A-4, B-2, C-1, D-3 ~ The octagon has 20 diagonals and the star 10 triangles.
+= Diagonals n(n - 3)/2 = 20; chessboard squares 1 + 4 + ... + 64 = 204; handshakes n(n - 1)/2 = 45; a pentagram contains 10 triangles.
+
+@ Cubes and dice
+Which of the following pairs is NOT correctly matched?
+* Cube : 8 edges
+- Cube : 6 faces ~ Correctly matched; a cube has 6 faces.
+- Standard die : 2 opposite 5 ~ Correctly matched; opposite faces of a standard die add up to 7.
+- Painted cube of side 4 cut into unit cubes : 56 cubes with at least one painted face ~ Correctly matched; 64 - 8 = 56.
+= A cube has 6 faces, 12 edges and 8 vertices (V - E + F = 8 - 12 + 6 = 2). Eight is the number of vertices, not edges.
+
+@ Anchor dates
+Which of the following pairs of date and weekday is NOT correctly matched?
+* 2 June 2014 : Sunday
+- 1 January 2001 : Monday ~ Correctly matched.
+- 15 August 1947 : Friday ~ Correctly matched.
+- 26 January 1950 : Thursday ~ Correctly matched.
+= 2 June 2014, the day Andhra Pradesh was bifurcated, was a Monday, not a Sunday.

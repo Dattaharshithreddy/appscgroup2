@@ -357,3 +357,163 @@ The census of India expresses sex ratio as the number of:
 - Males per 100 females ~ This is the international convention, not the census one.
 - Females per 100 persons ~ This is a percentage share, not the sex ratio.
 = Indian censuses report sex ratio as females per 1,000 males, so a higher number means more women.
+
+@ Census 2011
+Consider the following statements about Census 2011: 1. The Registrar General and Census Commissioner was C. Chandramouli. 2. Its reference moment was 00:00 hours of 1 March 2011. 3. It counted more census towns than statutory towns. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; there were 4,041 statutory towns and 3,894 census towns.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1 and 3 only ~ Statement 2 is correct and statement 3 is wrong.
+= Census 2011 under C. Chandramouli used 1 March 2011 as reference date; statutory towns (4,041) still outnumbered census towns (3,894).
+
+@ Sex ratio
+Consider the following statements: 1. In Census 2011 the urban sex ratio was higher than the rural sex ratio. 2. India's sex ratio in 1901 was 972. 3. India's sex ratio reached its lowest, 927, in 1991. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1, 2 and 3 ~ Statement 1 is wrong; the rural ratio (949) was above the urban (929).
+- 1 and 2 only ~ Statement 1 is wrong and statement 3 is correct.
+- 1 and 3 only ~ Statement 1 is wrong and statement 2 is correct.
+= The sex ratio fell from 972 in 1901 to 927 in 1991; in 2011 it was 949 in rural and 929 in urban areas.
+
+@ Workers
+Consider the following statements about Census 2011: 1. The work participation rate was about 39.8 per cent. 2. A marginal worker is one who worked for less than six months in the year. 3. Agricultural labourers outnumbered cultivators for the first time. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; labourers were about 30 per cent and cultivators about 24.6 per cent.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 and 3 only ~ Statement 2 is also correct; main workers work 183 days or more.
+= WPR was 39.8 per cent; marginal workers work under six months; agricultural labourers exceeded cultivators in 2011.
+
+@ Human development
+Consider the following statements about the HDI: 1. Ownership of assets is one of its indicators. 2. The maximum goalpost for expected years of schooling is 18 years. 3. The maximum goalpost for mean years of schooling is 15 years. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1, 2 and 3 ~ Statement 1 is wrong; ownership of assets is not an HDI indicator.
+- 1 and 2 only ~ Statement 1 is wrong and statement 3 is correct.
+- 1 and 3 only ~ Statement 1 is wrong and statement 2 is correct.
+= The HDI uses life expectancy, expected and mean years of schooling (goalposts 18 and 15) and GNI per capita; assets are not counted.
+
+@ Tribal administration
+Consider the following statements: 1. There are 10 autonomous district councils under the Sixth Schedule. 2. The National Commission for Scheduled Tribes was created by the 89th Amendment. 3. The cut-off date under the Forest Rights Act, 2006 is 13 December 2005. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 2 and 3 only ~ Statement 1 is also correct; Assam, Meghalaya and Mizoram have 3 each and Tripura 1.
+- 1 and 3 only ~ Statement 2 is also correct; Article 338A came with the 89th Amendment (2003).
+= All three are correct: 10 Sixth Schedule councils, NCST by the 89th Amendment, and the FRA cut-off of 13 December 2005.
+
+@ Population theories
+Consider the following statements: 1. Malthus held that population grows geometrically while food grows arithmetically. 2. Demographic transition theory was first put forward by Frank Notestein in 1929. 3. The optimum population theory is associated with Edwin Cannan. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; Warren Thompson proposed it in 1929 and Notestein developed it in 1945.
+- 1 and 2 only ~ Statement 2 is wrong and statement 3 is correct.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+= Malthus (1798) contrasted geometric and arithmetic growth; Thompson (1929) and Notestein (1945) shaped transition theory; Cannan is linked to optimum population.
+
+@ Languages
+Consider the following statements: 1. Santali is the only Austro-Asiatic language in the Eighth Schedule. 2. English is listed in the Eighth Schedule. 3. The original 14 languages of the Eighth Schedule included Sanskrit and Urdu. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; English is not in the Eighth Schedule.
+- 1 and 2 only ~ Statement 2 is wrong and statement 3 is correct.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+= Santali is the only Munda (Austro-Asiatic) scheduled language; Sanskrit and Urdu were in the original 14; English is not scheduled.
+
+@ Religion
+Consider the following statements based on Census 2011: 1. Kerala has the highest Muslim share among the present states. 2. Mizoram has the highest Christian share. 3. Sikkim has the highest Buddhist share among states. Which of the statements given above is/are correct?
+* 3 only
+- 1 and 3 only ~ Statement 1 is wrong; Assam (about 34 per cent) has the highest Muslim share among present states.
+- 2 and 3 only ~ Statement 2 is wrong; Nagaland (about 88 per cent) has the highest Christian share.
+- 1, 2 and 3 ~ Statements 1 and 2 are wrong.
+= Assam leads in Muslim share, Nagaland in Christian share and Sikkim (about 27 per cent) in Buddhist share among states.
+
+@ District data
+Match the following districts with their Census 2011 distinction: A. Thane B. Serchhip C. Mahe D. North East Delhi with 1. Highest literacy 2. Highest density 3. Most populous 4. Highest sex ratio. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-2, B-1, C-4, D-3 ~ Thane is the most populous and North East Delhi the densest.
+- A-3, B-4, C-1, D-2 ~ Serchhip has the highest literacy and Mahe the highest sex ratio.
+- A-3, B-2, C-4, D-1 ~ Serchhip is the most literate, not the densest.
+= Thane: most populous; Serchhip: highest literacy (about 97.9 per cent); Mahe: highest sex ratio (1,184); North East Delhi: highest density.
+
+@ Authors and works
+Match the following: A. H. H. Risley B. Robert Caldwell C. George Grierson D. Thomas Malthus with 1. Linguistic Survey of India 2. An Essay on the Principle of Population 3. The People of India 4. A Comparative Grammar of the Dravidian Languages. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Risley wrote The People of India; Caldwell wrote the Dravidian grammar.
+- A-3, B-1, C-4, D-2 ~ Grierson led the Linguistic Survey; Caldwell wrote the grammar.
+- A-3, B-4, C-2, D-1 ~ Malthus wrote the Essay on Population.
+= Risley: The People of India (1908); Caldwell: Dravidian grammar (1856); Grierson: Linguistic Survey of India; Malthus: Essay (1798).
+
+@ Tribes of India
+Which of the following pairs of tribe and home is NOT correctly matched?
+* Onge - Great Nicobar
+- Apatani - Ziro valley ~ This pair is correct; the Apatani live in the Ziro valley of Arunachal Pradesh.
+- Dongria Kondh - Niyamgiri hills ~ This pair is correct; they live in the Niyamgiri hills of Odisha.
+- Siddi - Gujarat and Karnataka ~ This pair is correct; the Siddi of African descent live there.
+= The Onge live on Little Andaman (Dugong Creek); Great Nicobar is home to the Shompen.
+
+@ Development ideas
+Which of the following pairs of idea and person is NOT correctly matched?
+* Gross National Happiness - Amartya Sen
+- Chandigarh plan - Le Corbusier ~ This pair is correct.
+- Conurbation - Patrick Geddes ~ This pair is correct; he coined the term in 1915.
+- Physical Quality of Life Index - Morris David Morris ~ This pair is correct; he devised it in 1979.
+= Gross National Happiness came from Bhutan's fourth king, Jigme Singye Wangchuck; Sen is linked to the capability approach.
+
+@ Days
+Match the following: A. 11 July B. 9 January C. 29 August D. 15 November with 1. Telugu Language Day 2. Janjatiya Gaurav Divas 3. World Population Day 4. Pravasi Bharatiya Divas. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ 11 July is World Population Day and 9 January Pravasi Bharatiya Divas.
+- A-3, B-4, C-2, D-1 ~ 29 August is Telugu Language Day; 15 November is Birsa Munda's birthday.
+- A-3, B-1, C-4, D-2 ~ 9 January marks Gandhi's return in 1915 (Pravasi Bharatiya Divas).
+= World Population Day 11 July; Pravasi Bharatiya Divas 9 January; Telugu Language Day 29 August (Gidugu Ramamurthy); Janjatiya Gaurav Divas 15 November.
+
+@ Literacy
+According to Census 2011, which district had the lowest literacy rate in India?
+* Alirajpur
+- Serchhip ~ Serchhip in Mizoram had the highest literacy, about 97.9 per cent.
+- Dibang Valley ~ Dibang Valley was the least populous and least dense district.
+- Thane ~ Thane was the most populous district.
+= Alirajpur in Madhya Pradesh had the lowest district literacy, about 36 per cent; Serchhip in Mizoram had the highest.
+
+@ Tribes of AP
+The hamlets of the Chenchus of the Nallamala forest are called:
+* Pentas
+- Thandas ~ Thandas are Lambada (Banjara) settlements.
+- Munds ~ Munds are Toda settlements of the Nilgiris.
+- Gudems ~ Gudem is a general Telugu word for a hamlet, not the Chenchu term.
+= Chenchus live in small hamlets called pentas and depend on honey and forest produce.
+
+@ Tribes of AP
+The Samatha judgment of the Supreme Court (1997) is related to:
+* Lease of tribal land in Scheduled Areas of Andhra Pradesh to private mining firms
+- Reservation for Scheduled Tribes in promotions ~ That was not the subject of Samatha.
+- Recognition of forest rights of forest dwellers ~ That is the Forest Rights Act, 2006.
+- Extension of panchayats to Scheduled Areas ~ That is the PESA Act, 1996.
+= In Samatha (1997) the Supreme Court barred the lease of tribal land in Scheduled Areas to private mining companies.
+
+@ Urbanisation
+According to Census 2011, which state had the largest urban population in absolute numbers?
+* Maharashtra
+- Uttar Pradesh ~ Uttar Pradesh is the most populous state, but its urban population was smaller than Maharashtra's.
+- Tamil Nadu ~ Tamil Nadu is the most urbanised large state by share, not by number.
+- Goa ~ Goa is the most urbanised state by share but small in numbers.
+= Maharashtra had about 5.1 crore urban people, the largest number of any state.
+
+@ Linguistic groups
+Who called Telugu the "Italian of the East"?
+* Niccolo de' Conti
+- Robert Caldwell ~ Caldwell wrote the comparative grammar of Dravidian languages.
+- George Grierson ~ Grierson led the Linguistic Survey of India.
+- C. P. Brown ~ Brown compiled a Telugu dictionary but did not coin the phrase.
+= The Venetian traveller Niccolo de' Conti called Telugu the "Italian of the East".
+
+@ Human development
+The Physical Quality of Life Index combines literacy, infant mortality and:
+* Life expectancy
+- Per capita income ~ The PQLI deliberately leaves out income.
+- Mean years of schooling ~ Schooling is an HDI indicator, not a PQLI one.
+- Sex ratio ~ Sex ratio is not part of the PQLI.
+= Morris David Morris's PQLI (1979) uses literacy, infant mortality and life expectancy.
+
+@ Racial groups
+In ancient Sanskrit texts the Mongoloid peoples of the Himalaya and the North-East are called:
+* Kiratas
+- Nishadas ~ Nishadas refers to the Proto-Australoid peoples.
+- Yavanas ~ Yavanas meant Greeks and western foreigners.
+- Dasas ~ Dasas is not the term for Mongoloid peoples.
+= Sanskrit texts call the Mongoloid peoples Kiratas and the Proto-Australoids Nishadas.

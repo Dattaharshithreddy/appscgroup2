@@ -357,3 +357,163 @@ The Pancha Siddhantika, a summary of five astronomical systems, was written by:
 - Brahmagupta ~ He wrote the Brahmasphuta Siddhanta.
 - Amarasimha ~ He compiled the Amarakosha.
 = Varahamihira's Pancha Siddhantika includes the Romaka and Paulisha Siddhantas.
+
+@ Mahajanapadas
+Consider the following statements: 1. Assaka, on the Godavari, was the only mahajanapada south of the Vindhyas. 2. The capital of Vatsa was Kaushambi. 3. The capital of Chedi was Champa. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong; Champa was the capital of Anga.
+- 1, 2 and 3 ~ Statement 3 is wrong; the capital of Chedi was Shuktimati.
+= Assaka (capital Potana) lay on the Godavari, south of the Vindhyas. Vatsa's capital was Kaushambi, Chedi's Shuktimati and Anga's Champa.
+
+@ Rise of Magadha
+Pataliputra was founded at the confluence of the Ganga and the Son by:
+* Udayin
+- Ajatashatru ~ He built a fort at the village of Pataligrama; his son Udayin founded the city.
+- Bimbisara ~ His capital was Rajagriha.
+- Shishunaga ~ He shifted the capital to Vaishali.
+= Ajatashatru fortified Pataligrama, and his successor Udayin founded Pataliputra there.
+
+@ Teachers of the sixth century BCE
+Match the teachers with their doctrines: A. Purana Kassapa B. Pakudha Kachchayana C. Sanjaya Belatthiputta D. Makkhali Gosala with 1. Seven eternal elements 2. Fate decides everything (niyati) 3. Deeds bring neither merit nor sin 4. Agnosticism. Which is the correct match?
+* A-3, B-1, C-4, D-2
+- A-1, B-3, C-4, D-2 ~ The seven elements belong to Pakudha, and the denial of merit and sin to Purana Kassapa.
+- A-3, B-1, C-2, D-4 ~ Gosala taught niyati; Sanjaya was the agnostic.
+- A-4, B-1, C-3, D-2 ~ Purana Kassapa denied merit and sin; he was not the agnostic.
+= Purana Kassapa: deeds bring no merit or sin. Pakudha Kachchayana: seven eternal elements. Sanjaya Belatthiputta: agnostic. Makkhali Gosala (Ajivikas): niyati.
+
+@ Tirthankara symbols
+The symbol (lanchhana) of Parshvanatha, the 23rd tirthankara, is the:
+* Snake
+- Bull ~ The symbol of Rishabhanatha, the first tirthankara.
+- Lion ~ The symbol of Mahavira, the 24th tirthankara.
+- Conch ~ The symbol of Neminatha, the 22nd tirthankara.
+= Rishabhanatha: bull. Neminatha: conch. Parshvanatha: snake. Mahavira: lion.
+
+@ Shravanabelagola
+Consider the following statements about the Gommateshvara statue: 1. It was set up by Chamundaraya, minister of the Ganga king Rachamalla. 2. Its Mahamastakabhisheka is held once in 12 years. 3. It stands at Mount Abu. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong; Mount Abu has the Dilwara temples.
+- 1, 2 and 3 ~ Statement 3 is wrong; the statue is at Shravanabelagola in Karnataka.
+= The Bahubali (Gommateshvara) statue at Shravanabelagola, about 57 feet high, was set up about 983 CE by Chamundaraya. Its Mahamastakabhisheka comes once in 12 years.
+
+@ Patrons of the Buddha
+Who bought the Jetavana at Shravasti and gave it to the Buddha?
+* Anathapindika
+- Bimbisara ~ He gave the Venuvana (bamboo grove) at Rajagriha.
+- Amrapali ~ The courtesan of Vaishali gave a mango grove.
+- Chunda ~ The smith of Pava who gave the Buddha his last meal.
+= The merchant Anathapindika bought the Jetavana from Prince Jeta. The Buddha spent most of his rainy seasons at Shravasti.
+
+@ Buddhist mudras
+Which hand gesture (mudra) of Buddha images stands for his enlightenment?
+* Bhumisparsha
+- Abhaya ~ The gesture of fearlessness or protection.
+- Varada ~ The gesture of giving or charity.
+- Dharmachakra ~ The gesture of turning the wheel, linked with the first sermon.
+= In the bhumisparsha mudra the Buddha touches the earth, calling it to witness his enlightenment.
+
+@ Buddhist texts
+Consider the following statements: 1. The Sutta Pitaka has five Nikayas. 2. The Dhammapada belongs to the Khuddaka Nikaya. 3. The Visuddhimagga was written by Nagarjuna. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong; the Visuddhimagga is by Buddhaghosha.
+- 1, 2 and 3 ~ Statement 3 is wrong; Nagarjuna wrote the Mula-madhyamaka-karika.
+= The five Nikayas are Digha, Majjhima, Samyutta, Anguttara and Khuddaka. The Dhammapada and the Jatakas are in the Khuddaka. Buddhaghosha wrote the Visuddhimagga in Sri Lanka.
+
+@ Buddhist thinkers
+Match the following: A. Nagarjuna B. Asanga C. Dignaga D. Buddhaghosha with 1. Visuddhimagga 2. Yogachara school 3. Madhyamika school 4. Buddhist logic. Which is the correct match?
+* A-3, B-2, C-4, D-1
+- A-2, B-3, C-4, D-1 ~ Nagarjuna founded the Madhyamika; Asanga the Yogachara.
+- A-3, B-2, C-1, D-4 ~ Dignaga was a logician; Buddhaghosha wrote the Visuddhimagga.
+- A-3, B-4, C-2, D-1 ~ Asanga founded the Yogachara with Vasubandhu.
+= Nagarjuna: Madhyamika (Shunyavada). Asanga and Vasubandhu: Yogachara. Dignaga and Dharmakirti: logic. Buddhaghosha: Visuddhimagga.
+
+@ Ashoka's missionaries
+According to the Mahavamsa, which missionaries did Ashoka send to Suvarnabhumi?
+* Sona and Uttara
+- Majjhantika ~ He went to Kashmir and Gandhara.
+- Mahadeva ~ He went to Mahishamandala (Mysore).
+- Rakkhita ~ He went to Vanavasi.
+= After the third council, Sona and Uttara were sent to Suvarnabhumi (lower Burma or Thailand), and Mahinda and Sanghamitta to Sri Lanka.
+
+@ Buddhist sites of Andhra Pradesh
+Which of the following pairs is NOT correctly matched?
+* Bhattiprolu : excavated by A. H. Longhurst
+- Salihundam : on the Vamsadhara river ~ Correctly matched; it is in Srikakulam district.
+- Guntupalli : circular rock-cut chaitya ~ Correctly matched.
+- Chandavaram : double-terraced stupa ~ Correctly matched; it is in Prakasam district.
+= Bhattiprolu was excavated by Alexander Rea in 1892. A. H. Longhurst excavated Nagarjunakonda (1927-31).
+
+@ Amaravati and Nagarjunakonda
+Consider the following statements: 1. Colin Mackenzie surveyed the Amaravati stupa in 1797. 2. A. H. Longhurst excavated Nagarjunakonda in 1927-31. 3. The Nagarjunakonda monuments still stand where they were found, in the valley floor. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong; the monuments were moved before the dam flooded the valley.
+- 1, 2 and 3 ~ Statement 3 is wrong; they were shifted to an island museum because of the Nagarjuna Sagar dam.
+= Mackenzie surveyed Amaravati in 1797. Longhurst excavated Nagarjunakonda, whose monuments were later moved to an island museum ahead of the Nagarjuna Sagar reservoir.
+
+@ Ashoka's family
+Who is the only queen of Ashoka named in his inscriptions?
+* Karuvaki
+- Devi ~ The queen from Vidisha, mother of Mahinda and Sanghamitta, known from Sri Lankan texts.
+- Tishyarakshita ~ Known from later Buddhist legends, not from his edicts.
+- Subhadrangi ~ Named in legends as Ashoka's mother, not his queen.
+= Karuvaki, mother of prince Tivara, is named in the Queen's Edict on the Allahabad pillar.
+
+@ Ashoka's rock edicts
+Match the following: A. Rock Edict I B. Rock Edict III C. Rock Edict V D. Rock Edict VIII with 1. Appointment of Dhamma mahamatras 2. Dhamma yatras and visit to Bodh Gaya 3. Ban on animal sacrifice and samajas 4. Officials to tour every five years. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ Rock Edict I bans sacrifice; Rock Edict III orders the five-yearly tours.
+- A-3, B-4, C-2, D-1 ~ Rock Edict V appoints the Dhamma mahamatras; Rock Edict VIII records dhamma yatras.
+- A-3, B-1, C-4, D-2 ~ The Dhamma mahamatras are in Rock Edict V, not III.
+= RE I: ban on animal sacrifice and samajas. RE III: rajukas, pradeshikas and yuktas to tour every five years. RE V: Dhamma mahamatras. RE VIII: dhamma yatras, visit to Sambodhi.
+
+@ Ashokan pillars
+Which Ashokan pillar is the only one to carry all seven pillar edicts?
+* Delhi-Topra pillar
+- Allahabad pillar ~ It carries pillar edicts, the Queen's and Schism edicts and Samudragupta's prashasti, but not all seven pillar edicts.
+- Rummindei pillar ~ It records Ashoka's visit to Lumbini and the tax cut.
+- Vaishali (Kolhua) pillar ~ It has a single lion capital and no edict.
+= The Delhi-Topra pillar, brought to Delhi by Firoz Shah Tughlaq, is the only one with all seven pillar edicts.
+
+@ Arthashastra officials
+The Mauryan superintendent who issued passports (seals) was the:
+* Mudradhyaksha
+- Vivitadhyaksha ~ He was in charge of pastures.
+- Lavanadhyaksha ~ He was in charge of salt.
+- Sutradhyaksha ~ He was in charge of spinning and weaving.
+= The Arthashastra's mudradhyaksha issued passes for travel; vivitadhyaksha looked after pastures, lavanadhyaksha salt, sutradhyaksha textiles.
+
+@ Prayag prashasti
+Consider the following statements about the Prayag prashasti of Samudragupta: 1. Ugrasena of Palakka was among the southern kings defeated. 2. Meghavarna of Sri Lanka sought permission to build a monastery at Bodh Gaya. 3. The Yaudheyas and Malavas were southern kings captured and released. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong; the Yaudheyas and Malavas were frontier republics that paid tribute.
+- 1, 2 and 3 ~ Statement 3 is wrong; they were republican tribes, not southern kings.
+= Ugrasena of Palakka (Nellore region) was among the 12 southern kings. Meghavarna sent an embassy about a monastery at Bodh Gaya. The Malavas, Arjunayanas, Yaudheyas, Madrakas and Abhiras were republics that paid tribute.
+
+@ Chandragupta II
+Consider the following statements about Chandragupta II: 1. He took the title Shakari. 2. He married the Naga princess Kuberanaga. 3. His minister Virasena left an inscription at the Udayagiri caves. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct.
+- 1 only ~ Statements 2 and 3 are also correct.
+- 2 and 3 only ~ Statement 1 is also correct; Shakari means destroyer of the Shakas.
+= Chandragupta II was called Vikramaditya, Simhavikrama and Shakari. Kuberanaga was the mother of Prabhavatigupta. Virasena (Shaba) left an inscription at Udayagiri near Vidisha.
+
+@ Harsha's officers
+Match the officers of Harsha with their posts: A. Avanti B. Simhanada C. Kuntala D. Skandagupta with 1. Chief of cavalry 2. Commander-in-chief 3. Minister of peace and war 4. Chief of the elephant force. Which is the correct match?
+* A-3, B-2, C-1, D-4
+- A-2, B-3, C-1, D-4 ~ Avanti was minister of peace and war; Simhanada was commander-in-chief.
+- A-3, B-2, C-4, D-1 ~ Kuntala led the cavalry and Skandagupta the elephants.
+- A-3, B-1, C-2, D-4 ~ Simhanada was commander-in-chief, not chief of cavalry.
+= Harshacharita: Avanti (peace and war), Simhanada (commander-in-chief), Kuntala (cavalry), Skandagupta (elephant force; not the Gupta king).
+
+@ Hiuen Tsang
+Who wrote the biography of Hiuen Tsang?
+* Hui-li
+- I-tsing ~ A later Chinese pilgrim who wrote about Sri Gupta's temple for Chinese pilgrims.
+- Fa-Hien ~ An earlier pilgrim who came under Chandragupta II.
+- Wang Xuance ~ A Chinese envoy who came to India after Harsha's embassy.
+= Hui-li, a disciple of Hiuen Tsang, wrote his biography. He says Nalanda had about 10,000 students and 1,500 teachers.

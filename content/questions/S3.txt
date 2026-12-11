@@ -357,3 +357,163 @@ Consider the following statements: 1. Under the Maintenance and Welfare of Paren
 - 2 and 3 only ~ Statement 3 is wrong and statement 1 is correct.
 - 2 only ~ Statement 1 is also correct; the age is 60 or above.
 = The 2019 Act provides for a certificate of identity from the District Magistrate and set up the National Council for Transgender Persons.
+
+@ Public policy
+Consider the following statements: 1. Thomas Dye defined public policy as whatever governments choose to do or not to do. 2. Charles Lindblom gave the incremental model in "The Science of Muddling Through". 3. Harold Lasswell wrote "Administrative Behavior". Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct; Lindblom wrote it in 1959.
+- 2 and 3 only ~ Statement 3 is wrong: "Administrative Behavior" is by Herbert Simon.
+- 1, 2 and 3 ~ Statement 3 is wrong: Lasswell wrote "Politics: Who Gets What, When, How".
+= Dye's definition and Lindblom's incrementalism are standard; Lasswell founded the policy sciences, while Simon wrote "Administrative Behavior".
+
+@ Welfare programmes
+Consider the following statements about MGNREGA: 1. It began on 2 February 2006 in 200 districts. 2. An unemployment allowance is due if work is not provided within 15 days of application. 3. Works must keep a wage to material ratio of 40:60. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong: the ratio is 60:40 in favour of wages.
+- 1, 2 and 3 ~ Statement 3 is wrong: wages must be at least 60%.
+= MGNREGA started in 200 districts in 2006, promises an allowance if work is not given within 15 days, and keeps wages at 60% or more of costs.
+
+@ Welfare programmes
+Pradhan Mantri Jeevan Jyoti Bima Yojana gives life cover of Rs 2 lakh to persons in the age group of:
+* 18 to 50 years
+- 18 to 70 years ~ That is the age group of the accident cover scheme, PMSBY.
+- 18 to 40 years ~ That is the entry age for the Atal Pension Yojana.
+- 21 to 60 years ~ This is not the age group of any of these schemes.
+= PMJJBY covers ages 18 to 50; the premium was Rs 330 at launch and is now Rs 436.
+
+@ Welfare programmes
+In 2008 the Prime Minister's Rozgar Yojana was merged with the Rural Employment Generation Programme to form the:
+* Prime Minister's Employment Generation Programme
+- Swarnajayanti Gram Swarozgar Yojana ~ That began in 1999 and was replaced by NRLM.
+- Deendayal Antyodaya Yojana-NRLM ~ That began in 2011 for rural livelihoods through self-help groups.
+- Stand-Up India ~ That began in 2016 for SC, ST and women entrepreneurs.
+= PMEGP (2008) is implemented by KVIC; PMRY had been run through District Industries Centres.
+
+@ Welfare programmes
+Match the following schemes with the places where they were launched: A. Ujjwala B. Ayushman Bharat PM-JAY C. POSHAN Abhiyaan D. PM-KISAN with 1. Jhunjhunu 2. Gorakhpur 3. Ballia 4. Ranchi Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-3, B-1, C-4, D-2 ~ PM-JAY was launched at Ranchi and POSHAN Abhiyaan at Jhunjhunu.
+- A-2, B-4, C-1, D-3 ~ Ujjwala was launched at Ballia and PM-KISAN at Gorakhpur.
+- A-4, B-3, C-1, D-2 ~ Ujjwala was launched at Ballia, PM-JAY at Ranchi.
+= Ujjwala: Ballia, 2016; PM-JAY: Ranchi, 2018; POSHAN Abhiyaan: Jhunjhunu, 2018; PM-KISAN: Gorakhpur, 2019.
+
+@ Welfare programmes
+In which case did the Supreme Court order cooked mid-day meals in all government primary schools?
+* PUCL v. Union of India (2001)
+- Unni Krishnan v. State of Andhra Pradesh (1993) ~ That case held education up to 14 part of Article 21.
+- Society for Unaided Private Schools of Rajasthan (2012) ~ That case upheld the RTE 25% quota.
+- Minerva Mills v. Union of India (1980) ~ That case dealt with the balance of rights and Directive Principles.
+= The right to food case (PUCL, 2001) led to cooked mid-day meals nationwide.
+
+@ Scheduled Castes
+The first Special Officer (Commissioner for Scheduled Castes and Scheduled Tribes) under the original Article 338 was:
+* L. M. Shrikant
+- Suraj Bhan ~ He was the first Chairperson of the separate NCSC in 2004.
+- Kunwar Singh ~ He was the first Chairperson of the NCST.
+- B. P. Mandal ~ He headed the second Backward Classes Commission.
+= L. M. Shrikant was the first Special Officer; the 65th Amendment later replaced the post with a commission.
+
+@ Scheduled Castes
+Consider the following statements: 1. After the 2008 delimitation, 84 Lok Sabha seats are reserved for SCs and 47 for STs. 2. Seats are reserved for SCs in the Rajya Sabha. 3. The Araku Lok Sabha seat in Andhra Pradesh is reserved for STs. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1 and 2 only ~ Statement 2 is wrong: the Rajya Sabha has no reservation.
+- 3 only ~ Statement 1 is also correct.
+- 1, 2 and 3 ~ Statement 2 is wrong: Articles 330 and 332 cover only the Lok Sabha and Assemblies.
+= There are 84 SC and 47 ST Lok Sabha seats; Andhra Pradesh has 4 SC seats and 1 ST seat (Araku).
+
+@ Scheduled Castes
+The commission set up in 2022 to examine Scheduled Caste status for Dalits who converted to religions other than Hinduism, Sikhism and Buddhism is headed by:
+* K. G. Balakrishnan
+- Ranganath Misra ~ His commission reported in 2007.
+- G. Rohini ~ She headed the OBC sub-categorisation commission.
+- Usha Mehra ~ She examined SC sub-categorisation in Andhra Pradesh.
+= Former Chief Justice K. G. Balakrishnan heads the 2022 commission.
+
+@ Scheduled Tribes
+Consider the following statements based on Census 2011: 1. Madhya Pradesh has the largest Scheduled Tribe population. 2. Punjab and Haryana have no notified Scheduled Tribes. 3. The Gonds are the most numerous tribe. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong: the Bhils are the most numerous.
+- 1, 2 and 3 ~ Statement 3 is wrong: the Gonds come second.
+= Madhya Pradesh has the most STs; Punjab, Haryana, Delhi, Chandigarh and Puducherry have none; Bhils outnumber Gonds.
+
+@ Scheduled Tribes
+Which of the following pairs is not correctly matched?
+* Ram Nandan Prasad Committee: Forest Rights Act
+- Bordoloi sub-committee: Sixth Schedule ~ This pair is correct.
+- Bhuria Committee (1994): PESA ~ This pair is correct.
+- Virginius Xaxa Committee: status of tribal communities ~ This pair is correct.
+= The Ram Nandan Prasad Committee (1993) defined the creamy layer among OBCs.
+
+@ Scheduled Tribes
+In the Niyamgiri case (2013), the gram sabhas of which tribe rejected bauxite mining?
+* Dongria Kondh
+- Chenchu ~ The Chenchus live in the Nallamala of Andhra Pradesh.
+- Santhal ~ The Santhals are a large tribe of Jharkhand and nearby States.
+- Bhil ~ The Bhils live mainly in western and central India.
+= Under the Forest Rights Act, the Dongria Kondh gram sabhas in Odisha rejected Vedanta's mining plan.
+
+@ Scheduled Tribes
+The Girijan Cooperative Corporation of Andhra Pradesh, which buys minor forest produce from tribals, has its headquarters at:
+* Visakhapatnam
+- Vijayawada ~ It is not headquartered there.
+- Paderu ~ Paderu has an ITDA, not the GCC headquarters.
+- Srisailam ~ Srisailam has the ITDA for the Chenchus.
+= The GCC was set up in 1956 with its headquarters at Visakhapatnam.
+
+@ Backward classes
+Consider the following statements: 1. The Mandal Commission used 11 indicators of backwardness. 2. The Ram Nandan Prasad Committee defined the creamy layer. 3. The Supreme Court upheld the Maratha quota in Jaishri Laxmanrao Patil (2021). Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong: the Court struck down the Maratha quota.
+- 1, 2 and 3 ~ Statement 3 is wrong: the quota was struck down.
+= Mandal used 4 social, 3 educational and 4 economic indicators; the Prasad Committee (1993) set the first creamy-layer limit at Rs 1 lakh.
+
+@ Economically weaker sections
+Consider the following statements: 1. The 103rd Amendment came into force on 14 January 2019. 2. A family owning 5 acres or more of agricultural land is excluded from the EWS quota. 3. CJI U. U. Lalit wrote the majority opinion in Janhit Abhiyan. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1 only ~ Statement 2 is also correct.
+- 2 and 3 only ~ Statement 3 is wrong: Lalit dissented.
+- 1, 2 and 3 ~ Statement 3 is wrong: CJI Lalit and Justice Ravindra Bhat were in the minority.
+= The amendment took effect on 14 January 2019; land of 5 acres excludes a family; the majority was Maheshwari, Trivedi and Pardiwala.
+
+@ Minorities
+Match the following: A. Sachar Committee B. Kundu Committee C. Ranganath Misra Commission D. Sinho Commission with 1. 15% reservation for minorities 2. Economically backward classes 3. Evaluation after the Sachar report 4. Status of Muslims, 2006 Which is the correct match?
+* A-4, B-3, C-1, D-2
+- A-3, B-4, C-1, D-2 ~ Sachar studied the status of Muslims; Kundu evaluated progress after it.
+- A-4, B-3, C-2, D-1 ~ Ranganath Misra recommended 15% for minorities; Sinho studied economically backward classes.
+- A-4, B-1, C-3, D-2 ~ Kundu did the post-Sachar evaluation.
+= Sachar (2006), Kundu (2013), Ranganath Misra (2007, 15% with 10% for Muslims) and Sinho (2006-10).
+
+@ Women
+Consider the following statements: 1. The Committee on the Status of Women in India gave the report "Towards Equality" in 1974. 2. A women's reservation Bill was first introduced in Parliament in 1996. 3. Bihar was the first State to give women 50% of panchayat seats. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; Bihar did so in 2006.
+- 2 and 3 only ~ Statement 1 is also correct.
+- 1 and 3 only ~ Statement 2 is also correct; it was the 81st Amendment Bill.
+= Phulrenu Guha's committee reported in 1974; the 1996 Bill went to the Geeta Mukherjee Committee; Bihar gave 50% in 2006.
+
+@ Persons with disabilities
+Which of the following pairs is not correctly matched?
+* UN Convention on the Rights of Persons with Disabilities: adopted in 2016
+- ADIP scheme: aids and appliances ~ This pair is correct; it dates from 1981.
+- Marrakesh Treaty: access to books for the visually impaired ~ This pair is correct; India ratified it first.
+- Indian Sign Language Research and Training Centre: New Delhi ~ This pair is correct; it was set up in 2015.
+= The UNCRPD was adopted on 13 December 2006; 2016 is the year of India's RPwD Act.
+
+@ Children
+Under the RTE Act, 2009, the pupil-teacher ratio prescribed for the primary stage is:
+* 30:1
+- 35:1 ~ That is the ratio for the upper primary stage.
+- 40:1 ~ This is not the ratio in the RTE schedule.
+- 25:1 ~ This is not the ratio in the RTE schedule.
+= The RTE schedule fixes 30:1 for primary and 35:1 for upper primary classes.
+
+@ Senior citizens
+Under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, the maximum monthly maintenance a Tribunal can order is:
+* Rs 10,000
+- Rs 5,000 ~ That is the maximum fine for abandoning a senior citizen.
+- Rs 15,000 ~ The cap is lower.
+- Rs 25,000 ~ The cap is lower.
+= The Act caps maintenance at Rs 10,000 a month; the Tribunal should decide within 90 days.

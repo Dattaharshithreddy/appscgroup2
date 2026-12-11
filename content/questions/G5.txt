@@ -357,3 +357,163 @@ The Belum caves of Andhra Pradesh are in which district?
 - Anantapur ~ Anantapur has Lepakshi, not the Belum caves.
 - Prakasam ~ Prakasam has no major cave system of this kind.
 = The Belum caves, one of the longest cave systems on the plains of India, are near Kolimigundla in Nandyal district, which was carved out of Kurnool.
+
+@ Energy resources
+Consider the following statements: 1. The Tarapur atomic power station was built with US help. 2. The Rawatbhata atomic power station was built with Russian help. 3. The Kudankulam atomic power station was built with Russian help. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; Rawatbhata was built with Canadian help.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+- 1 and 2 only ~ Rawatbhata had Canadian, not Russian, help; Kudankulam had Russian help.
+= Tarapur used US (General Electric) reactors, Rawatbhata Canadian CANDU-type reactors and Kudankulam Russian reactors.
+
+@ Dams and projects
+Consider the following statements: 1. Tehri is the tallest dam in India. 2. The Indira Sagar dam on the Narmada is in Gujarat. 3. Hirakud is the longest dam in India. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; the Indira Sagar dam on the Narmada is in Madhya Pradesh.
+- 1 and 2 only ~ Statement 2 is wrong and statement 3 is correct.
+- 2 and 3 only ~ Statement 1 is correct; Tehri, about 260 m high, is the tallest.
+= Tehri on the Bhagirathi is the tallest dam, Hirakud on the Mahanadi the longest; Indira Sagar on the Narmada is in Madhya Pradesh.
+
+@ Soils
+Consider the following statements: 1. Black soil is rich in nitrogen and phosphorus. 2. Laterite soil forms by leaching under heavy rainfall and high temperature. 3. Reh, kallar and usar are local names of saline and alkaline soils. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1, 2 and 3 ~ Statement 1 is wrong; black soil is poor in nitrogen and phosphorus.
+- 1 and 2 only ~ Black soil is rich in lime, iron and potash but poor in nitrogen and phosphorus.
+- 1 and 3 only ~ Statement 1 is wrong and statement 2 is correct.
+= Black soil lacks nitrogen and phosphorus; laterite is a leached soil; reh, kallar and usar are saline soils.
+
+@ Green Revolution
+Consider the following statements: 1. The term "Green Revolution" was coined by Norman Borlaug. 2. The IR-8 rice variety came from the International Rice Research Institute in the Philippines. 3. The wheat varieties Lerma Rojo and Sonora 64 came from Mexico. Which of the statements given above is/are correct?
+* 2 and 3 only
+- 1, 2 and 3 ~ Statement 1 is wrong; William Gaud of USAID coined the term in 1968.
+- 1 and 2 only ~ Borlaug bred the wheat but did not coin the term.
+- 1 and 3 only ~ Statement 1 is wrong and statement 2 is correct.
+= William Gaud coined "Green Revolution" in 1968; IR-8 came from IRRI and Lerma Rojo and Sonora 64 from CIMMYT, Mexico.
+
+@ Dairy
+Consider the following statements: 1. Amul began in 1946 as the Kaira District Cooperative at Anand. 2. The National Dairy Development Board was set up in 1965. 3. National Milk Day on 26 November marks Verghese Kurien's birthday. Which of the statements given above is/are correct?
+* 1, 2 and 3
+- 1 and 2 only ~ Statement 3 is also correct; 26 November is Kurien's birthday.
+- 2 and 3 only ~ Statement 1 is also correct; Amul began in 1946.
+- 1 and 3 only ~ Statement 2 is also correct; NDDB was set up in 1965.
+= Amul (1946), NDDB (1965) and National Milk Day (26 November, Kurien's birthday) are all correctly stated.
+
+@ Industries of AP
+Consider the following statements about the Visakhapatnam steel plant: 1. The 1966 agitation for it used the slogan "Visakha Ukku, Andhrula Hakku". 2. Its foundation stone was laid by Jawaharlal Nehru. 3. It was dedicated to the nation in 1992. Which of the statements given above is/are correct?
+* 1 and 3 only
+- 1, 2 and 3 ~ Statement 2 is wrong; Indira Gandhi laid the foundation stone in 1971.
+- 2 and 3 only ~ Statement 1 is correct and statement 2 is wrong.
+- 1 and 2 only ~ Nehru died in 1964; the stone was laid by Indira Gandhi.
+= After the 1966 agitation, Indira Gandhi laid the foundation stone in 1971, RINL was formed in 1982 and the plant was dedicated in 1992.
+
+@ Railways
+Consider the following statements: 1. Under the present numbering, north-south National Highways carry even numbers. 2. India's first electric train ran from Bombay VT to Kurla in 1925. 3. The first train in south India ran from Madras to Bangalore in 1856. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; the 1856 train ran from Royapuram (Madras) to Wallajah Road.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1 and 3 only ~ Statement 2 is correct and statement 3 is wrong.
+= North-south highways have even numbers (NH 44); the first electric train ran on 3 February 1925; the first south Indian train ran Royapuram to Wallajah Road on 1 July 1856.
+
+@ Ports
+Consider the following statements: 1. Visakhapatnam port is sheltered by the Dolphin's Nose headland. 2. Krishnapatnam and Gangavaram ports were taken over by the Adani group. 3. Mundra is one of the major ports run by the Union government. Which of the statements given above is/are correct?
+* 1 and 2 only
+- 1, 2 and 3 ~ Statement 3 is wrong; Mundra is a private port of the Adani group.
+- 2 and 3 only ~ Statement 1 is correct and statement 3 is wrong.
+- 1 and 3 only ~ Statement 2 is correct and statement 3 is wrong.
+= Dolphin's Nose shelters Vizag port; Adani took Krishnapatnam (2020) and Gangavaram (2021); Mundra is India's largest private port, not a major port.
+
+@ Commodity boards
+Match the following: A. Rubber Board B. Spices Board C. Coffee Board D. Tea Board with 1. Bengaluru 2. Kottayam 3. Kolkata 4. Kochi. Which is the correct match?
+* A-2, B-4, C-1, D-3
+- A-4, B-2, C-1, D-3 ~ The Rubber Board is at Kottayam and the Spices Board at Kochi.
+- A-2, B-4, C-3, D-1 ~ The Coffee Board is at Bengaluru and the Tea Board at Kolkata.
+- A-1, B-4, C-2, D-3 ~ The Rubber Board is at Kottayam, not Bengaluru.
+= Rubber Board: Kottayam; Spices Board: Kochi; Coffee Board: Bengaluru; Tea Board: Kolkata.
+
+@ Research institutes
+Match the following: A. National Rice Research Institute B. Central Potato Research Institute C. Sugarcane Breeding Institute D. Central Plantation Crops Research Institute with 1. Coimbatore 2. Kasaragod 3. Cuttack 4. Shimla. Which is the correct match?
+* A-3, B-4, C-1, D-2
+- A-4, B-3, C-1, D-2 ~ The rice institute is at Cuttack and the potato institute at Shimla.
+- A-3, B-4, C-2, D-1 ~ Sugarcane breeding is at Coimbatore and plantation crops at Kasaragod.
+- A-1, B-4, C-3, D-2 ~ The rice institute is at Cuttack, not Coimbatore.
+= NRRI Cuttack, CPRI Shimla, Sugarcane Breeding Institute Coimbatore, CPCRI Kasaragod.
+
+@ Tourism in AP
+Which of the following pairs is NOT correctly matched?
+* Borra caves - documented by Robert Bruce Foote
+- Gandikota - Grand Canyon of India ~ This pair is correct; the Penna gorge at Gandikota has this name.
+- Lambasingi - Kashmir of Andhra Pradesh ~ This pair is correct; its cold winters earn it the name.
+- Horsley Hills - named after W. D. Horsley ~ This pair is correct; he was a Collector of Cuddapah.
+= The Borra caves were discovered by William King George in 1807; Robert Bruce Foote documented the Belum caves in 1884.
+
+@ Crafts of AP
+Which of the following pairs of place and GI-tagged craft is NOT correctly matched?
+* Narasapur - Kalamkari
+- Budithi - Bell metal ~ This pair is correct; Budithi in Srikakulam makes bell metal ware.
+- Bobbili - Veena ~ This pair is correct; the Bobbili veena is from Vizianagaram.
+- Durgi - Stone carving ~ This pair is correct; Durgi in Palnadu is known for stone carving.
+= Narasapur is known for crochet lace; Kalamkari belongs to Srikalahasti and Machilipatnam.
+
+@ Industrial firsts
+Match the following: A. Porto Novo B. Fort Gloster C. Ranipet D. Sindri with 1. First attempt at a cotton mill (1818) 2. First attempt at modern iron making (1830) 3. First big public sector fertiliser plant (1951) 4. First fertiliser factory (1906). Which is the correct match?
+* A-2, B-1, C-4, D-3
+- A-1, B-2, C-4, D-3 ~ Porto Novo was the iron venture; Fort Gloster the cotton mill.
+- A-2, B-1, C-3, D-4 ~ Ranipet came first in 1906; Sindri followed in 1951.
+- A-2, B-4, C-1, D-3 ~ Fort Gloster near Kolkata was a cotton mill, not a fertiliser plant.
+= Porto Novo (1830) iron, Fort Gloster (1818) cotton, Ranipet (1906) fertiliser, Sindri (1951) public sector fertiliser.
+
+@ Minerals of India
+India's only mechanised diamond mine, Majhgawan, operated by NMDC, is located in:
+* Panna, Madhya Pradesh
+- Vajrakarur, Andhra Pradesh ~ Vajrakarur has kimberlite pipes but no mechanised NMDC mine.
+- Hutti, Karnataka ~ Hutti is a gold mine.
+- Koderma, Jharkhand ~ Koderma is known for mica.
+= The Majhgawan mine at Panna is India's only mechanised diamond mine.
+
+@ Minerals of India
+Which place is called the mica capital of India?
+* Koderma
+- Gudur ~ Gudur is Andhra Pradesh's mica belt, not the national mica capital.
+- Khetri ~ Khetri in Rajasthan is a copper centre.
+- Degana ~ Degana in Rajasthan is known for tungsten.
+= Koderma in Jharkhand, in the Koderma-Gaya-Hazaribagh belt, is called the mica capital of India.
+
+@ Minerals of AP
+Agnigundala (Bandalamottu mine) in the Palnadu-Guntur region of Andhra Pradesh is known for:
+* Lead
+- Barytes ~ Barytes comes from Mangampet.
+- Uranium ~ Uranium comes from Tummalapalle.
+- Asbestos ~ Asbestos comes from Pulivendula.
+= Agnigundala has lead deposits with some copper.
+
+@ Transport
+The Kottavalasa-Kirandul railway line was built mainly to carry:
+* Bailadila iron ore to Visakhapatnam
+- Talcher coal to Paradip ~ Talcher coal moves within Odisha, not on this line.
+- Singareni coal to Kakinada ~ Singareni coal does not use this line.
+- Araku coffee to Visakhapatnam ~ The line serves bulk iron ore traffic, not coffee.
+= The KK line links the Bailadila mines of Chhattisgarh with Visakhapatnam port.
+
+@ Agriculture of AP
+The popular rice variety Samba Mahsuri (BPT 5204) was developed at:
+* Bapatla
+- Maruteru ~ Maruteru breeds the MTU varieties such as Swarna.
+- Cuttack ~ The national rice institute is at Cuttack, but BPT 5204 is from Bapatla.
+- Pedavegi ~ Pedavegi has the oil palm research institute.
+= BPT stands for Bapatla; Samba Mahsuri was bred at the Agricultural Research Station there.
+
+@ Livestock
+The Ongole breed of cattle, taken from Andhra Pradesh to Brazil, is known there as:
+* Nelore
+- Gir ~ Gir is a Gujarat breed.
+- Punganur ~ Punganur is a separate dwarf breed from Chittoor.
+- Sahiwal ~ Sahiwal is a Punjab breed.
+= Brazil's Nelore breed descends from Ongole cattle of Andhra Pradesh.
+
+@ Industries of AP
+India's first medical devices manufacturing park, the Andhra Pradesh MedTech Zone (AMTZ), is at:
+* Visakhapatnam
+- Sri City ~ Sri City hosts automobile and consumer goods units.
+- Parawada ~ Parawada has the Jawaharlal Nehru Pharma City, not AMTZ.
+- Orvakal ~ Orvakal is a node of the Hyderabad-Bengaluru corridor.
+= AMTZ, India's first medical devices park, is at Visakhapatnam.
