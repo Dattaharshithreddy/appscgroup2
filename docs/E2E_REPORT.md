@@ -1,6 +1,6 @@
 # End-to-end test report
 
-Run on 2026-12-11T06:24:27.403Z in headless Chrome, 390x844, against the production build, with the update server blocked.
+Run on 2026-12-11T06:45:01.579Z in headless Chrome, 390x844, against the production build, with the update server blocked.
 
 - PASS  first launch opens onboarding
 - PASS  onboarding creates the plan and opens home
@@ -8,7 +8,7 @@ Run on 2026-12-11T06:24:27.403Z in headless Chrome, 390x844, against the product
 - PASS  screen /syllabus renders content  (2701 chars)
 - PASS  screen /audit renders content  (3198 chars)
 - PASS  screen /tests renders content  (1904 chars)
-- PASS  screen /bank renders content  (11038 chars)
+- PASS  screen /bank renders content  (11047 chars)
 - PASS  screen /pyq renders content  (37546 chars)
 - PASS  screen /mistakes renders content  (227 chars)
 - PASS  screen /weak renders content  (199 chars)

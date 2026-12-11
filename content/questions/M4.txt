@@ -19,7 +19,7 @@ Table: Production of a factory (thousand units). Product P: 2020 = 120, 2021 = 1
 * 118 thousand units
 - 112 thousand units ~ 112 is the 2022 figure, not the average.
 - 125 thousand units ~ This is the average of the first and last years only.
-- 157.5 thousand units ~ This is the average of P.
+- 153.75 thousand units ~ This is the average of P.
 = Sum of R = 100 + 110 + 112 + 150 = 472. Average = 472/4 = 118.
 
 @ Table: highest growth year
@@ -91,7 +91,7 @@ Bar diagram: Number of students admitted to a college (in hundreds). Arts: 2019 
 * 27:44
 - 44:27 ~ This reverses the ratio.
 - 3:5 ~ This compares 2019 Arts with 2022 Science only.
-- 27:22 ~ This takes only 2022 Science in the second part.
+- 27:22 ~ This uses Science of 2019 and 2020 (10 + 12 = 22) instead of 2022 and 2023.
 = Arts 2019 + 2020 = 27; Science 2022 + 2023 = 44. Ratio 27:44.
 
 @ Bar diagram: share in a year
@@ -257,7 +257,7 @@ For the data 6, 9, 12, 15, 18 (mean 12, standard deviation 4.24), what is the co
 @ Median, even count
 What is the median of 14, 8, 21, 5, 17, 11, 25, 9?
 * 12.5
-- 17 ~ 17 is the fourth value of the unsorted list.
+- 17 ~ 17 is the sixth value after sorting, not one of the two middle values.
 - 13.75 ~ 13.75 is the mean, not the median.
 - 11 ~ 11 is only the lower of the two middle values.
 = Sorted: 5, 8, 9, 11, 14, 17, 21, 25. The two middle values are 11 and 14, so the median is 12.5.

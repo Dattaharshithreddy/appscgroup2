@@ -257,7 +257,7 @@ Statement: In a class of 40 students, 30 passed in Mathematics and 28 passed in 
 @ Conclusions: survey finding
 Statement: A survey found that villages with a working primary health centre reported fewer infant deaths than villages without one. Conclusions: I. Every infant death is caused by the absence of a health centre. II. In the surveyed villages, having a working health centre went together with fewer infant deaths. Which conclusion follows?
 * Only conclusion II follows
-- Only conclusion I follows ~ "Every" is extreme; infant deaths were reported even where centres worked.
+- Only conclusion I follows ~ "Every" is extreme; the survey shows only an association, not one single cause of all deaths.
 - Both conclusions I and II follow ~ I is an over-generalisation that the survey does not support.
 - Neither conclusion I nor II follows ~ II simply restates the finding and therefore follows.
 = II stays within the finding. I turns an association into a sweeping single cause, which the statement does not say.

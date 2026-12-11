@@ -143,12 +143,12 @@ Consider the following statements about the Hindu Marriage Act, 1955: 1. Section
 = Section 5 lists the conditions of a valid Hindu marriage, Section 9 restitution of conjugal rights, Section 13 divorce and Section 13B divorce by mutual consent.
 
 @ Divorce laws
-Consider the following statements: 1. The Indian Divorce Act, 1869 was the first law in India on the dissolution of marriage. 2. The Parsi Marriage and Divorce Act was enacted in 1869. 3. The Special Marriage Act, 1954 allows a civil marriage irrespective of religion. Which of the statements given above is/are correct?
+Consider the following statements: 1. The Indian Divorce Act, 1869 governs divorce among Christians. 2. The Parsi Marriage and Divorce Act was enacted in 1869. 3. The Special Marriage Act, 1954 allows a civil marriage irrespective of religion. Which of the statements given above is/are correct?
 * 1 and 3 only
 - 1 and 2 only ~ The Parsi Marriage and Divorce Act is of 1936.
 - 2 and 3 only ~ Statement 2 has the wrong year.
 - 1, 2 and 3 ~ Statement 2 is incorrect.
-= The Indian Divorce Act (1869), applying to Christians, was the first divorce law; the Parsi Act dates from 1936 and the Special Marriage Act from 1954.
+= The Indian Divorce Act (1869) applies to Christians; the present Parsi Marriage and Divorce Act dates from 1936 and the Special Marriage Act from 1954.
 
 @ Muslim marriage
 Consider the following statements about Muslim marriage: 1. Mehr is paid by the bride's father to the bridegroom. 2. Nikah is regarded as a civil contract. 3. Khula is divorce at the instance of the wife. Which of the statements given above is/are correct?
@@ -300,7 +300,7 @@ Among the Ho tribe, "Diku Andi" refers to:
 - Marriage by capture ~ It is not marriage by capture.
 - Marriage by service ~ That is a different form, common among the Gonds.
 - Marriage by intrusion ~ That is a different form in Majumdar's list.
-= Diku Andi is the Ho form of arranged marriage by negotiation, which usually involves bride price (gonong).
+= Diku Andi is an arranged, negotiated Ho marriage that borrows Hindu rites ("diku" means outsider); the traditional negotiated form is Andi, with bride price (gonong).
 
 @ Parsi custom
 The circular structure used by Zoroastrians to expose the dead to the elements and vultures is called:
