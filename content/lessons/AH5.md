@@ -1,6 +1,62 @@
 ## Simple
 Andhra Pradesh was formed on 1 November 1956 by joining Andhra State with the Telugu-speaking districts of Hyderabad State (Telangana). The merger rested on the Gentlemen's Agreement, which promised safeguards to Telangana. Complaints that the safeguards were not kept led to the Jai Telangana agitation of 1969, the Jai Andhra agitation of 1972 and the Six-Point Formula of 1973. The Telugu Desam Party's victory in 1983 changed state politics. A renewed Telangana movement from 2001 ended with the Andhra Pradesh Reorganisation Act and the bifurcation of the state on 2 June 2014.
 
+## Story
+### Chapter 1: The dream of Visalandhra
+Our story begins with a big idea: one state for all Telugu speakers, called **Visalandhra**. The communists championed it, as in **P. Sundarayya**'s "**Visalandhralo Prajarajyam**". The **Visalandhra Mahasabha**, founded in **1949** under **Ayyadevara Kaleswara Rao**, also worked for it.
+
+Then the **States Reorganisation Commission**, the **Fazl Ali Commission** (report **1955**), weighed both sides. It did not recommend immediate merger. It said **Telangana** should be a separate state, called **Hyderabad**, for the time being. Union with Andhra could come after the general elections of **1961** or so, if **two-thirds** of the Telangana legislature agreed.
+
+However, the **Hyderabad Assembly**'s debate showed a majority for Visalandhra. So the **Centre** decided on **immediate merger**.
+
+### Chapter 2: The Gentlemen's Agreement and a new state
+Telangana needed promises before joining. So on **20 February 1956**, the **Gentlemen's Agreement** was signed at **Hyderabad House, Delhi**, by four leaders from each side.
+
+For Andhra: **B. Gopala Reddy**, **N. Sanjiva Reddy**, **Gouthu Latchanna** and **Alluri Satyanarayana Raju**. For Telangana: **B. Ramakrishna Rao**, **K. V. Ranga Reddy**, **M. Chenna Reddy** and **J. V. Narsing Rao**.
+
+Its main terms were safeguards for Telangana:
+- a **Regional Council** for Telangana;
+- sharing of expenditure in proportion, and use of Telangana's **surplus revenue** for its own development;
+- continuation of the domicile (**Mulki**) rules in Telangana services;
+- if the **Chief Minister** was from one region, the **Deputy Chief Minister** would be from the other;
+- a fixed share in the **Cabinet**.
+
+On this basis, **Andhra Pradesh** came into being on **1 November 1956**, with **Hyderabad** as capital. **Neelam Sanjiva Reddy** was the first Chief Minister and **C. M. Trivedi** the Governor.
+
+### Chapter 3: Two agitations and six points
+But complaints grew that the safeguards were not kept. This led to the **Jai Telangana** movement of **1969**, led by the **Telangana Praja Samithi** under **Marri Chenna Reddy**.
+
+Then the anger moved to the other side. In **October 1972** the **Supreme Court** upheld the **Mulki rules**. This set off the **Jai Andhra** movement for a separate Andhra, in coastal Andhra and Rayalaseema. **President's Rule** followed in **1973**.
+
+Next, the **Six-Point Formula** came in **September 1973**. It replaced the Mulki rules and the Regional Council with **local-area reservation** in jobs and education, a **planning board** for backward areas, a **central university** at Hyderabad and an **administrative tribunal**. The **32nd Amendment** (**1973**) inserted **Articles 371D** and **371E**. The **Presidential Order** of **1975** divided the state into **zones**, and **Government Order 610** (**1985**) sought to enforce the zonal system.
+
+### Chapter 4: Dams, steel, NTR and women's protest
+Life in the united state moved on. The agitation "**Visakha ukku, Andhrula hakku**" (**1966**) won the **Visakhapatnam steel plant**. The **Nagarjuna Sagar** dam was opened in **1967**. The first **World Telugu Conference** met at Hyderabad in **1975**. The **Diviseema cyclone** struck in **November 1977**.
+
+A big political change came next. **N. T. Rama Rao** founded the **Telugu Desam Party** on **29 March 1982**. In **January 1983** he became the **first non-Congress Chief Minister**. His government introduced **rice at two rupees a kilo**, replaced **taluks** with **mandals** (**1985**), abolished the **Legislative Council** (**1985**; revived in **2007**) and founded **Telugu University**.
+
+Women also changed history. The **anti-arrack movement** began among women at **Dubagunta** in **Nellore** district in **1992**, and it led to **prohibition**.
+
+Telugu culture won honours. **Jnanpith** awards went to **Viswanatha Satyanarayana** (**1970**), **C. Narayana Reddy** (**1988**) and **Ravuri Bharadwaja** (**2012**). In **2008**, Telugu was declared a **classical language**.
+
+### Chapter 5: The road to bifurcation
+The Telangana demand returned. **K. Chandrashekar Rao** founded the **Telangana Rashtra Samithi** on **27 April 2001**. After his fast, the **Union Home Minister** announced on **9 December 2009** that the process of forming Telangana would begin. The **Srikrishna Committee** (**2010**) set out **six options**.
+
+Finally came the **Andhra Pradesh Reorganisation Act, 2014**. It received assent on **1 March 2014**, but the **appointed day** was **2 June 2014**. Telangana was created with **10 districts**, and **13 districts** remained in residual Andhra Pradesh. **Hyderabad** became the **common capital** for up to ten years; it ceased to be the common capital on **2 June 2024**.
+
+A new capital was needed. The **Sivaramakrishnan Committee** studied sites, and **Amaravati** was chosen.
+
+### What to remember
+- **SRC (Fazl Ali)** report **1955**: Telangana separate for now; merger later with **two-thirds** consent.
+- **Gentlemen's Agreement**: **20 February 1956**; Regional Council, Mulki rules, Deputy CM from the other region.
+- **Andhra Pradesh** formed **1 November 1956**; first CM **Neelam Sanjiva Reddy**.
+- **Jai Telangana** 1969 (**Telangana Praja Samithi**); **Jai Andhra** 1972 after the **Supreme Court** upheld Mulki rules.
+- **Six-Point Formula** 1973; **Articles 371D and 371E** by the **32nd Amendment**.
+- **TDP** founded **29 March 1982**; NTR first non-Congress CM in 1983; mandals 1985.
+- Anti-arrack movement: **Dubagunta**, Nellore, **1992**.
+- **Srikrishna Committee** (2010) gave six options.
+- Bifurcation: appointed day **2 June 2014** (assent 1 March 2014).
+
 ## Detailed
 **Visalandhra.** The idea of one state for all Telugu speakers was championed by the communists (P. Sundarayya's "Visalandhralo Prajarajyam") and by the Visalandhra Mahasabha founded in 1949 under Ayyadevara Kaleswara Rao.
 

@@ -1,6 +1,57 @@
 ## Simple
 The story of Andhra begins with Stone Age people in the Kurnool caves and megalith builders across the Deccan. The first great Andhra dynasty was the Satavahanas, who ruled the Deccan for more than three centuries and under whom Buddhism and sea trade flourished at Amaravati. The Ikshvakus followed at Nagarjunakonda, then the Vishnukundins, and from 624 the Eastern Chalukyas of Vengi, who ruled for more than four hundred years. Under them Telugu became a language of inscriptions and literature: Nannaya began the Telugu Mahabharata at the court of Rajaraja Narendra.
 
+## Story
+### Chapter 1: Stone tools in the Kurnool caves
+The story of Andhra begins long before any king. Stone Age people made **Palaeolithic** tools in the **Kurnool** and **Kadapa** basins. In the **Billasurgam** caves and other Kurnool caves they left **Upper Palaeolithic bone tools**.
+
+At **Jwalapuram** (Kurnool region, now in **Nandyal** district) tools are found both below and above the ash of the **Toba** volcano. So people were living in this land on both sides of that ash layer.
+
+Later, **Neolithic** people left **ash mounds** in the south-west, for example at **Palavoy** in **Anantapur** district. Then came the **Iron Age megalithic** culture. These people buried their dead in **cairn circles** and **dolmens**, and such burials are found across the Deccan.
+
+### Chapter 2: The Satavahanas, first great Andhra dynasty
+Out of this long past rose the first great Andhra dynasty, the **Satavahanas** (about **1st century BCE** to early **3rd century CE**). The **Puranas** call them **Andhras**. **Simuka** founded the line. Their capitals were **Pratishthana (Paithan)** and later **Dhanyakataka (Amaravati)**. They ruled the Deccan for more than three centuries.
+
+Stone inscriptions tell their story. The **Naneghat** inscription of queen **Naganika** describes **Satakarni I** and his sacrifices. **Hala**, the 17th king, compiled the **Gathasaptasati** (700 verses) in **Prakrit**.
+
+The greatest ruler was **Gautamiputra Satakarni** (2nd century CE). He defeated the Saka ruler **Nahapana**. His mother **Gautami Balasri** praised his conquests in the **Nasik prashasti**. Later came **Vasishthiputra Pulumavi** and **Yajna Sri Satakarni**, whose coins show a **ship**. That ship is a clue to the sea trade of the age.
+
+The Satavahana world had special features. Kings used their mothers' names (**matronymics**). The official language was **Prakrit** in **Brahmi** script. Coins were of **lead**, **potin** and copper. They made the earliest recorded **royal land grants** to Brahmins and Buddhist monks. Trade with **Rome** passed through ports such as **Ghantasala**.
+
+Wealth from trade helped art and learning. **Gunadhya** wrote the **Brihatkatha** in **Paisachi**. The **Amaravati stupa**, with its white limestone reliefs, gave its name to the **Amaravati school** of art. **Chaityas** and **viharas** were cut in the western Deccan. **Acharya Nagarjuna**, founder of the **Madhyamika** school, is linked with the later Satavahanas.
+
+### Chapter 3: Ikshvaku queens and Vishnukundin caves
+After the Satavahanas, the **Ikshvakus** ruled in the **3rd century CE**. **Vasishthiputra Chamtamula** founded the dynasty, with the capital at **Vijayapuri (Nagarjunakonda)**.
+
+Here the family was divided in its faith. The kings performed **Vedic sacrifices**, while the royal women supported **Buddhism**. Women such as **Chamtisri** financed the **Mahachaitya**. Buddhism reached its high point in the reign of **Virapurushadatta**.
+
+Next came the **Vishnukundins** (**5th-7th centuries**). They ruled from **Indrapalanagara**, **Denduluru** and **Amarapura**. **Madhavavarma II** was their greatest ruler. They revived **Vedic religion**. Their name is linked with the rock-cut caves at **Undavalli**, **Mogalrajapuram** and **Bhairavakonda**.
+
+### Chapter 4: The Eastern Chalukyas of Vengi
+In **624** a new power arrived. **Kubja Vishnuvardhana**, brother of **Pulakesin II** of Badami, founded the **Eastern Chalukya** line at **Vengi**. This dynasty ruled for more than four hundred years, to about **1075**. Later the capital moved from Vengi to **Rajamahendravaram**.
+
+**Gunaga Vijayaditya III** was the great conqueror of the line. **Chalukya Bhima I** built the **Bhimeswara temple** at **Draksharama**. Then came **Rajaraja Narendra** (**1019-1061**).
+
+At last the Chalukyas joined the Cholas through **marriage**. Because of this, **Kulottunga I** was a **Chalukya-Chola**, and the dynasty merged with the Cholas.
+
+### Chapter 5: Telugu finds its voice
+While these dynasties rose and fell, the Telugu language was growing. The **Renati Cholas** (Andhra or Telugu Cholas) of the **Kadapa** region were the first to use Telugu in inscriptions. The **Kalamalla** inscription of **Dhananjaya** (about **575 CE**) is regarded as the **earliest wholly Telugu inscription**.
+
+Next came poetry in stone. The **Addanki** inscription (**848**) of **Pandaranga**, general of Gunaga Vijayaditya, contains the **first Telugu verse**, in the **taruvoja** metre. The **Bezawada** inscription of **Yuddhamalla** has verses in **madhyakkara**.
+
+So by the time of Rajaraja Narendra, Telugu was ready for great literature. At his court, **Nannaya**, the **Adikavi**, began the **Andhra Mahabharatam** with the help of **Narayana Bhatta**. Later, **Tikkana** and **Errana** completed it.
+
+### What to remember
+- Satavahana founder: **Simuka**; greatest ruler: **Gautamiputra Satakarni**, praised in the **Nasik prashasti** of **Gautami Balasri**.
+- **Naneghat** inscription belongs to **Naganika**; it describes **Satakarni I**.
+- **Hala** compiled the **Gathasaptasati** in **Prakrit**; **Gunadhya** wrote the **Brihatkatha** in **Paisachi**.
+- Satavahana court language was **Prakrit**; kings used **matronymics**; **Yajna Sri Satakarni**'s coins show a ship.
+- Ikshvaku capital: **Vijayapuri (Nagarjunakonda)**; founder **Vasishthiputra Chamtamula**.
+- Vishnukundins: **Madhavavarma II**; **Undavalli** and **Mogalrajapuram** caves.
+- Eastern Chalukyas founded in **624** by **Kubja Vishnuvardhana**, brother (not son) of **Pulakesin II**.
+- Earliest Telugu inscription: **Kalamalla** (c. 575); first Telugu verse: **Addanki** (848).
+- **Nannaya**, the **Adikavi**, began the Mahabharata under **Rajaraja Narendra** (1019-1061).
+
 ## Detailed
 **Pre-history.** Palaeolithic tools occur in the Kurnool and Kadapa basins; the Billasurgam and other Kurnool caves yielded Upper Palaeolithic bone tools. Jwalapuram (Kurnool region, now in Nandyal district) preserves tools below and above the Toba volcanic ash. Neolithic ash mounds occur in the south-west (for example Palavoy in Anantapur district). The Iron Age megalithic culture left burials such as cairn circles and dolmens.
 

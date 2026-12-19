@@ -1,6 +1,76 @@
 ## Simple
 From the 11th to the 16th century Andhradesa was ruled by a series of powers. The Kakatiyas of Warangal united the Telugu-speaking lands for the first time and built tanks and temples. After their fall in 1323, the Reddi kings held the coast, the Vijayanagara empire held Rayalaseema and the south, and from 1518 the Qutb Shahis ruled from Golconda. This was the great age of Telugu literature: Tikkana, Errana, Srinatha, Potana and the eight poets of Krishnadevaraya's court all belong to it.
 
+## Story
+### Chapter 1: The Kakatiyas unite the Telugu lands
+Our story begins at **Hanumakonda**, where the **Kakatiyas** started as feudatories of the **Western Chalukyas**. Then **Rudradeva** declared independence and built the **Thousand Pillar Temple** (**1163**). For the first time, the Telugu-speaking lands were united under one power.
+
+The greatest Kakatiya was **Ganapatideva** (**1199-1262**). He moved the capital to **Orugallu (Warangal)**. He also issued the **Motupalli abhaya sasanam**, a charter guaranteeing safety to foreign merchants.
+
+Ganapatideva's daughter **Rudramadevi** (**1262-1289**) ruled as a king. **Marco Polo** of Venice visited **Motupalli** and praised her rule.
+
+The Kakatiyas built tanks at **Ramappa**, **Pakhal** and **Lakkavaram**, so farming grew. Under the **nayankara** system, lands were given to military chiefs. In **1213** the general **Recherla Rudra** built the **Ramappa temple** at **Palampet**. It is now a **UNESCO World Heritage Site** (2021).
+
+Poets and scholars also flourished. **Tikkana**, "**Kavi Brahma**", was minister of **Manumasiddhi of Nellore**, not of a Kakatiya king. He wrote **fifteen parvas** of the **Mahabharata**. **Palkuriki Somanatha** wrote the **Basava Puranam** in **dwipada**. **Vidyanatha** wrote the **Prataparudriyam**, and **Jayapa Senani** wrote the **Nritta Ratnavali** on dance.
+
+But the end came under **Prataparudra** (**1289-1323**). In **1323** he was defeated by **Ulugh Khan**, the future **Muhammad bin Tughlaq**, and Warangal fell.
+
+### Chapter 2: Freedom, the Reddis and great poets
+After Warangal fell, Tughlaq rule did not last. The **Musunuri Nayakas** (**Prolaya** and **Kapaya**) freed the land from it.
+
+On the coast, **Prolaya Vema Reddi** founded the **Reddi kingdom** (from **1325**). Its capitals were **Addanki** and then **Kondavidu**, with a branch at **Rajamahendravaram**.
+
+The Reddi court was a home for poets. **Errana**, "**Prabandha Parameswara**", completed the **Aranya Parva** at Prolaya Vema's court and also wrote the **Harivamsam**. So the Telugu Mahabharata was finished by the **Kavitrayam**: **Nannaya**, **Tikkana** and **Errana**.
+
+**Srinatha**, "**Kavi Sarvabhauma**", wrote the **Sringara Naishadham**. He was honoured with **kanakabhishekam** at the court of **Devaraya II**.
+
+Not every poet wanted a king's support. **Bammera Potana**, the "**Sahaja Kavi**", wrote the **Andhra Maha Bhagavatam**, refused royal patronage and dedicated it to **Rama**.
+
+Other powers shared the land. The **Velamas** ruled **Rachakonda** and **Devarakonda**, and the **Gajapatis** of Odisha held the north coast for a time.
+
+### Chapter 3: The Vijayanagara empire
+In **1336**, **Harihara** and **Bukka** founded **Vijayanagara** on the **Tungabhadra**. Four dynasties ruled it: **Sangama**, **Saluva**, **Tuluva** and **Aravidu**.
+
+Its brightest king was **Krishnadevaraya** (**1509-1529**) of the **Tuluva** line. He took the title **Andhra Bhoja** and wrote the **Amuktamalyada** in Telugu.
+
+At his court sat the **Ashtadiggajas**, the eight poets:
+- **Allasani Peddana**, "**Andhra Kavita Pitamaha**" (**Manucharitra**)
+- **Nandi Timmana** (**Parijatapaharanam**)
+- **Dhurjati** (**Sri Kalahasti Mahatmyam**)
+- **Tenali Ramakrishna** (**Panduranga Mahatmyam**)
+- **Pingali Surana** (**Kalapurnodayam**)
+- **Ramaraja Bhushana** (**Vasucharitra**)
+- **Madayyagari Mallana** and **Ayyalaraju Ramabhadrudu**
+
+The empire was run through the **amara-nayaka** system, which assigned land to commanders. Foreign visitors wrote about it: **Nicolo Conti** came under **Devaraya I**, **Abdur Razzak** of Persia under **Devaraya II**, **Domingo Paes** of Portugal under Krishnadevaraya, and **Fernao Nuniz** under **Achyutaraya**. In Achyutaraya's time **Virupanna** built the **Lepakshi temple** with its murals.
+
+In **1565** the empire was defeated at **Talikota (Rakshasi-Tangadi)**. Even so, the **Aravidu** kings continued from **Penukonda** and **Chandragiri**.
+
+### Chapter 4: The Qutb Shahis of Golconda
+Meanwhile, from **1518**, the **Qutb Shahis** ruled from **Golconda**. **Sultan Quli** founded the kingdom.
+
+**Ibrahim Qutb Shah** patronised Telugu poets, who called him "**Malkibharama**". **Muhammad Quli** founded **Hyderabad** in **1591**.
+
+The last ruler was **Abul Hasan Tana Shah**, with ministers **Akkanna** and **Madanna**. **Kancherla Gopanna** (**Bhakta Ramadasu**) lived in his reign. The grant of **Kuchipudi** village to dance families is credited to him. In **1687**, **Aurangzeb** took Golconda, and the kingdom ended.
+
+### Chapter 5: Farms, ports and devotion
+Through all these centuries, **tank irrigation** helped agriculture expand. Ports such as **Motupalli** and **Machilipatnam** handled overseas trade, and merchant guilds were active.
+
+Religion and poetry went together. **Virasaivism** and **Vaishnavism** spread. **Annamacharya** of **Tallapaka**, the first great Telugu **vaggeyakara**, composed **sankirtanas** to **Venkateswara**. **Molla** wrote a Telugu **Ramayana**. **Vemana**'s verses criticised caste and ritual.
+
+Memory of war lived on in poetry too. The **Battle of Palnadu** (late 12th century) is remembered in Srinatha's **Palnati Vira Charitra**.
+
+### What to remember
+- **Ganapatideva** issued the **Motupalli abhaya sasanam** and moved the capital to **Warangal**.
+- **Marco Polo** praised **Rudramadevi**; the Kakatiyas fell in **1323**.
+- **Ramappa temple**: **Recherla Rudra**, **1213**, UNESCO site (2021); **Thousand Pillar Temple**: **Rudradeva**, 1163.
+- **Nayankara** is Kakatiya; **amara-nayaka** is Vijayanagara.
+- **Tikkana** (Kavi Brahma) served **Manumasiddhi of Nellore**; **Errana** completed the **Aranya Parva**.
+- Reddi kingdom: **Prolaya Vema Reddi**, 1325; capitals **Addanki** and **Kondavidu**.
+- Vijayanagara founded **1336**; **Krishnadevaraya** (Tuluva) wrote **Amuktamalyada**; **Peddana** wrote **Manucharitra**.
+- **Paes** visited Krishnadevaraya; **Nuniz** visited Achyutaraya; **Talikota** in **1565**.
+- Qutb Shahis **1518-1687**; **Ibrahim** = Malkibharama; **Muhammad Quli** founded Hyderabad (1591).
+
 ## Detailed
 **Kakatiyas.** They began as feudatories of the Western Chalukyas at Hanumakonda. Rudradeva declared independence and built the Thousand Pillar Temple (1163). Ganapatideva (1199-1262) was the greatest: he moved the capital to Orugallu (Warangal) and issued the Motupalli abhaya sasanam guaranteeing safety to foreign merchants. His daughter Rudramadevi (1262-1289) ruled as a king; Marco Polo, who visited Motupalli, praised her rule. Prataparudra (1289-1323) was defeated by Ulugh Khan (the future Muhammad bin Tughlaq) in 1323. The nayankara system gave lands to military chiefs. Tanks: Ramappa, Pakhal and Lakkavaram. The Ramappa temple (1213) was built by the general Recherla Rudra and is a UNESCO World Heritage Site. Literature: Tikkana, "Kavi Brahma", minister of Manumasiddhi of Nellore, wrote fifteen parvas of the Mahabharata; Palkuriki Somanatha wrote the Basava Puranam in dwipada; Vidyanatha wrote the Prataparudriyam; Jayapa Senani wrote the Nritta Ratnavali on dance.
 

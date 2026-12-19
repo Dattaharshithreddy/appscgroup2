@@ -1,6 +1,58 @@
 ## Simple
 Telugu speakers in the Madras Presidency felt neglected in jobs, education and public spending, and from 1911 began to ask for a province of their own. The Andhra Mahasabha, first held at Bapatla in 1913, carried the demand for forty years. Rayalaseema's fears were met by the Sri Bagh Pact of 1937. After independence the demand was delayed by two committees, until the death of Potti Sriramulu in December 1952 forced the creation of Andhra State on 1 October 1953. Newspapers, the library movement and folk arts spread the idea among ordinary people.
 
+## Story
+### Chapter 1: A dream and a map in Guntur
+In the **Madras Presidency**, Telugu speakers felt neglected in jobs, education and public spending. So they began to ask for a province of their own.
+
+Around **1911**, young men of **Guntur**, among them **Jonnavithula Gurunatham** and **Unnava Lakshminarayana**, drew up the idea of a separate Andhra and a **map of the Telugu country**. **Pattabhi Sitaramayya** and **Konda Venkatappayya** argued the case in a **pamphlet**.
+
+### Chapter 2: The Andhra Mahasabhas carry the demand
+The idea needed a platform. The **first Andhra Mahasabha** met at **Bapatla** in **1913** under **B. N. Sarma**. It did not pass the resolution for a separate province; it deferred it for public opinion.
+
+A year later, the **second** Mahasabha met at **Vijayawada** in **1914** under **Nyapati Subba Rao**, and this time the resolution was passed. The Mahasabha carried the demand for forty years.
+
+The **Congress** listened. It agreed to a separate **Andhra Provincial Congress Committee**, formed in **1918**. At **Nagpur** (**1920**) it reorganised its units by **language**. Then in **1926**, **Andhra University** was founded at **Bezawada** and moved to **Waltair**, with **C. R. Reddy** as its first Vice-Chancellor.
+
+### Chapter 3: The Sri Bagh Pact keeps Andhra together
+But a new worry arose inside Andhra. **Rayalaseema** leaders feared domination by the coastal districts.
+
+To settle this, leaders of both regions met on **16 November 1937** at **Sri Bagh**, the Madras house of **Kasinadhuni Nageswara Rao**. They agreed that:
+- Rayalaseema would have **priority in irrigation** (**Krishna**, **Tungabhadra** and **Penna** waters) for some years.
+- **University centres** would be shared.
+- Seats in the legislature would be on an **equal district basis**.
+- Rayalaseema could choose between the **capital** and the **High Court**.
+
+### Chapter 4: Delays, fasts and a sacrifice
+Independence came, but the new state did not. The **Dhar Commission** (**1948**) rejected linguistic provinces. The **JVP Committee** (**1949**) allowed Andhra only if it gave up its claim to **Madras city**. A **Partition Committee** under Chief Minister **Kumaraswami Raja** (**1949**) failed over Madras; **Prakasam** dissented.
+
+Patience was running out. **Swami Sitaram** fasted for **35 days** in **1951**. Then **Potti Sriramulu** began his fast on **19 October 1952** at the house of **Bulusu Sambamurthy** in Madras. He died on **15 December 1952**, after **58 days**.
+
+Riots followed. His death forced the creation of the new state: on **19 December 1952**, Prime Minister **Nehru** announced the formation of **Andhra State**. **Justice K. N. Wanchoo** reported on the practical arrangements.
+
+### Chapter 5: Andhra State is born
+On **1 October 1953**, **Andhra State** was inaugurated at **Kurnool** with **11 districts**. **Tanguturi Prakasam** was the first **Chief Minister**, **Neelam Sanjiva Reddy** the Deputy Chief Minister and **C. M. Trivedi** the **Governor**. The **High Court** was set up at **Guntur** in **1954**. In **1955**, **Bezawada Gopala Reddy** became Chief Minister.
+
+### Chapter 6: Papers, libraries and folk songs spread the idea
+How did ordinary people come to share the dream? Through newspapers, libraries and folk arts.
+
+The press kept the demand alive. **Krishna Patrika** (**1902**) was founded at **Machilipatnam** by **Konda Venkatappayya** and **Dasu Narayana Rao**, and edited by **Mutnuri Krishna Rao** from **1907**. **Andhra Patrika** (**1908**, **Kasinadhuni Nageswara Rao**) began as a weekly from **Bombay** and became a daily from Madras in **1914**. Prakasam's English daily **Swarajya** (**1921**), **Maddhuri Annapurnayya**'s **Congress** and **Zamin Ryot** of **Nellore** added their voices.
+
+The **library movement** spread the idea too. **Ayyanki Venkataramanaiah**, "**Granthalaya Pitamaha**", organised the first Andhra library conference at **Vijayawada** in **1914** and the **Andhra Desa Granthalaya Sangham**, which published **Granthalaya Sarvaswam**. **Gadicherla Harisarvottama Rao** led the movement for years. **Paturi Nagabhushanam** ran **boat libraries** on the canals. Libraries also became centres for adult education and nationalism. The **Madras Public Libraries Act** came in **1948**.
+
+Folk and tribal arts carried social and political messages to villages. **Burrakatha** used three performers, with the main narrator playing a **tambura**; **Shaik Nazar** popularised it. In **Harikatha**, **Adibhatla Narayana Dasu** is "**Harikatha Pitamaha**". There were also **Tolu Bommalata** (leather puppets), **Veedhi Natakam** (street play), **Tappeta Gullu** of the north coast, **Kolatam**, **Veeranatyam**, **Butta Bommalu** and the tribal **Dhimsa** of the **Araku** valley.
+
+### What to remember
+- First Andhra Mahasabha: **Bapatla**, **1913**, **B. N. Sarma**; the resolution was passed at **Vijayawada**, **1914**.
+- **Andhra University**: **1926**; first Vice-Chancellor **C. R. Reddy**.
+- **Sri Bagh Pact**: **16 November 1937**, at a house in Madras; irrigation priority and capital-or-High Court choice for Rayalaseema.
+- **Dhar Commission** 1948 said no; **JVP Committee** 1949 said yes without Madras city.
+- **Swami Sitaram**'s fast (1951) came before **Potti Sriramulu**'s.
+- Potti Sriramulu fasted **58 days** and died on **15 December 1952**; Nehru announced the state on **19 December 1952**.
+- **Andhra State**: **1 October 1953**; capital **Kurnool**; High Court **Guntur**; 11 districts.
+- First CM **Tanguturi Prakasam**; Governor **C. M. Trivedi**.
+- **Granthalaya Pitamaha**: **Ayyanki Venkataramanaiah**; **Harikatha Pitamaha**: **Adibhatla Narayana Dasu**.
+
 ## Detailed
 **Origins.** Around 1911 young men of Guntur, among them Jonnavithula Gurunatham and Unnava Lakshminarayana, drew up the idea of a separate Andhra and a map of the Telugu country. Pattabhi Sitaramayya and Konda Venkatappayya argued the case in a pamphlet.
 

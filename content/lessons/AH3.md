@@ -1,6 +1,61 @@
 ## Simple
 European companies came to the Andhra coast for textiles in the early 1600s. By 1801 the English East India Company held the whole of Andhra: the Northern Circars on the coast, the Ceded Districts of Rayalaseema and Nellore-Chittoor in the south. The nineteenth century brought irrigation works, English education and a social awakening led by Kandukuri Veeresalingam. From 1905 Andhra took an active part in every phase of the national movement, alongside peasant struggles against zamindars and a wave of patriotic poetry, drama and women's activism.
 
+## Story
+### Chapter 1: Ships come for cloth
+In the early 1600s, European companies sailed to the Andhra coast for its **textiles**. The **Dutch** came first, setting up a factory at **Machilipatnam** in **1605**, and later at **Pulicat** and **Bheemunipatnam**.
+
+The **English** followed in **1611**, opening their first factory on the **Coromandel coast** at Machilipatnam. The **French** arrived there in **1669** and held **Yanam**.
+
+### Chapter 2: The Company takes Andhra, piece by piece
+Trade slowly turned into rule. The **Northern Circars** (**Chicacole**, **Rajahmundry**, **Ellore**, **Kondapalli** and **Guntur**) were first given to the French general **Bussy** in **1753**. The English then obtained them by a **Mughal firman** in **1765**, and took Guntur in **1788**.
+
+In **1800** the **Nizam** ceded **Bellary**, **Anantapur**, **Kadapa** and **Kurnool**, the **Ceded Districts**. There **Thomas Munro** introduced the **ryotwari** settlement. In **1801**, **Nellore** and **Chittoor** came from the **Nawab of Arcot**. So by 1801 the whole of Andhra was in the hands of the **English East India Company**.
+
+Not everyone accepted this. There was the **Battle of Bobbili** (**1757**) and the **Battle of Padmanabham** (**1794**, Vizianagaram). In Kurnool, **Uyyalawada Narasimha Reddy** revolted in **1846-47**, a decade before 1857.
+
+The Company also built irrigation works. **Sir Arthur Cotton** built the **Dowleswaram anicut** on the **Godavari** (completed **1852**) and planned the **Krishna anicut** at **Vijayawada** (**1855**).
+
+### Chapter 3: Revolts in the hills
+The **revolt of 1857** had limited effect in Andhra. Still, **Korukonda Subba Reddy** rose in the **Godavari agency**, and **Radhakrishna Dandasena** led the **Savaras** at **Parlakimidi**.
+
+Tribal anger continued. The **Rampa rebellion** came in **1879-80**. In the same hills, **Alluri Sitarama Raju** led the **Manyam rebellion** (**1922-24**). He was shot in **May 1924**.
+
+### Chapter 4: A social awakening
+The nineteenth century also brought **English education** and a social awakening. Its leader was **Kandukuri Veeresalingam** (**1848-1919**). He started the journal **Vivekavardhini** (**1874**), performed the **first widow remarriage** at **Rajahmundry** (**1881**), opened girls' schools, wrote **Rajasekhara Charitramu** and founded the **Hitakarini Samajam**.
+
+Others joined the work. **Raghupati Venkataratnam Naidu** spread **Brahmo** ideals and the **social purity** movement. **Gurajada Apparao** wrote the play **Kanyasulkam** against **bride price**. **Gidugu Ramamurthy** fought for **spoken Telugu (vyavaharika)** in writing; his birthday, **29 August**, is **Telugu Language Day**.
+
+A movement for non-Brahmins also grew. **T. M. Nair** and **P. Theagaraya Chetty** founded the **Justice Party** (South Indian Liberal Federation) in **1916**. It formed ministries in Madras from **1920**, with the **Raja of Panagal** and the **Raja of Bobbili** as chief ministers from Andhra. Later the **Self-Respect Movement** of **E. V. Ramasamy** (**1925**) found an Andhra voice in **Tripuraneni Ramaswamy Chowdary** ("**Kaviraju**"), author of **Sutapuranam**.
+
+### Chapter 5: Andhra in the national movement
+Andhra was part of the national movement early. **P. Ananda Charlu** presided over the **Congress** in **1891**.
+
+In the **Vandemataram** movement, **Bipin Chandra Pal** toured Andhra in **1907**. Students of the **Rajahmundry college**, including **Gadicherla Harisarvottama Rao**, were punished. The **Kotappakonda** incident followed in **1909**. Newspapers spread the message: **Krishna Patrika** (**1902**, **Mutnuri Krishna Rao**) and **Andhra Patrika** (**1908**, **Kasinadhuni Nageswara Rao**, "**Desoddharaka**").
+
+During **Non-Cooperation**, three struggles stood out. **Duggirala Gopalakrishnayya** ("**Andhra Ratna**") led the **Chirala-Perala** struggle with his **Ramadandu**. **Kanneganti Hanumanthu** led the **Palnadu forest satyagraha**. **Parvataneni Veeraiah Chowdary** led the **Pedanandipadu no-tax campaign**. At the **Vijayawada AICC** session of **1921**, **Pingali Venkayya** presented a **flag design** to **Gandhi**.
+
+In **1928**, during the **Simon boycott** in Madras, **Tanguturi Prakasam** bared his chest to police rifles, and so became "**Andhra Kesari**". **Konda Venkatappayya** ("**Desabhakta**") led the **salt satyagraha** in Andhra. In **Quit India**, police fired on protesters at **Tenali** on **12 August 1942**.
+
+### Chapter 6: Peasants, poets and women
+Peasants fought their own battles. **N. G. Ranga** organised the ryots through the **Andhra Provincial Ryots' Association** (**1928**) and led a peasant march from **Ichchapuram** to **Madras** in **1937-38**. **P. Sundarayya** organised the Andhra unit of the **Communist Party** in **1934**. **Anti-zamindari** struggles took place at **Venkatagiri**, **Munagala**, **Challapalli** and **Mandasa**. Finally the **Madras Estates (Abolition and Conversion into Ryotwari) Act, 1948** ended zamindari.
+
+Words also stirred people. **Garimella Satyanarayana** sang "**Maakoddi tella doratanamu**". **Rayaprolu Subba Rao** wrote patriotic lyrics, and **Chilakamarti Lakshmi Narasimham** wrote verse on **Bharata Khanda**. **Sri Sri**'s **Mahaprasthanam** opened the **progressive era**. Drama companies (**nataka samajams**) such as **Surabhi**, and **Dharmavaram Ramakrishnamacharyulu** ("**Andhra Nataka Pitamaha**") of **Bellary**, built a theatre tradition.
+
+Women led too: **Durgabai Deshmukh** (**Andhra Mahila Sabha**, **1937**), **Duvvuri Subbamma**, **Ponaka Kanakamma** and **Unnava Lakshmibayamma**.
+
+### What to remember
+- First English factory on the Coromandel coast: **Machilipatnam**, **1611** (Dutch 1605, French 1669).
+- **Northern Circars** to the English: **1765**; **Ceded Districts** from the Nizam: **1800** (Munro, ryotwari); Nellore and Chittoor: **1801**.
+- **Arthur Cotton**: **Dowleswaram anicut**, **1852**.
+- **Kandukuri Veeresalingam**: **Vivekavardhini** (1874); first widow remarriage, **Rajahmundry**, **1881**.
+- **Kanyasulkam** is by **Gurajada**; **Gidugu**'s birthday (29 August) is Telugu Language Day.
+- **Justice Party**: **1916**, before the Self-Respect Movement (1925).
+- **Chirala-Perala**: **Duggirala Gopalakrishnayya**; flag presented by **Pingali Venkayya** at **Vijayawada**, 1921.
+- **Tanguturi Prakasam** = **Andhra Kesari** (1928); **Tenali** firing, 1942.
+- **Alluri Sitarama Raju**: **Manyam rebellion**, **1922-24**.
+- Zamindari ended by the **1948** Act.
+
 ## Detailed
 **Europeans and trade centres.** The Dutch set up a factory at Machilipatnam in 1605 and later at Pulicat and Bheemunipatnam. The English opened their first factory on the Coromandel coast at Machilipatnam in 1611. The French came to Machilipatnam in 1669 and held Yanam.
 
