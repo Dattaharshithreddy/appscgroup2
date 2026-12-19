@@ -71,6 +71,76 @@ Memory of war lived on in poetry too. The **Battle of Palnadu** (late 12th centu
 - **Paes** visited Krishnadevaraya; **Nuniz** visited Achyutaraya; **Talikota** in **1565**.
 - Qutb Shahis **1518-1687**; **Ibrahim** = Malkibharama; **Muhammad Quli** founded Hyderabad (1591).
 
+## Telugu story
+### అధ్యాయం 1: కాకతీయులు తెలుగు నేలను ఏకం చేశారు
+మన కథ **హనుమకొండ (Hanumakonda)** లో మొదలవుతుంది. అక్కడ **కాకతీయులు (Kakatiyas)** మొదట **పశ్చిమ చాళుక్యుల (Western Chalukyas)** సామంతులుగా ఉన్నారు. తర్వాత **రుద్రదేవుడు (Rudradeva)** స్వాతంత్ర్యం ప్రకటించుకుని **వేయి స్తంభాల గుడి (Thousand Pillar Temple)** (**1163**) నిర్మించాడు. మొదటిసారిగా తెలుగు మాట్లాడే ప్రాంతాలన్నీ ఒకే శక్తి కింద ఏకమయ్యాయి.
+
+కాకతీయుల్లో గొప్పవాడు **గణపతిదేవుడు (Ganapatideva)** (**1199-1262**). అతను రాజధానిని **ఓరుగల్లు (Orugallu - Warangal)** కు మార్చాడు. విదేశీ వ్యాపారులకు భద్రత హామీ ఇచ్చే **మోటుపల్లి అభయ శాసనం (Motupalli abhaya sasanam)** కూడా జారీ చేశాడు.
+
+గణపతిదేవుడి కుమార్తె **రుద్రమదేవి (Rudramadevi)** (**1262-1289**) ఒక రాజులా పాలించింది. వెనిస్‌కు చెందిన **మార్కో పోలో (Marco Polo)** **మోటుపల్లి (Motupalli)** ని సందర్శించి ఆమె పాలనను ప్రశంసించాడు.
+
+కాకతీయులు **రామప్ప (Ramappa)**, **పాకాల (Pakhal)**, **లక్నవరం (Lakkavaram)** వద్ద చెరువులు నిర్మించారు. దీంతో వ్యవసాయం పెరిగింది. **నాయంకర (nayankara)** వ్యవస్థలో సైనిక నాయకులకు భూములు ఇచ్చారు. **1213** లో సేనాని **రేచర్ల రుద్రుడు (Recherla Rudra)** **పాలంపేట (Palampet)** లో **రామప్ప ఆలయం (Ramappa temple)** నిర్మించాడు. ఇది ఇప్పుడు **UNESCO ప్రపంచ వారసత్వ ప్రదేశం (UNESCO World Heritage Site)** (2021).
+
+కవులు, పండితులు కూడా వర్ధిల్లారు. "**కవి బ్రహ్మ (Kavi Brahma)**" **తిక్కన (Tikkana)** కాకతీయ రాజుకు కాదు, **నెల్లూరు మనుమసిద్ధి (Manumasiddhi of Nellore)** కి మంత్రి. అతను **మహాభారతం (Mahabharata)** లోని **పదిహేను పర్వాలు (fifteen parvas)** రాశాడు. **పాల్కురికి సోమనాథుడు (Palkuriki Somanatha)** **ద్విపద (dwipada)** లో **బసవ పురాణం (Basava Puranam)** రాశాడు. **విద్యానాథుడు (Vidyanatha)** **ప్రతాపరుద్రీయం (Prataparudriyam)** రాశాడు. **జాయప సేనాని (Jayapa Senani)** నాట్యంపై **నృత్త రత్నావళి (Nritta Ratnavali)** రాశాడు.
+
+కానీ **ప్రతాపరుద్రుడి (Prataparudra)** (**1289-1323**) కాలంలో అంతం వచ్చింది. **1323** లో తర్వాతి **మహమ్మద్ బిన్ తుగ్లక్ (Muhammad bin Tughlaq)** అయిన **ఉలుగ్ ఖాన్ (Ulugh Khan)** చేతిలో అతను ఓడిపోయాడు. వరంగల్ పతనమైంది.
+
+### అధ్యాయం 2: స్వాతంత్ర్యం, రెడ్డి రాజులు, గొప్ప కవులు
+వరంగల్ పతనం తర్వాత తుగ్లక్ పాలన ఎక్కువ కాలం నిలవలేదు. **ముసునూరి నాయకులు (Musunuri Nayakas)** (**ప్రోలయ (Prolaya)**, **కాపయ (Kapaya)**) దాని నుంచి నేలను విముక్తి చేశారు.
+
+తీరప్రాంతంలో **ప్రోలయ వేమారెడ్డి (Prolaya Vema Reddi)** **రెడ్డి రాజ్యాన్ని (Reddi kingdom)** స్థాపించాడు (**1325** నుంచి). దాని రాజధానులు **అద్దంకి (Addanki)**, తర్వాత **కొండవీడు (Kondavidu)**. **రాజమహేంద్రవరం (Rajamahendravaram)** లో ఒక శాఖ ఉండేది.
+
+రెడ్డి రాజుల ఆస్థానం కవులకు నిలయం. "**ప్రబంధ పరమేశ్వరుడు (Prabandha Parameswara)**" **ఎర్రన (Errana)** ప్రోలయ వేమారెడ్డి ఆస్థానంలో **అరణ్య పర్వం (Aranya Parva)** పూర్తి చేశాడు. **హరివంశం (Harivamsam)** కూడా రాశాడు. ఈ విధంగా తెలుగు మహాభారతాన్ని **కవిత్రయం (Kavitrayam)** పూర్తి చేసింది: **నన్నయ (Nannaya)**, **తిక్కన (Tikkana)**, **ఎర్రన (Errana)**.
+
+"**కవి సార్వభౌముడు (Kavi Sarvabhauma)**" **శ్రీనాథుడు (Srinatha)** **శృంగార నైషధం (Sringara Naishadham)** రాశాడు. **రెండవ దేవరాయల (Devaraya II)** ఆస్థానంలో అతనికి **కనకాభిషేకం (kanakabhishekam)** జరిగింది.
+
+ప్రతి కవీ రాజాశ్రయం కోరుకోలేదు. "**సహజ కవి (Sahaja Kavi)**" **బమ్మెర పోతన (Bammera Potana)** **ఆంధ్ర మహా భాగవతం (Andhra Maha Bhagavatam)** రాశాడు. రాజాశ్రయాన్ని తిరస్కరించి దానిని **శ్రీరాముడి (Rama)** కి అంకితం చేశాడు.
+
+ఇతర శక్తులు కూడా ఈ నేలను పంచుకున్నాయి. **వెలమలు (Velamas)** **రాచకొండ (Rachakonda)**, **దేవరకొండ (Devarakonda)** ను పాలించారు. ఒడిశా **గజపతులు (Gajapatis)** కొంతకాలం ఉత్తర తీరాన్ని ఆధీనంలో ఉంచుకున్నారు.
+
+### అధ్యాయం 3: విజయనగర సామ్రాజ్యం
+**1336** లో **హరిహరుడు (Harihara)**, **బుక్కరాయలు (Bukka)** **తుంగభద్ర (Tungabhadra)** తీరాన **విజయనగరం (Vijayanagara)** స్థాపించారు. దానిని నాలుగు వంశాలు పాలించాయి: **సంగమ (Sangama)**, **సాళువ (Saluva)**, **తుళువ (Tuluva)**, **ఆరవీడు (Aravidu)**.
+
+దాని అత్యంత ప్రకాశవంతమైన రాజు **తుళువ (Tuluva)** వంశానికి చెందిన **శ్రీకృష్ణదేవరాయలు (Krishnadevaraya)** (**1509-1529**). అతను **ఆంధ్ర భోజ (Andhra Bhoja)** బిరుదు పొందాడు. తెలుగులో **ఆముక్తమాల్యద (Amuktamalyada)** రాశాడు.
+
+అతని ఆస్థానంలో **అష్టదిగ్గజాలు (Ashtadiggajas)** అనే ఎనిమిది మంది కవులు ఉండేవారు:
+- "**ఆంధ్ర కవితా పితామహ (Andhra Kavita Pitamaha)**" **అల్లసాని పెద్దన (Allasani Peddana)** (**మనుచరిత్ర - Manucharitra**)
+- **నంది తిమ్మన (Nandi Timmana)** (**పారిజాతాపహరణం - Parijatapaharanam**)
+- **ధూర్జటి (Dhurjati)** (**శ్రీకాళహస్తి మాహాత్మ్యం - Sri Kalahasti Mahatmyam**)
+- **తెనాలి రామకృష్ణ (Tenali Ramakrishna)** (**పాండురంగ మాహాత్మ్యం - Panduranga Mahatmyam**)
+- **పింగళి సూరన (Pingali Surana)** (**కళాపూర్ణోదయం - Kalapurnodayam**)
+- **రామరాజభూషణుడు (Ramaraja Bhushana)** (**వసుచరిత్ర - Vasucharitra**)
+- **మాదయ్యగారి మల్లన (Madayyagari Mallana)**, **అయ్యలరాజు రామభద్రుడు (Ayyalaraju Ramabhadrudu)**
+
+సామ్రాజ్యం **అమర-నాయంకర (amara-nayaka)** వ్యవస్థ ద్వారా నడిచింది. ఇందులో సేనానాయకులకు భూమి కేటాయించేవారు. విదేశీ యాత్రికులు దాని గురించి రాశారు: **మొదటి దేవరాయల (Devaraya I)** కాలంలో **నికోలో కాంటి (Nicolo Conti)** వచ్చాడు. **రెండవ దేవరాయల (Devaraya II)** కాలంలో పర్షియాకు చెందిన **అబ్దుర్ రజాక్ (Abdur Razzak)** వచ్చాడు. కృష్ణదేవరాయల కాలంలో పోర్చుగల్‌కు చెందిన **డొమింగో పేస్ (Domingo Paes)** వచ్చాడు. **అచ్యుతరాయల (Achyutaraya)** కాలంలో **ఫెర్నావో నూనిజ్ (Fernao Nuniz)** వచ్చాడు. అచ్యుతరాయల కాలంలో **విరుపణ్ణ (Virupanna)** కుడ్యచిత్రాలతో కూడిన **లేపాక్షి ఆలయం (Lepakshi temple)** నిర్మించాడు.
+
+**1565** లో **తళ్లికోట (రాక్షస-తంగడి) (Talikota - Rakshasi-Tangadi)** వద్ద సామ్రాజ్యం ఓడిపోయింది. అయినప్పటికీ **ఆరవీడు (Aravidu)** రాజులు **పెనుకొండ (Penukonda)**, **చంద్రగిరి (Chandragiri)** నుంచి పాలన కొనసాగించారు.
+
+### అధ్యాయం 4: గోల్కొండ కుతుబ్ షాహీలు
+ఇదే సమయంలో **1518** నుంచి **కుతుబ్ షాహీలు (Qutb Shahis)** **గోల్కొండ (Golconda)** నుంచి పాలించారు. **సుల్తాన్ కులీ (Sultan Quli)** ఆ రాజ్యాన్ని స్థాపించాడు.
+
+**ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah)** తెలుగు కవులను పోషించాడు. వారు అతనిని "**మల్కిభరాముడు (Malkibharama)**" అని పిలిచారు. **మహమ్మద్ కులీ (Muhammad Quli)** **1591** లో **హైదరాబాద్ (Hyderabad)** నగరాన్ని స్థాపించాడు.
+
+చివరి పాలకుడు **అబుల్ హసన్ తానీషా (Abul Hasan Tana Shah)**. అతని మంత్రులు **అక్కన్న (Akkanna)**, **మాదన్న (Madanna)**. **కంచర్ల గోపన్న (Kancherla Gopanna)** (**భక్త రామదాసు - Bhakta Ramadasu**) అతని పాలనలో జీవించాడు. నాట్య కుటుంబాలకు **కూచిపూడి (Kuchipudi)** గ్రామాన్ని దానం చేసిన ఘనత అతనికే చెందుతుంది. **1687** లో **ఔరంగజేబు (Aurangzeb)** గోల్కొండను స్వాధీనం చేసుకున్నాడు. రాజ్యం అంతమైంది.
+
+### అధ్యాయం 5: పొలాలు, రేవులు, భక్తి
+ఈ శతాబ్దాలన్నింటిలో **చెరువుల సాగునీరు (tank irrigation)** వ్యవసాయ విస్తరణకు తోడ్పడింది. **మోటుపల్లి (Motupalli)**, **మచిలీపట్నం (Machilipatnam)** వంటి రేవులు విదేశీ వ్యాపారాన్ని నిర్వహించాయి. వర్తక సంఘాలు చురుకుగా పనిచేశాయి.
+
+మతం, కవిత్వం కలిసి సాగాయి. **వీరశైవం (Virasaivism)**, **వైష్ణవం (Vaishnavism)** వ్యాపించాయి. **తాళ్లపాక (Tallapaka)** కు చెందిన **అన్నమాచార్యులు (Annamacharya)**, తొలి గొప్ప తెలుగు **వాగ్గేయకారుడు (vaggeyakara)**, **వేంకటేశ్వరుడి (Venkateswara)** పై **సంకీర్తనలు (sankirtanas)** రచించాడు. **మొల్ల (Molla)** తెలుగు **రామాయణం (Ramayana)** రాసింది. **వేమన (Vemana)** పద్యాలు కులాన్ని, ఆచారాలను విమర్శించాయి.
+
+యుద్ధాల జ్ఞాపకం కూడా కవిత్వంలో నిలిచింది. **పల్నాటి యుద్ధం (Battle of Palnadu)** (12వ శతాబ్దం చివర) శ్రీనాథుడి **పల్నాటి వీర చరిత్ర (Palnati Vira Charitra)** లో గుర్తుండిపోయింది.
+
+### గుర్తుంచుకోవలసినవి
+- **గణపతిదేవుడు** **మోటుపల్లి అభయ శాసనం** జారీ చేశాడు, రాజధానిని **వరంగల్** కు మార్చాడు.
+- **మార్కో పోలో** **రుద్రమదేవి** ని ప్రశంసించాడు; కాకతీయులు **1323** లో పతనమయ్యారు.
+- **రామప్ప ఆలయం**: **రేచర్ల రుద్రుడు**, **1213**, UNESCO ప్రదేశం (2021); **వేయి స్తంభాల గుడి**: **రుద్రదేవుడు**, 1163.
+- **నాయంకర** కాకతీయులది; **అమర-నాయంకర** విజయనగరానిది.
+- **తిక్కన** (కవి బ్రహ్మ) **నెల్లూరు మనుమసిద్ధి** కి సేవ చేశాడు; **ఎర్రన** **అరణ్య పర్వం** పూర్తి చేశాడు.
+- రెడ్డి రాజ్యం: **ప్రోలయ వేమారెడ్డి**, 1325; రాజధానులు **అద్దంకి**, **కొండవీడు**.
+- విజయనగరం స్థాపన **1336**; **శ్రీకృష్ణదేవరాయలు** (తుళువ) **ఆముక్తమాల్యద** రాశాడు; **పెద్దన** **మనుచరిత్ర** రాశాడు.
+- **పేస్** కృష్ణదేవరాయల కాలంలో వచ్చాడు; **నూనిజ్** అచ్యుతరాయల కాలంలో వచ్చాడు; **తళ్లికోట** యుద్ధం **1565**.
+- కుతుబ్ షాహీలు **1518-1687**; **ఇబ్రహీం** = మల్కిభరాముడు; **మహమ్మద్ కులీ** హైదరాబాద్ స్థాపించాడు (1591).
+
 ## Detailed
 **Kakatiyas.** They began as feudatories of the Western Chalukyas at Hanumakonda. Rudradeva declared independence and built the Thousand Pillar Temple (1163). Ganapatideva (1199-1262) was the greatest: he moved the capital to Orugallu (Warangal) and issued the Motupalli abhaya sasanam guaranteeing safety to foreign merchants. His daughter Rudramadevi (1262-1289) ruled as a king; Marco Polo, who visited Motupalli, praised her rule. Prataparudra (1289-1323) was defeated by Ulugh Khan (the future Muhammad bin Tughlaq) in 1323. The nayankara system gave lands to military chiefs. Tanks: Ramappa, Pakhal and Lakkavaram. The Ramappa temple (1213) was built by the general Recherla Rudra and is a UNESCO World Heritage Site. Literature: Tikkana, "Kavi Brahma", minister of Manumasiddhi of Nellore, wrote fifteen parvas of the Mahabharata; Palkuriki Somanatha wrote the Basava Puranam in dwipada; Vidyanatha wrote the Prataparudriyam; Jayapa Senani wrote the Nritta Ratnavali on dance.
 
