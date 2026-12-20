@@ -637,6 +637,539 @@
    "high": false,
    "scope": "I",
    "cat": 1
+  },
+  {
+   "id": "CA-2026-12-050",
+   "date": "17-18 Dec",
+   "headline": "Green Hydrogen Summit 2026 at SRM University-AP, Amaravati",
+   "facts": "CM N. Chandrababu Naidu and Union MNRE Minister Pralhad Joshi inaugurated the two-day summit, organised by SRM-AP with the AP government, NREDCAP and the National Green Hydrogen Mission. Andhra Pradesh targets 1.5 million tonnes a year of green hydrogen and 5 GW of electrolyser manufacturing capacity by 2029; MoUs were exchanged among MNRE, SECI, HIF Global and NREDCAP.",
+   "why": "AP's Green Hydrogen Valley plan and targets",
+   "source": "Indian Chemical News",
+   "url": "https://www.indianchemicalnews.com/hydrogen/naidu-bets-on-andhra-as-indias-top-green-hydrogen-hub-at-srm-ap-summit-33059",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-12-051",
+   "date": "17 Dec",
+   "headline": "NTPC plans Rs 1.85 lakh crore green hydrogen hub at Pudimadaka",
+   "facts": "Pralhad Joshi said NTPC will set up a green hydrogen hub worth Rs 1.85 lakh crore at Pudimadaka near Visakhapatnam (Anakapalli district), with 3 GW electrolyser manufacturing and 8.2 lakh tonnes of green hydrogen a year. He also announced Rs 21,000 crore of central support for green energy corridors to evacuate 135 GW of renewable capacity in AP, and planned green hydrogen exports from Kakinada to Japan by 2029.",
+   "why": "Major central project in AP",
+   "source": "Swarajya",
+   "url": "https://swarajyamag.com/news-brief/ntpc-to-set-up-rs-185-lakh-crore-green-hydrogen-hub-near-visakhapatnam-announces-pralhad-joshi",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-052",
+   "date": "17 Dec",
+   "headline": "India's first green hydrogen refuelling station near Bayyavaram, Anakapalli",
+   "facts": "The country's first 700-bar hydrogen refuelling station, with a hydrogen truck on the Visakhapatnam-Bayyavaram route in Anakapalli district, is due to start soon. MNRE also gave in-principle approval for an Amaravati Green Hydrogen Live Laboratory and a Green Hydrogen Centre of Excellence at Kakinada, and Naidu sought an Indian School of Energy at Amaravati modelled on ISB.",
+   "why": "'India's first' in AP",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-seeks-indian-school-of-energy-in-amaravati-countrys-first-green-hydrogen-refuelling-station-in-anakapalli-2014940",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-12-053",
+   "date": "18 Dec",
+   "headline": "25th SIPB clears 19 projects worth Rs 1,20,826 crore",
+   "facts": "The 25th State Investment Promotion Board meeting chaired by CM Naidu approved 19 proposals worth Rs 1,20,826 crore, expected to create about 7,926 jobs. The largest is a Rs 1,03,018 crore data centre project (Aero Grid Data Network and Data Dynamics) in Anakapalli district; others include renewable projects in Kurnool, Anantapur and Nandyal and a Reliance Consumer Products unit at Orvakal.",
+   "why": "AP investment figures",
+   "source": "The South First",
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-investment-promotion-board-approves-19-projects-naidu-orders-continuous-monitoring/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-054",
+   "date": "14 Dec",
+   "headline": "AP notifies AVGC-XR Policy 2026-31",
+   "facts": "Andhra Pradesh released its Animation, Visual Effects, Gaming, Comics and Extended Reality (AVGC-XR) Policy 2026-31 through G.O. Ms. No. 96. It offers 50% reimbursement of setup costs up to Rs 2 crore per unit, state funding of 25% (up to Rs 50 crore) for an AVGC-XR Park in Amaravati and up to Rs 25 crore for a Centre of Excellence; the AP Economic Development Board is the single window.",
+   "why": "New AP sector policy",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-sets-rules-for-avgc-xr-policy-incentives-2013936",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-12-055",
+   "date": "18 Dec",
+   "headline": "Polavaram to be completed by end of May 2027",
+   "facts": "Water Resources Minister Nimmala Ramanaidu said about 90% of Polavaram civil works are done and the project will be finished by end-May 2027, ahead of the Godavari Pushkaralu, for dedication by PM Modi in June 2027. Rs 3,630 crore has been paid to 37,812 displaced families and 97% of the 1.99 lakh acres needed has been acquired; a new diaphragm wall was built for Rs 990 crore.",
+   "why": "Polavaram status and numbers",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/polavaram-project-works-will-be-completed-by-may-asserts-nimmala-1153201",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-12-056",
+   "date": "16 Dec",
+   "headline": "Navy receives DSC A22 at Visakhapatnam",
+   "facts": "The Indian Navy received Diving Support Craft A22, built by Titagarh Rail Systems, at Naval Dockyard Visakhapatnam. It is the second of five craft under a Rs 174.77 crore contract signed on 12 February 2021; the 30 m, 380-tonne catamaran has about 70% indigenous equipment. DSC A21 was commissioned on 8 December 2026.",
+   "why": "Defence event in AP",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "A",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-12-057",
+   "date": "10-11 Dec",
+   "headline": "Ahobilam selected for UN Tourism Best Tourism Villages Upgrade Programme",
+   "facts": "UN Tourism named Dholavira (Kutch, Gujarat) a Best Tourism Village 2026 at its 6th edition in Buenos Aires, and selected Ahobilam in Andhra Pradesh for the Upgrade Programme. 49 villages from 26 countries were recognised; earlier Indian winners were Pochampally (2021) and Dhordo (2023).",
+   "why": "AP place in an international list",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-15-december-2026/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-12-058",
+   "date": "19 Dec",
+   "headline": "Country's largest PCB plant coming up at Naidupeta",
+   "facts": "Minister Nara Lokesh said ShinHyup Sirma Circuits, a joint venture of Sirma Technology and South Korea's Shinhyup Electronics, is investing Rs 1,076 crore in a printed circuit board plant at Naidupeta, Tirupati district, with about 1,100 jobs. Production is slated for April 2027.",
+   "why": "Electronics investment in AP",
+   "source": "Andhra Jyothy",
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-minister-nara-lokesh-announces-rs-1076-crore-pcb-industry-in-naidupeta-1587453.html",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-059",
+   "date": "18 Dec",
+   "headline": "Amaravati quantum computer to be unveiled in February 2027",
+   "facts": "CM Naidu said a quantum computer will be unveiled in Amaravati in February 2027. The Amaravati Quantum Valley is to be inaugurated on 3 February 2027 with a 120-qubit IBM quantum computer, and the state aims to be among the world's top five quantum hubs by 2030.",
+   "why": "Amaravati Quantum Valley timeline",
+   "source": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/andhra-to-launch-amaravati-quantum-valley-with-120-qubit-ibm-computer-on-feb-3/3120917/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-12-060",
+   "date": "14 Dec",
+   "headline": "Delimitation: AP Assembly projected to rise from 175 to 263 seats",
+   "facts": "Under the uniform 50% increase in seats after the women's reservation and delimitation laws, Andhra Pradesh's Assembly is projected to grow from 175 to about 263 seats and its Lok Sabha seats from 25 to 38. The figures are projections until the Delimitation Commission issues its final order.",
+   "why": "AP seat numbers after delimitation",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/delimitation-may-shift-aps-political-weight-towards-rayalaseema-and-south-coast-1151395",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-12-061",
+   "date": "19 Dec",
+   "headline": "Swachhandhra-Swarnandhra drive and SHIGHRA grievance system",
+   "facts": "At Jangareddigudem (Eluru district), CM Naidu highlighted the Swachhandhra-Swarnandhra cleanliness drive held on the third Saturday of every month and the new SHIGHRA (Smart High-speed Intelligent Governance for Responsible Action) grievance-redressal system. He also mentioned the Chintalapudi lift irrigation scheme and a proposed underground coal gasification project in the Chintalapudi-Recharla blocks.",
+   "why": "AP governance initiatives",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/news/cities/eluru/amaravati-growth-unstoppable-cm-naidu-1153511",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-12-062",
+   "date": "16 Dec",
+   "headline": "Auto Driver Sevalo 2026-27 to be launched on 10 January",
+   "facts": "Andhra Pradesh will launch the Auto Driver Sevalo 2026-27 scheme of financial assistance to auto drivers on 10 January 2027. New applications were invited from 17 to 24 December, with e-KYC from 1 to 5 January.",
+   "why": "AP welfare scheme",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-launch-auto-driver-sevalo-scheme-on-january-10-2014654",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-12-063",
+   "date": "17 Dec",
+   "headline": "KHOJ talent hunt to cover AP villages",
+   "facts": "AP Sports Minister Mandipalli Ramprasad Reddy said KHOJ (Khelo India Hunt for Olympic Journey) will identify sporting talent in 31 disciplines across rural and urban AP. Track A covers ages 5-11 and Track B ages 12-18; registration is through the KHOJ portal using DigiLocker.",
+   "why": "Sports scheme in AP",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/khoj-to-identify-hidden-sporting-talent-in-villages-says-minister-2014928",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-12-064",
+   "date": "17 Dec",
+   "headline": "AP SEC notifies election to 1,465 upa-sarpanch posts",
+   "facts": "The Andhra Pradesh State Election Commission notified elections to 1,465 upa-sarpanch (deputy sarpanch) posts, to be held on 28 December 2026.",
+   "why": "Local governance in AP",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sec-issues-notification-to-fill-1465-deputy-sarpanch-posts-in-ap-2014864",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-12-065",
+   "date": "17 Dec",
+   "headline": "33 lakh register for Vaikunta Dwara Darshanam at Tirumala",
+   "facts": "Endowments Minister Anam Ramanarayana Reddy said about 33 lakh devotees registered online for Vaikunta Ekadasi and Dwadasi darshan at Tirumala, and 1.59 lakh were picked by electronic draw for the first two days.",
+   "why": "AP culture and pilgrimage",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirumala-readies-for-10-day-vaikunta-dwara-darshanam-from-dec-20-33-lakh-devotees-register-2014866",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "A",
+   "cat": 7
+  },
+  {
+   "id": "CA-2026-12-066",
+   "date": "16 Dec",
+   "headline": "India-EU Free Trade Agreement signed in Brussels",
+   "facts": "Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic signed the India-EU FTA in Brussels in the presence of PM Modi, Ursula von der Leyen and Antonio Costa. The EU will remove or cut tariffs on over 96% of its goods exports to India, and India says 99.5% of its exports get preferential access; the deal still needs ratification, including European Parliament consent.",
+   "why": "Landmark trade agreement",
+   "source": "EU Perspectives",
+   "url": "https://euperspectives.eu/2026/12/eu-and-india-sign-mother-of-all-deals-opening-up-a-market-of-two-billion-people/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "I",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-12-067",
+   "date": "16 Dec",
+   "headline": "India-Belgium Strategic Partnership",
+   "facts": "PM Modi and Belgian PM Bart De Wever elevated ties to a Strategic Partnership in Brussels; eight agreements were signed and a Joint Working Group on Counter-Terrorism set up. Belgium backed India's bid for a permanent UNSC seat.",
+   "why": "Bilateral relations",
+   "source": "New Careers Academy",
+   "url": "https://ncaacademy.com/daily-current-affairs-17-december-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-12-068",
+   "date": "Dec",
+   "headline": "PLFS November 2026: unemployment at 12-month low of 4.7%",
+   "facts": "The monthly Periodic Labour Force Survey for November 2026 put unemployment at 4.7% (October 4.9%), rural 3.9% and urban 6.3%. Labour force participation was 56.3% and worker population ratio 53.7%.",
+   "why": "Employment data",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-069",
+   "date": "15 Dec",
+   "headline": "Fitch cuts India's 2027 growth forecast to 7%",
+   "facts": "In its Emerging Asia Credit Outlook 2027, Fitch cut India's FY2027 GDP growth forecast to 7% from 7.6% and projected 6.7% for 2028, with inflation rising to 4.8% in 2027.",
+   "why": "Growth forecasts",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-16-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-070",
+   "date": "15 Dec",
+   "headline": "WEF Global Saving and Investing Report 2026: India 5th",
+   "facts": "The third edition of the WEF report, prepared with BCG, ranked India 5th; 83% of Indian investors said they understood finance but only 35% passed the literacy test. India had 145 million registered investors in 2026, up from 20 million in 2015.",
+   "why": "Report ranking",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-16-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-071",
+   "date": "16 Dec",
+   "headline": "GOBARdhan: Rs 993.25 crore for 59 compressed biogas projects",
+   "facts": "The Ministry of Petroleum and Natural Gas gave in-principle approval for Rs 993.25 crore of capital assistance to 59 compressed biogas projects in 13 states, with combined capacity of 805.6 tonnes per day and investment above Rs 5,000 crore. Uttar Pradesh has the largest share.",
+   "why": "Clean energy scheme",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 6
+  },
+  {
+   "id": "CA-2026-12-072",
+   "date": "Dec",
+   "headline": "NITI Aayog report on dredging needs",
+   "facts": "A NITI Aayog report projects India's dredging requirement at about 3,200 million cubic metres over FY2026-FY2035, with annual demand rising from about 160 MCM to 230 MCM. It estimates Rs 11,500 crore for 11 new dredgers.",
+   "why": "Ports and maritime report",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-073",
+   "date": "Dec",
+   "headline": "Pralay and QRSAM technology handed to BEL",
+   "facts": "Defence Minister Rajnath Singh handed licence agreements to Bharat Electronics Limited for producing the Pralay missile (150-500 km range) and the QRSAM air-defence system at the Research Centre Imarat, Hyderabad. India's defence production in FY26 was Rs 1.78 lakh crore.",
+   "why": "Defence indigenisation",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-12-074",
+   "date": "14 Dec",
+   "headline": "HAL Light Utility Helicopter completes high-altitude trials",
+   "facts": "HAL's 3-tonne, single-engine Light Utility Helicopter completed its second high-altitude trial series in Leh, Ladakh, landing at helipads up to 19,600 ft. It is meant to replace the Cheetah and Chetak fleets.",
+   "why": "Defence technology",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-16-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 9
+  },
+  {
+   "id": "CA-2026-12-075",
+   "date": "15 Dec",
+   "headline": "ISRO tests two-stage reefing parachute for Gaganyaan",
+   "facts": "ISRO tested a new main parachute design at Sheopur, Madhya Pradesh: a 5.25-tonne test platform dropped from an IAF IL-76 at 2.5 km had its main parachutes open in two reefing stages. ISRO, DRDO, the IAF and the Army jointly conducted the test.",
+   "why": "Space programme",
+   "source": "New Careers Academy",
+   "url": "https://ncaacademy.com/daily-current-affairs-18-december-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": true,
+   "scope": "N",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-12-076",
+   "date": "17 Dec",
+   "headline": "Climate Finance Taxonomy released",
+   "facts": "The Department of Economic Affairs released India's voluntary Climate Finance Taxonomy, defining climate-supportive and transition-supportive activities and naming iron and steel and cement as priority hard-to-abate sectors.",
+   "why": "Green finance framework",
+   "source": "New Careers Academy",
+   "url": "https://ncaacademy.com/daily-current-affairs-18-december-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-12-077",
+   "date": "16 Dec",
+   "headline": "Supreme Court bars construction on Ganga floodplains",
+   "facts": "A bench of Justices J.B. Pardiwala and K.V. Viswanathan barred construction in the Ganga's active, 1-in-25-year and 1-in-100-year floodplain zones and told the 11 basin states to demarcate floodplains as per Central Water Commission guidelines.",
+   "why": "Environment judgment",
+   "source": "New Careers Academy",
+   "url": "https://ncaacademy.com/daily-current-affairs-18-december-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "N",
+   "cat": 5
+  },
+  {
+   "id": "CA-2026-12-078",
+   "date": "16 Dec",
+   "headline": "Commonwealth Games 2030: five sports added",
+   "facts": "Archery, badminton, shooting, squash and wrestling were added to the 2030 Commonwealth Games in Ahmedabad, taking the confirmed total to 13 sports. All five had been dropped from the scaled-down 2026 Glasgow Games; 2030 is the centenary edition.",
+   "why": "Sports event in India",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-12-079",
+   "date": "18 Dec",
+   "headline": "India men win first World Squash Team Championships medal",
+   "facts": "India's men won bronze, their first medal at the World Squash Team Championships, in Cheongju, South Korea, after losing 1-2 to France in the semi-final. They had beaten Switzerland 2-0 in the quarter-final.",
+   "why": "Sports first",
+   "source": "All India Radio",
+   "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-12-080",
+   "date": "Dec",
+   "headline": "Thalappil Pradeep elected Fellow of US National Academy of Inventors",
+   "facts": "IIT Madras professor Thalappil Pradeep, known for nanomaterial-based water purification, became the third Indian elected NAI Fellow, after R.A. Mashelkar (2016) and G.D. Yadav (2022).",
+   "why": "Award to Indian scientist",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-12-081",
+   "date": "16 Dec",
+   "headline": "A.M. Naik passes away",
+   "facts": "Former L&T Group Chairman A.M. Naik died in Mumbai aged 84. He received the Padma Bhushan (2009) and Padma Vibhushan (2019) and chaired the National Skill Development Corporation from 2018 to 2022.",
+   "why": "Obituary",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-12-082",
+   "date": "14 Dec",
+   "headline": "Seventh National Water Awards",
+   "facts": "Jal Shakti Minister C.R. Patil announced 69 winners of the 7th National Water Awards on 14 December. 14 December was also observed as National Energy Conservation Day, organised by the Bureau of Energy Efficiency.",
+   "why": "National awards",
+   "source": "c4scourses",
+   "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-15-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-12-083",
+   "date": "Dec",
+   "headline": "IRFC becomes India's 15th Maharatna",
+   "facts": "The Department of Public Enterprises granted Maharatna status to Indian Railway Finance Corporation, the first under the Ministry of Railways and India's 15th Maharatna CPSE. IRFC had become a Navratna on 3 March 2025.",
+   "why": "PSU status",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-15-december-2026/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "N",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-084",
+   "date": "Dec",
+   "headline": "CAG launches AI-PARAS for state pensions",
+   "facts": "The Comptroller and Auditor General launched AI-PARAS, an in-house AI application that cuts state pension processing to 6-7 days. It was piloted in Jharkhand and Odisha.",
+   "why": "Governance and technology",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-16-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 4
+  },
+  {
+   "id": "CA-2026-12-085",
+   "date": "Dec",
+   "headline": "Critical Tech Atlas 2026 released",
+   "facts": "The Office of the Principal Scientific Adviser released India's first Critical Tech Atlas at IISc Bengaluru, mapping 12 critical technology domains and 31 sub-technologies. India is in the top 10 by publication volume in 30 of the 31 sub-technologies.",
+   "why": "Science and technology report",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-15-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "N",
+   "cat": 2
+  },
+  {
+   "id": "CA-2026-12-086",
+   "date": "16 Dec",
+   "headline": "WHO certifies Bhutan malaria-free",
+   "facts": "Bhutan became the 48th country certified malaria-free by WHO and the fourth in the WHO South-East Asia Region. Its last indigenous case was in November 2021.",
+   "why": "Health milestone in neighbourhood",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": true,
+   "scope": "I",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-12-087",
+   "date": "Dec",
+   "headline": "India wins UN SIDS Partnerships Award 2026",
+   "facts": "India won the UN SIDS Partnerships Award 2026 in the Social category for a parametric climate and disaster insurance project in Fiji, funded with USD 1.55 million through the India-UN Development Partnership Fund. It was presented to India's Permanent Representative P. Harish in New York.",
+   "why": "International award",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "I",
+   "cat": 3
+  },
+  {
+   "id": "CA-2026-12-088",
+   "date": "Dec",
+   "headline": "ECB unveils new euro banknote designs",
+   "facts": "ECB President Christine Lagarde unveiled designs for the next euro banknote series, the first major redesign since 2002, on the theme of rivers and birds. The first notes are expected in the early 2030s.",
+   "why": "International economy",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-18-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "I",
+   "cat": 1
+  },
+  {
+   "id": "CA-2026-12-089",
+   "date": "17 Dec",
+   "headline": "UNSC extends UNDOF mandate after attack on peacekeepers",
+   "facts": "The UN Security Council extended the UN Disengagement Observer Force on the Golan Heights by six months to 30 June 2027, after Israeli fire killed Nepalese peacekeepers. About 175 Indians serve in the force.",
+   "why": "UN peacekeeping",
+   "source": "New Careers Academy",
+   "url": "https://ncaacademy.com/daily-current-affairs-18-december-2026/",
+   "status": "SINGLE-SOURCE",
+   "high": false,
+   "scope": "I",
+   "cat": 8
+  },
+  {
+   "id": "CA-2026-12-090",
+   "date": "15 Dec",
+   "headline": "India and Tanzania launch Group of Friends for DPI at UN",
+   "facts": "India and Tanzania launched a Group of Friends for Digital Public Infrastructure at the UN in New York, focusing on digital identity, real-time payments and direct benefit transfer.",
+   "why": "Digital diplomacy",
+   "source": "AffairsCloud",
+   "url": "https://affairscloud.com/current-affairs-16-december-2026/",
+   "status": "VERIFIED",
+   "high": false,
+   "scope": "I",
+   "cat": 8
   }
  ],
  "mcqs": [
@@ -859,6 +1392,116 @@
    ],
    "answer": 2,
    "exp": "Up 50 basis points to 6.00%; SDF 5.75%, MSF and Bank Rate 6.25%."
+  },
+  {
+   "q": "Where was the Green Hydrogen Summit 2026 of Andhra Pradesh held in December 2026?",
+   "options": [
+    "Andhra University, Visakhapatnam",
+    "SRM University-AP, Amaravati",
+    "IIT Tirupati",
+    "JNTU Kakinada"
+   ],
+   "answer": 1,
+   "exp": "Held on 17-18 December at SRM University-AP, Amaravati; AP targets 1.5 MTPA green hydrogen and 5 GW electrolyser capacity by 2029."
+  },
+  {
+   "q": "NTPC's proposed Rs 1.85 lakh crore green hydrogen hub in Andhra Pradesh is to come up at:",
+   "options": [
+    "Krishnapatnam",
+    "Kakinada",
+    "Pudimadaka",
+    "Machilipatnam"
+   ],
+   "answer": 2,
+   "exp": "Pudimadaka near Visakhapatnam (Anakapalli district), with 3 GW electrolyser manufacturing and 8.2 lakh tonnes of green hydrogen a year."
+  },
+  {
+   "q": "India's first 700-bar green hydrogen refuelling station is located near Bayyavaram in which district?",
+   "options": [
+    "Anakapalli",
+    "Kakinada",
+    "Nellore",
+    "Srikakulam"
+   ],
+   "answer": 0,
+   "exp": "It is on the Visakhapatnam-Bayyavaram route in Anakapalli district."
+  },
+  {
+   "q": "The 25th State Investment Promotion Board meeting of AP (18 December 2026) approved proposals worth about:",
+   "options": [
+    "Rs 9,076 crore",
+    "Rs 29,000 crore",
+    "Rs 1,20,826 crore",
+    "Rs 2,08,000 crore"
+   ],
+   "answer": 2,
+   "exp": "19 projects worth Rs 1,20,826 crore with about 7,926 jobs; the largest is a Rs 1,03,018 crore data centre project in Anakapalli."
+  },
+  {
+   "q": "Which place in Andhra Pradesh was selected for UN Tourism's Best Tourism Villages Upgrade Programme 2026?",
+   "options": [
+    "Lepakshi",
+    "Ahobilam",
+    "Araku",
+    "Kondapalli"
+   ],
+   "answer": 1,
+   "exp": "Ahobilam was selected for the Upgrade Programme, while Dholavira (Gujarat) was named a Best Tourism Village 2026."
+  },
+  {
+   "q": "Under delimitation projections reported in December 2026, Andhra Pradesh's Lok Sabha seats would rise from 25 to:",
+   "options": [
+    "30",
+    "34",
+    "38",
+    "42"
+   ],
+   "answer": 2,
+   "exp": "Assembly seats are projected to rise from 175 to about 263 and Lok Sabha seats from 25 to 38 (a 50% increase); figures are projections until the Delimitation Commission's order."
+  },
+  {
+   "q": "The India-EU Free Trade Agreement was signed on 16 December 2026 in:",
+   "options": [
+    "New Delhi",
+    "Brussels",
+    "Strasbourg",
+    "Geneva"
+   ],
+   "answer": 1,
+   "exp": "Piyush Goyal and Maros Sefcovic signed it in Brussels in the presence of PM Modi, Ursula von der Leyen and Antonio Costa."
+  },
+  {
+   "q": "In December 2026, WHO certified Bhutan malaria-free. Bhutan is which country to be so certified worldwide?",
+   "options": [
+    "44th",
+    "46th",
+    "48th",
+    "50th"
+   ],
+   "answer": 2,
+   "exp": "Bhutan is the 48th country and the fourth in the WHO South-East Asia Region."
+  },
+  {
+   "q": "Which sport was NOT among the five added to the 2030 Commonwealth Games programme in December 2026?",
+   "options": [
+    "Archery",
+    "Squash",
+    "Hockey",
+    "Wrestling"
+   ],
+   "answer": 2,
+   "exp": "The five added were archery, badminton, shooting, squash and wrestling, taking the Ahmedabad 2030 total to 13 sports."
+  },
+  {
+   "q": "Which company became India's 15th Maharatna CPSE in December 2026?",
+   "options": [
+    "RVNL",
+    "IRCTC",
+    "IRFC",
+    "RITES"
+   ],
+   "answer": 2,
+   "exp": "Indian Railway Finance Corporation, the first Maharatna under the Ministry of Railways."
   }
  ],
  "revise": [
@@ -869,13 +1512,13 @@
   "AP growth on new base year 2022-23: GSDP Rs 16.25 lakh crore (2025-26); per capita income Rs 2,70,508.",
   "Mee Bhoomi-Mee Hakku (Anantapur, 9 Dec): all land disputes to be settled by July 2027.",
   "Polavaram: works by April 2027, dedication by June 2027; 25 TMC to Vizag via Left Main Canal.",
-  "AP objects to Telangana's Tummidihatti barrage on the Pranahita (Godavari basin).",
   "Rs 125 coin for Potti Sriramulu's 125th birth anniversary; 15 December is Self-Sacrifice Day in AP.",
   "Sagarmala 2.0: Rs 8,872.85 crore for 2026-27 to 2035-36; Maritime Research Institute at Lothal.",
   "132nd Amendment (33% women's quota with delimitation): 14 States ratified by 11 December (Article 368(2)).",
-  "Pavan Kapoor to succeed Vikram Misri as Foreign Secretary on 30 December 2026.",
-  "Javokhir Sindarov (Uzbekistan) beat D. Gukesh 7.5-5.5 in Geneva: 19th undisputed world chess champion.",
-  "Modi in Prague (10 Dec): India-Czech Strategic Partnership; Gadi Eisenkot became Israel's PM the same day.",
-  "UNESCO inscribed henna rituals (4 December); 61st DGPs-IGPs conference at IISER Tirupati from 5 December."
+  "Green Hydrogen Summit (17-18 Dec, SRM-AP Amaravati): AP targets 1.5 MTPA green H2 and 5 GW electrolysers by 2029.",
+  "NTPC Rs 1.85 lakh crore green H2 hub at Pudimadaka; India's first 700-bar H2 refuelling station near Bayyavaram, Anakapalli.",
+  "25th SIPB (18 Dec): 19 projects, Rs 1,20,826 crore, 7,926 jobs; Rs 1,03,018 crore data centre in Anakapalli.",
+  "Polavaram: 90% civil works done; completion by end-May 2027 (minister, 18 Dec); Ahobilam in UN Tourism Upgrade Programme.",
+  "India-EU FTA signed in Brussels (16 Dec); Bhutan certified malaria-free (48th country); IRFC is 15th Maharatna."
  ]
 }
